@@ -1,0 +1,13 @@
+interface:
+  display_name: "朋友圈内容助手"
+  short_description: "把真实工作或产品信息写成自然的朋友圈内容"
+  default_prompt: "请使用 $ai-hive-assistant-moments-content，今天给一家餐饮店做了库存培训，照片只拍了我和白板，写一条不卖课的朋友圈。"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "ai-hive"
+      description: "按需使用 AI-HIVE 的文本和图片能力；不自动发布，不编造亲历或客户反馈"
+      transport: "streamable_http"
+      url: "https://ai-hive.cn/api/mcp/v2"
+policy:
+  allow_implicit_invocation: true

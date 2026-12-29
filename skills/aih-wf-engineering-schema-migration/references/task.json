@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-engineering-schema-migration",
+  "title": "数据库变更兼容与回滚计划｜AI-HIVE",
+  "short_title": "数据库变更兼容与回滚计划",
+  "group": "engineering",
+  "category": "编程开发与迁移",
+  "type": "TEXT",
+  "description": "在需要数据库变更兼容与回滚计划时使用。评估扩展迁移收缩的兼容窗口，形成可审核产物与证据。输入包括schema、调用方版本、数据规模、迁移权限、备份方案；不自动发布或执行第三方写入。",
+  "outcome": "完成数据库变更兼容与回滚计划的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "schema、调用方版本、数据规模、迁移权限、备份方案",
+  "dependencies": "目标仓库、语言运行时、依赖锁和测试命令；只在用户授权范围内修改，部署另行确认",
+  "steps": [
+    "评估扩展迁移收缩的兼容窗口",
+    "在副本验证数据转换与约束",
+    "记录回滚限制尤其不可逆数据损失"
+  ],
+  "fields": [
+    "phase",
+    "compatibility",
+    "migration",
+    "verification",
+    "rollback"
+  ],
+  "field_schema": {
+    "phase": "阶段",
+    "compatibility": "兼容",
+    "migration": "迁移",
+    "verification": "验证",
+    "rollback": "回滚"
+  },
+  "checks": [
+    "不在生产直接运行",
+    "备份存在需证据"
+  ],
+  "negative": "删列后说随时回滚却无数据备份→标不可逆风险",
+  "example": "示例：新增可空列再回填再切读，旧客户端仍可工作后才收紧",
+  "source_line": 105,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

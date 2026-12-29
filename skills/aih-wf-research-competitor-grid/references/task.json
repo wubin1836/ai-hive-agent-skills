@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-research-competitor-grid",
+  "title": "竞品能力与证据对照｜AI-HIVE",
+  "short_title": "竞品能力与证据对照",
+  "group": "research",
+  "category": "搜索研究与证据",
+  "type": "TEXT",
+  "description": "在需要竞品能力与证据对照时使用。先定义同一个实际任务，形成可审核产物与证据。输入包括目标产品、比较维度、官方页面、试用观察记录；不自动发布或执行第三方写入。",
+  "outcome": "完成竞品能力与证据对照的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "目标产品、比较维度、官方页面、试用观察记录",
+  "dependencies": "宿主实际可用的浏览器/搜索；引用可访问原始来源；AI-HIVE文字模型不等于搜索引擎",
+  "steps": [
+    "先定义同一个实际任务",
+    "逐项记录可用条件与观察日期",
+    "区分宣传支持和亲测通过"
+  ],
+  "fields": [
+    "task",
+    "product",
+    "claim",
+    "test",
+    "limits"
+  ],
+  "field_schema": {
+    "task": "任务",
+    "product": "产品",
+    "claim": "公开能力",
+    "test": "测试状态",
+    "limits": "限制"
+  },
+  "checks": [
+    "不以无资料等于不支持",
+    "无试用不写实测"
+  ],
+  "negative": "官网没提某功能就写没有→标未找到公开证据",
+  "example": "示例：同名导出可能只导图片不导可编辑工程，需分别对照",
+  "source_line": 71,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

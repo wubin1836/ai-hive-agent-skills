@@ -1,0 +1,98 @@
+[
+  {
+    "id": "landing-positive",
+    "mode": "landing",
+    "kind": "positive",
+    "request": "需要展示、获客或活动页面",
+    "inputs": "人群、真实主张、主行动、素材和技术约束",
+    "expected_artifacts": [
+      "网站源码与预览",
+      "关键旅程检查"
+    ],
+    "expected_checks": [
+      "主行动到真实结果或明确模拟状态",
+      "窄屏无横向溢出且键盘可操作"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "landing-negative",
+    "mode": "landing",
+    "kind": "negative",
+    "situation": "按钮只弹“成功”却未收集表单：不能称获客已接通。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "portal-positive",
+    "mode": "portal",
+    "kind": "positive",
+    "request": "需要登录、业务对象和持久化",
+    "inputs": "角色、数据对象、核心旅程和测试环境",
+    "expected_artifacts": [
+      "可运行应用",
+      "权限及状态验收"
+    ],
+    "expected_checks": [
+      "服务端阻止越权读取或修改",
+      "数据在约定存储中可回读"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "portal-negative",
+    "mode": "portal",
+    "kind": "negative",
+    "situation": "隐藏按钮不等于权限控制：直接请求仍越权必须修复。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "migration-positive",
+    "mode": "migration",
+    "kind": "positive",
+    "request": "用户要独立运行已有项目",
+    "inputs": "授权导出、依赖、目标环境和切换范围",
+    "expected_artifacts": [
+      "迁移项目与依赖图",
+      "隔离运行及回退记录"
+    ],
+    "expected_checks": [
+      "不是只有首页而缺后端",
+      "导出和原始数据有数量或哈希对照"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "migration-negative",
+    "mode": "migration",
+    "kind": "negative",
+    "situation": "换 Base URL 不会迁走认证、支付和数据库。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "launch-positive",
+    "mode": "launch",
+    "kind": "positive",
+    "request": "要上线前检查或部署指定环境",
+    "inputs": "目标域名、运行方式、配置引用和发布授权",
+    "expected_artifacts": [
+      "部署包或真实部署回执",
+      "运维交接"
+    ],
+    "expected_checks": [
+      "本地预览与公网可用不混淆",
+      "无密钥或未授权数据泄露"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "launch-negative",
+    "mode": "launch",
+    "kind": "negative",
+    "situation": "拿本地地址宣称已公开上线：验收不通过。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

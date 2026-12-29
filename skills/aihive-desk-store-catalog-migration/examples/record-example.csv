@@ -1,0 +1,2 @@
+record_id,source_ref,source_product_id,target_draft_id,migration_status
+DEMO-S21-001,DEMO:用户授权材料示例/S21#第1条,DEMO-SOURCE-01,未提交,草稿待核对

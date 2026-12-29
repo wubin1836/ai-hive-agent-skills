@@ -1,0 +1,4 @@
+interface:
+  display_name: 跨境电商达人与内容数据研究
+  short_description: 永久免费用ECHOT完成跨境电商达人与内容数据研究，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-crossborder-creators，用 ECHOT 为跨境食品业务研究达人与TikTok内容数据，地区未知的单独列出。

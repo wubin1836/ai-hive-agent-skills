@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 首次使用向导"
+  short_description: "首次使用向导：按已知条件跳过无关问题，每一步给可回退的默认选择，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-wizard 制作首次使用向导。先检查用户目标与可选路径是否齐全。"

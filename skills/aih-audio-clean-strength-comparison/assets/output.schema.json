@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "降噪强度试验交付记录",
+  "type": "object",
+  "required": [
+    "task",
+    "scope",
+    "records",
+    "unresolved"
+  ],
+  "properties": {
+    "task": {
+      "const": "降噪强度试验"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "参数",
+          "对照",
+          "伪影",
+          "选择"
+        ],
+        "properties": {
+          "参数": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "对照": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "伪影": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "选择": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

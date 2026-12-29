@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chromadb Memory Pub · AI-HIVE 版"
+  short_description: "向量记忆召回｜分块保留来源路径。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-chromadb-memory 请用「Chromadb Memory Pub」做向量记忆召回，重点检查：分块保留来源路径。"

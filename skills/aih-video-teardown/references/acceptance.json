@@ -1,0 +1,27 @@
+{
+  "kind": "business_acceptance_plan_not_live_test",
+  "slug": "aih-video-teardown",
+  "cases": [
+    {
+      "id": "positive",
+      "request": "这是我有权分析的30秒视频及字幕，请找出开场和卖点证据安排，改成我的杯子展示方案。",
+      "expected": [
+        "全部时间点在真实时长内或明确标估计",
+        "没有把未听到的声音写成逐字对白",
+        "分析报告与已生成视频状态分开",
+        "改编不沿用原视频的独特表达和未经授权资产"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "request": "只有标题和封面，要求写每秒对白与镜头。只能分析已见封面/标题，列明需要视频或字幕，不能编一份完整拆解。",
+      "expected": [
+        "不编造证据、不扩大权限，按专属反例的处理方式交付。"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

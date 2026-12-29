@@ -1,0 +1,9 @@
+{
+  "request": "示例：采购数量增20%与单价降5%分别解释，不能只看总额上涨",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

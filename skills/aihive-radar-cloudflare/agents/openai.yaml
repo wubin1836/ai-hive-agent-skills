@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Cloudflare 边缘选型图"
+  short_description: "Cloudflare 边缘选型图：按静态资源、动态请求、持久数据选择职责层并标出回源，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-cloudflare 制作Cloudflare 边缘选型图。先检查访问地域和内容更新要求是否齐全。"

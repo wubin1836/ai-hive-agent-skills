@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "质保金到期与释放材料核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "retention_id",
+    "trigger_date",
+    "due_date",
+    "open_amount",
+    "source_ref"
+  ]
+}

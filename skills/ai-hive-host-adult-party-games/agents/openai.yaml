@@ -1,0 +1,4 @@
+interface:
+  display_name: "喝酒聚会游戏主持助手"
+  short_description: "当用户要安排成人聚餐、酒吧聚会或朋友小聚的游戏环节时使用。根据人数、熟悉程度、场地和总时长，把暖场、分组、游戏轮换与散场"
+  default_prompt: "请使用 $ai-hive-host-adult-party-games。给12位成年同事安排45分钟聚餐游戏，大家不太熟，有4人不喝酒。"

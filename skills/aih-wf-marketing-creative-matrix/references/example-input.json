@@ -1,0 +1,9 @@
+{
+  "request": "示例：省时实测与空间收纳演示是两个不同论点，不只是不同封面颜色",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

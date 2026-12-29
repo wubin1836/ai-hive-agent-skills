@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序改出生资料后的命盘版本对照"
+  short_description: "星序改出生资料后的命盘版本对照，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-chart-version-change，我修正了出生时间，帮我核对两份星序命盘变了哪里。"

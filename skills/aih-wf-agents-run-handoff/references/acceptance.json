@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-agents-run-handoff",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：媒体已提交但未取结果，接力者只查taskId并检查文件",
+      "expect": [
+        "恢复先核状态",
+        "不把计划当执行记录"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "仅有草稿却记录已发布",
+      "expect": [
+        "修正为未提交"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

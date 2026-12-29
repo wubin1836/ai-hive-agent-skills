@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 服饰穿搭动态展示｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-fashion-fit，模特慢步转身展示风衣垂感，腰带与口袋位置保持一致。"

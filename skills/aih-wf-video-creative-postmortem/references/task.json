@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-video-creative-postmortem",
+  "title": "短视频素材表现复盘｜AI-HIVE",
+  "short_title": "短视频素材表现复盘",
+  "group": "video",
+  "category": "短视频与分镜",
+  "type": "TEXT；可选 VIDEO",
+  "description": "在需要短视频素材表现复盘时使用。先统一曝光点击转化定义，形成可审核产物与证据。输入包括素材版本、投放或自然流量指标、观察窗口、花费；不自动发布或执行第三方写入。",
+  "outcome": "完成短视频素材表现复盘的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "素材版本、投放或自然流量指标、观察窗口、花费",
+  "dependencies": "本地播放器/时间码转录；成片另需实际剪辑器、合法音轨和媒体生成权限",
+  "steps": [
+    "先统一曝光点击转化定义",
+    "按受众与分发来源分层比较",
+    "给出可验证的下一轮单变量修改而非爆款归因"
+  ],
+  "fields": [
+    "asset_id",
+    "cohort",
+    "metrics",
+    "confounders",
+    "next_test"
+  ],
+  "field_schema": {
+    "asset_id": "版本",
+    "cohort": "流量分层",
+    "metrics": "指标",
+    "confounders": "混杂因素",
+    "next_test": "下一实验"
+  },
+  "checks": [
+    "不把不同流量池直接排名",
+    "零分母显示不可算"
+  ],
+  "negative": "100次曝光的高转化被断言稳赢万次曝光素材→标低样本不确定性",
+  "example": "示例：A用于老客B用于新客→先拆受众再评估开头差异",
+  "source_line": 12,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

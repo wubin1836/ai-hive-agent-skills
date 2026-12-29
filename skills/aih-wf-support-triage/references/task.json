@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-support-triage",
+  "title": "客服工单分类与紧急升级｜AI-HIVE",
+  "short_title": "客服工单分类与紧急升级",
+  "group": "support",
+  "category": "客户服务与售后",
+  "type": "TEXT",
+  "description": "在需要客服工单分类与紧急升级时使用。按业务影响而非情绪音量分类，形成可审核产物与证据。输入包括工单内容、服务目录、严重等级定义、值班表；不自动发布或执行第三方写入。",
+  "outcome": "完成客服工单分类与紧急升级的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "工单内容、服务目录、严重等级定义、值班表",
+  "dependencies": "批准知识库、去标识工单和真实服务权限；无自动退款、发信或订单修改能力",
+  "steps": [
+    "按业务影响而非情绪音量分类",
+    "识别安全资金数据风险需人工升级",
+    "未知问题先补最少信息"
+  ],
+  "fields": [
+    "ticket",
+    "category",
+    "severity",
+    "evidence",
+    "route"
+  ],
+  "field_schema": {
+    "ticket": "工单",
+    "category": "类别",
+    "severity": "等级",
+    "evidence": "依据",
+    "route": "处理队列"
+  },
+  "checks": [
+    "不基于个人身份区别服务",
+    "分类置信不足可人工"
+  ],
+  "negative": "客户不生气就把资金扣错标低优先→按影响升级",
+  "example": "示例：重复扣款即使文字平静也需账务核验而非通用FAQ",
+  "source_line": 146,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

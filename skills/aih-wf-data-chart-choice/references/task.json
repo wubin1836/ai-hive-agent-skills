@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-data-chart-choice",
+  "title": "数据图表选择与误读检查｜AI-HIVE",
+  "short_title": "数据图表选择与误读检查",
+  "group": "data",
+  "category": "表格与数据处理",
+  "type": "TEXT",
+  "description": "在需要数据图表选择与误读检查时使用。先判断比较趋势分布或关联，形成可审核产物与证据。输入包括数据、需解释关系、受众、可用图表工具；不自动发布或执行第三方写入。",
+  "outcome": "完成数据图表选择与误读检查的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "数据、需解释关系、受众、可用图表工具",
+  "dependencies": "本地CSV/表格/只读数据库样本和实际执行器；AI-HIVE分析不能替代精确计算复算",
+  "steps": [
+    "先判断比较趋势分布或关联",
+    "选保留关键差异的图形与坐标",
+    "检查截断轴双轴与缺失值误导"
+  ],
+  "fields": [
+    "question",
+    "chart",
+    "encoding",
+    "axis",
+    "warning"
+  ],
+  "field_schema": {
+    "question": "问题",
+    "chart": "图形",
+    "encoding": "编码",
+    "axis": "坐标",
+    "warning": "误读风险"
+  },
+  "checks": [
+    "不把相关图写因果",
+    "缺失不连成真实值"
+  ],
+  "negative": "用截断柱轴夸大微小变化→用零基线或明确选择理由",
+  "example": "示例：月度收入趋势用折线，缺失月份断开并标缺数据",
+  "source_line": 99,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

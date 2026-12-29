@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 研究阅读队列"
+  short_description: "处理研究阅读队列，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-news-monitor-reading-queue，根据我提供的材料与研究问题完成研究阅读队列，保留事实依据和未确定事项。"

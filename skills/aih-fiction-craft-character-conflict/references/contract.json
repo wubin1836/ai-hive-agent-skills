@@ -1,0 +1,22 @@
+{
+  "slug": "aih-fiction-craft-character-conflict",
+  "title": "角色欲望冲突",
+  "input": "人物设定",
+  "critical_rule": "欲望与需求可以冲突但需依据",
+  "fields": [
+    "角色",
+    "欲望",
+    "需要",
+    "代价"
+  ],
+  "family": "fiction-craft",
+  "dependency": "原创/授权章节和设定",
+  "substitution": "原创叙事辅助，不复制第三方长篇文本",
+  "products": [
+    "UB-D2138",
+    "UB-D1971",
+    "UB-D2231"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

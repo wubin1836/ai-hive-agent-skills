@@ -1,0 +1,2 @@
+record_id,source_ref,original_url,target_folder,status
+P14-DEMO-001,synthetic://personal/P14/source-001,https://example.invalid/demo-guide,示例学习资料,pending_review

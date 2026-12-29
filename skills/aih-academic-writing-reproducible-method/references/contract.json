@@ -1,0 +1,21 @@
+{
+  "slug": "aih-academic-writing-reproducible-method",
+  "title": "方法可复现清单",
+  "input": "真实方法记录",
+  "critical_rule": "参数缺失列待补不猜数值",
+  "fields": [
+    "步骤",
+    "参数",
+    "工具",
+    "缺口"
+  ],
+  "family": "academic-writing",
+  "dependency": "作者真实研究记录和引用材料",
+  "substitution": "研究写作辅助，不代造研究或购买论文",
+  "products": [
+    "UB-D1288",
+    "UB-D2234"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

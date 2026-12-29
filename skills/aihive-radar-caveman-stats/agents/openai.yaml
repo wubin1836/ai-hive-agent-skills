@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 对话成本对照单"
+  short_description: "对话成本对照单：同模型同任务比较输入输出量及返工次数，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-caveman-stats 制作对话成本对照单。先检查两版提示词与实际用量是否齐全。"

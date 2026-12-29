@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 素材来源与替补表"
+  short_description: "素材来源与替补表：按真实证据、气氛补景、声音拆需求并记录出处，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-media-use 制作素材来源与替补表。先检查分镜和已授权素材是否齐全。"

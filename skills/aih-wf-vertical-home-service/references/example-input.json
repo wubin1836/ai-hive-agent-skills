@@ -1,0 +1,9 @@
+{
+  "request": "示例：厨房油污等级影响时长，报价写现场确认条件而非到店加价不说明",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

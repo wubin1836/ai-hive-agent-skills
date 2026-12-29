@@ -1,0 +1,20 @@
+{
+  "slug": "aih-speaking-elevator-intro",
+  "title": "电梯介绍压缩",
+  "input": "自我介绍与时限",
+  "critical_rule": "保留受众相关成果而非履历堆叠",
+  "fields": [
+    "核心信息",
+    "稿件",
+    "时长依据"
+  ],
+  "family": "speaking",
+  "dependency": "本人稿件；声学测量需音频和播放/分析工具",
+  "substitution": "演讲与练习反馈，不含实时发音识别评分服务",
+  "products": [
+    "UB-D2253",
+    "UB-D1502"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

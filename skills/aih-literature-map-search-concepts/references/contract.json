@@ -1,0 +1,22 @@
+{
+  "slug": "aih-literature-map-search-concepts",
+  "title": "待检索概念词",
+  "input": "种子论文术语",
+  "critical_rule": "同义词与上位词分开",
+  "fields": [
+    "概念",
+    "同义",
+    "上位",
+    "检索式"
+  ],
+  "family": "literature-map",
+  "dependency": "真实论文标识和可访问元数据/全文",
+  "substitution": "文献整理与检索路线，不含完整论文数据库",
+  "products": [
+    "UB-D2091",
+    "UB-D2219",
+    "UB-D1960"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

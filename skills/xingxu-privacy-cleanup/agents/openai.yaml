@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序生辰照片与报告隐私管理"
+  short_description: "星序生辰照片与报告隐私管理，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-privacy-cleanup，想清理星序里我的照片，但保留报告，应该注意什么？"

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "交期跟踪与逾期订单清单：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "order_line_id",
+    "confirmed_due_date",
+    "open_qty",
+    "tracking_state",
+    "source_ref"
+  ]
+}

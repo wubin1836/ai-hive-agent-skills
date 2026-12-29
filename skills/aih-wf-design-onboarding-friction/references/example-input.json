@@ -1,0 +1,9 @@
+{
+  "request": "示例：个人昵称可延后，权限确认不能默认替用户勾选",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

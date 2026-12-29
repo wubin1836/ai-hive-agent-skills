@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-sales-discovery",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：痛点已确认但预算未知，下一步验证预算而不是发送签约催促",
+      "expect": [
+        "客户未确认不写已承诺",
+        "不套取无关机密"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "客户说看看就记高意向确定采购",
+      "expect": [
+        "保留探索状态"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

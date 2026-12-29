@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "录用条件比较交付记录",
+  "type": "object",
+  "required": [
+    "task",
+    "scope",
+    "records",
+    "unresolved"
+  ],
+  "properties": {
+    "task": {
+      "const": "录用条件比较"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "现金",
+          "权益",
+          "条件",
+          "待问项"
+        ],
+        "properties": {
+          "现金": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "权益": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "条件": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "待问项": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-audio-clean-before-after-report",
+  "title": "清洁音频前后报告",
+  "input": "原片和实处理片",
+  "critical_rule": "报告附实际文件及参数",
+  "fields": [
+    "文件",
+    "参数",
+    "问题",
+    "限制"
+  ],
+  "family": "audio-clean",
+  "dependency": "授权音频、实际降噪/测量工具",
+  "substitution": "参数、验收与真实工具处理，不内置降噪算法或实时麦克风驱动",
+  "products": [
+    "UB-D1982",
+    "UB-D2376",
+    "UB-D2064"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

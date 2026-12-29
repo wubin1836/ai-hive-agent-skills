@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 镜头引用与素材溯源｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-shot-evidence，客户给 20 张图，挑出用于主商品和环境的素材并标清每镜引用。"

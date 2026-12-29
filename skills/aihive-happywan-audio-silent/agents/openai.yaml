@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 静音素材与后配音方案｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-audio-silent，生成无声产品转台素材，供剪辑师之后添加旁白和音乐。"

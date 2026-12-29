@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-people-skill-matrix",
+  "title": "团队能力矩阵与学习缺口｜AI-HIVE",
+  "short_title": "团队能力矩阵与学习缺口",
+  "group": "people",
+  "category": "招聘与人才发展",
+  "type": "TEXT",
+  "description": "在需要团队能力矩阵与学习缺口时使用。区分自评证据与已观察能力，形成可审核产物与证据。输入包括岗位要求、员工自愿提供的成果、评审口径、业务计划；不自动发布或执行第三方写入。",
+  "outcome": "完成团队能力矩阵与学习缺口的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "岗位要求、员工自愿提供的成果、评审口径、业务计划",
+  "dependencies": "岗位相关标准、经同意的最小候选资料、组织批准政策；不自动做录用淘汰或敏感画像",
+  "steps": [
+    "区分自评证据与已观察能力",
+    "按任务而非笼统天赋评分",
+    "找团队覆盖缺口与训练机会"
+  ],
+  "fields": [
+    "skill",
+    "evidence",
+    "level",
+    "coverage",
+    "learning"
+  ],
+  "field_schema": {
+    "skill": "能力",
+    "evidence": "证据",
+    "level": "等级",
+    "coverage": "覆盖",
+    "learning": "学习建议"
+  },
+  "checks": [
+    "不推断智力或敏感属性",
+    "不是自动绩效淘汰表"
+  ],
+  "negative": "没有展示过就标不会→标尚未观察",
+  "example": "示例：未参与部署只能记部署证据缺失，不等于没有潜力",
+  "source_line": 183,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 争议回应证据表"
+  short_description: "处理争议回应证据表，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-authorship-dispute-evidence，根据我提供的质疑与真实材料完成争议回应证据表，保留事实依据和未确定事项。"

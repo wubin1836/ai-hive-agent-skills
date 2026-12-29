@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序十二星座本命位置索引"
+  short_description: "星序十二星座本命位置索引，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-twelve-signs，白羊金牛双子这些星座在星序星盘里怎么看？"

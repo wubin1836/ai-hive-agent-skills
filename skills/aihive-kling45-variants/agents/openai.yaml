@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 多 SKU 剧本防串款"
+  short_description: "多 SKU 剧本防串款：维护同一广告创意下多个款式的事实一致性"
+  default_prompt: "请用 $aihive-kling45-variants 维护同一广告创意下多个款式的事实一致性，先给可核对的方案。"

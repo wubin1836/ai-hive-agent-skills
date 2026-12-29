@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "循环练习段落交付记录",
+  "type": "object",
+  "required": [
+    "task",
+    "scope",
+    "records",
+    "unresolved"
+  ],
+  "properties": {
+    "task": {
+      "const": "循环练习段落"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "段落",
+          "起止",
+          "衔接",
+          "用途"
+        ],
+        "properties": {
+          "段落": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "起止": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "衔接": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "用途": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

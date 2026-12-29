@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 产品定位一页纸"
+  short_description: "产品定位一页纸：写清替代对象、切换理由、限制和第一成功动作，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-product-marketing 制作产品定位一页纸。先检查用户使用场景与旧方案是否齐全。"

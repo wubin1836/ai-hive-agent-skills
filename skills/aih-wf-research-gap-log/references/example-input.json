@@ -1,0 +1,9 @@
+{
+  "request": "示例：价格缺失会改变采购决定，先查报价而非继续收集用户口号",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

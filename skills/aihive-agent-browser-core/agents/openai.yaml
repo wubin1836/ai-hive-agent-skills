@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Browser Core · AI-HIVE 版"
+  short_description: "网页交互最小步骤｜页面滚动后重新定位。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-agent-browser-core 请用「Agent Browser Core」做网页交互最小步骤，重点检查：页面滚动后重新定位。"

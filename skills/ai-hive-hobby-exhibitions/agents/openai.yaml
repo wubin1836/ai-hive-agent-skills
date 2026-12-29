@@ -1,0 +1,4 @@
+interface:
+  display_name: "看展导览助手"
+  short_description: "看展导览助手：根据你的展览名称、日期、官方展品资料、兴趣和参观时长，整理分主题参观路线、作品观察卡、术语解释和提问清单。适用于看"
+  default_prompt: "请使用 $ai-hive-hobby-exhibitions，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "培训签到核对与补训名单：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "employee_id",
+    "course_id",
+    "attendance_state",
+    "assessment_state",
+    "source_ref"
+  ]
+}

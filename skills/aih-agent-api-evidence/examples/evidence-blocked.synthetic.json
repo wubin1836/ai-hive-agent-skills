@@ -1,0 +1,20 @@
+{
+  "capabilities": {
+    "models": {
+      "observed": true,
+      "result": "pass",
+      "http_status": 200,
+      "evidence_ref": "synthetic://models",
+      "details": {
+        "parsed_models": true
+      }
+    },
+    "inference": {
+      "observed": true,
+      "result": "fail",
+      "http_status": 404,
+      "evidence_ref": "synthetic://inference404",
+      "details": {}
+    }
+  }
+}

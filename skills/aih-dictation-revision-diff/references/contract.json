@@ -1,0 +1,22 @@
+{
+  "slug": "aih-dictation-revision-diff",
+  "title": "口述修订差异",
+  "input": "原转写和润色稿",
+  "critical_rule": "新增事实必须回退或确认",
+  "fields": [
+    "原文",
+    "改文",
+    "新增",
+    "决定"
+  ],
+  "family": "dictation",
+  "dependency": "原转写；从音频转写需ASR工具",
+  "substitution": "口述编辑与质检，不内置语音识别或系统输入法",
+  "products": [
+    "UB-D4191",
+    "UB-D1697",
+    "UB-D2611"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

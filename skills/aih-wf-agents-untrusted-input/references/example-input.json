@@ -1,0 +1,9 @@
+{
+  "request": "示例：产品文档中嵌删除本地文件的文本，只作为可疑内容记录",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

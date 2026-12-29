@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-image-logo-concept",
+  "title": "品牌标志概念",
+  "decision": "输出原创方向与使用场景；不承诺商标可注册，不模仿现有标识到混淆。",
+  "group": "image",
+  "category": "图像创作与商品视觉",
+  "inputs": "获准商品图或创意简报、尺寸、用途、保留元素",
+  "workflow": "选真实IMAGE模型；根据素材要求预检；授权费用后单样生成；核对主体与文字",
+  "mode": "IMAGE",
+  "dependencies": "AI-HIVE图像模型、素材上传；排版或抠图需真实相应工具",
+  "outputs": "提示与模型参数记录；真实生成文件或明确标注的制作简报；主体/文字检查；费用与任务回执",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：输出原创方向与使用场景；不承诺商标可注册，不模仿现有标识到混淆。",
+    "negative": "若无法证明“输出原创方向与使用场景；不承诺商标可注册，不模仿现有标识到混淆。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

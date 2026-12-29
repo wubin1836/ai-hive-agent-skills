@@ -1,0 +1,22 @@
+{
+  "slug": "aih-lifecycle-abandoned-cart",
+  "title": "弃购提醒条件",
+  "input": "购物车与订单事件",
+  "critical_rule": "已支付用户必须排除",
+  "fields": [
+    "事件",
+    "窗口",
+    "排除",
+    "文案"
+  ],
+  "family": "lifecycle",
+  "dependency": "脱敏订单/事件和许可记录；在线事件接入另配",
+  "substitution": "离线规则、草稿与分析，不含实际营销编排运行时",
+  "products": [
+    "UB-D1979",
+    "UB-D5431",
+    "UB-D1955"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

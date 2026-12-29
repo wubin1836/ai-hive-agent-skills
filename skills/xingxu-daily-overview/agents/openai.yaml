@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序今日运势与行动摘要"
+  short_description: "星序今日运势与行动摘要，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-daily-overview，星序今天的五项运势帮我总结成一张行动卡。"

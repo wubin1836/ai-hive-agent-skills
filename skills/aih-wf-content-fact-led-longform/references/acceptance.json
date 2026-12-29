@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-content-fact-led-longform",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：三次访谈只能支持受访者共同困扰，不写成90%用户需求",
+      "expect": [
+        "关键结论可回溯",
+        "引文与原创判断区分"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把单个案例写成行业普遍规律",
+      "expect": [
+        "收窄为案例观察"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

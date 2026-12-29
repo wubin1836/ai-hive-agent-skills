@@ -1,0 +1,14 @@
+{
+  "period_start": "2026-11-01",
+  "period_end": "2026-11-07",
+  "timezone": "Asia/Shanghai",
+  "currency": "CNY",
+  "order_basis": "click_attributed",
+  "refund_basis": "same_order_cohort",
+  "impressions": 10000,
+  "clicks": 300,
+  "orders": 12,
+  "spend": "600",
+  "revenue": "2400",
+  "refunds": "200"
+}

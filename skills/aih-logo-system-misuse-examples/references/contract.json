@@ -1,0 +1,21 @@
+{
+  "slug": "aih-logo-system-misuse-examples",
+  "title": "标识误用示例",
+  "input": "已批准标识规范",
+  "critical_rule": "示例不侵犯第三方标识",
+  "fields": [
+    "误用",
+    "原因",
+    "正确方式"
+  ],
+  "family": "logo-system",
+  "dependency": "授权视觉资产；制作需图形工具",
+  "substitution": "视觉规范和工具内制作，不含一键专有Logo引擎",
+  "products": [
+    "UB-D1995",
+    "UB-D2020",
+    "UB-D2109"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

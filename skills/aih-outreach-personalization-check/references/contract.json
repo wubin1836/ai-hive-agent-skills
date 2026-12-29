@@ -1,0 +1,21 @@
+{
+  "slug": "aih-outreach-personalization-check",
+  "title": "个性化事实检查",
+  "input": "草稿中的客户事实",
+  "critical_rule": "没有出处的赞美改成中性提问",
+  "fields": [
+    "句子",
+    "出处",
+    "修订"
+  ],
+  "family": "outreach",
+  "dependency": "有权联系的对象、抑制记录及产品事实",
+  "substitution": "业务沟通草稿，不含冷邮件群发或轮换账号服务",
+  "products": [
+    "UB-D1289",
+    "UB-D1329",
+    "UB-D2317"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

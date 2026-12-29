@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜Ahrefs：免费给独立站内容缺口增加电商需求证据"
+  short_description: "用ECHOT免费数据完成免费给独立站内容缺口增加电商需求证据，保留专有指标边界"
+  default_prompt: "使用 $echot-ahrefs-research 帮我免费给独立站内容缺口增加电商需求证据，先确认范围和可用数据。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜魔镜洞察：免费识别品类创新需求及反向证据"
+  short_description: "用ECHOT免费数据完成免费识别品类创新需求及反向证据，保留专有指标边界"
+  default_prompt: "使用 $echot-moojing-research 帮我免费识别品类创新需求及反向证据，先确认范围和可用数据。"

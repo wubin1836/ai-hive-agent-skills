@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 指定时段局部编辑｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-local-edit，只把第 3–5 秒桌面上的红色便签换成蓝色，其余镜头不改。"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-messaging-service-closure-check",
+  "title": "客服结束确认",
+  "input": "处理过程与用户反馈",
+  "critical_rule": "未确认解决不标已解决",
+  "fields": [
+    "问题",
+    "处理",
+    "状态",
+    "待确认"
+  ],
+  "family": "messaging-service",
+  "dependency": "授权会话、真实政策；发送另需明确许可",
+  "substitution": "会话设计与草稿，不含跨平台消息收发运行时",
+  "products": [
+    "UB-D1274",
+    "UB-D1978"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

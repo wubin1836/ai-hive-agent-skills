@@ -1,0 +1,9 @@
+{
+  "request": "示例：拍摄需最终样品，样品晚一周则先上线无实拍依赖的内容",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

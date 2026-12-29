@@ -1,0 +1,22 @@
+{
+  "slug": "aih-expert-work-rework-brief",
+  "title": "项目返工说明",
+  "input": "已定位的不合格项",
+  "critical_rule": "只要求合同范围内修订",
+  "fields": [
+    "问题",
+    "证据",
+    "修订范围"
+  ],
+  "family": "expert-work",
+  "dependency": "项目合同范围、授权样本、真实支付/标注记录",
+  "substitution": "专家工作流与验收，不提供专家劳动力或平台职位",
+  "products": [
+    "UB-D1245",
+    "UB-D1948",
+    "UB-D3991",
+    "UB-D3919"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

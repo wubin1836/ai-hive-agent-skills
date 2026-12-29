@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 方案决策树"
+  short_description: "方案决策树：按能淘汰最多方案的问题排序，前置不可逆决定，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-grilling 制作方案决策树。先检查多个候选方案和硬限制是否齐全。"

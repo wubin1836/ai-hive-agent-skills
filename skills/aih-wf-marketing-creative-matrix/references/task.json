@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-marketing-creative-matrix",
+  "title": "广告创意角度与素材矩阵｜AI-HIVE",
+  "short_title": "广告创意角度与素材矩阵",
+  "group": "marketing",
+  "category": "营销实验与增长",
+  "type": "TEXT",
+  "description": "在需要广告创意角度与素材矩阵时使用。把问题证据表现形式三维组合，形成可审核产物与证据。输入包括受众问题、卖点证据、素材库存、实验资源；不自动发布或执行第三方写入。",
+  "outcome": "完成广告创意角度与素材矩阵的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "受众问题、卖点证据、素材库存、实验资源",
+  "dependencies": "经授权的投放汇总、活动方案和真实落地页；不附广告平台自动投放连接",
+  "steps": [
+    "把问题证据表现形式三维组合",
+    "删除只是同义改写的重复创意",
+    "为每个保留格指定可区分假设"
+  ],
+  "fields": [
+    "angle",
+    "proof",
+    "format",
+    "hypothesis",
+    "asset_need"
+  ],
+  "field_schema": {
+    "angle": "角度",
+    "proof": "证明",
+    "format": "形式",
+    "hypothesis": "差异假设",
+    "asset_need": "素材缺口"
+  },
+  "checks": [
+    "不以组合数量当有效创意数",
+    "每格有独立测试价值"
+  ],
+  "negative": "把同一句换五个形容词算五角度→合并",
+  "example": "示例：省时实测与空间收纳演示是两个不同论点，不只是不同封面颜色",
+  "source_line": 62,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-marketing-landing-message",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：广告推单一商品，落地页需直达该商品而不是泛品类首页",
+      "expect": [
+        "不把免费试用写成永久免费",
+        "CTA动作与跳转一致"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "广告写无门槛但页面有最低消费",
+      "expect": [
+        "修改承诺并突出门槛"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-drama",
+  "modes": {
+    "story": {
+      "title": "故事与分集",
+      "outputs": {
+        "artifact-1": "故事设定与分集",
+        "artifact-2": "连续性台账"
+      },
+      "checks": {
+        "check-1": "角色行动有动机",
+        "check-2": "前后集知识与物品不无故变化"
+      }
+    },
+    "production": {
+      "title": "剧本到制片包",
+      "outputs": {
+        "artifact-1": "分场镜头与资产表",
+        "artifact-2": "预算排程及缺件"
+      },
+      "checks": {
+        "check-1": "排程遵守资源约束",
+        "check-2": "估算与实际成本分开"
+      }
+    },
+    "make": {
+      "title": "样片与跨集制作",
+      "outputs": {
+        "artifact-1": "实际样片或分集工程",
+        "artifact-2": "连续性与任务记录"
+      },
+      "checks": {
+        "check-1": "跨集资产版本一致",
+        "check-2": "没有把分镜当成片"
+      }
+    },
+    "package": {
+      "title": "剧集验收与投稿准备",
+      "outputs": {
+        "artifact-1": "剧集交付包",
+        "artifact-2": "验收及投稿材料"
+      },
+      "checks": {
+        "check-1": "每集文件和字幕能对应",
+        "check-2": "审核状态有真实证据"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

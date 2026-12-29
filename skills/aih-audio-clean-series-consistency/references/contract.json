@@ -1,0 +1,22 @@
+{
+  "slug": "aih-audio-clean-series-consistency",
+  "title": "多集音色一致性",
+  "input": "同系列授权录音",
+  "critical_rule": "不改变说话人自然身份特征",
+  "fields": [
+    "集号",
+    "差异",
+    "调整",
+    "复听"
+  ],
+  "family": "audio-clean",
+  "dependency": "授权音频、实际降噪/测量工具",
+  "substitution": "参数、验收与真实工具处理，不内置降噪算法或实时麦克风驱动",
+  "products": [
+    "UB-D1982",
+    "UB-D2376",
+    "UB-D2064"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

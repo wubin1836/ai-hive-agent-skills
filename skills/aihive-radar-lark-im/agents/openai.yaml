@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书讨论串决议稿"
+  short_description: "飞书讨论串决议稿：按议题串联原提议、异议、最终决定与引用，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-im 制作飞书讨论串决议稿。先检查授权消息与回复关系是否齐全。"

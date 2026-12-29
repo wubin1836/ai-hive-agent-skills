@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 偶发失败样本配对"
+  short_description: "偶发失败样本配对：从多轮 CI 记录中定位反复不稳定的测试"
+  default_prompt: "请用 $aihive-gpt63-astra-flaky-runs 从多轮 CI 记录中定位反复不稳定的测试，先给可核对的方案。"

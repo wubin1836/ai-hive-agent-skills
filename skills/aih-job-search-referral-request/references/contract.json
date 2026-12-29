@@ -1,0 +1,20 @@
+{
+  "slug": "aih-job-search-referral-request",
+  "title": "推荐请求草稿",
+  "input": "认识程度与真实项目",
+  "critical_rule": "不编造人脉和合作关系",
+  "fields": [
+    "关系背景",
+    "请求",
+    "附件"
+  ],
+  "family": "job-search",
+  "dependency": "用户岗位材料；实时在招核验需公开网页读取",
+  "substitution": "求职分析与草稿，不含自动海投、职位库或代面试",
+  "products": [
+    "UB-D1646",
+    "UB-D1400"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

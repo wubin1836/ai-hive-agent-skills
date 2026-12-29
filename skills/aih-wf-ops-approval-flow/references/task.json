@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-ops-approval-flow",
+  "title": "审批流程精简与职责边界｜AI-HIVE",
+  "short_title": "审批流程精简与职责边界",
+  "group": "operations",
+  "category": "项目与流程管理",
+  "type": "TEXT",
+  "description": "在需要审批流程精简与职责边界时使用。识别重复审核与信息补全等待，形成可审核产物与证据。输入包括现有审批图、金额或风险规则、角色权限、耗时；不自动发布或执行第三方写入。",
+  "outcome": "完成审批流程精简与职责边界的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "现有审批图、金额或风险规则、角色权限、耗时",
+  "dependencies": "项目真实计划、负责人确认和协作工具实际权限；本包不自动分派、发信或修改日程",
+  "steps": [
+    "识别重复审核与信息补全等待",
+    "保留真正的控制点",
+    "给可逆试行方案与监测指标"
+  ],
+  "fields": [
+    "step",
+    "control",
+    "delay",
+    "proposal",
+    "monitor"
+  ],
+  "field_schema": {
+    "step": "节点",
+    "control": "控制目的",
+    "delay": "等待原因",
+    "proposal": "调整",
+    "monitor": "监测"
+  },
+  "checks": [
+    "不能绕过合规或权限要求",
+    "需负责人批准试行"
+  ],
+  "negative": "为省时取消付款复核→先优化材料完整性和并行审核",
+  "example": "示例：两个节点重复检查发票格式可合并提案，资金批准仍保留",
+  "source_line": 177,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

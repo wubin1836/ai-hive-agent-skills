@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 并行分支隔离图"
+  short_description: "并行分支隔离图：映射任务、目录、依赖缓存及端口，检查命名冲突，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-using-git-worktrees 制作并行分支隔离图。先检查当前分支、工作树和开发任务是否齐全。"

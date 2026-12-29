@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 长片续拍与尾帧接力｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-multi-clip-chain，把 90 秒品牌故事分成三段，逐段确认角色和道具再接下一段。"

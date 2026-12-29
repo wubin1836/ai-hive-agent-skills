@@ -1,0 +1,22 @@
+{
+  "slug": "aih-brand-naming-domain-check",
+  "title": "域名检查清单",
+  "input": "候选域名",
+  "critical_rule": "实时未查不得标可注册",
+  "fields": [
+    "域名",
+    "状态",
+    "时间",
+    "来源"
+  ],
+  "family": "brand-naming",
+  "dependency": "定位和候选；实时域名/商标需相应查询",
+  "substitution": "原创命名与检索准备，不是注册可用性或法律保证",
+  "products": [
+    "UB-D2046",
+    "UB-D2570",
+    "UB-D2135"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-compute-jobs-stalled-job",
+  "title": "长作业失效告警",
+  "input": "日志和心跳定义",
+  "critical_rule": "没有进度与明确失败分开",
+  "fields": [
+    "信号",
+    "窗口",
+    "触发",
+    "处理"
+  ],
+  "family": "compute-jobs",
+  "dependency": "实际脚本、镜像、日志；执行需用户已有算力",
+  "substitution": "作业设计和日志分析，不含GPU租赁/模型权重",
+  "products": [
+    "UB-D2156",
+    "UB-D1382",
+    "UB-D2125"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-messaging-service-intent-labels",
+  "title": "用户意图标签",
+  "input": "历史授权对话",
+  "critical_rule": "无法判断保持未知类",
+  "fields": [
+    "原话",
+    "意图",
+    "依据",
+    "置信说明"
+  ],
+  "family": "messaging-service",
+  "dependency": "授权会话、真实政策；发送另需明确许可",
+  "substitution": "会话设计与草稿，不含跨平台消息收发运行时",
+  "products": [
+    "UB-D1274",
+    "UB-D1978"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

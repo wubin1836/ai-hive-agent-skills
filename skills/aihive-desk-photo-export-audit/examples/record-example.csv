@@ -1,0 +1,2 @@
+record_id,source_ref,asset_id,companion_file,status
+P43-DEMO-001,synthetic://personal/P43/source-001,DEMO-PH001,示例原片/DEMO-PH001.mov,pending_review

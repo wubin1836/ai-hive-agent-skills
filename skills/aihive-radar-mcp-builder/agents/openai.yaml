@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · MCP工具契约设计"
+  short_description: "MCP工具契约设计：定义参数、只读性、分页和异常结构，写最小调用示例，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-mcp-builder 制作MCP工具契约设计。先检查下游服务说明与允许操作是否齐全。"

@@ -1,0 +1,7 @@
+{
+  "request": "搜索我授权的项目知识库，把会议结论追加到指定笔记，不新建笔记。",
+  "facts": {},
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

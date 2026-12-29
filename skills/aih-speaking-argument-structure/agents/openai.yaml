@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 演讲论证结构"
+  short_description: "处理演讲论证结构，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-speaking-argument-structure，根据我提供的演讲草稿完成演讲论证结构，保留事实依据和未确定事项。"

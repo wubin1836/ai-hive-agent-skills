@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-docs-knowledge-taxonomy",
+  "title": "知识库分类与标签治理｜AI-HIVE",
+  "short_title": "知识库分类与标签治理",
+  "group": "docs",
+  "category": "文档与知识管理",
+  "type": "TEXT",
+  "description": "在需要知识库分类与标签治理时使用。区分内容主题与工作状态标签，形成可审核产物与证据。输入包括现有文章目录、检索词、负责人、权限层级；不自动发布或执行第三方写入。",
+  "outcome": "完成知识库分类与标签治理的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "现有文章目录、检索词、负责人、权限层级",
+  "dependencies": "用户授权文档读取/导出；DOCX、PDF或知识库操作依赖实际可用工具，凭据独立",
+  "steps": [
+    "区分内容主题与工作状态标签",
+    "建立首选词同义词与排除范围",
+    "为跨部门内容设置主归属而非重复副本"
+  ],
+  "fields": [
+    "term",
+    "definition",
+    "synonyms",
+    "owner",
+    "migration"
+  ],
+  "field_schema": {
+    "term": "标签",
+    "definition": "定义",
+    "synonyms": "同义词",
+    "owner": "归属",
+    "migration": "迁移建议"
+  },
+  "checks": [
+    "不自动移动删除文档",
+    "保留原链接映射"
+  ],
+  "negative": "一篇文档复制进五个文件夹→优先主位置加索引",
+  "example": "示例：待审批是状态不是财务主题，分别设字段便于筛选",
+  "source_line": 85,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

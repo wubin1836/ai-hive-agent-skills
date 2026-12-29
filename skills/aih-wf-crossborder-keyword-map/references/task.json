@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-crossborder-keyword-map",
+  "title": "跨境关键词意图与字段映射｜AI-HIVE",
+  "short_title": "跨境关键词意图与字段映射",
+  "group": "crossborder",
+  "category": "跨境本地化与商品运营",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要跨境关键词意图与字段映射时使用。把词按品类用途规格拆层，形成可审核产物与证据。输入包括合法关键词来源、搜索时间、商品特性、目标市场；不自动发布或执行第三方写入。",
+  "outcome": "完成跨境关键词意图与字段映射的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "合法关键词来源、搜索时间、商品特性、目标市场",
+  "dependencies": "授权商品资料、目标国家语言和平台当前官方规则；无报关税务法律结论能力",
+  "steps": [
+    "把词按品类用途规格拆层",
+    "删除无关竞品商标和不适用功能",
+    "映射到用户允许字段并标数据缺口"
+  ],
+  "fields": [
+    "keyword",
+    "intent",
+    "source",
+    "field",
+    "excluded"
+  ],
+  "field_schema": {
+    "keyword": "词",
+    "intent": "意图",
+    "source": "来源",
+    "field": "落位",
+    "excluded": "排除原因"
+  },
+  "checks": [
+    "无搜索量就不编数",
+    "不堆砌无关高流量词"
+  ],
+  "negative": "普通杯加热门品牌名引流→剔除无授权或误导词",
+  "example": "示例：适用于冷饮不适用于高温的杯不覆盖热咖啡保温需求",
+  "source_line": 48,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

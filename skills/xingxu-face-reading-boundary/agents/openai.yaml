@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序面相富贵桃花等术语问答"
+  short_description: "星序面相富贵桃花等术语问答，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-face-reading-boundary，富贵相桃花相真的能看出来吗，星序这类入口怎么玩？"

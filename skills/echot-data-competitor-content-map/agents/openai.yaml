@@ -1,0 +1,4 @@
+interface:
+  display_name: 竞品电商内容数据对比
+  short_description: 永久免费用ECHOT完成竞品电商内容数据对比，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-competitor-content-map，用 ECHOT 比较三个扫地机器人品牌的内容场景，找我的差异化机会。

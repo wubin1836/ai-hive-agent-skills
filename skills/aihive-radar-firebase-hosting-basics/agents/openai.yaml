@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 静态站托管路由表"
+  short_description: "静态站托管路由表：分别核对首页、深链接、静态文件、缺页和缓存，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-firebase-hosting-basics 制作静态站托管路由表。先检查构建目录与页面路径是否齐全。"

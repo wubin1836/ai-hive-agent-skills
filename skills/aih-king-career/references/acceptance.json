@@ -1,0 +1,98 @@
+[
+  {
+    "id": "target-positive",
+    "mode": "target",
+    "kind": "positive",
+    "request": "不知道投什么或机会太多",
+    "inputs": "经历、硬约束、偏好与真实职位",
+    "expected_artifacts": [
+      "岗位比较",
+      "证据缺口与行动"
+    ],
+    "expected_checks": [
+      "筛选理由可追溯",
+      "不把职位宣传当真实待遇保证"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "target-negative",
+    "mode": "target",
+    "kind": "negative",
+    "situation": "未经确认的远程政策不能直接满足地点硬约束。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "resume-positive",
+    "mode": "resume",
+    "kind": "positive",
+    "request": "需要定向简历或求职信",
+    "inputs": "一份履历、一个JD、事实和格式",
+    "expected_artifacts": [
+      "定向简历与求职信",
+      "事实核对"
+    ],
+    "expected_checks": [
+      "必要条件无证据时如实标缺口",
+      "排版不遮盖关键内容"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "resume-negative",
+    "mode": "resume",
+    "kind": "negative",
+    "situation": "不能为符合JD补造管理人数。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "portfolio-positive",
+    "mode": "portfolio",
+    "kind": "positive",
+    "request": "需要作品集或案例表达",
+    "inputs": "真实项目、个人贡献和保密约束",
+    "expected_artifacts": [
+      "作品案例包",
+      "权利与贡献说明"
+    ],
+    "expected_checks": [
+      "贡献归属清晰",
+      "演示与真实上线状态区分"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "portfolio-negative",
+    "mode": "portfolio",
+    "kind": "negative",
+    "situation": "团队总收入不能自动写成个人创造收入。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "interview-positive",
+    "mode": "interview",
+    "kind": "positive",
+    "request": "需要模拟面试或比较offer",
+    "inputs": "岗位、真实故事、用户目标与条款",
+    "expected_artifacts": [
+      "面试练习与反馈",
+      "条款比较或沟通稿"
+    ],
+    "expected_checks": [
+      "故事来自真实经历",
+      "法律/税务疑问转专业确认"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "interview-negative",
+    "mode": "interview",
+    "kind": "negative",
+    "situation": "“包过面试”不是可承诺产物。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

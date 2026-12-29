@@ -1,0 +1,4 @@
+interface:
+  display_name: 电商全类目数据覆盖检查与下钻
+  short_description: 永久免费用ECHOT完成电商全类目数据覆盖检查与下钻，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-category-coverage，帮我用 ECHOT 核查全部类目覆盖，二三级类目按平台实际分类下钻，标明没查到和还没查的。

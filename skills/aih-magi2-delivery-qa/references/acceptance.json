@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "导出视频有声但台词错词，必须列未通过项，不以生成成功掩盖",
+      "expected": [
+        "文件清单",
+        "验收记录",
+        "未通过项",
+        "推广说明",
+        "入口",
+        "任务成功不等于视频业务合格；不删除必要来源或合成标识"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只拿成功状态不看文件就交付→标未完成内容验收",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

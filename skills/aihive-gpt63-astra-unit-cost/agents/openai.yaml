@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 合格交付成本计算"
+  short_description: "合格交付成本计算：算清多方案的重试、返工和交付成本"
+  default_prompt: "请用 $aihive-gpt63-astra-unit-cost 算清多方案的重试、返工和交付成本，先给可核对的方案。"

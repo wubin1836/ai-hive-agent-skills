@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-docs-executive-summary",
+  "title": "高管摘要与追问清单｜AI-HIVE",
+  "short_title": "高管摘要与追问清单",
+  "group": "docs",
+  "category": "文档与知识管理",
+  "type": "TEXT",
+  "description": "在需要高管摘要与追问清单时使用。按需决策和风险组织摘要，形成可审核产物与证据。输入包括长报告、受众决策、原始指标、限制与反证；不自动发布或执行第三方写入。",
+  "outcome": "完成高管摘要与追问清单的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "长报告、受众决策、原始指标、限制与反证",
+  "dependencies": "用户授权文档读取/导出；DOCX、PDF或知识库操作依赖实际可用工具，凭据独立",
+  "steps": [
+    "按需决策和风险组织摘要",
+    "把关键数字带上口径和时间",
+    "保留会改变结论的反证不只报喜"
+  ],
+  "fields": [
+    "decision",
+    "finding",
+    "number",
+    "risk",
+    "question"
+  ],
+  "field_schema": {
+    "decision": "需决策",
+    "finding": "发现",
+    "number": "指标口径",
+    "risk": "风险",
+    "question": "追问"
+  },
+  "checks": [
+    "摘要不可强于正文",
+    "不遗漏重大限制"
+  ],
+  "negative": "正文注明样本小摘要却写已证实→修正为初步迹象",
+  "example": "示例：营收增长但毛利下滑，两项都进入摘要而非只放增长",
+  "source_line": 88,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

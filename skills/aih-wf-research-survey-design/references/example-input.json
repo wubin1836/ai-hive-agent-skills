@@ -1,0 +1,9 @@
+{
+  "request": "示例：未用过用户跳过使用效果问题，不强迫给星级",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

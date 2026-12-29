@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent News · AI-HIVE 版"
+  short_description: "智能体新闻｜功能发布与测试招募分开。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-agent-news-skill 请用「Agent News」做智能体新闻，重点检查：功能发布与测试招募分开。"

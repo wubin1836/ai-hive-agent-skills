@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI套餐比价助手"
+  short_description: "按自己的真实用量算套餐费用，避免只看到首月或宣传价。 适用于手机套餐怎么选、流量套餐比价、宽带套餐哪个划算。 使用实际可用"
+  default_prompt: "请使用 $ai-hive-usage-tariff-compare，根据我提供的材料完成任务，先说明缺少的必要条件。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Browser · AI-HIVE 版｜从网页提取可见记录"
+  short_description: "从网页提取可见记录｜翻页后用首行键判断是否重复。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-agent-browser 请用「Agent Browser」做从网页提取可见记录，重点检查：翻页后用首行键判断是否重复。"

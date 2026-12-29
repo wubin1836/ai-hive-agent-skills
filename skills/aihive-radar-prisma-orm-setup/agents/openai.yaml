@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Prisma 模型关系草稿"
+  short_description: "Prisma 模型关系草稿：画主外键和可空关系，用两组记录解释级联边界，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-prisma-orm-setup 制作Prisma 模型关系草稿。先检查实体、业务唯一性和样例是否齐全。"

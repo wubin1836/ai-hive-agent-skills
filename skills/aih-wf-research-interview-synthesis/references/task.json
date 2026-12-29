@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-research-interview-synthesis",
+  "title": "用户访谈证据综合｜AI-HIVE",
+  "short_title": "用户访谈证据综合",
+  "group": "research",
+  "category": "搜索研究与证据",
+  "type": "TEXT",
+  "description": "在需要用户访谈证据综合时使用。先逐人提取行为证据和原话，形成可审核产物与证据。输入包括授权访谈记录、问题范围、匿名编号、已知采样偏差；不自动发布或执行第三方写入。",
+  "outcome": "完成用户访谈证据综合的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "授权访谈记录、问题范围、匿名编号、已知采样偏差",
+  "dependencies": "宿主实际可用的浏览器/搜索；引用可访问原始来源；AI-HIVE文字模型不等于搜索引擎",
+  "steps": [
+    "先逐人提取行为证据和原话",
+    "再跨人归纳而不把推断写原话",
+    "保留反例和未覆盖人群"
+  ],
+  "fields": [
+    "theme",
+    "participants",
+    "quotes",
+    "counterexample",
+    "hypothesis"
+  ],
+  "field_schema": {
+    "theme": "主题",
+    "participants": "样本编号",
+    "quotes": "原话",
+    "counterexample": "反例",
+    "hypothesis": "假设"
+  },
+  "checks": [
+    "频次是样本内",
+    "不推断敏感身份"
+  ],
+  "negative": "两人说方便就写大多数市场用户→限制为受访者",
+  "example": "示例：口头说愿付费与实际付款分开记录，不能混称购买意愿已验证",
+  "source_line": 76,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

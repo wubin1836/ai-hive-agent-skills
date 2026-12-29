@@ -1,0 +1,23 @@
+{
+  "id": "product-replace",
+  "slug": "aih-magi2-product-replace",
+  "title": "MAGI-2 授权素材商品替换｜AI-HIVE",
+  "category": "编辑控制与交付",
+  "mode": "reference",
+  "inputs": "原视频授权、目标商品图、接触位置、允许改动",
+  "steps": [
+    "核对商品尺寸与手部接触",
+    "保持非目标人物背景",
+    "检查遮挡反射和包装字样的连续性"
+  ],
+  "outputs": [
+    "替换对象",
+    "接触约束",
+    "反射规则",
+    "对照QA"
+  ],
+  "check": "不能冒用他人广告或人物背书；需可用编辑模式",
+  "negative": "换成尺寸更大商品却手部不适配→调整方案或重拍",
+  "example": "自有广告中更换同系列杯款，手指接触与杯柄位置需重新核对",
+  "uses_brief": true
+}

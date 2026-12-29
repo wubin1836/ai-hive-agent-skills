@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-docs-knowledge-taxonomy",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：待审批是状态不是财务主题，分别设字段便于筛选",
+      "expect": [
+        "不自动移动删除文档",
+        "保留原链接映射"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "一篇文档复制进五个文件夹",
+      "expect": [
+        "优先主位置加索引"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

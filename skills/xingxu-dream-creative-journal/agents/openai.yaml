@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序梦境灵感与原创记录"
+  short_description: "星序梦境灵感与原创记录，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-dream-creative-journal，想把星序周公的启发变成一段私人梦境小故事。"

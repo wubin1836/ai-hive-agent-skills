@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-learn-misconception-map",
+  "title": "学习误区诊断与纠正｜AI-HIVE",
+  "short_title": "学习误区诊断与纠正",
+  "group": "education",
+  "category": "教育课程与学习资源",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要学习误区诊断与纠正时使用。定位错误发生的概念步骤，形成可审核产物与证据。输入包括学习者作答、正确依据、典型错误、教学目标；不自动发布或执行第三方写入。",
+  "outcome": "完成学习误区诊断与纠正的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "学习者作答、正确依据、典型错误、教学目标",
+  "dependencies": "可靠教材、学习者水平、授权内容；视频音频需实际媒体工具，不替代教师或资质认证",
+  "steps": [
+    "定位错误发生的概念步骤",
+    "用反例区分误区与粗心",
+    "给最小针对练习并验证修正"
+  ],
+  "fields": [
+    "error",
+    "hypothesis",
+    "counterexample",
+    "practice",
+    "verification"
+  ],
+  "field_schema": {
+    "error": "错误",
+    "hypothesis": "误区假设",
+    "counterexample": "反例",
+    "practice": "练习",
+    "verification": "复查"
+  },
+  "checks": [
+    "不凭一次错题贴能力标签",
+    "允许解释作答思路"
+  ],
+  "negative": "错一次就判不适合学数学→拒绝标签化",
+  "example": "示例：连续混淆比例分母，可用两组不同总量的例子检验",
+  "source_line": 194,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

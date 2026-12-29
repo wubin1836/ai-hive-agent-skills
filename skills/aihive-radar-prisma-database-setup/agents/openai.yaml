@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 多环境数据库准备清单"
+  short_description: "多环境数据库准备清单：对照开发、预发、生产的结构来源和连接方式，标记迁移责任方，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-prisma-database-setup 制作多环境数据库准备清单。先检查引擎类型与部署环境是否齐全。"

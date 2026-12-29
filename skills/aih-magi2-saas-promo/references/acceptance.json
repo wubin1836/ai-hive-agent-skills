@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "用真实AI-HIVE页面截图作后期演示，生成创作者桌面氛围而不捏造界面",
+      "expected": [
+        "真实功能卡",
+        "生成场景",
+        "录屏接口",
+        "CTA文案",
+        "不将生成UI当已实现功能；链接只用用户批准入口"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "产品没有功能却生成点按成功画面→删去该承诺",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

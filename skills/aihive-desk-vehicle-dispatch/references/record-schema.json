@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "用车排班与派车冲突核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "vehicle_id",
+    "driver_code",
+    "trip_start",
+    "trip_end",
+    "source_ref"
+  ]
+}

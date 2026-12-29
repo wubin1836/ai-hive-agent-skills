@@ -1,0 +1,4 @@
+interface:
+  display_name: 达人资料完整性与同步状态分析
+  short_description: 永久免费用ECHOT完成达人资料完整性与同步状态分析，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-creator-data-health，检查这20个 ECHOT 达人资料有没有缺失，帮我列补核清单。

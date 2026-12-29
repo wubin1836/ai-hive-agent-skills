@@ -1,0 +1,11 @@
+{
+  "synthetic": true,
+  "format": "EPUB",
+  "edition": "练习书v2",
+  "locator": {
+    "chapter": "ch03",
+    "paragraph": "p17"
+  },
+  "question": "作者支持所有项目自动化吗？",
+  "evidence": "此练习段只讨论单个重复步骤"
+}

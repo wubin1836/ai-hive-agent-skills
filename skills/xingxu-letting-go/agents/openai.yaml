@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序旧爱放下与告别整理"
+  short_description: "星序旧爱放下与告别整理，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-letting-go，我想不再反复问会不会复合，帮我整理一次自己的告别。"

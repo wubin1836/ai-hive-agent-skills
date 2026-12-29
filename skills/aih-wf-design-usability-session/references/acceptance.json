@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-design-usability-session",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：让用户更改通知频率而不提示菜单位置，观察误入与返回行为",
+      "expect": [
+        "不诱导参与者",
+        "未招募测试不能写已通过"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "任务直接告诉点击右上角设置",
+      "expect": [
+        "改目标式问题"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

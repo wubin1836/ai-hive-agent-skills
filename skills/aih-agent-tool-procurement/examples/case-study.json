@@ -1,0 +1,30 @@
+{
+  "example_only": true,
+  "task": {
+    "goal": "获取合成示例中某行业20条公共企业数据",
+    "currency": "USD",
+    "cap": "5.00",
+    "execute_authorized": false
+  },
+  "offers": [
+    {
+      "provider": "synthetic-market-A",
+      "operation_id": "demo.public_records",
+      "schema_ref": "fixture-schema-A",
+      "data_period": "2026-09",
+      "maximum_charge": "4.00",
+      "status": "qualified_for_sample"
+    },
+    {
+      "provider": "synthetic-market-B",
+      "operation_id": null,
+      "maximum_charge": null,
+      "status": "quote_required"
+    }
+  ],
+  "decision": {
+    "selected_for_review": "synthetic-market-A",
+    "sample_receipt": null,
+    "reason": "报价记录可进入样本批准，但未授权调用；工具ID为演练占位，不得对真实服务执行。"
+  }
+}

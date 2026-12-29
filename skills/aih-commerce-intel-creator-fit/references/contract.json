@@ -1,0 +1,21 @@
+{
+  "slug": "aih-commerce-intel-creator-fit",
+  "title": "达人带货适配",
+  "input": "公开内容与受众",
+  "critical_rule": "粉丝数不等于成交能力",
+  "fields": [
+    "内容主题",
+    "商品匹配",
+    "证据"
+  ],
+  "family": "commerce-intel",
+  "dependency": "授权商品/广告/订单数据与公开资料",
+  "substitution": "选品研究与证据分析，不含付费销量数据库",
+  "products": [
+    "UB-D047",
+    "UB-D1287",
+    "UB-D1391"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

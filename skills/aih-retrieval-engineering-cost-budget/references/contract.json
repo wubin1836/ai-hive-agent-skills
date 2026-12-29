@@ -1,0 +1,20 @@
+{
+  "slug": "aih-retrieval-engineering-cost-budget",
+  "title": "检索成本预算",
+  "input": "实际调用与计价依据",
+  "critical_rule": "记录重排和存储附加费用",
+  "fields": [
+    "调用",
+    "单价依据",
+    "成本"
+  ],
+  "family": "retrieval-engineering",
+  "dependency": "授权语料、标注查询、实际检索结果",
+  "substitution": "检索配置与评测，不含向量数据库或嵌入服务",
+  "products": [
+    "UB-D2114",
+    "UB-D5303"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

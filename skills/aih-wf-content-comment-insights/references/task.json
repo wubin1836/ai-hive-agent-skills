@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-content-comment-insights",
+  "title": "评论区问题与选题聚类｜AI-HIVE",
+  "short_title": "评论区问题与选题聚类",
+  "group": "content",
+  "category": "图文内容与编辑",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要评论区问题与选题聚类时使用。按真实问题聚类并保留反对意见，形成可审核产物与证据。输入包括合法获得的去标识评论、采样方式、时间段、现有内容；不自动发布或执行第三方写入。",
+  "outcome": "完成评论区问题与选题聚类的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "合法获得的去标识评论、采样方式、时间段、现有内容",
+  "dependencies": "授权原稿与事实来源；配图生成另需可用 IMAGE 模型，发布需平台独立授权",
+  "steps": [
+    "按真实问题聚类并保留反对意见",
+    "区分高频困惑与机器人重复",
+    "把每类转成能回答的选题及证据需求"
+  ],
+  "fields": [
+    "cluster",
+    "count",
+    "examples",
+    "topic",
+    "missing"
+  ],
+  "field_schema": {
+    "cluster": "问题簇",
+    "count": "样本频次",
+    "examples": "匿名例句",
+    "topic": "选题",
+    "missing": "待补证据"
+  },
+  "checks": [
+    "频次仅代表给定样本",
+    "不据此推断个人敏感属性"
+  ],
+  "negative": "复制粘贴评论占多数却称用户强需求→单列重复项",
+  "example": "示例：30条样本8条问安装→做安装排错稿，不称全平台首要需求",
+  "source_line": 23,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,9 @@
+{
+  "request": "示例：胸围为平铺宽50cm→明确需乘二且不要误称身体胸围",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

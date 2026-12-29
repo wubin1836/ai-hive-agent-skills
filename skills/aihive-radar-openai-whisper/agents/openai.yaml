@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 录音逐字稿纠错台"
+  short_description: "录音逐字稿纠错台：按时间码检查同音词与数字，给听辨存疑段落留复听位，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-openai-whisper 制作录音逐字稿纠错台。先检查已获同意的 Whisper 初稿和术语表是否齐全。"

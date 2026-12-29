@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费替代方案｜考古加：免费拆解细分类目对标账号的内容结构"
+  short_description: "用ECHOT免费数据完成免费拆解细分类目对标账号的内容结构，保留专有指标边界"
+  default_prompt: "使用 $echot-kaogujia-research 帮我免费拆解细分类目对标账号的内容结构，先确认范围和可用数据。"

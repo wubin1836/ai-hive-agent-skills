@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 审阅结论去噪"
+  short_description: "处理审阅结论去噪，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-code-review-review-triage，根据我提供的候选审阅意见完成审阅结论去噪，保留事实依据和未确定事项。"

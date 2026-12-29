@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 480p 试片到 1080p 定稿"
+  short_description: "480p 试片到 1080p 定稿：用低成本样片筛掉错误动作，避免直接制作多版成片"
+  default_prompt: "请用 $aihive-kling45-draft-gate 用低成本样片筛掉错误动作，避免直接制作多版成片，先给可核对的方案。"

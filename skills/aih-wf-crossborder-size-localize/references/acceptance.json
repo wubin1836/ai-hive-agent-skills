@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-crossborder-size-localize",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：同为M胸围差4cm时以实测选择而非字母码",
+      "expect": [
+        "不承诺所有品牌通用",
+        "没有官方对照不强填"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把中国M固定等于欧美M",
+      "expect": [
+        "拒绝直接映射"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

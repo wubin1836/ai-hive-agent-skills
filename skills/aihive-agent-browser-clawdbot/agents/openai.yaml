@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Browser · AI-HIVE 版｜验证网页按钮和跳转"
+  short_description: "验证网页按钮和跳转｜页面刷新后重找控件而非复用旧编号。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-agent-browser-clawdbot 请用「Agent Browser」做验证网页按钮和跳转，重点检查：页面刷新后重找控件而非复用旧编号。"

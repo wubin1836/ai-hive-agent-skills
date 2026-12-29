@@ -1,0 +1,22 @@
+{
+  "slug": "aih-social-publishing-editorial-calendar",
+  "title": "社媒编辑日历",
+  "input": "主题池与生产容量",
+  "critical_rule": "未准备素材不能标待发布完成",
+  "fields": [
+    "主题",
+    "负责人",
+    "素材",
+    "日期"
+  ],
+  "family": "social-publishing",
+  "dependency": "品牌素材和真实分析导出；发布需平台授权",
+  "substitution": "内容策划与审核，不含后台排程或平台互动量",
+  "products": [
+    "UB-D1280",
+    "UB-D2009",
+    "UB-D2182"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

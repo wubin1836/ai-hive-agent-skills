@@ -1,0 +1,4 @@
+interface:
+  display_name: "证件拼页与正反面用途水印"
+  short_description: "证件拼页与正反面用途水印：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-id-copy-layout 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

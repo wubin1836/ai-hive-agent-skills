@@ -1,0 +1,20 @@
+{
+  "slug": "aih-news-monitor-noise-filter",
+  "title": "信息噪声过滤",
+  "input": "用户不关心类型",
+  "critical_rule": "规则不能屏蔽关键反证",
+  "fields": [
+    "规则",
+    "命中例",
+    "例外"
+  ],
+  "family": "news-monitor",
+  "dependency": "真实RSS或授权新闻材料；联网仅查公开来源",
+  "substitution": "单次简报与订阅设计，不含常驻抓取或实时告警平台",
+  "products": [
+    "UB-D1940",
+    "UB-D1441"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MBTI反差短剧制作助手"
+  short_description: "当用户想把I人E人等自选人格标签做成原创生活短剧时，围绕具体目标设计角色反差、动作笑点和立场变化，产出可制作的脚本、分镜"
+  default_prompt: "请使用 $ai-hive-script-mbti-contrast-skits。写一个两位朋友准备露营的45秒人格反差小短剧，两个人都要有出人意料的一面，先交脚本分镜字幕，有工具再合成。"

@@ -1,0 +1,2 @@
+record_id,employee_id,course_id,attendance_state,assessment_state,source_ref
+B09_DEMO_001,EMP_DEMO_001,COURSE_DEMO_01,已签到,未提供结果,demo/培训签到.csv#row=2

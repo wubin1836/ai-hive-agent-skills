@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-learn-course-slides",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：一页只解释一个流程节点，完整定义放备注供讲师补充",
+      "expect": [
+        "幻灯片脚本不等于已生成PPT",
+        "生成文件需实际工具验收"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "纯文本被声称可编辑演示文稿已完成",
+      "expect": [
+        "据实交脚本"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

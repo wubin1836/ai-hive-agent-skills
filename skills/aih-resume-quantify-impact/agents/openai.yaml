@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 简历量化改稿"
+  short_description: "处理简历量化改稿，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-resume-quantify-impact，根据我提供的缺少数字的成果条目完成简历量化改稿，保留事实依据和未确定事项。"

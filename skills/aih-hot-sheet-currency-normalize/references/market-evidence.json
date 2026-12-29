@@ -1,0 +1,50 @@
+{
+  "relationship": "同类热门能力的细分任务；不是原技能全文复制，也不声称新技能已有这些下载量。",
+  "observed_on": "2026-11-20",
+  "sources": [
+    {
+      "platform": "skills.sh",
+      "key": "/larksuite/cli/lark-sheets",
+      "name": "lark-sheets",
+      "metric": "installs_all_time_display",
+      "value": "493.3K",
+      "url": "https://skills.sh/larksuite/cli/lark-sheets",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/larksuite/cli/lark-sheets",
+      "name": "lark-sheets",
+      "metric": "trending_display",
+      "value": "1.1K",
+      "url": "https://skills.sh/larksuite/cli/lark-sheets",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "SkillHub",
+      "key": "@user_70c2f807/excel-formula-generator",
+      "name": "Excel公式生成",
+      "metric": "downloads",
+      "value": 74390,
+      "url": "https://skillhub.cn/skills/user_70c2f807/excel-formula-generator",
+      "listing_url": "https://api.skillhub.cn/api/skills?page=5&pageSize=100&sortBy=downloads&order=desc",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "SkillHub",
+      "key": "@indiv-mxh/excel-auto-zh",
+      "name": "Excel/WPS 表格自动化（5 个脚本 + 3 套业务模板）",
+      "metric": "downloads",
+      "value": 170062,
+      "url": "https://skillhub.cn/skills/indiv-mxh/excel-auto-zh",
+      "listing_url": "https://api.skillhub.cn/api/skills?page=2&pageSize=100&sortBy=downloads&order=desc",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    }
+  ]
+}

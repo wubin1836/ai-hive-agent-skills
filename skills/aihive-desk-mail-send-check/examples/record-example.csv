@@ -1,0 +1,2 @@
+record_id,source_ref,draft_id,check_item,status
+P08-DEMO-001,synthetic://personal/P08/source-001,DEMO-D001,正文所述附件与实际附件数量,pending_review

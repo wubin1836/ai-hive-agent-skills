@@ -1,0 +1,4 @@
+interface:
+  display_name: "China Stock Analysis · AI-HIVE 版"
+  short_description: "公司历史经营指标｜利润口径同期比较。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-china-stock-analysis 请用「China Stock Analysis」做公司历史经营指标，重点检查：利润口径同期比较。"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-social-publishing-brand-voice",
+  "title": "品牌口吻约束",
+  "input": "品牌样例与禁用表述",
+  "critical_rule": "禁用规则必须有用户依据",
+  "fields": [
+    "风格点",
+    "样例",
+    "替换"
+  ],
+  "family": "social-publishing",
+  "dependency": "品牌素材和真实分析导出；发布需平台授权",
+  "substitution": "内容策划与审核，不含后台排程或平台互动量",
+  "products": [
+    "UB-D1280",
+    "UB-D2009",
+    "UB-D2182"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

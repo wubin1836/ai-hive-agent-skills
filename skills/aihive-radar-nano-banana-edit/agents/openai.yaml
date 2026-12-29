@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Nano Banana 局部改字方案"
+  short_description: "Nano Banana 局部改字方案：先核对营销字块，再约束行数与字号，包装原文默认保护，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-nano-banana-edit 制作Nano Banana 局部改字方案。先检查包装图与确认译文是否齐全。"

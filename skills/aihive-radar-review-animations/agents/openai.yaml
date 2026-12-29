@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 界面动效审阅卡"
+  short_description: "界面动效审阅卡：逐动作标启动延迟、过冲、遮挡和中断，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-review-animations 制作界面动效审阅卡。先检查操作录像与预期反馈是否齐全。"

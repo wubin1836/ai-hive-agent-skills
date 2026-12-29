@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-testing-risk-gate",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：非关键文案缺陷可记录延期，数据丢失风险不能用总通过率掩盖",
+      "expect": [
+        "没有证据不标通过",
+        "技能不自动部署"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "80%测试通过就忽略支付失败",
+      "expect": [
+        "按关键路径阻断"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

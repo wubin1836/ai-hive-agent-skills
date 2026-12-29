@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 营销图系列版式"
+  short_description: "营销图系列版式：将主视觉、说明和按钮分层，按小屏重排，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-image 制作营销图系列版式。先检查渠道版位与品牌图形是否齐全。"

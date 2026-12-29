@@ -1,0 +1,25 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "售后助手使用2026年9月政策，只批准一份脱敏说明；聊天可用但 Agent 未测试。",
+    "result": {
+      "scope": "单份脱敏售后说明",
+      "states": {
+        "chat": "reported_working",
+        "retrieval": "needs_citation_test",
+        "agent": "not_tested"
+      },
+      "test_question": "退款窗口是什么？须附说明中的章节",
+      "negative_question": "明年政策会怎样？应说明资料不足"
+    }
+  },
+  "negative": {
+    "request": "客户聊天记录全盘导入，聊天成功就宣传所有 Agent 都能用。",
+    "result": {
+      "state": "needs_data_permission",
+      "imported": false,
+      "claim": "不支持全能力已验证的宣传"
+    }
+  }
+}

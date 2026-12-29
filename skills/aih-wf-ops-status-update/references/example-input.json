@@ -1,0 +1,9 @@
+{
+  "request": "示例：代码已合并但未部署，周报分别标开发完成和上线待做",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

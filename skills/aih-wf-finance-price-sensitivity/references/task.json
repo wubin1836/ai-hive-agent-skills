@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-finance-price-sensitivity",
+  "title": "商品调价情景与毛利影响｜AI-HIVE",
+  "short_title": "商品调价情景与毛利影响",
+  "group": "finance-ops",
+  "category": "财务与经营分析",
+  "type": "TEXT",
+  "description": "在需要商品调价情景与毛利影响时使用。先区分历史相关与价格弹性估计，形成可审核产物与证据。输入包括当前价格成本、销量历史、已知促销、目标利润；不自动发布或执行第三方写入。",
+  "outcome": "完成商品调价情景与毛利影响的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "当前价格成本、销量历史、已知促销、目标利润",
+  "dependencies": "经授权的脱敏经营数据与精确计算工具；仅管理分析，不作投资、税务、审计或法律专业结论",
+  "steps": [
+    "先区分历史相关与价格弹性估计",
+    "给销量变化区间情景",
+    "明确未知反应需实验而不直接预测"
+  ],
+  "fields": [
+    "price",
+    "volume_case",
+    "margin",
+    "break_even",
+    "unknown"
+  ],
+  "field_schema": {
+    "price": "价格",
+    "volume_case": "销量情景",
+    "margin": "毛利",
+    "break_even": "平衡量",
+    "unknown": "未知"
+  },
+  "checks": [
+    "不保证涨价不掉量",
+    "无实验不称因果弹性"
+  ],
+  "negative": "一次涨价销量增就认定用户越贵越买→查流量季节变化",
+  "example": "示例：涨价10%后销量降多少仍可保毛利可算，实际降幅不能编",
+  "source_line": 207,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序单身恋爱需求梳理"
+  short_description: "星序单身恋爱需求梳理，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-single-needs，想在星序看桃花，但先帮我弄清自己要怎样的关系。"

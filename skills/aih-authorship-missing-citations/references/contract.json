@@ -1,0 +1,21 @@
+{
+  "slug": "aih-authorship-missing-citations",
+  "title": "引用遗漏清点",
+  "input": "原稿与实际来源",
+  "critical_rule": "相似观点不必然是复制",
+  "fields": [
+    "片段",
+    "来源",
+    "引注建议"
+  ],
+  "family": "authorship",
+  "dependency": "真实草稿版本、引用与用户提供检测报告",
+  "substitution": "过程与引用审查；明确不提供GPTZero等专有AI检测器或绕过服务",
+  "products": [
+    "UB-D1291",
+    "UB-D1990",
+    "UB-D2119"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

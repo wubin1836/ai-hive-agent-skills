@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序海外出生与时区核对"
+  short_description: "星序海外出生与时区核对，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-birth-timezone，我出生在海外，星序出生时间到底填当地时间还是北京时间？"

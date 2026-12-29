@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序信任重建与行动记录"
+  short_description: "星序信任重建与行动记录，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-trust-rebuild，决定试着修复了，但不想靠监控，怎样观察改变？"

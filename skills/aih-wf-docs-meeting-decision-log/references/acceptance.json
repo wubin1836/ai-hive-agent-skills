@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-docs-meeting-decision-log",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：下周评估并非下周上线，任务写评估而不是发布",
+      "expect": [
+        "不得把沉默当同意",
+        "无负责人不擅指派"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "有人说可以考虑上线就标已批准",
+      "expect": [
+        "保留为建议"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

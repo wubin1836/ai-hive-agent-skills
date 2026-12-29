@@ -1,0 +1,22 @@
+{
+  "slug": "aih-commerce-intel-trend-snapshot",
+  "title": "商品趋势快照",
+  "input": "多期同口径数据",
+  "critical_rule": "单日暴涨不能当长期趋势",
+  "fields": [
+    "周期",
+    "指标",
+    "变化",
+    "异常"
+  ],
+  "family": "commerce-intel",
+  "dependency": "授权商品/广告/订单数据与公开资料",
+  "substitution": "选品研究与证据分析，不含付费销量数据库",
+  "products": [
+    "UB-D047",
+    "UB-D1287",
+    "UB-D1391"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

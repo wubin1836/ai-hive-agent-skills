@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 品牌规范应用单"
+  short_description: "品牌规范应用单：将指定色号、间距和标志规则映射到具体组件，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-brand-guidelines 制作品牌规范应用单。先检查品牌手册与待改稿是否齐全。"

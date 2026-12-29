@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序命盘术语转有效问询"
+  short_description: "星序命盘术语转有效问询，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-chart-term-to-question，我只想问盘面一个词，怎样问星序才能得到具体依据？"

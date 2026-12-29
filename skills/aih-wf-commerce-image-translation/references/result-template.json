@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-commerce-image-translation",
+  "status": "draft",
+  "records": [
+    {
+      "region": null,
+      "source_text": null,
+      "translation": null,
+      "protected": null,
+      "fit": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

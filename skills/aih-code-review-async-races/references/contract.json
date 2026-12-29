@@ -1,0 +1,21 @@
+{
+  "slug": "aih-code-review-async-races",
+  "title": "异步竞态审阅",
+  "input": "共享状态与异步调用",
+  "critical_rule": "给出具体交错顺序",
+  "fields": [
+    "读写",
+    "交错",
+    "影响",
+    "测试"
+  ],
+  "family": "code-review",
+  "dependency": "完整差异、相关代码、依赖与测试环境",
+  "substitution": "代码审查，不默认连接仓库或提交改动",
+  "products": [
+    "UB-D1706",
+    "UB-D5013"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

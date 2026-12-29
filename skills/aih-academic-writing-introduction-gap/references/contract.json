@@ -1,0 +1,20 @@
+{
+  "slug": "aih-academic-writing-introduction-gap",
+  "title": "引言缺口表达",
+  "input": "文献与研究问题",
+  "critical_rule": "不能把检索有限写成首次",
+  "fields": [
+    "已有工作",
+    "不足",
+    "问题"
+  ],
+  "family": "academic-writing",
+  "dependency": "作者真实研究记录和引用材料",
+  "substitution": "研究写作辅助，不代造研究或购买论文",
+  "products": [
+    "UB-D1288",
+    "UB-D2234"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

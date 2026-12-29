@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 课堂讨论角色"
+  short_description: "处理课堂讨论角色，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-classroom-discussion-roles，根据我提供的讨论议题与人数完成课堂讨论角色，保留事实依据和未确定事项。"

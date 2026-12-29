@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频生成·文字生成视频与图生视频 · AI-HIVE 版"
+  short_description: "图生视频动作约束｜参考帧身份保护。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-beatra-ai-video-studio 请用「视频生成·文字生成视频与图生视频」做图生视频动作约束，重点检查：参考帧身份保护。"

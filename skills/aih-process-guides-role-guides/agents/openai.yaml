@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 角色化使用指南"
+  short_description: "处理角色化使用指南，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-process-guides-role-guides，根据我提供的不同角色权限完成角色化使用指南，保留事实依据和未确定事项。"

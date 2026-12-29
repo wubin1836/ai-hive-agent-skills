@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-growth-attribution-review",
+  "title": "转化归因口径",
+  "decision": "窗口、触点和去重主体明确；平台报告不能直接加总成总成交。",
+  "group": "growth",
+  "category": "营销增长与实验",
+  "inputs": "业务目标、真实漏斗、受众、渠道和预算",
+  "workflow": "找到具体摩擦点；提出可证伪假设；写测量方案；先产出草稿不自动投放",
+  "mode": "TEXT",
+  "dependencies": "分析数据、实验或广告工具需额外连接；不承诺收益",
+  "outputs": "增长假设与草稿；指标及测量口径；预算和停止规则；未获授权的投放动作",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：窗口、触点和去重主体明确；平台报告不能直接加总成总成交。",
+    "negative": "若无法证明“窗口、触点和去重主体明确；平台报告不能直接加总成总成交。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

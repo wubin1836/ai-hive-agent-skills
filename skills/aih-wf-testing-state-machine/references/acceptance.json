@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-testing-state-machine",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：取消后的任务收到旧进度事件不得重新显示运行中",
+      "expect": [
+        "不只测试成功路径",
+        "终态不能被旧事件回退"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "已退款订单重复支付回调变已支付",
+      "expect": [
+        "断言应保持正确终态"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

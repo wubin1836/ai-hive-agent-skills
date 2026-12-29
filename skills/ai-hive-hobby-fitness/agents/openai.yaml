@@ -1,0 +1,4 @@
+interface:
+  display_name: "健身助手"
+  short_description: "健身助手：根据你的现有活动量、目标、时间、器材、已有运动限制，整理按经验分层的学习安排、器材替代方案、训练记录与复盘。适用于健身"
+  default_prompt: "请使用 $ai-hive-hobby-fitness，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cloudflare · AI-HIVE 版"
+  short_description: "域名配置核查｜解析变更明确恢复点。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-cloudflare-infrastructure 请用「Cloudflare」做域名配置核查，重点检查：解析变更明确恢复点。"

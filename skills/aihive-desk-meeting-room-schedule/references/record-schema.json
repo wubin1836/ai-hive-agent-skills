@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "会议室排期检查与冲突表：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "room_id",
+    "meeting_start",
+    "meeting_end",
+    "conflict_state",
+    "source_ref"
+  ]
+}

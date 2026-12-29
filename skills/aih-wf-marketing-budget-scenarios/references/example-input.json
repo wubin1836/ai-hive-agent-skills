@@ -1,0 +1,9 @@
+{
+  "request": "示例：贡献毛利40元则CAC50元不可持续，除非有被验证复购贡献",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

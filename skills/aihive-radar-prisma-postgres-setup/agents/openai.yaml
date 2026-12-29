@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 云数据库初次连通验收"
+  short_description: "云数据库初次连通验收：分离实例就绪、应用可达、只读探针和首条业务查询，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-prisma-postgres-setup 制作云数据库初次连通验收。先检查空项目、运行端和脱敏状态是否齐全。"

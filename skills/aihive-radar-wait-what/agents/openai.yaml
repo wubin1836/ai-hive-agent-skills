@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 需求歧义复述卡"
+  short_description: "需求歧义复述卡：并列两种会导致不同产出的理解，提出区分它们的问题，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-wait-what 制作需求歧义复述卡。先检查模糊任务和对话上下文是否齐全。"

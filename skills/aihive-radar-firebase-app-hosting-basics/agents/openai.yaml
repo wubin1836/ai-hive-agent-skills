@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 动态站构建诊断"
+  short_description: "动态站构建诊断：逐段判断依赖、编译或运行启动出错，给最小复测步骤，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-firebase-app-hosting-basics 制作动态站构建诊断。先检查构建阶段日志和框架版本是否齐全。"

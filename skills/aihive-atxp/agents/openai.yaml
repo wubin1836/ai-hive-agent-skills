@@ -1,0 +1,4 @@
+interface:
+  display_name: "ATXP · AI-HIVE 版"
+  short_description: "付费工具预算｜每个收费动作单独确认。交付：参数映射、最低权限、最小验证和错误分流"
+  default_prompt: "$aihive-atxp 请用「ATXP」做付费工具预算，重点检查：每个收费动作单独确认。"

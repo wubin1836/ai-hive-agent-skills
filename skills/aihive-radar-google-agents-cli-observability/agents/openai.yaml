@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 智能体调用追踪表"
+  short_description: "智能体调用追踪表：按请求ID串起模型、工具与等待时长，分辨重复调用，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-google-agents-cli-observability 制作智能体调用追踪表。先检查脱敏调用记录是否齐全。"

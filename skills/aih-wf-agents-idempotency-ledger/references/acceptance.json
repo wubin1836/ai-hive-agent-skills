@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-agents-idempotency-ledger",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：生成任务断线保留taskId，轮询旧任务而非重复扣费生成",
+      "expect": [
+        "账本不保存密钥",
+        "POST超时不代表未执行"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "超时换新ID连发三次",
+      "expect": [
+        "禁止并回核原ID"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

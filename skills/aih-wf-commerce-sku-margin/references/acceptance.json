@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-sku-margin",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：售价100货成本40运费10手续费5→贡献45，未计广告和固定成本",
+      "expect": [
+        "退款回溯原单",
+        "不把贡献毛利称净利润"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "缺广告费却报完整盈利",
+      "expect": [
+        "标成本未覆盖范围"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

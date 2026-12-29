@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序农历生日转录核对"
+  short_description: "星序农历生日转录核对，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-birth-calendar，家里只记了农历生日，还有闰月，我怎么填星序？"

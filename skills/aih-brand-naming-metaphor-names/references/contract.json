@@ -1,0 +1,21 @@
+{
+  "slug": "aih-brand-naming-metaphor-names",
+  "title": "隐喻型名称候选",
+  "input": "品牌核心意象",
+  "critical_rule": "隐喻需解释且不误导功能",
+  "fields": [
+    "候选",
+    "意象",
+    "解释"
+  ],
+  "family": "brand-naming",
+  "dependency": "定位和候选；实时域名/商标需相应查询",
+  "substitution": "原创命名与检索准备，不是注册可用性或法律保证",
+  "products": [
+    "UB-D2046",
+    "UB-D2570",
+    "UB-D2135"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

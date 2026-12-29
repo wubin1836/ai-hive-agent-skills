@@ -1,0 +1,21 @@
+{
+  "slug": "aih-outreach-presend-check",
+  "title": "发送前名单清点",
+  "input": "许可与抑制两表",
+  "critical_rule": "抑制记录冲突时优先停止",
+  "fields": [
+    "名单ID",
+    "许可",
+    "阻断"
+  ],
+  "family": "outreach",
+  "dependency": "有权联系的对象、抑制记录及产品事实",
+  "substitution": "业务沟通草稿，不含冷邮件群发或轮换账号服务",
+  "products": [
+    "UB-D1289",
+    "UB-D1329",
+    "UB-D2317"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

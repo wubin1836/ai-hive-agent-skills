@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-content-carousel-arc",
+  "title": "图文轮播信息层级编排｜AI-HIVE",
+  "short_title": "图文轮播信息层级编排",
+  "group": "content",
+  "category": "图文内容与编辑",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要图文轮播信息层级编排时使用。把核心问题拆为逐页认知步骤，形成可审核产物与证据。输入包括主题事实、目标读者、页面数量上限、品牌规范；不自动发布或执行第三方写入。",
+  "outcome": "完成图文轮播信息层级编排的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "主题事实、目标读者、页面数量上限、品牌规范",
+  "dependencies": "授权原稿与事实来源；配图生成另需可用 IMAGE 模型，发布需平台独立授权",
+  "steps": [
+    "把核心问题拆为逐页认知步骤",
+    "一页只承担一个主结论并给证据",
+    "用首尾页检查承诺与行动是否对应"
+  ],
+  "fields": [
+    "page",
+    "headline",
+    "proof",
+    "visual",
+    "transition"
+  ],
+  "field_schema": {
+    "page": "页码",
+    "headline": "结论标题",
+    "proof": "支撑事实",
+    "visual": "视觉提示",
+    "transition": "衔接"
+  },
+  "checks": [
+    "页数服从信息量",
+    "无证据结论不可包装为数据"
+  ],
+  "negative": "为了凑十页重复同一卖点→减少页数而非换词填充",
+  "example": "示例：5步收纳法用封面加5步加检查页，复杂步骤才拆页",
+  "source_line": 14,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

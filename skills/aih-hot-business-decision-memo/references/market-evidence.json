@@ -1,0 +1,61 @@
+{
+  "relationship": "同类热门能力的细分任务；不是原技能全文复制，也不声称新技能已有这些下载量。",
+  "observed_on": "2026-11-20",
+  "sources": [
+    {
+      "platform": "skills.sh",
+      "key": "/obra/superpowers/brainstorming",
+      "name": "brainstorming",
+      "metric": "installs_all_time_display",
+      "value": "435.7K",
+      "url": "https://skills.sh/obra/superpowers/brainstorming",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/obra/superpowers/brainstorming",
+      "name": "brainstorming",
+      "metric": "trending_display",
+      "value": "1.2K",
+      "url": "https://skills.sh/obra/superpowers/brainstorming",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/mattpocock/skills/domain-modeling",
+      "name": "domain-modeling",
+      "metric": "installs_all_time_display",
+      "value": "1.0M",
+      "url": "https://skills.sh/mattpocock/skills/domain-modeling",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/mattpocock/skills/domain-modeling",
+      "name": "domain-modeling",
+      "metric": "trending_display",
+      "value": "4.6K",
+      "url": "https://skills.sh/mattpocock/skills/domain-modeling",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "SkillHub",
+      "key": "@user_c28beb7a/work-report-pro",
+      "name": "工作汇报总结",
+      "metric": "downloads",
+      "value": 69518,
+      "url": "https://skillhub.cn/skills/user_c28beb7a/work-report-pro",
+      "listing_url": "https://api.skillhub.cn/api/skills?page=6&pageSize=100&sortBy=downloads&order=desc",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    }
+  ]
+}

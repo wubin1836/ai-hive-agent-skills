@@ -1,0 +1,4 @@
+interface:
+  display_name: "三款协同 · 售后反馈反推视频与页面修订"
+  short_description: "售后反馈反推视频与页面修订：把误购原因转成可验证的详情页修订和补拍清单"
+  default_prompt: "请用 $aihive-trio-return-loop 把误购原因转成可验证的详情页修订和补拍清单，先给可核对的方案。"

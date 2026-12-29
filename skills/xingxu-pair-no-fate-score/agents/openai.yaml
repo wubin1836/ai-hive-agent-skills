@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序合婚配对分数与现实条件"
+  short_description: "星序合婚配对分数与现实条件，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-pair-no-fate-score，合婚是不是相克，能不能给我们一个兼容分？"

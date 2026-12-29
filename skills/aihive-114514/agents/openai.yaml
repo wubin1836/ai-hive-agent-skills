@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端美化 · AI-HIVE 版"
+  short_description: "界面视觉优化｜美化后复核对比度。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-114514 请用「前端美化」做界面视觉优化，重点检查：美化后复核对比度。"

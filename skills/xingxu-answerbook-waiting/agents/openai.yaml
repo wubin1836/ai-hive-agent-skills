@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序等待结果时的自省问题"
+  short_description: "星序等待结果时的自省问题，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-answerbook-waiting，等一个消息总刷手机，想从星序答案之书得到一点整理思路。"

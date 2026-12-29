@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书邮件行动摘要"
+  short_description: "飞书邮件行动摘要：跟踪同一请求的最新状态，列出仍需回复的事项，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-mail 制作飞书邮件行动摘要。先检查邮件线程和附件标题是否齐全。"

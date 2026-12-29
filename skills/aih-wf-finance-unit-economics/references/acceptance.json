@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-finance-unit-economics",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：首次订单亏损需真实复购贡献证明回本，不能假设人人复购",
+      "expect": [
+        "不凭短期数据保证LTV",
+        "成本缺失明确列出"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只用客单价除广告费叫盈利",
+      "expect": [
+        "扣商品履约退款成本"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

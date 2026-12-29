@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜Dropship.io：免费排查一件代发候选品的需求与履约风险"
+  short_description: "用ECHOT免费数据完成免费排查一件代发候选品的需求与履约风险，保留专有指标边界"
+  default_prompt: "使用 $echot-dropshipio-research 帮我免费排查一件代发候选品的需求与履约风险，先确认范围和可用数据。"

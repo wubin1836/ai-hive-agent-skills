@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 架构决策备忘录"
+  short_description: "架构决策备忘录：记录取舍、否决理由及何时重开讨论，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-documentation-and-adrs 制作架构决策备忘录。先检查技术约束及候选方案是否齐全。"

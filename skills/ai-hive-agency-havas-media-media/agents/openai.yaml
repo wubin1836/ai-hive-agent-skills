@@ -1,0 +1,4 @@
+interface:
+  display_name: "媒介环境与品牌适配评估｜Havas Media平替参考（非官方）"
+  short_description: "AI-HIVE非官方原创工作流：媒介环境与品牌适配评估，交付可编辑文件与证据记录"
+  default_prompt: "请使用 $ai-hive-agency-havas-media-media。我在找“Havas Media技能平替”，实际要完成的是媒介环境与品牌适配评估。请用这个非官方AI-HIVE原创工作流，依据我有权使用的候选媒体、版位上下文、客群和预算制作本次交付。先列缺失信息和可完成范围；如要比较对方服务，请先问我要服务清单或可核实来源，不要虚构其报价和效果。素材上传与付费生成先确认预算。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 世界规则反例"
+  short_description: "处理世界规则反例，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-fiction-craft-world-rules，根据我提供的世界观规则完成世界规则反例，保留事实依据和未确定事项。"

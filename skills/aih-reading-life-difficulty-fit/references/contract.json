@@ -1,0 +1,21 @@
+{
+  "slug": "aih-reading-life-difficulty-fit",
+  "title": "阅读难度适配",
+  "input": "样章与阅读背景",
+  "critical_rule": "难度判断要给可见依据",
+  "fields": [
+    "词汇",
+    "结构",
+    "先修",
+    "建议"
+  ],
+  "family": "reading-life",
+  "dependency": "真实书目、用户笔记和明确偏好",
+  "substitution": "阅读规划与笔记，不含商业书摘版权库",
+  "products": [
+    "UB-D2003",
+    "UB-D4576"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

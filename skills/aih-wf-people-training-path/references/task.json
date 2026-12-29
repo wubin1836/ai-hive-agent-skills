@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-people-training-path",
+  "title": "岗位技能训练路线｜AI-HIVE",
+  "short_title": "岗位技能训练路线",
+  "group": "people",
+  "category": "招聘与人才发展",
+  "type": "TEXT",
+  "description": "在需要岗位技能训练路线时使用。先诊断缺口再选材料，形成可审核产物与证据。输入包括起点证据、目标任务、学习时间、可用资源；不自动发布或执行第三方写入。",
+  "outcome": "完成岗位技能训练路线的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "起点证据、目标任务、学习时间、可用资源",
+  "dependencies": "岗位相关标准、经同意的最小候选资料、组织批准政策；不自动做录用淘汰或敏感画像",
+  "steps": [
+    "先诊断缺口再选材料",
+    "把阅读与练习反馈组合",
+    "以任务产物验收而非看课时"
+  ],
+  "fields": [
+    "gap",
+    "resource",
+    "practice",
+    "feedback",
+    "criterion"
+  ],
+  "field_schema": {
+    "gap": "缺口",
+    "resource": "资源",
+    "practice": "练习",
+    "feedback": "反馈",
+    "criterion": "标准"
+  },
+  "checks": [
+    "不保证就业或升职",
+    "资源可用性需核实"
+  ],
+  "negative": "堆100小时视频称完成培养→增加真实任务练习",
+  "example": "示例：学数据分析需能解释一份表的口径与误差，不只是完成播放",
+  "source_line": 185,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

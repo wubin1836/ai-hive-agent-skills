@@ -1,0 +1,22 @@
+{
+  "slug": "aih-commerce-intel-pilot-launch",
+  "title": "试销最小计划",
+  "input": "候选商品与库存",
+  "critical_rule": "明确亏损预算及停止条件",
+  "fields": [
+    "数量",
+    "预算",
+    "指标",
+    "停止"
+  ],
+  "family": "commerce-intel",
+  "dependency": "授权商品/广告/订单数据与公开资料",
+  "substitution": "选品研究与证据分析，不含付费销量数据库",
+  "products": [
+    "UB-D047",
+    "UB-D1287",
+    "UB-D1391"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

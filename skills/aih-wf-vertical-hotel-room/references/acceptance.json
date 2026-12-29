@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-vertical-hotel-room",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：浴缸仅套房有，标准房素材不能借用套房照片误导",
+      "expect": [
+        "不把公共泳池写私享",
+        "不生成虚假海景"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只有部分房间有窗却统一写全景窗",
+      "expect": [
+        "按房型准确拆分"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

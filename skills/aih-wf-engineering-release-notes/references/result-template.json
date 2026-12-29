@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-engineering-release-notes",
+  "status": "draft",
+  "records": [
+    {
+      "change": null,
+      "audience": null,
+      "action": null,
+      "known_issue": null,
+      "verification": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

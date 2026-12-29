@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wind Alice金融专家 · AI-HIVE 版"
+  short_description: "金融终端字段核对｜指标带终端字段名。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-alice-financial-copilot 请用「Wind Alice金融专家」做金融终端字段核对，重点检查：指标带终端字段名。"

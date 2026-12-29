@@ -1,0 +1,22 @@
+{
+  "slug": "aih-data-learning-project-milestones",
+  "title": "学习项目里程碑",
+  "input": "目标和可用时长",
+  "critical_rule": "每阶段有可运行工件",
+  "fields": [
+    "阶段",
+    "任务",
+    "验收",
+    "时间"
+  ],
+  "family": "data-learning",
+  "dependency": "小样本数据、学习目标；执行代码需本地解释器",
+  "substitution": "练习和讲解，不含课程订阅或认证",
+  "products": [
+    "UB-D1965",
+    "UB-D5451",
+    "UB-D2184"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

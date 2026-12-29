@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 投稿材料核对"
+  short_description: "处理投稿材料核对，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-academic-writing-submission-check，根据我提供的当前目标期刊要求完成投稿材料核对，保留事实依据和未确定事项。"

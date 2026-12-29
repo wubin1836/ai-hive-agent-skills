@@ -1,0 +1,21 @@
+{
+  "slug": "aih-messaging-service-welcome-flow",
+  "title": "欢迎会话流程",
+  "input": "服务范围和入口",
+  "critical_rule": "先让用户选择真实可办理事项",
+  "fields": [
+    "入口",
+    "选项",
+    "分支",
+    "退出"
+  ],
+  "family": "messaging-service",
+  "dependency": "授权会话、真实政策；发送另需明确许可",
+  "substitution": "会话设计与草稿，不含跨平台消息收发运行时",
+  "products": [
+    "UB-D1274",
+    "UB-D1978"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

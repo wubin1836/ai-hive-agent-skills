@@ -1,0 +1,2 @@
+record_id,employee_id,shift_date,exception_type,review_state,source_ref
+B02_DEMO_001,EMP_DEMO_001,2026-08-03,缺下班卡,待核对补卡,demo/考勤导出.csv#row=2

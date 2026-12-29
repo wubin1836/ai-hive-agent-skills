@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 论文同名去重"
+  short_description: "处理论文同名去重，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-literature-map-paper-dedup，根据我提供的题名作者DOI完成论文同名去重，保留事实依据和未确定事项。"

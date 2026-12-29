@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · AI广告短片导演单"
+  short_description: "AI广告短片导演单：从结尾动作反推开场与验证镜头，写出镜位和禁止变化项，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-ai-video-generation 制作AI广告短片导演单。先检查真实商品、秒数及关键动作是否齐全。"

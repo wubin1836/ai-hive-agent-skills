@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-marketing-creative-matrix",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：省时实测与空间收纳演示是两个不同论点，不只是不同封面颜色",
+      "expect": [
+        "不以组合数量当有效创意数",
+        "每格有独立测试价值"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把同一句换五个形容词算五角度",
+      "expect": [
+        "合并"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

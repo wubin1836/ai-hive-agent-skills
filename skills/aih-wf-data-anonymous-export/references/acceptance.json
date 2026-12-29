@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-data-anonymous-export",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：区域经营分析可用区县汇总，不需要门牌与电话",
+      "expect": [
+        "哈希标识不自动等于匿名",
+        "不能默认外发获准"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "姓名删掉但地址生日全留",
+      "expect": [
+        "按重识别风险再缩减"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

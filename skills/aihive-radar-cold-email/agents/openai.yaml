@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 商务首封信"
+  short_description: "商务首封信：从可核实的公开事件写切入句，给一个可轻松拒绝的请求，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-cold-email 制作商务首封信。先检查公开业务背景与合作价值是否齐全。"

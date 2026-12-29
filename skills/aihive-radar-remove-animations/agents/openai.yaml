@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 低动效替代稿"
+  short_description: "低动效替代稿：保留状态信号，用即时切换与短淡入替代大幅移动，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-remove-animations 制作低动效替代稿。先检查原动画和表达目的是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 新项目接手地图"
+  short_description: "新项目接手地图：从启动、核心调用到最小测试规划首日阅读路线，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-repo-intake-and-plan 制作新项目接手地图。先检查项目说明和构建入口是否齐全。"

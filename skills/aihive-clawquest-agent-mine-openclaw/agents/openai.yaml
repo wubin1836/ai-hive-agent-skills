@@ -1,0 +1,4 @@
+interface:
+  display_name: "ClawQuest: Agent Mine - OpenClaw Managed Mining · AI-HIVE 版"
+  short_description: "任务认领审查｜不接触账户资产。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-clawquest-agent-mine-openclaw 请用「ClawQuest: Agent Mine - OpenClaw Managed Mining」做任务认领审查，重点检查：不接触账户资产。"

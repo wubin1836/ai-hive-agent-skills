@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-support-sla-health",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：周五下班后的工单在周一营业开始计时，是否适用需看批准SLA",
+      "expect": [
+        "不能把自动回执当人工解决",
+        "时区一致"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "夜间不计服务时间却算超时",
+      "expect": [
+        "按合同工作时段重算"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

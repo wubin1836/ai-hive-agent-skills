@@ -1,0 +1,4 @@
+interface:
+  display_name: "人格测试结果长图排版助手"
+  short_description: "用于将用户自愿提供的人格娱乐测试结果制作成脱敏长图与可编辑模板。核对结果字段、原创解释和公开范围，不自行补测或推断性格诊"
+  default_prompt: "请使用 $ai-hive-layout-personality-result-cards。把这份自愿分享的人格测试结果做成手机长图，隐藏真实姓名，并保留可编辑模板和文字版。"

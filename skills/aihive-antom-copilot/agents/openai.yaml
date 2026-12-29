@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antom Copilot · AI-HIVE 版"
+  short_description: "支付接口核对｜区分沙箱与实单。交付：逐笔勾稽、未匹配项和差额说明"
+  default_prompt: "$aihive-antom-copilot 请用「Antom Copilot」做支付接口核对，重点检查：区分沙箱与实单。"

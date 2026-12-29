@@ -1,0 +1,4 @@
+interface:
+  display_name: "精酿品鉴记录助手"
+  short_description: "当成年人想整理已发生的精酿品鉴感受、制作风味记录卡或比较几款饮品时使用。把用户自愿提供的外观、香气、口感与标签信息拆成可"
+  default_prompt: "请使用 $ai-hive-log-craft-drink-tasting。把我昨晚记下的4款精酿感受做成风味对照，其中一款是无酒精，别推测没有写的评分。"

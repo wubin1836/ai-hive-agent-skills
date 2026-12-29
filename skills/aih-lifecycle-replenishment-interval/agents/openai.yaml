@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 补货周期估计"
+  short_description: "处理补货周期估计，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-lifecycle-replenishment-interval，根据我提供的重复购买间隔完成补货周期估计，保留事实依据和未确定事项。"

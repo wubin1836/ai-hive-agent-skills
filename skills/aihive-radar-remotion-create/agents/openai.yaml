@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Remotion项目结构稿"
+  short_description: "Remotion项目结构稿：分离入口注册、参数、时间轴和素材路径，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-remotion-create 制作Remotion项目结构稿。先检查内容结构与运行环境是否齐全。"

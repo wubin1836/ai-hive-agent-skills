@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 错误码指南"
+  short_description: "处理错误码指南，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-developer-docs-error-catalog，根据我提供的真实错误响应完成错误码指南，保留事实依据和未确定事项。"

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-finance-business-scenario",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：收入翻倍需要客数或客单变化，需说明各自获取成本与产能",
+      "expect": [
+        "情景非预测承诺",
+        "假设与观测数据分开"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "老板希望翻倍就当事实输入",
+      "expect": [
+        "标目标并反推所需条件"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

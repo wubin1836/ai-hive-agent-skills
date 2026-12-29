@@ -1,0 +1,4 @@
+interface:
+  display_name: "英语作文批改助手"
+  short_description: "提供英文作文、题目、学习水平及教师给定评分标准，帮助你得到逐句错误标注、语法与用词解释、保留原意的修订稿、可复练的同类句子"
+  default_prompt: "请使用 $ai-hive-english-essay-feedback，根据我提供的材料完成任务，先说明缺少的必要条件。"

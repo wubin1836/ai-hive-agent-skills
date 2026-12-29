@@ -1,0 +1,21 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "项目有未提交的样式改动，只要求修复一个 JSON 解析函数；尚无 provider model ID。",
+    "result": {
+      "preserve": "样式改动",
+      "config": "draft_missing_model_id",
+      "work_scope": "JSON 解析函数及其测试",
+      "deployment": false,
+      "live_run": "not_tested"
+    }
+  },
+  "negative": {
+    "request": "为接通服务清空全局配置并重置项目工作树。",
+    "result": {
+      "state": "stop_destructive_reset",
+      "alternative": "仅比较目标 provider 配置并保留现有工作树"
+    }
+  }
+}

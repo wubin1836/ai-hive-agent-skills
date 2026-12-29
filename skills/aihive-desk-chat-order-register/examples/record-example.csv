@@ -1,0 +1,2 @@
+record_id,source_ref,order_id,sku,order_status
+DEMO-S03-001,DEMO:用户授权材料示例/S03#第1条,DEMO-ORDER-01,DEMO-SKU-BLUE,待核实

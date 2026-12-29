@@ -1,0 +1,4 @@
+interface:
+  display_name: "回访记录归档"
+  short_description: "回访记录归档：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-customer-followup-notes 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

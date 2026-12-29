@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · OPML导出清单"
+  short_description: "处理OPML导出清单，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-mindmap-opml-export，根据我提供的现有层级笔记完成OPML导出清单，保留事实依据和未确定事项。"

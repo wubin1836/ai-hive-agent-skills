@@ -1,0 +1,22 @@
+{
+  "slug": "aih-creator-business-sponsorship-scope",
+  "title": "赞助报价要素",
+  "input": "服务范围与工时",
+  "critical_rule": "报价不虚构行业均价",
+  "fields": [
+    "范围",
+    "成本",
+    "权益",
+    "报价"
+  ],
+  "family": "creator-business",
+  "dependency": "真实可交付商品、受众数据、本人授权账号",
+  "substitution": "创作者资料与内容资产，不含支付、托管和商店账户",
+  "products": [
+    "UB-D1945",
+    "UB-D2090",
+    "UB-D2243"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

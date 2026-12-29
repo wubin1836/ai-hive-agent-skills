@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 商品趋势快照"
+  short_description: "处理商品趋势快照，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-commerce-intel-trend-snapshot，根据我提供的多期同口径数据完成商品趋势快照，保留事实依据和未确定事项。"

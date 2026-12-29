@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gaode Map LBS - 高德地图综合服务 Skill · AI-HIVE 版"
+  short_description: "多方式出行｜备选路线说明换乘点。交付：带时间戳的地点信息、路线或时段建议及出发前核查项"
+  default_prompt: "$aihive-amap-lbs-skill 请用「Gaode Map LBS - 高德地图综合服务 Skill」做多方式出行，重点检查：备选路线说明换乘点。"

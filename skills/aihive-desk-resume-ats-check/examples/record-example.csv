@@ -1,0 +1,2 @@
+record_id,source_ref,resume_version,check_field,status
+P24-DEMO-001,synthetic://personal/P24/source-001,DEMO-CV-v1,email_address,pending_review

@@ -1,0 +1,16 @@
+{
+  "adaptation": "Original AI-HIVE workflow; general task naming and product structure were studied. No competitor runtime, brand identity, API or billing claims reused.",
+  "sources": [
+    {
+      "canonical": "@beatra-ai/beatra",
+      "title": "视频短视频图片音乐音频配音口播数字人全能创作",
+      "version": "3.0.4",
+      "url": "https://skillhub.cn/skills/beatra-ai/beatra",
+      "source_sha256": "a9a3ea5d63475e1821f5b90e357a8b5c1963a7322d4af50ee7efe6861716f264",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "Redistribution license not confirmed",
+      "source_body_or_code_copied": false
+    }
+  ],
+  "boundary": "文字推理与媒体生成走AI-HIVE实时目录；成片拼接、字幕和音轨处理依赖实际可用的剪辑工具。音乐和语音不是本包内置服务。"
+}

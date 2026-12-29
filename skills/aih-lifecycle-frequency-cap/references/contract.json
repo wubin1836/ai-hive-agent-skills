@@ -1,0 +1,22 @@
+{
+  "slug": "aih-lifecycle-frequency-cap",
+  "title": "跨渠道频控",
+  "input": "邮件短信触达台账",
+  "critical_rule": "渠道总频次与单渠道同时限制",
+  "fields": [
+    "用户",
+    "窗口",
+    "已发",
+    "可发"
+  ],
+  "family": "lifecycle",
+  "dependency": "脱敏订单/事件和许可记录；在线事件接入另配",
+  "substitution": "离线规则、草稿与分析，不含实际营销编排运行时",
+  "products": [
+    "UB-D1979",
+    "UB-D5431",
+    "UB-D1955"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

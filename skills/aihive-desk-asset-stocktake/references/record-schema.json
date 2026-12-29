@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "固定资产盘点与账实核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "asset_id",
+    "book_location",
+    "counted_location",
+    "difference_type",
+    "source_ref"
+  ]
+}

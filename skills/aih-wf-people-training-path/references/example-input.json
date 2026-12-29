@@ -1,0 +1,9 @@
+{
+  "request": "示例：学数据分析需能解释一份表的口径与误差，不只是完成播放",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

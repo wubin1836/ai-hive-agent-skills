@@ -1,0 +1,9 @@
+{
+  "request": "示例：担心迁移成本可做小样迁移，不能口头承诺零成本",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

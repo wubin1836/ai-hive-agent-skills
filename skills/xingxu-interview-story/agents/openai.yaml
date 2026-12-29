@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序事业报告转面试素材"
+  short_description: "星序事业报告转面试素材，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-interview-story，报告说我善协调，我想用真实经历准备面试表达。"

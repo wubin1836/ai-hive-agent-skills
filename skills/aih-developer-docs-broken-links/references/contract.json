@@ -1,0 +1,21 @@
+{
+  "slug": "aih-developer-docs-broken-links",
+  "title": "文档链接修复表",
+  "input": "导航与目标文件",
+  "critical_rule": "锚点存在需实际检查",
+  "fields": [
+    "链接",
+    "目标",
+    "状态",
+    "修复"
+  ],
+  "family": "developer-docs",
+  "dependency": "实际接口定义、版本和可运行示例",
+  "substitution": "文档与示例审查，不含文档托管/在线搜索服务",
+  "products": [
+    "UB-D2581",
+    "UB-D1399"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

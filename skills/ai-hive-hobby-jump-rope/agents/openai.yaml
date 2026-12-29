@@ -1,0 +1,4 @@
+interface:
+  display_name: "跳绳助手"
+  short_description: "跳绳助手：根据你的经验、场地、绳具、目标与实际记录，整理绳具检查、技能学习顺序、动作记忆卡和打卡记录。适用于跳绳入门；花式跳绳；"
+  default_prompt: "请使用 $ai-hive-hobby-jump-rope，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

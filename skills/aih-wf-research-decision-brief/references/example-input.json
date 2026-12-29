@@ -1,0 +1,9 @@
+{
+  "request": "示例：当前系统可继续运行作为基准，迁移必须证明新增价值超过成本",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

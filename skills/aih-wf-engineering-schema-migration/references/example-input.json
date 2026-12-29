@@ -1,0 +1,9 @@
+{
+  "request": "示例：新增可空列再回填再切读，旧客户端仍可工作后才收紧",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

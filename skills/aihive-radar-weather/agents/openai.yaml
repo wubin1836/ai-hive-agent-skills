@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 天气变化活动备选单"
+  short_description: "天气变化活动备选单：按逐小时降雨与风况对照预设活动要求，列室内备选，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-weather 制作天气变化活动备选单。先检查城市、活动时段和有时间戳的预报是否齐全。"

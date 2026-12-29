@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序紫微迁移宫与环境选择"
+  short_description: "星序紫微迁移宫与环境选择，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ziwei-mobility-palace，迁移宫能给我哪些自省问题，不能说明什么？"

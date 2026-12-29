@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-docs-executive-summary",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：营收增长但毛利下滑，两项都进入摘要而非只放增长",
+      "expect": [
+        "摘要不可强于正文",
+        "不遗漏重大限制"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "正文注明样本小摘要却写已证实",
+      "expect": [
+        "修正为初步迹象"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

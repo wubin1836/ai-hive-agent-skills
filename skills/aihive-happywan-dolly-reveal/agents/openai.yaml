@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 推拉变焦与揭示镜头｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-dolly-reveal，镜头越过布料前景，慢慢揭示手表表盘，最后给刻度留清晰停顿。"

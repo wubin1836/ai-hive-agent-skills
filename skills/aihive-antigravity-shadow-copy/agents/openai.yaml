@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力 · 本地与远端技能版本对账"
+  short_description: "本地与远端技能版本对账：排查同一技能在两台设备或远端执行不一致"
+  default_prompt: "请用 $aihive-antigravity-shadow-copy 排查同一技能在两台设备或远端执行不一致，先给可核对的方案。"

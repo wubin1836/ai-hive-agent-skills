@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-ops-retrospective",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：发布误配源于环境名称相同，可先改明确标识再评估效果",
+      "expect": [
+        "不从结果倒推必然",
+        "改进不是无限加审批"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "一次失误就要求所有步骤三重审批",
+      "expect": [
+        "评估成本与针对性"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

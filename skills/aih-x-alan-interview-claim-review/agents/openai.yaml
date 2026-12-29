@@ -1,0 +1,4 @@
+interface:
+  display_name: "邵艾伦访谈｜主张核证与追问地图"
+  short_description: "在说话人和时间码已明确的授权访谈材料上，找出可验证主张、支持与矛盾证据，生成有依据的；保留来源与待核项。"
+  default_prompt: "请使用 $aih-x-alan-interview-claim-review，读取我有权使用的材料，按专属流程生成实际产物，注明来源、未核实信息与未执行动作，不仿冒本人或自动发布。"

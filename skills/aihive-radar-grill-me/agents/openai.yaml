@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 创意压力测试"
+  short_description: "创意压力测试：先找最可能推翻项目的假设，追问最小验证成本，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-grill-me 制作创意压力测试。先检查用户设想和资源上限是否齐全。"

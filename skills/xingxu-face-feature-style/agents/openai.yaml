@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序眉眼鼻唇轮廓与风格"
+  short_description: "星序眉眼鼻唇轮廓与风格，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-face-feature-style，想了解面相入口里眉眼鼻唇的呈现风格。"

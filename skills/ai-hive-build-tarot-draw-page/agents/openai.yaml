@@ -1,0 +1,4 @@
+interface:
+  display_name: "塔罗抽牌网页助手"
+  short_description: "当用户希望用自创或授权牌库制作娱乐性塔罗抽牌页面时，建立不放回抽取、牌位说明、翻牌与记录导出的本地流程。用户选择反思主题"
+  default_prompt: "请使用 $ai-hive-build-tarot-draw-page。用我自画的12张卡做本地三张牌抽取网页，不开逆位，每个位置只给一个自我反思问题，可以导出和清除记录。"

@@ -1,0 +1,2 @@
+record_id,requisition_line_id,item_spec,unit,requested_qty,source_ref
+B29_DEMO_001,REQ_DEMO_001-01,示例耗材规格A,盒,10,demo/部门请购.xlsx#需求!2

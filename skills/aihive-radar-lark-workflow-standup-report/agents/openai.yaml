@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书站会速报"
+  short_description: "飞书站会速报：将未动事项区分等待、受阻和主动搁置，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-workflow-standup-report 制作飞书站会速报。先检查昨日记录和今日任务是否齐全。"

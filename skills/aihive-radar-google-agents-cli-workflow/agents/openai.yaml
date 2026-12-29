@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 智能体分支流程图"
+  short_description: "智能体分支流程图：按状态定义并行、汇合、异常和人工判断点，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-google-agents-cli-workflow 制作智能体分支流程图。先检查任务顺序和工具输入输出是否齐全。"

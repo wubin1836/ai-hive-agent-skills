@@ -1,0 +1,98 @@
+[
+  {
+    "id": "selection-positive",
+    "mode": "selection",
+    "kind": "positive",
+    "request": "比较商品机会或筛选新 SKU",
+    "inputs": "人群、渠道、成本、供货期、资质及可用需求证据",
+    "expected_artifacts": [
+      "选品比较与证据",
+      "小批验证方案"
+    ],
+    "expected_checks": [
+      "利润口径包含可确认的履约和退货成本",
+      "供应商声明没有被写成独立认证"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "selection-negative",
+    "mode": "selection",
+    "kind": "negative",
+    "situation": "只看高浏览量而没有同款成本与交期：不能判定可盈利。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "content-positive",
+    "mode": "content",
+    "kind": "positive",
+    "request": "为商品建立可对外使用的图文内容",
+    "inputs": "SKU、规格、价格有效期、已批准主张、受众和品牌语气",
+    "expected_artifacts": [
+      "商品事实与主张表",
+      "详情文案及素材包或简报"
+    ],
+    "expected_checks": [
+      "价格、包装数量、功效和图片一致",
+      "每项对外承诺有可回查资料"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "content-negative",
+    "mode": "content",
+    "kind": "negative",
+    "situation": "为提高转化编造认证、赠品或健康效果：移除无依据主张。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "listing-positive",
+    "mode": "listing",
+    "kind": "positive",
+    "request": "准备商品数据源或获授权上架",
+    "inputs": "渠道字段规范、变体映射、库存/价格快照、批准范围",
+    "expected_artifacts": [
+      "上架数据与差异预览",
+      "检查报告或真实提交回执"
+    ],
+    "expected_checks": [
+      "草稿、提交、审核、公开状态分别记录",
+      "回读能对应到指定商品和版本"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "listing-negative",
+    "mode": "listing",
+    "kind": "negative",
+    "situation": "接口超时但可能已改价：先回读当前价格，不能盲目再次提交。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "review-positive",
+    "mode": "review",
+    "kind": "positive",
+    "request": "分析曝光、成交、退货与素材效果",
+    "inputs": "同时间窗数据、渠道、SKU 映射、成本与变更记录",
+    "expected_artifacts": [
+      "商品漏斗与成本复盘",
+      "改进实验卡"
+    ],
+    "expected_checks": [
+      "同口径对比并显示数据缺口",
+      "未观测结果没有被填为增长率"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "review-negative",
+    "mode": "review",
+    "kind": "negative",
+    "situation": "同时降价、换图、加投放后只归功于文案：不能作单因果结论。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

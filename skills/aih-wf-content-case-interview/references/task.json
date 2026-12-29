@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-content-case-interview",
+  "title": "客户案例采访与成稿｜AI-HIVE",
+  "short_title": "客户案例采访与成稿",
+  "group": "content",
+  "category": "图文内容与编辑",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要客户案例采访与成稿时使用。先核对可署名范围，形成可审核产物与证据。输入包括采访授权、问题目标、客户原话、可公开业务结果；不自动发布或执行第三方写入。",
+  "outcome": "完成客户案例采访与成稿的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "采访授权、问题目标、客户原话、可公开业务结果",
+  "dependencies": "授权原稿与事实来源；配图生成另需可用 IMAGE 模型，发布需平台独立授权",
+  "steps": [
+    "先核对可署名范围",
+    "把前因措施结果及其他影响因素分开追问",
+    "仅将可核验证据写成成效"
+  ],
+  "fields": [
+    "timeline",
+    "quote",
+    "action",
+    "result",
+    "approval"
+  ],
+  "field_schema": {
+    "timeline": "时间线",
+    "quote": "授权原话",
+    "action": "措施",
+    "result": "证据",
+    "approval": "客户确认点"
+  },
+  "checks": [
+    "不得代造客户引语",
+    "敏感指标可区间化但要获准"
+  ],
+  "negative": "客户没说过推荐却让写强烈推荐→改作者说明不伪造证言",
+  "example": "示例：节省两小时为客户估算→注明自述估算且保留测量方法缺口",
+  "source_line": 17,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

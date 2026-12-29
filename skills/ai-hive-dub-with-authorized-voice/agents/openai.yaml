@@ -1,0 +1,4 @@
+interface:
+  display_name: "授权声线配音助手"
+  short_description: "当用户需要用本人或明确获授权的声线制作旁白、课程配音或视频对白时使用。根据目标语言、用途和授权范围检查样本质量，建立专名"
+  default_prompt: "请使用 $ai-hive-dub-with-authorized-voice。用我授权的声线给这篇课程稿配音，先测试品牌名和英文缩写，不支持克隆就告诉我备选。"

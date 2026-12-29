@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 棚拍换光方案"
+  short_description: "棚拍换光方案：分开设计漫反射、高光和落影，把反射位置与物体形状对应，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-relight 制作棚拍换光方案。先检查材质说明与光源参考是否齐全。"

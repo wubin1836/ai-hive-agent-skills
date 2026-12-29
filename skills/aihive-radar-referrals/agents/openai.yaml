@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 推荐奖励规则表"
+  short_description: "推荐奖励规则表：定义邀请、有效使用、发奖和退款撤回事件，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-referrals 制作推荐奖励规则表。先检查奖励成本和资格条件是否齐全。"

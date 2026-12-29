@@ -1,0 +1,23 @@
+{
+  "id": "style-transition",
+  "slug": "aih-magi2-style-transition",
+  "title": "MAGI-2 连续风格转场｜AI-HIVE",
+  "category": "基础生成与镜头语言",
+  "mode": "reference",
+  "inputs": "授权风格参考、主体不变量、转场顺序、时间点",
+  "steps": [
+    "抽取材质笔触色彩而非复制签名元素",
+    "转场时优先保持动作与轮廓",
+    "限定每次只改变风格不额外换身份"
+  ],
+  "outputs": [
+    "风格规则",
+    "过渡节拍",
+    "不变量",
+    "转场QA"
+  ],
+  "check": "风格转变不应导致产品结构变形",
+  "negative": "让商标随画风改变拼写→将文字保护或后期叠加",
+  "example": "同一原创纸船从纸艺质感变为黏土质感，沿同一水面路线继续前进",
+  "uses_brief": true
+}

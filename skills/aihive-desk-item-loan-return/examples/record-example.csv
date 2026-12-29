@@ -1,0 +1,2 @@
+record_id,loan_id,item_id,outstanding_qty,due_date,source_ref
+B12_DEMO_001,LOAN_DEMO_001,ITEM_DEMO_001,1,2026-09-20,demo/物品借用.xlsx#借用!2

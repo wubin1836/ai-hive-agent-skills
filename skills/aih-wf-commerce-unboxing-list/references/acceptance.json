@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-unboxing-list",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：备用螺丝2颗与安装用4颗分开标注，避免误认为缺件",
+      "expect": [
+        "展示数量等于装箱单",
+        "不虚构赠品"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "活动赠品已结束仍写标配",
+      "expect": [
+        "删除或标活动限定"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

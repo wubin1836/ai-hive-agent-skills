@@ -1,0 +1,9 @@
+{
+  "request": "示例：审批从经理变总监是流程变化，需调整负责人而非只是文案",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

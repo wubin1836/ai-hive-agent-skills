@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-search-query-gap",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：便携水杯可映射保温杯前先确认用户是否要求保温属性",
+      "expect": [
+        "同义词不能跨不兼容规格",
+        "不欺骗用户有货"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "用户搜替换滤芯却导向不适配型号",
+      "expect": [
+        "保持无匹配并解释"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-content-content-decay",
+  "title": "旧内容失效与更新清单｜AI-HIVE",
+  "short_title": "旧内容失效与更新清单",
+  "group": "content",
+  "category": "图文内容与编辑",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要旧内容失效与更新清单时使用。识别价格版本人物身份等易变断言，形成可审核产物与证据。输入包括旧文链接、发布时间、引用依赖、近期业务变化；不自动发布或执行第三方写入。",
+  "outcome": "完成旧内容失效与更新清单的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "旧文链接、发布时间、引用依赖、近期业务变化",
+  "dependencies": "授权原稿与事实来源；配图生成另需可用 IMAGE 模型，发布需平台独立授权",
+  "steps": [
+    "识别价格版本人物身份等易变断言",
+    "逐条重新核实并区分保留修订下架候选",
+    "记录更新前后差异与影响"
+  ],
+  "fields": [
+    "claim",
+    "state",
+    "evidence",
+    "action",
+    "priority"
+  ],
+  "field_schema": {
+    "claim": "旧断言",
+    "state": "当前状态",
+    "evidence": "新证据",
+    "action": "更新动作",
+    "priority": "优先级"
+  },
+  "checks": [
+    "不能只改发布日期冒充更新",
+    "无法核实则标待核"
+  ],
+  "negative": "旧教程接口已不存在却只替换年份→重写对应步骤并标不可用段",
+  "example": "示例：2024版本按钮已改名→截图或官方文档核对后更新操作",
+  "source_line": 21,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-testing-state-machine",
+  "title": "状态机与非法迁移测试｜AI-HIVE",
+  "short_title": "状态机与非法迁移测试",
+  "group": "testing",
+  "category": "软件测试与质量",
+  "type": "TEXT",
+  "description": "在需要状态机与非法迁移测试时使用。绘制允许迁移和终态，形成可审核产物与证据。输入包括状态定义、事件、权限、重试规则、持久化行为；不自动发布或执行第三方写入。",
+  "outcome": "完成状态机与非法迁移测试的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "状态定义、事件、权限、重试规则、持久化行为",
+  "dependencies": "测试环境、真实断言和运行器；外部接口默认mock，生产测试与负载测试另行授权",
+  "steps": [
+    "绘制允许迁移和终态",
+    "覆盖重复事件与乱序事件",
+    "验证拒绝非法迁移时状态不变"
+  ],
+  "fields": [
+    "from",
+    "event",
+    "to",
+    "guard",
+    "assertion"
+  ],
+  "field_schema": {
+    "from": "起始",
+    "event": "事件",
+    "to": "目标",
+    "guard": "条件",
+    "assertion": "断言"
+  },
+  "checks": [
+    "不只测试成功路径",
+    "终态不能被旧事件回退"
+  ],
+  "negative": "已退款订单重复支付回调变已支付→断言应保持正确终态",
+  "example": "示例：取消后的任务收到旧进度事件不得重新显示运行中",
+  "source_line": 114,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

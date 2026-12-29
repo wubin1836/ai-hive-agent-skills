@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序本命特征与每日运势区分"
+  short_description: "星序本命特征与每日运势区分，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-fortune-vs-natal，本命报告和今天运势说得不同，应该如何区分？"

@@ -1,0 +1,25 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "models有200和可解析证据，inference实际404，stream/tools未测。",
+    "result": {
+      "overall": "blocked",
+      "states": {
+        "models": "pass",
+        "inference": "fail",
+        "stream": "unknown",
+        "tools": "unknown"
+      },
+      "next": "确认实际推理路由与模型映射；不宣称工具支持"
+    }
+  },
+  "negative": {
+    "request": "只有 /models 返回200，填写全部能力成功。",
+    "result": {
+      "overall": "incomplete",
+      "reason": "其余能力缺独立观测和证据",
+      "network_requests": 0
+    }
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "滑雪入门助手"
+  short_description: "滑雪入门助手：根据你的经验、雪场日期、单板或双板、预算和课程，整理首日安排、租买比较、雪场规则核验清单、课堂记录。适用于滑雪入门"
+  default_prompt: "请使用 $ai-hive-hobby-skiing，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

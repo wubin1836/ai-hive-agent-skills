@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 请求评审说明卡"
+  short_description: "请求评审说明卡：按评审者专长列三条可回答的问题和阅读入口，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-requesting-code-review 制作请求评审说明卡。先检查修改范围、争议点和验证记录是否齐全。"

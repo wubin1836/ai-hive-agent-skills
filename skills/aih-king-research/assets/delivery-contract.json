@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-research",
+  "modes": {
+    "literature": {
+      "title": "问题与文献地图",
+      "outputs": {
+        "artifact-1": "检索记录与文献地图",
+        "artifact-2": "证据及空白"
+      },
+      "checks": {
+        "check-1": "引用真实存在",
+        "check-2": "未读全文不声称全文核验"
+      }
+    },
+    "protocol": {
+      "title": "研究协议",
+      "outputs": {
+        "artifact-1": "研究协议",
+        "artifact-2": "风险与依赖"
+      },
+      "checks": {
+        "check-1": "方法对应研究问题",
+        "check-2": "未审批的人类研究不自动实施"
+      }
+    },
+    "analysis": {
+      "title": "可复现结果",
+      "outputs": {
+        "artifact-1": "分析代码与环境",
+        "artifact-2": "结果及复现记录"
+      },
+      "checks": {
+        "check-1": "数据和代码版本能对应",
+        "check-2": "没有把相关性改写成因果"
+      }
+    },
+    "manuscript": {
+      "title": "论文表达与证据审校",
+      "outputs": {
+        "artifact-1": "论文稿或回复稿",
+        "artifact-2": "主张证据矩阵"
+      },
+      "checks": {
+        "check-1": "正文图表数字一致",
+        "check-2": "作者责任与披露要求保留"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

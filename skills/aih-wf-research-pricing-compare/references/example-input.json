@@ -1,0 +1,9 @@
+{
+  "request": "示例：年付1200不能写月付100随时取消，需说明年度承诺",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

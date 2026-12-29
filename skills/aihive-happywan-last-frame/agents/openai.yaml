@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 尾帧反推镜头｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-last-frame，最终画面是礼盒端正停在桌心，之前设计一段滑入停稳的动作。"

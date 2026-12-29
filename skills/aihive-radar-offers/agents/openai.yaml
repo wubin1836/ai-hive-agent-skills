@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 优惠组合核算单"
+  short_description: "优惠组合核算单：按顺序模拟满减和折扣，明确门槛及不适用组合，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-offers 制作优惠组合核算单。先检查可叠加规则与商品底价是否齐全。"

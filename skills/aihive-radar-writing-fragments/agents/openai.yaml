@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 写作碎片归档卡"
+  short_description: "写作碎片归档卡：把事实、观察和比喻分别归类，保留待回查语境，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-writing-fragments 制作写作碎片归档卡。先检查作者笔记和引文出处是否齐全。"

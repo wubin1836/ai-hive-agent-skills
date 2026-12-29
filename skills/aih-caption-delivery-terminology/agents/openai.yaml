@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 字幕专名统一"
+  short_description: "处理字幕专名统一，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-caption-delivery-terminology，根据我提供的术语表和字幕完成字幕专名统一，保留事实依据和未确定事项。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-data-cohort-retention",
+  "title": "用户队列留存口径与计算｜AI-HIVE",
+  "short_title": "用户队列留存口径与计算",
+  "group": "data",
+  "category": "表格与数据处理",
+  "type": "TEXT",
+  "description": "在需要用户队列留存口径与计算时使用。按首次事件建队列，形成可审核产物与证据。输入包括匿名用户事件、首次行为定义、时区、观察截止；不自动发布或执行第三方写入。",
+  "outcome": "完成用户队列留存口径与计算的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "匿名用户事件、首次行为定义、时区、观察截止",
+  "dependencies": "本地CSV/表格/只读数据库样本和实际执行器；AI-HIVE分析不能替代精确计算复算",
+  "steps": [
+    "按首次事件建队列",
+    "区分第N期留存与滚动留存",
+    "未成熟队列标观察不足而非零"
+  ],
+  "fields": [
+    "cohort",
+    "size",
+    "period",
+    "retained",
+    "maturity"
+  ],
+  "field_schema": {
+    "cohort": "队列",
+    "size": "人数",
+    "period": "期数",
+    "retained": "留存",
+    "maturity": "成熟度"
+  },
+  "checks": [
+    "一用户一期去重",
+    "不把未来未观察写0%"
+  ],
+  "negative": "本周新用户计算第30天留存→留空并标未成熟",
+  "example": "示例：周一注册到下周一活跃算何周先明确自然周或相对7天",
+  "source_line": 97,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

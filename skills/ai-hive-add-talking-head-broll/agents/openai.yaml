@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播镜头补画面助手"
+  short_description: "当用户希望给口播补充产品细节、流程演示或说明画面时使用。先按论点和事实证据分段，决定哪些内容需要真实演示、哪些可用标注清"
+  default_prompt: "请使用 $ai-hive-add-talking-head-broll。给我的净水器介绍口播补5段画面，实测数据只用我提供的记录，原理部分可以做示意。"

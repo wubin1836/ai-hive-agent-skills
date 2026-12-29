@@ -1,0 +1,4 @@
+interface:
+  display_name: "技术标文档自动生成工具 · AI-HIVE 版"
+  short_description: "技术标响应编制｜技术偏离单列。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-biaoshu-writer-pro 请用「技术标文档自动生成工具」做技术标响应编制，重点检查：技术偏离单列。"

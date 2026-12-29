@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-design-permission-dialog",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：上传单图优先选择文件，不必默认读取整个相册",
+      "expect": [
+        "不能诱导用户授予无关权限",
+        "文案匹配实际读取"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "扫描一张图片却索取全通讯录",
+      "expect": [
+        "移除无关请求"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

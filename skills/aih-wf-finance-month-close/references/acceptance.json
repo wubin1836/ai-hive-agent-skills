@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-finance-month-close",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：银行在途款应记录时间与凭证，不用虚构费用冲掉",
+      "expect": [
+        "不代记账审计认证",
+        "差异不强行归零"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "没有依据直接做调账平差",
+      "expect": [
+        "保留未达项待专业审核"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

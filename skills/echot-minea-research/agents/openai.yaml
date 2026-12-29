@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费替代方案｜Minea：免费评审素材角度是否适合自己的商品"
+  short_description: "用ECHOT免费数据完成免费评审素材角度是否适合自己的商品，保留专有指标边界"
+  default_prompt: "使用 $echot-minea-research 帮我免费评审素材角度是否适合自己的商品，先确认范围和可用数据。"

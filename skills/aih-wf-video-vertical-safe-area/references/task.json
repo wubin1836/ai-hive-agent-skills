@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-video-vertical-safe-area",
+  "title": "竖屏视频安全区与裁切方案｜AI-HIVE",
+  "short_title": "竖屏视频安全区与裁切方案",
+  "group": "video",
+  "category": "短视频与分镜",
+  "type": "TEXT；可选 VIDEO",
+  "description": "在需要竖屏视频安全区与裁切方案时使用。区分主体保护区与界面遮挡区，形成可审核产物与证据。输入包括原视频尺寸、字幕位置、目标平台当前预览截图；不自动发布或执行第三方写入。",
+  "outcome": "完成竖屏视频安全区与裁切方案的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "原视频尺寸、字幕位置、目标平台当前预览截图",
+  "dependencies": "本地播放器/时间码转录；成片另需实际剪辑器、合法音轨和媒体生成权限",
+  "steps": [
+    "区分主体保护区与界面遮挡区",
+    "逐镜评估裁切和重构画面成本",
+    "导出不同安全区版本并以真实播放器复查"
+  ],
+  "fields": [
+    "version",
+    "canvas",
+    "protected",
+    "overlay",
+    "review"
+  ],
+  "field_schema": {
+    "version": "版本",
+    "canvas": "画幅",
+    "protected": "主体范围",
+    "overlay": "遮挡风险",
+    "review": "预览结果"
+  },
+  "checks": [
+    "尺寸来自实际文件",
+    "平台UI区域不写成永久固定规则"
+  ],
+  "negative": "横屏左右两人无法同框却直接中心裁切→采用上下布局或保留留边",
+  "example": "示例：右下角产品标签被按钮挡住→移动字幕而不裁掉标签",
+  "source_line": 9,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

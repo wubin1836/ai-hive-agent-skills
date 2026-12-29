@@ -1,0 +1,21 @@
+{
+  "slug": "aih-resume-career-pivot",
+  "title": "职业转型叙述",
+  "input": "旧岗位与新岗位能力差异",
+  "critical_rule": "迁移能力与未拥有能力分开",
+  "fields": [
+    "旧成果",
+    "迁移逻辑",
+    "新表述"
+  ],
+  "family": "resume",
+  "dependency": "文字材料即可；PDF排版另需文档工具",
+  "substitution": "简历内容与证据整理，不含招聘数据库或ATS商业评分引擎",
+  "products": [
+    "UB-D2099",
+    "UB-D2042",
+    "UB-D2050"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

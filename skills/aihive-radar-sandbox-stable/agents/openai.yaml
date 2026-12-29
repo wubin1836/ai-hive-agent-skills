@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 稳定运行环境验收单"
+  short_description: "稳定运行环境验收单：界定输入、允许输出、资源上限与退出清理，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-sandbox-stable 制作稳定运行环境验收单。先检查运行镜像说明和测试任务是否齐全。"

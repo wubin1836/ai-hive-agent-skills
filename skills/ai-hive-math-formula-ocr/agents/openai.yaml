@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI公式识别助手"
+  short_description: "把截图里的数学公式转成可编辑表达，并渲染回看，检查分数、根号和上下标有没有识别错。 适用于图片公式转LaTeX、公式截图转"
+  default_prompt: "请使用 $ai-hive-math-formula-ocr，根据我提供的材料完成任务，先说明缺少的必要条件。"

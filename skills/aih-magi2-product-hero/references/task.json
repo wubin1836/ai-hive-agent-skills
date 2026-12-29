@@ -1,0 +1,23 @@
+{
+  "id": "product-hero",
+  "slug": "aih-magi2-product-hero",
+  "title": "MAGI-2 商品主视觉广告｜AI-HIVE",
+  "category": "电商转化内容",
+  "mode": "reference",
+  "inputs": "真实SKU、主卖点、外观参考、受众与画幅",
+  "steps": [
+    "先锁产品轮廓数量包装",
+    "围绕单一有证据卖点设计动作",
+    "给品牌文案保留后期区域"
+  ],
+  "outputs": [
+    "SKU保护卡",
+    "卖点镜头",
+    "广告提示词",
+    "外观QA"
+  ],
+  "check": "生成展示不冒充实测，套装数量不变",
+  "negative": "单瓶商品生成为三瓶套装→判不合格",
+  "example": "一只台灯由暗到亮，保留开关位置，卖点只说真实可调档位",
+  "uses_brief": true
+}

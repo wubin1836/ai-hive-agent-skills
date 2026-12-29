@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-security-csrf-boundary",
+  "title": "跨站请求保护",
+  "decision": "验证状态修改端点与令牌绑定；SameSite设置不能单独替代所有CSRF分析。",
+  "group": "security",
+  "category": "防御性安全检查",
+  "inputs": "授权代码或配置、威胁范围、允许的静态与本地测试",
+  "workflow": "识别资产与信任边界；只做许可内分析；构造安全负例；交付分级修复建议",
+  "mode": "TEXT",
+  "dependencies": "静态分析器或本地测试环境；不扫描未授权目标",
+  "outputs": "授权范围；带位置的发现项；风险与证据；安全修复和隔离环境回归记录",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：验证状态修改端点与令牌绑定；SameSite设置不能单独替代所有CSRF分析。",
+    "negative": "若无法证明“验证状态修改端点与令牌绑定；SameSite设置不能单独替代所有CSRF分析。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

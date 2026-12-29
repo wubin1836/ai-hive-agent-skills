@@ -1,0 +1,9 @@
+{
+  "request": "示例：抽取价格计算前固定舍入行为，不能重构时悄悄改成另一规则",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

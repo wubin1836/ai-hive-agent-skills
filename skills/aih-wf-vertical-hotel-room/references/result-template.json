@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-vertical-hotel-room",
+  "status": "draft",
+  "records": [
+    {
+      "room": null,
+      "facilities": null,
+      "photo_scope": null,
+      "restriction": null,
+      "faq": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

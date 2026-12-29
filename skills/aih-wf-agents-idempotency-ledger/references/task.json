@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-agents-idempotency-ledger",
+  "title": "智能体外部动作幂等账本｜AI-HIVE",
+  "short_title": "智能体外部动作幂等账本",
+  "group": "agents",
+  "category": "API与智能体编排",
+  "type": "TEXT",
+  "description": "在需要智能体外部动作幂等账本时使用。为业务意图保存稳定标识和请求摘要，形成可审核产物与证据。输入包括服务契约、业务ID、任务回执、恢复场景；不自动发布或执行第三方写入。",
+  "outcome": "完成智能体外部动作幂等账本的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "服务契约、业务ID、任务回执、恢复场景",
+  "dependencies": "宿主实际工具清单与安全HTTP能力；AI-HIVE API和远程MCP凭据独立，工具写操作另需授权",
+  "steps": [
+    "为业务意图保存稳定标识和请求摘要",
+    "区分未发已受理未知结果",
+    "未知结果先读回核不重建写请求"
+  ],
+  "fields": [
+    "business_id",
+    "request_hash",
+    "state",
+    "remote_id",
+    "reconcile"
+  ],
+  "field_schema": {
+    "business_id": "业务ID",
+    "request_hash": "摘要",
+    "state": "状态",
+    "remote_id": "远端ID",
+    "reconcile": "回核"
+  },
+  "checks": [
+    "账本不保存密钥",
+    "POST超时不代表未执行"
+  ],
+  "negative": "超时换新ID连发三次→禁止并回核原ID",
+  "example": "示例：生成任务断线保留taskId，轮询旧任务而非重复扣费生成",
+  "source_line": 129,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

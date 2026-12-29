@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-design-error-recovery",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：地址格式错只修该字段，其他填写内容应保留",
+      "expect": [
+        "不在错误消息泄露密钥或内部堆栈",
+        "不重复收费提交"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "付款超时提示再点一次",
+      "expect": [
+        "改查订单状态"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

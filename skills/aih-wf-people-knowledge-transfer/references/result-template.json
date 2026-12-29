@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-people-knowledge-transfer",
+  "status": "draft",
+  "records": [
+    {
+      "responsibility": null,
+      "frequency": null,
+      "artifact": null,
+      "access": null,
+      "rehearsal": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

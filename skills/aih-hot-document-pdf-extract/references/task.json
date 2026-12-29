@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-document-pdf-extract",
+  "title": "PDF定页提取",
+  "decision": "核用户页码与文件索引差异；输出只含获准页面，检查首尾页内容。",
+  "group": "document",
+  "category": "文档处理与写作",
+  "inputs": "原文档、用途、受众、编辑范围和目标格式",
+  "workflow": "读取原件结构；区分原文事实与编辑建议；保留版本；核对渲染和引用",
+  "mode": "TEXT",
+  "dependencies": "相应文档解析及渲染工具；扫描件需真实OCR能力",
+  "outputs": "处理后的文档或修订建议；改动对照；引用和事实检查；实际渲染检查状态",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：核用户页码与文件索引差异；输出只含获准页面，检查首尾页内容。",
+    "negative": "若无法证明“核用户页码与文件索引差异；输出只含获准页面，检查首尾页内容。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

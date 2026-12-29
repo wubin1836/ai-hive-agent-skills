@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序八字日主与日柱辨读"
+  short_description: "星序八字日主与日柱辨读，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-bazi-day-master，八字里日主和日柱有什么区别，帮我看报告。"

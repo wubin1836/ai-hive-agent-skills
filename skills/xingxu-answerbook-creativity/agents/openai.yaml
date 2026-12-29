@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序答案之书创意解卡"
+  short_description: "星序答案之书创意解卡，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-answerbook-creativity，想用星序答案之书的启发给我的随笔找一个新开头。"

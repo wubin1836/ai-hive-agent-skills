@@ -1,0 +1,9 @@
+{
+  "request": "示例：只在安卓某版上传失败，应记录版本和文件类型而非归咎网络",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

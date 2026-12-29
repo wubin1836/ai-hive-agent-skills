@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧竖屏安全区批量质检助手"
+  short_description: "用于批量检查自有竖屏短剧的字幕和关键内容是否落入用户提供的界面遮挡区。读取带日期和分辨率的安全区依据，将字幕框、人物重点"
+  default_prompt: "请使用 $ai-hive-audit-vertical-video-safe-zones。按我这张发布页截图的按钮区域，检查十集竖屏短剧的字幕遮挡，给时间码和叠蒙版证据，不动原片。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 任务工时估算"
+  short_description: "处理任务工时估算，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-expert-work-time-estimate，根据我提供的试做计时记录完成任务工时估算，保留事实依据和未确定事项。"

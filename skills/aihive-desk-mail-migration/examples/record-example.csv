@@ -1,0 +1,2 @@
+record_id,source_ref,source_folder,target_folder,status
+P05-DEMO-001,synthetic://personal/P05/source-001,示例旧邮箱/学校,示例新邮箱/学校归档,pending_review

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-seo-content-topic-cluster-gaps",
+  "title": "主题集群缺口",
+  "input": "已有页面和用户问题",
+  "critical_rule": "相同搜索意图优先完善旧页",
+  "fields": [
+    "意图",
+    "现页",
+    "缺口",
+    "计划"
+  ],
+  "family": "seo-content",
+  "dependency": "真实网页/搜索结果/关键词导出；联网仅查公开页",
+  "substitution": "内容研究与编辑，不含商业SEO数据库和排名承诺",
+  "products": [
+    "UB-D1998",
+    "UB-D2246",
+    "UB-D2133"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

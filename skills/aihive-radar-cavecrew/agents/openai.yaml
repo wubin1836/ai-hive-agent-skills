@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 多角色评审分工"
+  short_description: "多角色评审分工：给实现、验证和整合分配互斥责任及交接标准，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-cavecrew 制作多角色评审分工。先检查任务依赖与可写范围是否齐全。"

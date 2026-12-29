@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-returns-rootcause",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：大码退货多集中偏小描述→核对尺码表，不直接归因物流",
+      "expect": [
+        "原因标签不能单靠情绪判断",
+        "一单多因需说明计数"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "退货总数高就认定质量最差",
+      "expect": [
+        "先看销量和原因结构"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

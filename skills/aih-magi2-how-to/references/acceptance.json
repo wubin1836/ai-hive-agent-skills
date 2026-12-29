@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "展示无需通电的收纳架装配，先对齐卡槽再扣合，数量和方向准确",
+      "expected": [
+        "步骤表",
+        "安全提示",
+        "动作镜头",
+        "验收点",
+        "不能生成危险错误操作，复杂教程允许拆片"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "家电清洁直接带电拆盖→停止该脚本",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

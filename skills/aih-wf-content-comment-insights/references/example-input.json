@@ -1,0 +1,9 @@
+{
+  "request": "示例：30条样本8条问安装→做安装排错稿，不称全平台首要需求",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

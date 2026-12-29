@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-interior",
+  "modes": {
+    "brief": {
+      "title": "空间需求与约束",
+      "outputs": {
+        "artifact-1": "空间需求与约束",
+        "artifact-2": "测量待办"
+      },
+      "checks": {
+        "check-1": "冲突显式呈现",
+        "check-2": "未知尺寸不伪造"
+      }
+    },
+    "layout": {
+      "title": "平面与动线",
+      "outputs": {
+        "artifact-1": "布局方案",
+        "artifact-2": "动线及尺寸核对"
+      },
+      "checks": {
+        "check-1": "家具与门不干涉",
+        "check-2": "示意图属性明确"
+      }
+    },
+    "materials": {
+      "title": "软装与预算",
+      "outputs": {
+        "artifact-1": "软装方案与候选",
+        "artifact-2": "预算及未知费用"
+      },
+      "checks": {
+        "check-1": "比较口径一致",
+        "check-2": "报价日期与来源可查"
+      }
+    },
+    "handoff": {
+      "title": "效果与专业交接",
+      "outputs": {
+        "artifact-1": "效果图或明确简报",
+        "artifact-2": "专业复核交接"
+      },
+      "checks": {
+        "check-1": "效果图和可施工设计分开",
+        "check-2": "关键高风险事项交专业确认"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

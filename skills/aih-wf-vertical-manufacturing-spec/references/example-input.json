@@ -1,0 +1,9 @@
+{
+  "request": "示例：公差与检测温度工具一起记录，不只写超高精度",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

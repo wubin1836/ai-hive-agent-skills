@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-engineering-cli-design",
+  "title": "命令行参数与失败行为设计｜AI-HIVE",
+  "short_title": "命令行参数与失败行为设计",
+  "group": "engineering",
+  "category": "编程开发与迁移",
+  "type": "TEXT",
+  "description": "在需要命令行参数与失败行为设计时使用。区分只读预览和修改命令，形成可审核产物与证据。输入包括目标任务、使用环境、输入输出、自动化调用方式；不自动发布或执行第三方写入。",
+  "outcome": "完成命令行参数与失败行为设计的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "目标任务、使用环境、输入输出、自动化调用方式",
+  "dependencies": "目标仓库、语言运行时、依赖锁和测试命令；只在用户授权范围内修改，部署另行确认",
+  "steps": [
+    "区分只读预览和修改命令",
+    "定义退出码与机器可读结果",
+    "默认不覆盖输出且参数错误不触发外部动作"
+  ],
+  "fields": [
+    "command",
+    "args",
+    "exit_code",
+    "output",
+    "safety"
+  ],
+  "field_schema": {
+    "command": "命令",
+    "args": "参数",
+    "exit_code": "退出码",
+    "output": "结果",
+    "safety": "边界"
+  },
+  "checks": [
+    "错误写stderr或明确JSON",
+    "密钥不作普通CLI参数"
+  ],
+  "negative": "失败仍返回0让流水线误成功→设置非零退出",
+  "example": "示例：--out指向已有文件应默认拒绝，覆盖需要显式选择",
+  "source_line": 106,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

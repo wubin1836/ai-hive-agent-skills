@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Remotion合成审查"
+  short_description: "Remotion合成审查：核对帧驱动动画、序列边界和字体加载，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-remotion-best-practices 制作Remotion合成审查。先检查帧率及组件代码是否齐全。"

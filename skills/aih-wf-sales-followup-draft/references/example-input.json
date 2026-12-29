@@ -1,0 +1,9 @@
+{
+  "request": "示例：客户问API限流，跟进应回答限流而不是泛泛问考虑得怎样",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

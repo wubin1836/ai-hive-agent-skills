@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "同款主图广告只改变前3秒动作，其他文案和结尾保留",
+      "expected": [
+        "版本表",
+        "变量",
+        "不变量",
+        "回执",
+        "实验指标",
+        "同seed不保证所有条件下逐像素一致；预算须逐批确认"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "同时改人物价格场景再归因开头→拆分测试",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

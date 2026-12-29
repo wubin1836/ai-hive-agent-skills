@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-support-self-service",
+  "title": "自助排错树与人工转接｜AI-HIVE",
+  "short_title": "自助排错树与人工转接",
+  "group": "support",
+  "category": "客户服务与售后",
+  "type": "TEXT",
+  "description": "在需要自助排错树与人工转接时使用。先做低风险可逆检查，形成可审核产物与证据。输入包括常见故障、已批准修复、风险动作、支持边界；不自动发布或执行第三方写入。",
+  "outcome": "完成自助排错树与人工转接的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "常见故障、已批准修复、风险动作、支持边界",
+  "dependencies": "批准知识库、去标识工单和真实服务权限；无自动退款、发信或订单修改能力",
+  "steps": [
+    "先做低风险可逆检查",
+    "根据可观察结果分支而非堆步骤",
+    "触及数据删除或账户异常立即转人工"
+  ],
+  "fields": [
+    "symptom",
+    "check",
+    "branch",
+    "stop",
+    "handoff"
+  ],
+  "field_schema": {
+    "symptom": "症状",
+    "check": "检查",
+    "branch": "分支",
+    "stop": "停止",
+    "handoff": "转接资料"
+  },
+  "checks": [
+    "不默认清空数据",
+    "每步有完成判断"
+  ],
+  "negative": "所有问题先恢复出厂→改低风险检查且高风险需确认",
+  "example": "示例：登录失败先查账号入口与错误码，不要求用户反复修改密码",
+  "source_line": 152,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

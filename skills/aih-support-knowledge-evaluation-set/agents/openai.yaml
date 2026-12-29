@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 客服问答评测集"
+  short_description: "处理客服问答评测集，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-support-knowledge-evaluation-set，根据我提供的真实问题与政策完成客服问答评测集，保留事实依据和未确定事项。"

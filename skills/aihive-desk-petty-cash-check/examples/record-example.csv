@@ -1,0 +1,2 @@
+record_id,custody_point,currency,book_balance,counted_amount,source_ref
+B22_DEMO_001,CUSTODY_DEMO_01,CNY,3200.00,3000.00,demo/备用金盘点.xlsx#盘点!2

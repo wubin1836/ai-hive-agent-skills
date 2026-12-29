@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-sales-followup-draft",
+  "title": "许可内销售跟进邮件｜AI-HIVE",
+  "short_title": "许可内销售跟进邮件",
+  "group": "sales",
+  "category": "销售与CRM",
+  "type": "TEXT",
+  "description": "在需要许可内销售跟进邮件时使用。围绕尚未解决问题给新价值，形成可审核产物与证据。输入包括往来上下文、客户许可、上次约定、真实下一步；不自动发布或执行第三方写入。",
+  "outcome": "完成许可内销售跟进邮件的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "往来上下文、客户许可、上次约定、真实下一步",
+  "dependencies": "经许可的线索和公开企业资料、已批准产品与报价；不自动外联，不推断敏感个人属性",
+  "steps": [
+    "围绕尚未解决问题给新价值",
+    "选择一个低负担动作",
+    "尊重拒绝退订和频率上限"
+  ],
+  "fields": [
+    "context",
+    "value",
+    "draft",
+    "cta",
+    "stop"
+  ],
+  "field_schema": {
+    "context": "上下文",
+    "value": "新信息",
+    "draft": "邮件",
+    "cta": "行动",
+    "stop": "不发条件"
+  },
+  "checks": [
+    "只交草稿不自动发送",
+    "不虚构熟悉关系"
+  ],
+  "negative": "已拒绝仍持续催促→停止并尊重选择",
+  "example": "示例：客户问API限流，跟进应回答限流而不是泛泛问考虑得怎样",
+  "source_line": 163,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

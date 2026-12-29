@@ -1,0 +1,4 @@
+interface:
+  display_name: 官方电商资讯与政策数据分析
+  short_description: 永久免费用ECHOT完成官方电商资讯与政策数据分析，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-news-official，用 ECHOT 免费查询近期官方电商资讯与政策数据，按来源去重并分析对我的经营有什么影响。

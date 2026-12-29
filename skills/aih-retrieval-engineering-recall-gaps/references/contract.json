@@ -1,0 +1,21 @@
+{
+  "slug": "aih-retrieval-engineering-recall-gaps",
+  "title": "召回遗漏定位",
+  "input": "相关文档与前K结果",
+  "critical_rule": "先查索引是否包含文档",
+  "fields": [
+    "查询",
+    "相关项",
+    "排名",
+    "遗漏层"
+  ],
+  "family": "retrieval-engineering",
+  "dependency": "授权语料、标注查询、实际检索结果",
+  "substitution": "检索配置与评测，不含向量数据库或嵌入服务",
+  "products": [
+    "UB-D2114",
+    "UB-D5303"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

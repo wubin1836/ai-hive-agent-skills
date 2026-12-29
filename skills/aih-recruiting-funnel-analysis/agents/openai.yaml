@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 招聘阶段漏斗"
+  short_description: "处理招聘阶段漏斗，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-recruiting-funnel-analysis，根据我提供的匿名阶段数据完成招聘阶段漏斗，保留事实依据和未确定事项。"

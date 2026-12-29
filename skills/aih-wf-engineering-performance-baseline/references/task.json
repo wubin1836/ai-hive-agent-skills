@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-engineering-performance-baseline",
+  "title": "代码性能基线与瓶颈实验｜AI-HIVE",
+  "short_title": "代码性能基线与瓶颈实验",
+  "group": "engineering",
+  "category": "编程开发与迁移",
+  "type": "TEXT",
+  "description": "在需要代码性能基线与瓶颈实验时使用。固定可复现负载与预热方式，形成可审核产物与证据。输入包括代表性负载、运行环境、指标、性能工具、资源上限；不自动发布或执行第三方写入。",
+  "outcome": "完成代码性能基线与瓶颈实验的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "代表性负载、运行环境、指标、性能工具、资源上限",
+  "dependencies": "目标仓库、语言运行时、依赖锁和测试命令；只在用户授权范围内修改，部署另行确认",
+  "steps": [
+    "固定可复现负载与预热方式",
+    "先定位耗时占比再优化",
+    "同时复查正确性与高分位延迟"
+  ],
+  "fields": [
+    "workload",
+    "baseline",
+    "profile",
+    "change",
+    "comparison"
+  ],
+  "field_schema": {
+    "workload": "负载",
+    "baseline": "基线",
+    "profile": "瓶颈",
+    "change": "优化",
+    "comparison": "对比"
+  },
+  "checks": [
+    "同环境比较",
+    "一次运行不证明稳定提升"
+  ],
+  "negative": "减功能换快速度却称无损优化→说明行为变化并拒绝等价结论",
+  "example": "示例：平均耗时降但P99升，报告两者而非只挑平均值",
+  "source_line": 108,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

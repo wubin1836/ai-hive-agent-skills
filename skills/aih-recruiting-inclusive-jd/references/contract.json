@@ -1,0 +1,20 @@
+{
+  "slug": "aih-recruiting-inclusive-jd",
+  "title": "职位说明包容审校",
+  "input": "招聘文案",
+  "critical_rule": "剔除与工作无关的年龄性别限制",
+  "fields": [
+    "原句",
+    "风险",
+    "修订"
+  ],
+  "family": "recruiting",
+  "dependency": "去标识履历、岗位量规；排期执行另需授权日历",
+  "substitution": "招聘流程材料，不含自动聘用决定、人脸或人格推断",
+  "products": [
+    "UB-D5322",
+    "UB-D2459"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

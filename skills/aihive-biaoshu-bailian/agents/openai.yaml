@@ -1,0 +1,4 @@
+interface:
+  display_name: "标书写作专家【百炼标书】 · AI-HIVE 版"
+  short_description: "投标响应逐项对应｜废标条件优先。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-biaoshu-bailian 请用「标书写作专家【百炼标书】」做投标响应逐项对应，重点检查：废标条件优先。"

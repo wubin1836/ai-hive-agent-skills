@@ -1,0 +1,22 @@
+{
+  "slug": "aih-support-knowledge-stale-impact",
+  "title": "知识失效影响",
+  "input": "待更新文档和问答",
+  "critical_rule": "更新源文档后检查引用答案",
+  "fields": [
+    "文档",
+    "引用项",
+    "影响",
+    "复核"
+  ],
+  "family": "support-knowledge",
+  "dependency": "真实版本化文档、问题及权限",
+  "substitution": "知识整理与评测，不内置托管客服机器人",
+  "products": [
+    "UB-D1313",
+    "UB-D3326",
+    "UB-D3945"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

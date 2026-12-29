@@ -1,0 +1,22 @@
+{
+  "slug": "aih-music-stems-stem-balance",
+  "title": "人声伴奏平衡",
+  "input": "现有分轨",
+  "critical_rule": "不直接用音量判断主体清晰度",
+  "fields": [
+    "轨",
+    "增益",
+    "对照",
+    "结论"
+  ],
+  "family": "music-stems",
+  "dependency": "有权处理素材；分离需专用模型或服务",
+  "substitution": "练习编排与验收，不含分轨/调性识别模型",
+  "products": [
+    "UB-D1479",
+    "UB-D2085",
+    "UB-D1962"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

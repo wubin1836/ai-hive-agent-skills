@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 函数边界分析"
+  short_description: "处理函数边界分析，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-math-reasoning-function-boundaries，根据我提供的函数和区间完成函数边界分析，保留事实依据和未确定事项。"

@@ -1,0 +1,2 @@
+record_id,source_ref,course_id,teaching_week,starts_at,status
+P11-DEMO-001,synthetic://personal/P11/source-001,DEMO-C001,3,2026-10-12T09:00:00+08:00,pending_review

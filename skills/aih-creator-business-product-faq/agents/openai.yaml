@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 数字商品售后FAQ"
+  short_description: "处理数字商品售后FAQ，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-creator-business-product-faq，根据我提供的真实退款和使用规则完成数字商品售后FAQ，保留事实依据和未确定事项。"

@@ -1,0 +1,19 @@
+{
+  "slug": "aih-geo-evidence-retrievable-faq",
+  "title": "FAQ可检索改稿",
+  "input": "真实售前问题",
+  "critical_rule": "与用户无关的问题不扩写",
+  "fields": [
+    "问题",
+    "事实",
+    "段落结构"
+  ],
+  "family": "geo-evidence",
+  "dependency": "真实模型回答快照、查询与采集条件",
+  "substitution": "可见度证据采样与内容审校，不是跨模型全量监测引擎",
+  "products": [
+    "UB-D5407"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

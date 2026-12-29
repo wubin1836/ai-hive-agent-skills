@@ -1,0 +1,12 @@
+{
+  "synthetic": true,
+  "included": 2,
+  "excluded": [
+    "T3"
+  ],
+  "mean_score_delta_B_minus_A": 2.5,
+  "mean_time_saved_seconds_A_minus_B": 2.5,
+  "wins": 1,
+  "losses": 1,
+  "note": "合成小样本，仅展示计算，不是真实效率证据。"
+}

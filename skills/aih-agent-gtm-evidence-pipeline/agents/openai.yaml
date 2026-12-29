@@ -1,0 +1,4 @@
+interface:
+  display_name: "品牌增长 Agent 的证据与审批流程"
+  short_description: "围绕品牌增长 Agent 的证据与审批流程交付可复核证据，保留权限与未完成边界"
+  default_prompt: "请使用 $aih-agent-gtm-evidence-pipeline 处理我的任务；先确认现有材料、范围和成功标准，明确已完成与待核内容，不擅自执行外部写入。"

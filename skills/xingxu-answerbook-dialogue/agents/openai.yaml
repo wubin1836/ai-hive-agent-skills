@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序答案之书翻书结果问答"
+  short_description: "星序答案之书翻书结果问答，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-answerbook-dialogue，想围绕答案之书一句启发聊聊，不要假装你替我抽过。"

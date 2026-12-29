@@ -1,0 +1,2 @@
+record_id,source_ref,backup_set_id,sample_path,status
+P46-DEMO-001,synthetic://personal/P46/source-001,DEMO-BK001,示例备份/材料/示例.pdf,pending_review

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Skills 经营顾问决策简报"
+  short_description: "借助 Claude Skills 候选能力组织创业者的经营选项、假设和决策简报。用于产品、增长、运营与技术取舍，不提供个"
+  default_prompt: "使用 $aih-claude-skills-board-brief，根据我提供的材料完成Claude Skills 经营顾问决策简报，区分实际结果、假设和未验证项。"

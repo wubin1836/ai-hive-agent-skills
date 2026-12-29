@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 动态显示条件"
+  short_description: "处理动态显示条件，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-forms-conditional-display，根据我提供的题目与分支规则完成动态显示条件，保留事实依据和未确定事项。"

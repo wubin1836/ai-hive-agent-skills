@@ -1,0 +1,35 @@
+{
+  "example_only": true,
+  "task": {
+    "brand": "synthetic-brand",
+    "market": "demo-market",
+    "scope": "增长简报"
+  },
+  "evidence": [
+    {
+      "source_id": "e1",
+      "claim": "示例竞品9月预计访问12万",
+      "value": 120000,
+      "metric": "monthly_visits",
+      "period_start": "2026-09-01",
+      "period_end": "2026-09-30",
+      "estimated": true,
+      "source_ref": "synthetic-dataset-not-a-real-provider",
+      "license_status": "synthetic-example"
+    }
+  ],
+  "brief": {
+    "fact": "本练习给定月度估计值；不可当真实商业数据。",
+    "inference": "可能存在需求机会，但转化与获客成本未知。",
+    "opportunity": "可研究与品牌相关的公开主题，不做个人敏感画像。",
+    "experiment": {
+      "hypothesis": "获准内容样本可改善相关受众理解",
+      "primary_metric": "用户指定验收标准后确定",
+      "sample": "待批准",
+      "budget_cap": null,
+      "stop_rule": "缺证据或预算未确认则不启动",
+      "content_approval": "pending",
+      "publication_approval": "pending"
+    }
+  }
+}

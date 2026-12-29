@@ -1,0 +1,9 @@
+{
+  "request": "示例：轻量款更便携但容量小→分别对应通勤和家庭场景",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

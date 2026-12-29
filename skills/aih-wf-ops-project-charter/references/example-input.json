@@ -1,0 +1,9 @@
+{
+  "request": "示例：目标是减少报表人工步骤，不代表获准重构所有业务系统",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

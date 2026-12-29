@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-funnel-diagnosis",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：访问100加购20支付5→同口径下20%与25%，不推断商品差",
+      "expect": [
+        "跨期订单不硬并入同窗漏斗",
+        "除零返回不可算"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "用点击次数除支付用户数称转化率",
+      "expect": [
+        "重建同口径指标"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

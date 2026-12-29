@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 长视频切片选题表"
+  short_description: "长视频切片选题表：按提问、论据和结论找独立片段，标起止及必要上文，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-youtube-watcher 制作长视频切片选题表。先检查获准使用的带时间码字幕是否齐全。"

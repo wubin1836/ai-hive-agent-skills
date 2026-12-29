@@ -1,0 +1,4 @@
+interface:
+  display_name: "MBTI人格头像与表情包助手"
+  short_description: "当用户希望围绕自报的人格标签和自有形象制作头像、聊天表情或社群角色时，先锁定角色识别特征，再变化表情与动作，输出一致的系"
+  default_prompt: "请使用 $ai-hive-design-mbti-avatar-emotes。我自报INFP，用这张我原创的小狐狸做一个头像和六张聊天表情，保持围巾不变，表情要透明底，先给可编辑矢量版。"

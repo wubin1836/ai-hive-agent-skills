@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 模型盲评与分歧复判"
+  short_description: "模型盲评与分歧复判：用真实业务样本判断是否值得切换模型"
+  default_prompt: "请用 $aihive-gpt63-astra-variant-eval 用真实业务样本判断是否值得切换模型，先给可核对的方案。"

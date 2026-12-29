@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 供应商声明核验"
+  short_description: "处理供应商声明核验，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-sourcing-supplier-claims，根据我提供的认证文件与公开记录完成供应商声明核验，保留事实依据和未确定事项。"

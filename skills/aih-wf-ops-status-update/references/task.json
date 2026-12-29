@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-ops-status-update",
+  "title": "证据化项目周报｜AI-HIVE",
+  "short_title": "证据化项目周报",
+  "group": "operations",
+  "category": "项目与流程管理",
+  "type": "TEXT",
+  "description": "在需要证据化项目周报时使用。只报有证据的完成，形成可审核产物与证据。输入包括任务状态、文件链接、实际阻塞、上期承诺、读者角色；不自动发布或执行第三方写入。",
+  "outcome": "完成证据化项目周报的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "任务状态、文件链接、实际阻塞、上期承诺、读者角色",
+  "dependencies": "项目真实计划、负责人确认和协作工具实际权限；本包不自动分派、发信或修改日程",
+  "steps": [
+    "只报有证据的完成",
+    "把计划进行中受阻分开",
+    "突出需要读者决定的事项和期限"
+  ],
+  "fields": [
+    "completed",
+    "evidence",
+    "in_progress",
+    "blocked",
+    "decision"
+  ],
+  "field_schema": {
+    "completed": "完成",
+    "evidence": "证据",
+    "in_progress": "进行中",
+    "blocked": "阻塞",
+    "decision": "决策"
+  },
+  "checks": [
+    "不能用忙碌活动代替成果",
+    "不编完成百分比"
+  ],
+  "negative": "开了会就标迁移完成→列会议决定与未完成迁移",
+  "example": "示例：代码已合并但未部署，周报分别标开发完成和上线待做",
+  "source_line": 173,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

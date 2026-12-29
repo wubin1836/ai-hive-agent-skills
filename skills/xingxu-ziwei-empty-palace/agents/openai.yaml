@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序紫微空宫与借对宫读法"
+  short_description: "星序紫微空宫与借对宫读法，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ziwei-empty-palace，星序显示无主星，是不是我的这个宫就没有内容？"

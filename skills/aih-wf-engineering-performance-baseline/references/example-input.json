@@ -1,0 +1,9 @@
+{
+  "request": "示例：平均耗时降但P99升，报告两者而非只挑平均值",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

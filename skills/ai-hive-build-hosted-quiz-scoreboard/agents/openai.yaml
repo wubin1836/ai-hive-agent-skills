@@ -1,0 +1,4 @@
+interface:
+  display_name: "聚会抢答计分器助手"
+  short_description: "当用户需要聚会抢答计分器、知识竞赛投屏或主持加减分面板时使用。读取用户题库和队伍规则，把展示、允许作答、锁定、揭晓和计分"
+  default_prompt: "请使用 $ai-hive-build-hosted-quiz-scoreboard。做一个4队知识竞赛计分板，我来手动判断谁先答，支持误判撤销并导出每题成绩。"

@@ -1,0 +1,9 @@
+{
+  "request": "示例：同名导出可能只导图片不导可编辑工程，需分别对照",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

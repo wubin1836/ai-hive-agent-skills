@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · ElevenLabs 配乐交接单"
+  short_description: "ElevenLabs 配乐交接单：把情绪变化改成可执行声部与长度，列各段淡入淡出，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-elevenlabs-music-generation 制作ElevenLabs 配乐交接单。先检查音乐分段与旁白时码是否齐全。"

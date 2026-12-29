@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-data-outlier-triage",
+  "status": "draft",
+  "records": [
+    {
+      "row": null,
+      "signal": null,
+      "context": null,
+      "decision": null,
+      "evidence": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 项目复盘记录"
+  short_description: "项目复盘记录：分开当时知道的事实和事后解释，选一条可验证的改动，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-retro 制作项目复盘记录。先检查事件时间线与交付偏差是否齐全。"

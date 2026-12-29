@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 原创人物一致性表"
+  short_description: "原创人物一致性表：锁定轮廓、配件和服装基准，按侧面与远景做检查，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-higgsfield-soul-id 制作原创人物一致性表。先检查原创角色设定与授权参考是否齐全。"

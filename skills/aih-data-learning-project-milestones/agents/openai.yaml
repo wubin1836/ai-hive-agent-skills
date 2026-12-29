@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 学习项目里程碑"
+  short_description: "处理学习项目里程碑，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-data-learning-project-milestones，根据我提供的目标和可用时长完成学习项目里程碑，保留事实依据和未确定事项。"

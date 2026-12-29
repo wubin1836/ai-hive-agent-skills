@@ -1,0 +1,98 @@
+[
+  {
+    "id": "brief-positive",
+    "mode": "brief",
+    "kind": "positive",
+    "request": "准备改造或布置房间",
+    "inputs": "住户需求、尺寸、采光、预算和限制",
+    "expected_artifacts": [
+      "空间需求与约束",
+      "测量待办"
+    ],
+    "expected_checks": [
+      "冲突显式呈现",
+      "未知尺寸不伪造"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "brief-negative",
+    "mode": "brief",
+    "kind": "negative",
+    "situation": "一张广角照片不足以确定墙是否承重。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "layout-positive",
+    "mode": "layout",
+    "kind": "positive",
+    "request": "比较家具布局",
+    "inputs": "实测尺度、家具规格、开门范围和用途",
+    "expected_artifacts": [
+      "布局方案",
+      "动线及尺寸核对"
+    ],
+    "expected_checks": [
+      "家具与门不干涉",
+      "示意图属性明确"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "layout-negative",
+    "mode": "layout",
+    "kind": "negative",
+    "situation": "看起来能放下但门打不开的方案不通过。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "materials-positive",
+    "mode": "materials",
+    "kind": "positive",
+    "request": "选择家具、材料和色彩",
+    "inputs": "预算范围、规格、市场和偏好",
+    "expected_artifacts": [
+      "软装方案与候选",
+      "预算及未知费用"
+    ],
+    "expected_checks": [
+      "比较口径一致",
+      "报价日期与来源可查"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "materials-negative",
+    "mode": "materials",
+    "kind": "negative",
+    "situation": "不同尺寸商品不能仅按最低标价比较。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "handoff-positive",
+    "mode": "handoff",
+    "kind": "positive",
+    "request": "需要渲染或交装修方沟通",
+    "inputs": "确认方案、真实工具、素材和审核要求",
+    "expected_artifacts": [
+      "效果图或明确简报",
+      "专业复核交接"
+    ],
+    "expected_checks": [
+      "效果图和可施工设计分开",
+      "关键高风险事项交专业确认"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "handoff-negative",
+    "mode": "handoff",
+    "kind": "negative",
+    "situation": "渲染漂亮不能证明电气和承重安全。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

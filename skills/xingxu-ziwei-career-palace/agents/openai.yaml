@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序事业宫与职业问题梳理"
+  short_description: "星序事业宫与职业问题梳理，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-ziwei-career-palace，星序说我适合统筹，我怎么用实际工作验证？"

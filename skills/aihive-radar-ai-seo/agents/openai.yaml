@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · AI搜索引用修订表"
+  short_description: "AI搜索引用修订表：分开计数提及、链接和准确引用，反查最常缺失的事实，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-ai-seo 制作AI搜索引用修订表。先检查目标问题与真实回答链接是否齐全。"

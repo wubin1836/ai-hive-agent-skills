@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-comparison-card",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：轻量款更便携但容量小→分别对应通勤和家庭场景",
+      "expect": [
+        "不比较未经核实竞品数据",
+        "避免唯一最优宣称"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "功率大就推断一定更省电",
+      "expect": [
+        "拆功率与能耗实测"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

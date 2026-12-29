@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-people-work-sample",
+  "title": "岗位作业题与公平验收｜AI-HIVE",
+  "short_title": "岗位作业题与公平验收",
+  "group": "people",
+  "category": "招聘与人才发展",
+  "type": "TEXT",
+  "description": "在需要岗位作业题与公平验收时使用。设计不利用候选免费完成生产工作的样题，形成可审核产物与证据。输入包括岗位实际任务、时间预算、可用工具、评分维度；不自动发布或执行第三方写入。",
+  "outcome": "完成岗位作业题与公平验收的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "岗位实际任务、时间预算、可用工具、评分维度",
+  "dependencies": "岗位相关标准、经同意的最小候选资料、组织批准政策；不自动做录用淘汰或敏感画像",
+  "steps": [
+    "设计不利用候选免费完成生产工作的样题",
+    "公布允许工具与评价重点",
+    "给多种正确解法空间"
+  ],
+  "fields": [
+    "task",
+    "timebox",
+    "tools",
+    "rubric",
+    "privacy"
+  ],
+  "field_schema": {
+    "task": "样题",
+    "timebox": "时间",
+    "tools": "工具",
+    "rubric": "标准",
+    "privacy": "资料限制"
+  },
+  "checks": [
+    "不要求真实客户数据",
+    "无障碍需求可合理安排"
+  ],
+  "negative": "让候选无偿完成整套商业方案→缩为合成小样",
+  "example": "示例：给匿名小表做异常解释，而不是交真实客户账本",
+  "source_line": 181,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

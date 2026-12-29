@@ -1,0 +1,4 @@
+interface:
+  display_name: "数据脱敏 · AI-HIVE 版"
+  short_description: "表格敏感字段替换｜同一标识保持一致替身。交付：证据位置、必要性、风险分级及复核动作"
+  default_prompt: "$aihive-data-mask 请用「数据脱敏」做表格敏感字段替换，重点检查：同一标识保持一致替身。"

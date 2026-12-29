@@ -1,0 +1,21 @@
+{
+  "slug": "aih-retrieval-engineering-embedding-migration",
+  "title": "嵌入版本迁移",
+  "input": "旧新维度和模型",
+  "critical_rule": "不同空间的向量不可混查",
+  "fields": [
+    "版本",
+    "维度",
+    "迁移",
+    "回退"
+  ],
+  "family": "retrieval-engineering",
+  "dependency": "授权语料、标注查询、实际检索结果",
+  "substitution": "检索配置与评测，不含向量数据库或嵌入服务",
+  "products": [
+    "UB-D2114",
+    "UB-D5303"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

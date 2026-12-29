@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 同题新闻时间线"
+  short_description: "同题新闻时间线：区分事件发生和报道时间，跟踪后续修订并列分歧，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-news-summary 制作同题新闻时间线。先检查多篇带日期的报道是否齐全。"

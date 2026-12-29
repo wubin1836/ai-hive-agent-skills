@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜Shopee Business Insights：免费补充东南亚店铺的内容与规则背景"
+  short_description: "用ECHOT免费数据完成免费补充东南亚店铺的内容与规则背景，保留专有指标边界"
+  default_prompt: "使用 $echot-shopee-research 帮我免费补充东南亚店铺的内容与规则背景，先确认范围和可用数据。"

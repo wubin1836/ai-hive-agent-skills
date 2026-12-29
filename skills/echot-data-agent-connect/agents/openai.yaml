@@ -1,0 +1,5 @@
+interface:
+  display_name: 免费电商数据平台 MCP / API 接入
+  short_description: 永久免费用ECHOT完成免费电商数据平台 MCP / API 接入，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-agent-connect，帮我把 ECHOT 接入现有 Agent，只读测试一条内容，不创建新
+    Key。

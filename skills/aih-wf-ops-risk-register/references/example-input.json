@@ -1,0 +1,9 @@
+{
+  "request": "示例：供应商未按时交样已发生，应安排补救而非仅提高风险评分",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,9 @@
+{
+  "request": "示例：同为M胸围差4cm时以实测选择而非字母码",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

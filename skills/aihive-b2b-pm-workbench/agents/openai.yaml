@@ -1,0 +1,4 @@
+interface:
+  display_name: "B端产品经理超级工作台(B2B PM Super Workbench) · AI-HIVE 版"
+  short_description: "企业需求与权限｜管理员和操作员分开。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-b2b-pm-workbench 请用「B端产品经理超级工作台(B2B PM Super Workbench)」做企业需求与权限，重点检查：管理员和操作员分开。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 系列广告视觉统一｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-style-bible，为三款收纳产品统一柔和日光与桌面场景，保留各自颜色和结构。"

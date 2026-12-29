@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 项目式学习题"
+  short_description: "处理项目式学习题，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-classroom-project-learning，根据我提供的真实主题和课时完成项目式学习题，保留事实依据和未确定事项。"

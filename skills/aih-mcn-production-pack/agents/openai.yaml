@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧 MCN 专家团队：制片交付"
+  short_description: "把授权短剧或MCN脚本拆成角色、场景、镜头、素材权利和制作排期包。用于制片筹备与交接，不自动生成或发布成片。"
+  default_prompt: "使用 $aih-mcn-production-pack，根据我提供的材料完成短剧 MCN 专家团队：制片交付，区分实际结果、假设和未验证项。"

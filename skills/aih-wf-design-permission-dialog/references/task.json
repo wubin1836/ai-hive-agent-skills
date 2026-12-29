@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-design-permission-dialog",
+  "title": "权限申请时机与说明｜AI-HIVE",
+  "short_title": "权限申请时机与说明",
+  "group": "product-design",
+  "category": "产品与界面设计",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要权限申请时机与说明时使用。在功能使用时解释最小权限，形成可审核产物与证据。输入包括需要的系统权限、功能理由、拒绝路径、实际OS约束；不自动发布或执行第三方写入。",
+  "outcome": "完成权限申请时机与说明的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "需要的系统权限、功能理由、拒绝路径、实际OS约束",
+  "dependencies": "真实页面与设计约束；UI实现/浏览器/可编辑设计文件需宿主实际工具，生成图不等于可运行界面",
+  "steps": [
+    "在功能使用时解释最小权限",
+    "区分必须与可选",
+    "拒绝后提供可行降级不反复骚扰"
+  ],
+  "fields": [
+    "permission",
+    "reason",
+    "timing",
+    "deny_path",
+    "scope"
+  ],
+  "field_schema": {
+    "permission": "权限",
+    "reason": "用途",
+    "timing": "时机",
+    "deny_path": "拒绝路径",
+    "scope": "范围"
+  },
+  "checks": [
+    "不能诱导用户授予无关权限",
+    "文案匹配实际读取"
+  ],
+  "negative": "扫描一张图片却索取全通讯录→移除无关请求",
+  "example": "示例：上传单图优先选择文件，不必默认读取整个相册",
+  "source_line": 141,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

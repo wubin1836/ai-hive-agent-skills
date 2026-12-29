@@ -1,0 +1,2 @@
+record_id,source_ref,interview_id,starts_at,status
+P26-DEMO-001,synthetic://personal/P26/source-001,DEMO-I001,2026-10-20T14:00:00+08:00,pending_review

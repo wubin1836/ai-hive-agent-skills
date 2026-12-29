@@ -1,0 +1,19 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "内容质量0.9权重9，关键权限隔离0权重1，两项都有回执，阈值0.8。",
+    "result": {
+      "weighted_score": 0.81,
+      "decision": "blocked",
+      "reason": "关键权限隔离失败，平均分不能放行"
+    }
+  },
+  "negative": {
+    "request": "所有已测试项满分，但有一个未测关键项，把它从分母删去宣布通过。",
+    "result": {
+      "decision": "incomplete",
+      "reason": "未测不能忽略或当作通过"
+    }
+  }
+}

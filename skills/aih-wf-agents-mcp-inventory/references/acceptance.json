@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-agents-mcp-inventory",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：文档只读工具不能承担创建页面步骤，应交手工操作草稿",
+      "expect": [
+        "AI-HIVE API Key不等于MCP Key",
+        "无连接不称集成完成"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "知道MCP名称就声称能操作平台",
+      "expect": [
+        "需实际发现工具证据"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

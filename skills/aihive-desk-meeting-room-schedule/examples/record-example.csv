@@ -1,0 +1,2 @@
+record_id,room_id,meeting_start,meeting_end,conflict_state,source_ref
+B14_DEMO_001,ROOM_DEMO_01,2026-09-18T09:00:00+08:00,2026-09-18T10:00:00+08:00,清场缓冲重叠,demo/会议室预约.csv#row=2

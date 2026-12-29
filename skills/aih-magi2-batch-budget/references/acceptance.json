@@ -1,0 +1,26 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "3条广告各自保存报价和taskId，第二条等待时不重复发同一条",
+      "expected": [
+        "任务账本",
+        "报价",
+        "批准范围",
+        "任务ID",
+        "状态",
+        "AI-HIVE与Sand原生协议不同，不混用重试和ID；未授权不扣费"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "POST超时换ID重发→暂停写入并回核",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

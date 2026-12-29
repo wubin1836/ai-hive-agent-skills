@@ -1,0 +1,4 @@
+interface:
+  display_name: "Byted Web Search · AI-HIVE 版"
+  short_description: "网页即时检索｜搜索结果核对发布时间。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-byted-websearch 请用「Byted Web Search」做网页即时检索，重点检查：搜索结果核对发布时间。"

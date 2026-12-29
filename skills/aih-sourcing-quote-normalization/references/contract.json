@@ -1,0 +1,19 @@
+{
+  "slug": "aih-sourcing-quote-normalization",
+  "title": "报价归一比较",
+  "input": "多份报价",
+  "critical_rule": "币种税费物流需同口径",
+  "fields": [
+    "原价",
+    "调整项",
+    "总价"
+  ],
+  "family": "sourcing",
+  "dependency": "真实规格、报价与供应商材料",
+  "substitution": "采购文件与报价比较，不提供供应商库存或采购代执行",
+  "products": [
+    "UB-D1133"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

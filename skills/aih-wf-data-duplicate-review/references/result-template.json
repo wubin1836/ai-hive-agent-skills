@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-data-duplicate-review",
+  "status": "draft",
+  "records": [
+    {
+      "group": null,
+      "rows": null,
+      "basis": null,
+      "conflict": null,
+      "action": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

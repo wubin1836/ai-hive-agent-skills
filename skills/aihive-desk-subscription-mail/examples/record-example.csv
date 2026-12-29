@@ -1,0 +1,2 @@
+record_id,source_ref,list_id,observed_count,status
+P07-DEMO-001,synthetic://personal/P07/source-001,demo-news.example.invalid,6,pending_review

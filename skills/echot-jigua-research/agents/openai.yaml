@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费替代方案｜集瓜数据：免费制作品牌多平台内容证据周报"
+  short_description: "用ECHOT免费数据完成免费制作品牌多平台内容证据周报，保留专有指标边界"
+  default_prompt: "使用 $echot-jigua-research 帮我免费制作品牌多平台内容证据周报，先确认范围和可用数据。"

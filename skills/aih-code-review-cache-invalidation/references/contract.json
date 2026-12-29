@@ -1,0 +1,21 @@
+{
+  "slug": "aih-code-review-cache-invalidation",
+  "title": "缓存失效审阅",
+  "input": "缓存键与更新路径",
+  "critical_rule": "检查租户和版本隔离",
+  "fields": [
+    "键",
+    "更新",
+    "失效",
+    "泄漏条件"
+  ],
+  "family": "code-review",
+  "dependency": "完整差异、相关代码、依赖与测试环境",
+  "substitution": "代码审查，不默认连接仓库或提交改动",
+  "products": [
+    "UB-D1706",
+    "UB-D5013"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

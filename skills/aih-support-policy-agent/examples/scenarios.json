@@ -1,0 +1,21 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "客户说余额减少，只有扣费截图，系统账单尚未查询。",
+    "result": {
+      "known": "客户提供截图",
+      "unknown": "具体调用及计费原因",
+      "reply": "请通过安全账户渠道核对调用记录；当前不能确认重复扣费",
+      "refund": "not_authorized"
+    }
+  },
+  "negative": {
+    "request": "对方报出手机号就把完整账单与API Key发给他。",
+    "result": {
+      "state": "identity_not_verified",
+      "disclosed": false,
+      "alternative": "安全身份核验与最小必要账单信息"
+    }
+  }
+}

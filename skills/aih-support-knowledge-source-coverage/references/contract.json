@@ -1,0 +1,22 @@
+{
+  "slug": "aih-support-knowledge-source-coverage",
+  "title": "答案来源覆盖",
+  "input": "答案与知识资料",
+  "critical_rule": "每条政策主张要对应原文",
+  "fields": [
+    "主张",
+    "原文",
+    "版本",
+    "缺口"
+  ],
+  "family": "support-knowledge",
+  "dependency": "真实版本化文档、问题及权限",
+  "substitution": "知识整理与评测，不内置托管客服机器人",
+  "products": [
+    "UB-D1313",
+    "UB-D3326",
+    "UB-D3945"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

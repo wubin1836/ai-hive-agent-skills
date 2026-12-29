@@ -1,0 +1,27 @@
+{
+  "tokens": {
+    "color.brand": {
+      "type": "color",
+      "value": "#176A66"
+    },
+    "color.link": {
+      "type": "color",
+      "value": "{color.brand}"
+    },
+    "space.sm": {
+      "type": "dimension",
+      "value": "8px"
+    },
+    "font.body": {
+      "type": "fontFamily",
+      "value": "system-ui, sans-serif"
+    },
+    "weight.bold": {
+      "type": "fontWeight",
+      "value": 700
+    }
+  },
+  "migrations": {
+    "--old-primary": "color.brand"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-support-self-service",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：登录失败先查账号入口与错误码，不要求用户反复修改密码",
+      "expect": [
+        "不默认清空数据",
+        "每步有完成判断"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "所有问题先恢复出厂",
+      "expect": [
+        "改低风险检查且高风险需确认"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

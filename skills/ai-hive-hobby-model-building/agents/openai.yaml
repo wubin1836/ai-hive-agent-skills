@@ -1,0 +1,4 @@
+interface:
+  display_name: "拼装模型助手"
+  short_description: "拼装模型助手：根据你的套件和说明书、已有零件、当前进度和工具，整理零件对照、分阶段装配、易错点清单、原创积木方案草图。适用于高达"
+  default_prompt: "请使用 $ai-hive-hobby-model-building，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

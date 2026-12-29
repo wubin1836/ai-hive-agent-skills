@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 反证审阅表"
+  short_description: "反证审阅表：先写哪些现象足以推翻结论，再按证据强弱核对，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-doubt-driven-development 制作反证审阅表。先检查关键结论与可用来源是否齐全。"

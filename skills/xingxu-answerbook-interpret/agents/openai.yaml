@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序答案之书多角度解读"
+  short_description: "星序答案之书多角度解读，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-answerbook-interpret，答案之书这句话我没懂，能不能解释不同可能而不是定论？"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-learn-worked-example",
+  "title": "步骤示范与渐隐练习｜AI-HIVE",
+  "short_title": "步骤示范与渐隐练习",
+  "group": "education",
+  "category": "教育课程与学习资源",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要步骤示范与渐隐练习时使用。先完整示范并解释关键决策，形成可审核产物与证据。输入包括技能步骤、样题、学习水平、常见错误；不自动发布或执行第三方写入。",
+  "outcome": "完成步骤示范与渐隐练习的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "技能步骤、样题、学习水平、常见错误",
+  "dependencies": "可靠教材、学习者水平、授权内容；视频音频需实际媒体工具，不替代教师或资质认证",
+  "steps": [
+    "先完整示范并解释关键决策",
+    "第二例省部分步骤由学习者补",
+    "逐渐撤去提示检查迁移"
+  ],
+  "fields": [
+    "example",
+    "reasoning",
+    "missing",
+    "hint",
+    "check"
+  ],
+  "field_schema": {
+    "example": "例题",
+    "reasoning": "决策",
+    "missing": "待补步骤",
+    "hint": "提示",
+    "check": "验收"
+  },
+  "checks": [
+    "不只给最终答案",
+    "不把示范例原样当能力证明"
+  ],
+  "negative": "练习与示范仅换名字→增加影响方法选择的条件差异",
+  "example": "示例：先演示单位统一再算，练习故意混单位检查是否理解",
+  "source_line": 193,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Meeting Notes w/ Action Items + To-Do List Tracker · AI-HIVE 版"
+  short_description: "会议行动跟踪｜决定对应原发言。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-ai-meeting-notes 请用「AI Meeting Notes w/ Action Items + To-Do List Tracker」做会议行动跟踪，重点检查：决定对应原发言。"

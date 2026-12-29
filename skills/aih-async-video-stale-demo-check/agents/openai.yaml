@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 演示失效巡检"
+  short_description: "处理演示失效巡检，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-async-video-stale-demo-check，根据我提供的旧视频与新版产品完成演示失效巡检，保留事实依据和未确定事项。"

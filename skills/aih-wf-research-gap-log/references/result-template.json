@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-research-gap-log",
+  "status": "draft",
+  "records": [
+    {
+      "gap": null,
+      "impact": null,
+      "source": null,
+      "effort": null,
+      "stop": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

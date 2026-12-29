@@ -1,0 +1,9 @@
+{
+  "request": "示例：一页只解释一个流程节点，完整定义放备注供讲师补充",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

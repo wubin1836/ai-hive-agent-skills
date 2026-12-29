@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序紫微田宅宫与居住需要"
+  short_description: "星序紫微田宅宫与居住需要，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ziwei-home-palace，田宅宫这段想说什么，帮我联系自己的居住需要。"

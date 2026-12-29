@@ -1,0 +1,20 @@
+{
+  "slug": "aih-messaging-service-service-hours",
+  "title": "服务时间回复",
+  "input": "实际服务时间",
+  "critical_rule": "时区节假日须明确",
+  "fields": [
+    "时间",
+    "预期",
+    "替代联系"
+  ],
+  "family": "messaging-service",
+  "dependency": "授权会话、真实政策；发送另需明确许可",
+  "substitution": "会话设计与草稿，不含跨平台消息收发运行时",
+  "products": [
+    "UB-D1274",
+    "UB-D1978"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

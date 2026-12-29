@@ -1,0 +1,20 @@
+{
+  "slug": "aih-messaging-service-clarification",
+  "title": "客服澄清问题",
+  "input": "信息不完整请求",
+  "critical_rule": "一次询问最小必要字段",
+  "fields": [
+    "缺口",
+    "问题",
+    "用途"
+  ],
+  "family": "messaging-service",
+  "dependency": "授权会话、真实政策；发送另需明确许可",
+  "substitution": "会话设计与草稿，不含跨平台消息收发运行时",
+  "products": [
+    "UB-D1274",
+    "UB-D1978"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aih-reading-life-series-order",
+  "title": "系列作品顺序",
+  "input": "已核验出版信息",
+  "critical_rule": "出版顺序与故事顺序分开",
+  "fields": [
+    "作品",
+    "出版序",
+    "叙事序"
+  ],
+  "family": "reading-life",
+  "dependency": "真实书目、用户笔记和明确偏好",
+  "substitution": "阅读规划与笔记，不含商业书摘版权库",
+  "products": [
+    "UB-D2003",
+    "UB-D4576"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

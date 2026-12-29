@@ -1,0 +1,4 @@
+interface:
+  display_name: "人物服装道具连续性台账助手"
+  short_description: "用于把原创分镜、实际关键帧和服装道具参考整理成可追溯场记台账。按剧情时间而非生成顺序建立角色与道具状态，逐镜检查颜色、佩"
+  default_prompt: "请使用 $ai-hive-track-costume-and-prop-continuity。检查这批镜头里女主外套、戒指和信封有没有穿帮，按剧情顺序做台账并给返工截图索引。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-ops-retrospective",
+  "title": "团队复盘与小步改进｜AI-HIVE",
+  "short_title": "团队复盘与小步改进",
+  "group": "operations",
+  "category": "项目与流程管理",
+  "type": "TEXT",
+  "description": "在需要团队复盘与小步改进时使用。先共享事实再谈解释，形成可审核产物与证据。输入包括事件时间线、数据、不同角色观察、团队目标；不自动发布或执行第三方写入。",
+  "outcome": "完成团队复盘与小步改进的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "事件时间线、数据、不同角色观察、团队目标",
+  "dependencies": "项目真实计划、负责人确认和协作工具实际权限；本包不自动分派、发信或修改日程",
+  "steps": [
+    "先共享事实再谈解释",
+    "寻找流程条件而非指责个人",
+    "每次选能验证的少量改进并设观察期"
+  ],
+  "fields": [
+    "event",
+    "factor",
+    "counterfactual",
+    "action",
+    "measure"
+  ],
+  "field_schema": {
+    "event": "事件",
+    "factor": "因素",
+    "counterfactual": "对照",
+    "action": "改进",
+    "measure": "验证"
+  },
+  "checks": [
+    "不从结果倒推必然",
+    "改进不是无限加审批"
+  ],
+  "negative": "一次失误就要求所有步骤三重审批→评估成本与针对性",
+  "example": "示例：发布误配源于环境名称相同，可先改明确标识再评估效果",
+  "source_line": 174,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

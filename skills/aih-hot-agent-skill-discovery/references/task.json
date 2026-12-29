@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-agent-skill-discovery",
+  "title": "技能匹配挑选",
+  "decision": "用任务输入产物匹配而非下载量唯一排序；列依赖与许可，不自动全量安装。",
+  "group": "agent",
+  "category": "智能体质量与交接",
+  "inputs": "明确任务、工具清单、约束与已有执行记录",
+  "workflow": "划清决策和执行边界；建立状态模型；试跑安全样例；按证据交接",
+  "mode": "TEXT",
+  "dependencies": "目标宿主的真实工具接口；不预设多智能体或后台调度可用",
+  "outputs": "任务或工具契约；状态与停止条件；安全场景试跑；可续做交接记录",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：用任务输入产物匹配而非下载量唯一排序；列依赖与许可，不自动全量安装。",
+    "negative": "若无法证明“用任务输入产物匹配而非下载量唯一排序；列依赖与许可，不自动全量安装。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

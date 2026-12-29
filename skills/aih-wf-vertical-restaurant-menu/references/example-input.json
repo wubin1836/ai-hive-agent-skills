@@ -1,0 +1,9 @@
+{
+  "request": "示例：双人套餐需明确包含菜品与份量，不以图片大小暗示无限量",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

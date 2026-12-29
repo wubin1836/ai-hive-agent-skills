@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-people-survey-synthesis",
+  "title": "员工调研匿名汇总｜AI-HIVE",
+  "short_title": "员工调研匿名汇总",
+  "group": "people",
+  "category": "招聘与人才发展",
+  "type": "TEXT",
+  "description": "在需要员工调研匿名汇总时使用。只按足够人数分组避免识别，形成可审核产物与证据。输入包括批准问卷、匿名回答、样本规模、最小分组阈值；不自动发布或执行第三方写入。",
+  "outcome": "完成员工调研匿名汇总的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "批准问卷、匿名回答、样本规模、最小分组阈值",
+  "dependencies": "岗位相关标准、经同意的最小候选资料、组织批准政策；不自动做录用淘汰或敏感画像",
+  "steps": [
+    "只按足够人数分组避免识别",
+    "保留负面和少数主题",
+    "区分相关观察与原因推断"
+  ],
+  "fields": [
+    "theme",
+    "count",
+    "aggregate",
+    "privacy",
+    "action"
+  ],
+  "field_schema": {
+    "theme": "主题",
+    "count": "样本量",
+    "aggregate": "汇总",
+    "privacy": "隐私处理",
+    "action": "建议"
+  },
+  "checks": [
+    "小组可重识别时合并或不展示",
+    "不推断个人立场"
+  ],
+  "negative": "唯一员工部门的原话直接公开→去细节或汇总",
+  "example": "示例：小团队只出公司级主题，不列能定位个人的岗位加原话",
+  "source_line": 187,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

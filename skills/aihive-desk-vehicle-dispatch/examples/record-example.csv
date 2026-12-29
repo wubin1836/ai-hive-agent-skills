@@ -1,0 +1,2 @@
+record_id,vehicle_id,driver_code,trip_start,trip_end,source_ref
+B15_DEMO_001,VEHICLE_DEMO_01,DRIVER_DEMO_01,2026-09-18T09:00:00+08:00,2026-09-18T12:00:00+08:00,demo/用车申请.xlsx#申请!2

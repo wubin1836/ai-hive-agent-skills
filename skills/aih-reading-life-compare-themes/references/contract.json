@@ -1,0 +1,21 @@
+{
+  "slug": "aih-reading-life-compare-themes",
+  "title": "书籍主题比较",
+  "input": "两书授权材料",
+  "critical_rule": "未读全文只比较所见材料",
+  "fields": [
+    "主题",
+    "书A",
+    "书B",
+    "范围"
+  ],
+  "family": "reading-life",
+  "dependency": "真实书目、用户笔记和明确偏好",
+  "substitution": "阅读规划与笔记，不含商业书摘版权库",
+  "products": [
+    "UB-D2003",
+    "UB-D4576"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

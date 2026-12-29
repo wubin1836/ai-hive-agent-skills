@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-research-gap-log",
+  "title": "研究证据缺口与补查计划｜AI-HIVE",
+  "short_title": "研究证据缺口与补查计划",
+  "group": "research",
+  "category": "搜索研究与证据",
+  "type": "TEXT",
+  "description": "在需要研究证据缺口与补查计划时使用。识别影响结论的缺口而非所有未知，形成可审核产物与证据。输入包括现有报告、关键决策、引用清单、可投入时间；不自动发布或执行第三方写入。",
+  "outcome": "完成研究证据缺口与补查计划的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "现有报告、关键决策、引用清单、可投入时间",
+  "dependencies": "宿主实际可用的浏览器/搜索；引用可访问原始来源；AI-HIVE文字模型不等于搜索引擎",
+  "steps": [
+    "识别影响结论的缺口而非所有未知",
+    "按改变决策概率排序",
+    "为每项给可用来源和停止搜索条件"
+  ],
+  "fields": [
+    "gap",
+    "impact",
+    "source",
+    "effort",
+    "stop"
+  ],
+  "field_schema": {
+    "gap": "缺口",
+    "impact": "决策影响",
+    "source": "优先来源",
+    "effort": "成本",
+    "stop": "终止条件"
+  },
+  "checks": [
+    "不能把缺口表伪装已完成研究",
+    "允许无答案"
+  ],
+  "negative": "持续搜到支持预设立场→加入反证查询和时间上限",
+  "example": "示例：价格缺失会改变采购决定，先查报价而非继续收集用户口号",
+  "source_line": 77,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

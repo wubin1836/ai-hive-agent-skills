@@ -1,0 +1,20 @@
+{
+  "slug": "aih-process-guides-prerequisites",
+  "title": "流程前置条件",
+  "input": "目标任务",
+  "critical_rule": "缺权限或数据先列阻断",
+  "fields": [
+    "条件",
+    "核验",
+    "缺失处理"
+  ],
+  "family": "process-guides",
+  "dependency": "真实界面、权限和可试走环境",
+  "substitution": "SOP与操作文档，不含自动截图/云录制平台",
+  "products": [
+    "UB-D2370",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "花艺搭配助手"
+  short_description: "花艺搭配助手：根据你的场合、花器尺寸、已有花材、预算和配色偏好，整理花材搭配、比例草图、采购替代表和插作顺序。适用于插花入门；花"
+  default_prompt: "请使用 $ai-hive-hobby-floral，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

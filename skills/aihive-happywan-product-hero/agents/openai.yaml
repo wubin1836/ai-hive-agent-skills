@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 电商商品主视觉视频｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-product-hero，生成一款桌面时钟的主视觉，突出大字可读和简洁造型。"

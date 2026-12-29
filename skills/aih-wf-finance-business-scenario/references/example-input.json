@@ -1,0 +1,9 @@
+{
+  "request": "示例：收入翻倍需要客数或客单变化，需说明各自获取成本与产能",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

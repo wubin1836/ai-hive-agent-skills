@@ -1,0 +1,98 @@
+[
+  {
+    "id": "create-positive",
+    "mode": "create",
+    "kind": "positive",
+    "request": "从概念到插画、场景或视觉主图",
+    "inputs": "用途、主体、比例、必留文字、风格参考、数量和预算",
+    "expected_artifacts": [
+      "真实图片或明确未生成的简报",
+      "约束及版本记录"
+    ],
+    "expected_checks": [
+      "每个交付路径可打开且像素规格符合用途",
+      "关键文字和主体数量逐项核对"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "create-negative",
+    "mode": "create",
+    "kind": "negative",
+    "situation": "只有文本模型：可完成视觉简报，不能提供虚构的图片链接。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "edit-positive",
+    "mode": "edit",
+    "kind": "positive",
+    "request": "换背景、改局部、去杂物或修复授权图",
+    "inputs": "原图；不可变细节；指定修改区域；允许的修复程度",
+    "expected_artifacts": [
+      "编辑后图片",
+      "原图对应与改动清单"
+    ],
+    "expected_checks": [
+      "指定区域以外关键事实保持一致",
+      "修复推测与原始可见事实分开"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "edit-negative",
+    "mode": "edit",
+    "kind": "negative",
+    "situation": "商品只有一只手柄却生成两只：即使好看也不得验收。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "series-positive",
+    "mode": "series",
+    "kind": "positive",
+    "request": "需要封面、海报或同主题多图",
+    "inputs": "已确认母版；各渠道尺寸；共用元素和每图差异",
+    "expected_artifacts": [
+      "系列图组",
+      "尺寸及一致性对照"
+    ],
+    "expected_checks": [
+      "每图信息用途明确且不是仅换标题",
+      "多比例输出无拉伸、切字和主体漂移"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "series-negative",
+    "mode": "series",
+    "kind": "negative",
+    "situation": "九张图只是同图改标题：应合并或补不同内容，不算九个独立创意。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "delivery-positive",
+    "mode": "delivery",
+    "kind": "positive",
+    "request": "需要透明素材、印刷稿或可复用资产",
+    "inputs": "目标格式、尺寸单位、透明要求、印刷供应商规范",
+    "expected_artifacts": [
+      "实际导出资产",
+      "规格与回读报告"
+    ],
+    "expected_checks": [
+      "棋盘格没有烘焙进所谓透明图片",
+      "效果图与可生产图稿状态明确"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "delivery-negative",
+    "mode": "delivery",
+    "kind": "negative",
+    "situation": "PNG 有 alpha 通道但背景全不透明：透明交付不通过。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-finance-price-sensitivity",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：涨价10%后销量降多少仍可保毛利可算，实际降幅不能编",
+      "expect": [
+        "不保证涨价不掉量",
+        "无实验不称因果弹性"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "一次涨价销量增就认定用户越贵越买",
+      "expect": [
+        "查流量季节变化"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

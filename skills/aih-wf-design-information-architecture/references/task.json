@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-design-information-architecture",
+  "title": "网站导航与信息架构｜AI-HIVE",
+  "short_title": "网站导航与信息架构",
+  "group": "product-design",
+  "category": "产品与界面设计",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要网站导航与信息架构时使用。按用户任务而非内部部门分组，形成可审核产物与证据。输入包括页面目录、用户主要任务、搜索词、权限角色；不自动发布或执行第三方写入。",
+  "outcome": "完成网站导航与信息架构的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "页面目录、用户主要任务、搜索词、权限角色",
+  "dependencies": "真实页面与设计约束；UI实现/浏览器/可编辑设计文件需宿主实际工具，生成图不等于可运行界面",
+  "steps": [
+    "按用户任务而非内部部门分组",
+    "定义入口和交叉引用避免重复维护",
+    "用找信息场景检查分类可理解性"
+  ],
+  "fields": [
+    "node",
+    "intent",
+    "parent",
+    "crosslink",
+    "test"
+  ],
+  "field_schema": {
+    "node": "导航项",
+    "intent": "用户任务",
+    "parent": "归属",
+    "crosslink": "交叉入口",
+    "test": "查找场景"
+  },
+  "checks": [
+    "不凭个人偏好宣称用户验证",
+    "未测试写待测"
+  ],
+  "negative": "把所有功能塞更多菜单→按真实任务拆入口",
+  "example": "示例：用户找退款进度不必先理解公司财务部门结构",
+  "source_line": 138,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

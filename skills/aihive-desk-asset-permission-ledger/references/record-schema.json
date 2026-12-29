@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "版权资料归集与素材授权核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "asset_id",
+    "license_ref",
+    "permission_status"
+  ]
+}

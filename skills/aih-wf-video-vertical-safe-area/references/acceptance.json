@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-video-vertical-safe-area",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：右下角产品标签被按钮挡住→移动字幕而不裁掉标签",
+      "expect": [
+        "尺寸来自实际文件",
+        "平台UI区域不写成永久固定规则"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "横屏左右两人无法同框却直接中心裁切",
+      "expect": [
+        "采用上下布局或保留留边"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

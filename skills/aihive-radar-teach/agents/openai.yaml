@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 分层教学教案"
+  short_description: "分层教学教案：用一个例子走完推导，再设计迁移题检验理解，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-teach 制作分层教学教案。先检查主题与学习者已知概念是否齐全。"

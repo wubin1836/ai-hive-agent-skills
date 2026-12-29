@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-research-source-chain",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：媒体称调查结果，需找到调查方法与样本而非仅引媒体标题",
+      "expect": [
+        "每个引用直接支持断言",
+        "访问失败不补写全文"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "五个网站转载同一稿称五方证实",
+      "expect": [
+        "合并同源"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

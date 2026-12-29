@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-testing-test-data",
+  "status": "draft",
+  "records": [
+    {
+      "dataset": null,
+      "seed": null,
+      "constraints": null,
+      "cases": null,
+      "expected": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

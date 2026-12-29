@@ -1,0 +1,2 @@
+record_id,source_ref,entry_name,encoding_candidate,status
+P44-DEMO-001,synthetic://personal/P44/source-001,示例目录/说明.txt,UTF-8,pending_review

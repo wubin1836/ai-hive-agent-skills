@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-research-competitor-grid",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：同名导出可能只导图片不导可编辑工程，需分别对照",
+      "expect": [
+        "不以无资料等于不支持",
+        "无试用不写实测"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "官网没提某功能就写没有",
+      "expect": [
+        "标未找到公开证据"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

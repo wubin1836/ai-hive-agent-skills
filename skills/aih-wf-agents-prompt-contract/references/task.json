@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-agents-prompt-contract",
+  "title": "结构化模型输出契约｜AI-HIVE",
+  "short_title": "结构化模型输出契约",
+  "group": "agents",
+  "category": "API与智能体编排",
+  "type": "TEXT",
+  "description": "在需要结构化模型输出契约时使用。定义必填字段与允许未知，形成可审核产物与证据。输入包括任务目标、消费方schema、失败容忍度、样例；不自动发布或执行第三方写入。",
+  "outcome": "完成结构化模型输出契约的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "任务目标、消费方schema、失败容忍度、样例",
+  "dependencies": "宿主实际工具清单与安全HTTP能力；AI-HIVE API和远程MCP凭据独立，工具写操作另需授权",
+  "steps": [
+    "定义必填字段与允许未知",
+    "将事实依据和建议字段分开",
+    "用解析和语义校验拒绝貌似合法的错误输出"
+  ],
+  "fields": [
+    "schema",
+    "example",
+    "validation",
+    "failure",
+    "repair"
+  ],
+  "field_schema": {
+    "schema": "契约",
+    "example": "样例",
+    "validation": "校验",
+    "failure": "失败",
+    "repair": "修复"
+  },
+  "checks": [
+    "JSON可解析不等于内容真实",
+    "不得编字段填满"
+  ],
+  "negative": "未知日期被强填今日→允许null并说明未知",
+  "example": "示例：报价金额未知返回null而非0，避免下游误当免费",
+  "source_line": 125,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

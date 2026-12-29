@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 知识失效影响"
+  short_description: "处理知识失效影响，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-support-knowledge-stale-impact，根据我提供的待更新文档和问答完成知识失效影响，保留事实依据和未确定事项。"

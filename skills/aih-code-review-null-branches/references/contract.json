@@ -1,0 +1,21 @@
+{
+  "slug": "aih-code-review-null-branches",
+  "title": "空值分支回归",
+  "input": "改动函数与调用者",
+  "critical_rule": "只有可达输入才算缺陷",
+  "fields": [
+    "输入",
+    "分支",
+    "后果",
+    "位置"
+  ],
+  "family": "code-review",
+  "dependency": "完整差异、相关代码、依赖与测试环境",
+  "substitution": "代码审查，不默认连接仓库或提交改动",
+  "products": [
+    "UB-D1706",
+    "UB-D5013"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

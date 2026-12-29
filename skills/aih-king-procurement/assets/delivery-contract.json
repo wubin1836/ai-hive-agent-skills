@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-procurement",
+  "modes": {
+    "spec": {
+      "title": "可测采购需求",
+      "outputs": {
+        "artifact-1": "采购规格与验收",
+        "artifact-2": "待澄清项"
+      },
+      "checks": {
+        "check-1": "规格可测且无互相矛盾",
+        "check-2": "数量单位和容差明确"
+      }
+    },
+    "supplier": {
+      "title": "供应商与报价比较",
+      "outputs": {
+        "artifact-1": "候选及证据",
+        "artifact-2": "同口径报价比较"
+      },
+      "checks": {
+        "check-1": "认证并非只凭Logo判断",
+        "check-2": "总成本范围明确"
+      }
+    },
+    "sample": {
+      "title": "样品与验收",
+      "outputs": {
+        "artifact-1": "样品验收方案或记录",
+        "artifact-2": "偏差与复测"
+      },
+      "checks": {
+        "check-1": "结果对应具体样品",
+        "check-2": "测试计划不冒充实测"
+      }
+    },
+    "handoff": {
+      "title": "采购执行交接",
+      "outputs": {
+        "artifact-1": "采购审阅包",
+        "artifact-2": "履约与异常计划"
+      },
+      "checks": {
+        "check-1": "关键条款没有遗漏未知",
+        "check-2": "未虚构签署或付款状态"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

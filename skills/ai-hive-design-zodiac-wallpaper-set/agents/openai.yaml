@@ -1,0 +1,4 @@
+interface:
+  display_name: "十二星座头像壁纸助手"
+  short_description: "当用户想用十二星座符号制作配套头像和手机壁纸时，根据所选主题、配色和设备尺寸建立一套统一视觉系统，交付可编辑图稿、实际导"
+  default_prompt: "请使用 $ai-hive-design-zodiac-wallpaper-set。做三套白羊、天秤、双鱼主题头像和壁纸，全部用原创几何星空，适配我提供的手机尺寸，留出锁屏时钟位置。"

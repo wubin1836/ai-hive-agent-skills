@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 参数化抽象艺术稿"
+  short_description: "参数化抽象艺术稿：将几何规律拆成随机种子、密度、边界及色域，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-algorithmic-art 制作参数化抽象艺术稿。先检查形态偏好与画布是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Airtable · AI-HIVE 版"
+  short_description: "关联数据核对｜关联记录不要重复求和。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-airtable-records 请用「Airtable」做关联数据核对，重点检查：关联记录不要重复求和。"

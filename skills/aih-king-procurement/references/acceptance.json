@@ -1,0 +1,98 @@
+[
+  {
+    "id": "spec-positive",
+    "mode": "spec",
+    "kind": "positive",
+    "request": "需求只有好、快、便宜等描述",
+    "inputs": "用途、数量、尺寸材质、交期和预算",
+    "expected_artifacts": [
+      "采购规格与验收",
+      "待澄清项"
+    ],
+    "expected_checks": [
+      "规格可测且无互相矛盾",
+      "数量单位和容差明确"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "spec-negative",
+    "mode": "spec",
+    "kind": "negative",
+    "situation": "“高质量”没有标准不能直接拿来评标。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "supplier-positive",
+    "mode": "supplier",
+    "kind": "positive",
+    "request": "多个候选需筛选",
+    "inputs": "同规格报价、证书、交期与交易条件",
+    "expected_artifacts": [
+      "候选及证据",
+      "同口径报价比较"
+    ],
+    "expected_checks": [
+      "认证并非只凭Logo判断",
+      "总成本范围明确"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "supplier-negative",
+    "mode": "supplier",
+    "kind": "negative",
+    "situation": "不能把供应商自称认证写成已独立核实。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "sample-positive",
+    "mode": "sample",
+    "kind": "positive",
+    "request": "准备或复盘样品测试",
+    "inputs": "规格、样品ID、测试条件和容差",
+    "expected_artifacts": [
+      "样品验收方案或记录",
+      "偏差与复测"
+    ],
+    "expected_checks": [
+      "结果对应具体样品",
+      "测试计划不冒充实测"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "sample-negative",
+    "mode": "sample",
+    "kind": "negative",
+    "situation": "没有仪器测量就不能写尺寸已合格。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "handoff-positive",
+    "mode": "handoff",
+    "kind": "positive",
+    "request": "准备下单审阅或履约追踪",
+    "inputs": "已选方案、审批、合同与物流范围",
+    "expected_artifacts": [
+      "采购审阅包",
+      "履约与异常计划"
+    ],
+    "expected_checks": [
+      "关键条款没有遗漏未知",
+      "未虚构签署或付款状态"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "handoff-negative",
+    "mode": "handoff",
+    "kind": "negative",
+    "situation": "收到报价不等于供应商承诺保留库存。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

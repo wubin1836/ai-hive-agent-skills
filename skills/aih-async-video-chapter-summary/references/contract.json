@@ -1,0 +1,20 @@
+{
+  "slug": "aih-async-video-chapter-summary",
+  "title": "录屏章节摘要",
+  "input": "带时间轴的录屏",
+  "critical_rule": "未查看段落不编内容",
+  "fields": [
+    "时间",
+    "操作",
+    "结论"
+  ],
+  "family": "async-video",
+  "dependency": "真实产品状态；录制/剪辑需媒体工具",
+  "substitution": "脚本、交接与可用工具制作，不含录屏存储/分享平台",
+  "products": [
+    "UB-D1333",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

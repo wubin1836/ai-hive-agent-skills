@@ -1,0 +1,4 @@
+interface:
+  display_name: "三款协同 · 一份 SKU 生成商品页与广告片"
+  short_description: "一份 SKU 生成商品页与广告片：串联 GPT‑6.3 文案取证、Antigravity 页面方案和可灵 4.5 分镜"
+  default_prompt: "请用 $aihive-trio-sku-launch 串联 GPT‑6.3 文案取证、Antigravity 页面方案和可灵 4.5 分镜，先给可核对的方案。"

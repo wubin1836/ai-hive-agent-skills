@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序事业线财运线等纵纹术语"
+  short_description: "星序事业线财运线等纵纹术语，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-palm-vertical-lines，手相里的事业线财运线可以看什么，不能说明什么？"

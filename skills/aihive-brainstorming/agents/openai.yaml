@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brainstorming · AI-HIVE 版"
+  short_description: "备选方案发散｜发散阶段不先打分。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-brainstorming 请用「Brainstorming」做备选方案发散，重点检查：发散阶段不先打分。"

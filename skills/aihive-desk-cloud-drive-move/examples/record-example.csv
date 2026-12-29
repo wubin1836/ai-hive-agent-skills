@@ -1,0 +1,2 @@
+record_id,source_ref,source_file_id,target_path,status
+P16-DEMO-001,synthetic://personal/P16/source-001,DEMO-F001,示例新网盘/材料/示例.pdf,pending_review

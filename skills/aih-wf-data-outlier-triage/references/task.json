@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-data-outlier-triage",
+  "title": "数据异常值定位与复核｜AI-HIVE",
+  "short_title": "数据异常值定位与复核",
+  "group": "data",
+  "category": "表格与数据处理",
+  "type": "TEXT",
+  "description": "在需要数据异常值定位与复核时使用。先排单位格式错误再看统计离群，形成可审核产物与证据。输入包括数值数据、单位、业务范围、采集方式、时间序列；不自动发布或执行第三方写入。",
+  "outcome": "完成数据异常值定位与复核的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "数值数据、单位、业务范围、采集方式、时间序列",
+  "dependencies": "本地CSV/表格/只读数据库样本和实际执行器；AI-HIVE分析不能替代精确计算复算",
+  "steps": [
+    "先排单位格式错误再看统计离群",
+    "分层检查季节或群体差异",
+    "给保留更正剔除的证据门槛"
+  ],
+  "fields": [
+    "row",
+    "signal",
+    "context",
+    "decision",
+    "evidence"
+  ],
+  "field_schema": {
+    "row": "记录",
+    "signal": "异常信号",
+    "context": "业务背景",
+    "decision": "处置",
+    "evidence": "依据"
+  },
+  "checks": [
+    "离群不等于错误",
+    "不为美化趋势删点"
+  ],
+  "negative": "大客户订单金额高就删除→确认真实业务后保留",
+  "example": "示例：重量1000可能为克误入千克，需要来源核对而非自动缩放",
+  "source_line": 96,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

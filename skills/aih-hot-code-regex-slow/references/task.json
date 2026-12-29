@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-code-regex-slow",
+  "title": "正则性能退化排查",
+  "decision": "构造长近似匹配输入并计时；替代模式保留匹配语义，设置输入边界。",
+  "group": "code",
+  "category": "代码诊断与重构",
+  "inputs": "仓库快照、复现方式、预期行为、允许修改范围",
+  "workflow": "先复现并保存失败输出；定位最小因果链；做最小补丁；运行相关回归并展示差异",
+  "mode": "TEXT",
+  "dependencies": "本地代码读取、对应语言运行时和测试框架",
+  "outputs": "复现输入与命令；根因定位；最小补丁或修改建议；真实测试输出及未测范围",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：构造长近似匹配输入并计时；替代模式保留匹配语义，设置输入边界。",
+    "negative": "若无法证明“构造长近似匹配输入并计时；替代模式保留匹配语义，设置输入边界。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

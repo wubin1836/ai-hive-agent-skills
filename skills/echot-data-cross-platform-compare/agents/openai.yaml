@@ -1,0 +1,4 @@
+interface:
+  display_name: 跨平台电商内容数据对比
+  short_description: 永久免费用ECHOT完成跨平台电商内容数据对比，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-cross-platform-compare，对比 ECHOT 中抖音、小红书、TikTok 的保温杯内容形式。

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-data-date-normalize",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：UTC23点转北京时间次日7点，日汇总要按业务时区",
+      "expect": [
+        "不把无时区本地时间当UTC",
+        "夏令时歧义保留"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "03/04/2026无地区直接判3月4日",
+      "expect": [
+        "待确认格式"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

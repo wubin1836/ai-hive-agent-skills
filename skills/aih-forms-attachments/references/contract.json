@@ -1,0 +1,20 @@
+{
+  "slug": "aih-forms-attachments",
+  "title": "表单附件清点",
+  "input": "上传记录和关联ID",
+  "critical_rule": "缺附件不生成虚构内容",
+  "fields": [
+    "记录ID",
+    "附件",
+    "缺失"
+  ],
+  "family": "forms",
+  "dependency": "真实研究问题/字段约束；上线需表单系统",
+  "substitution": "问卷与表单逻辑设计，不包含在线收集后台",
+  "products": [
+    "UB-D2106",
+    "UB-D2215"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

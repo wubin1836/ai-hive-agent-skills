@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI视频创作师 · AI-HIVE 版"
+  short_description: "短片从脚本到镜头｜镜头间动作因果连续。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-aishipin 请用「AI视频创作师」做短片从脚本到镜头，重点检查：镜头间动作因果连续。"

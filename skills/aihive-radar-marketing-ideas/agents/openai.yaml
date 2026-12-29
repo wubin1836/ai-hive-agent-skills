@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 获客小实验库"
+  short_description: "获客小实验库：按触发事件配内容载体、转化入口和最便宜的验证方法，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-marketing-ideas 制作获客小实验库。先检查可用渠道和每周工时是否齐全。"

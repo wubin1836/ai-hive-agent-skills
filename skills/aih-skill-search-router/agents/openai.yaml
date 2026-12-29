@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 产品与能力检索"
+  short_description: "按产品别名和细分能力查找真实技能包，并区分待研究目录线索"
+  default_prompt: "使用 $aih-skill-search-router 查找适合这个产品或能力需求的技能，说明是否已有对应包。"

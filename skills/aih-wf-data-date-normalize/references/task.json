@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-data-date-normalize",
+  "title": "混合日期与时区清洗｜AI-HIVE",
+  "short_title": "混合日期与时区清洗",
+  "group": "data",
+  "category": "表格与数据处理",
+  "type": "TEXT",
+  "description": "在需要混合日期与时区清洗时使用。先标记日月歧义而不猜，形成可审核产物与证据。输入包括日期列、来源地区、事件含义、目标时区、原格式；不自动发布或执行第三方写入。",
+  "outcome": "完成混合日期与时区清洗的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "日期列、来源地区、事件含义、目标时区、原格式",
+  "dependencies": "本地CSV/表格/只读数据库样本和实际执行器；AI-HIVE分析不能替代精确计算复算",
+  "steps": [
+    "先标记日月歧义而不猜",
+    "带时区时间转同一基准后再分日",
+    "保留原值与解析状态便于追溯"
+  ],
+  "fields": [
+    "raw",
+    "parsed",
+    "timezone",
+    "status",
+    "reason"
+  ],
+  "field_schema": {
+    "raw": "原值",
+    "parsed": "解析值",
+    "timezone": "时区",
+    "status": "状态",
+    "reason": "异常"
+  },
+  "checks": [
+    "不把无时区本地时间当UTC",
+    "夏令时歧义保留"
+  ],
+  "negative": "03/04/2026无地区直接判3月4日→待确认格式",
+  "example": "示例：UTC23点转北京时间次日7点，日汇总要按业务时区",
+  "source_line": 95,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

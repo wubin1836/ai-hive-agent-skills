@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 内容选题地图"
+  short_description: "内容选题地图：按认识问题、比较和购买分组，每组配一篇核心内容，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-content-strategy 制作内容选题地图。先检查受众与销售常见问题是否齐全。"

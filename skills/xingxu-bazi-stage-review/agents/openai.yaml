@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序人生阶段与经历核对"
+  short_description: "星序人生阶段与经历核对，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-bazi-stage-review，星序写了人生阶段，帮我客观核对，不要只说准的。"

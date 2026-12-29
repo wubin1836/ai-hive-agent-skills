@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-funnel-diagnosis",
+  "title": "店铺转化漏斗口径诊断｜AI-HIVE",
+  "short_title": "店铺转化漏斗口径诊断",
+  "group": "commerce-ops",
+  "category": "电商经营与运营",
+  "type": "TEXT",
+  "description": "在需要店铺转化漏斗口径诊断时使用。先区分用户漏斗与事件漏斗，形成可审核产物与证据。输入包括访问加购支付退款汇总、时间区间、用户或次数口径；不自动发布或执行第三方写入。",
+  "outcome": "完成店铺转化漏斗口径诊断的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "访问加购支付退款汇总、时间区间、用户或次数口径",
+  "dependencies": "经授权的订单库存及经营导出；可用表格或SQL执行器；不附平台后台凭据",
+  "steps": [
+    "先区分用户漏斗与事件漏斗",
+    "用同一观察窗计算阶段转化",
+    "把归因假设与可直接观察的掉点分开"
+  ],
+  "fields": [
+    "stage",
+    "numerator",
+    "denominator",
+    "rate",
+    "hypothesis"
+  ],
+  "field_schema": {
+    "stage": "阶段",
+    "numerator": "分子",
+    "denominator": "分母",
+    "rate": "比例",
+    "hypothesis": "待验证原因"
+  },
+  "checks": [
+    "跨期订单不硬并入同窗漏斗",
+    "除零返回不可算"
+  ],
+  "negative": "用点击次数除支付用户数称转化率→重建同口径指标",
+  "example": "示例：访问100加购20支付5→同口径下20%与25%，不推断商品差",
+  "source_line": 36,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

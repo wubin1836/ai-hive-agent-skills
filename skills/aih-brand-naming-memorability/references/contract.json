@@ -1,0 +1,22 @@
+{
+  "slug": "aih-brand-naming-memorability",
+  "title": "名称可记忆评估",
+  "input": "候选与目标受众",
+  "critical_rule": "模型评价不冒充用户调研",
+  "fields": [
+    "维度",
+    "样例",
+    "估计",
+    "待测"
+  ],
+  "family": "brand-naming",
+  "dependency": "定位和候选；实时域名/商标需相应查询",
+  "substitution": "原创命名与检索准备，不是注册可用性或法律保证",
+  "products": [
+    "UB-D2046",
+    "UB-D2570",
+    "UB-D2135"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

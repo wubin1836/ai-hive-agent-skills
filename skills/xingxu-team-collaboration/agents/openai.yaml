@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序同事合作沟通合盘"
+  short_description: "星序同事合作沟通合盘，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-team-collaboration，我们两个同事想用星序合盘做沟通复盘，不涉及绩效判断。"

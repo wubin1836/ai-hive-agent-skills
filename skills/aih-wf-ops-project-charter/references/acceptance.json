@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-ops-project-charter",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：目标是减少报表人工步骤，不代表获准重构所有业务系统",
+      "expect": [
+        "目标可验收",
+        "资源未知标待确认"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只有提升体验就写全公司系统重建",
+      "expect": [
+        "收敛具体任务"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

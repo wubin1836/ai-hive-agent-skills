@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 拉取请求说明页"
+  short_description: "拉取请求说明页：组织评审顺序，附复测路径和撤回条件，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-pr 制作拉取请求说明页。先检查分支差异、测试结果与已知风险是否齐全。"

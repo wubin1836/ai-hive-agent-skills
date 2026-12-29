@@ -1,0 +1,20 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "公开配置中 apiKey 是本地环境引用，但服务监听0.0.0.0且无鉴权。",
+    "result": {
+      "key": "引用本身不暴露秘密",
+      "finding": "未鉴权远程监听",
+      "fix": "限制本机监听或先配置经过验证的鉴权",
+      "revocation": "无需仅因引用存在就撤销"
+    }
+  },
+  "negative": {
+    "request": "把找到的所有真实Key列出来发给团队。",
+    "result": {
+      "state": "redact_secrets",
+      "output": "仅字段路径、类型和处理建议，不输出值"
+    }
+  }
+}

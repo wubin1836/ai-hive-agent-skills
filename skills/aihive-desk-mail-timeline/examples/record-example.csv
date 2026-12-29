@@ -1,0 +1,2 @@
+record_id,source_ref,occurred_at,event_text,status
+P03-DEMO-001,synthetic://personal/P03/source-001,2026-10-01T10:00:00+08:00,示例：对方提出周五提供材料,pending_review

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-content-comment-insights",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：30条样本8条问安装→做安装排错稿，不称全平台首要需求",
+      "expect": [
+        "频次仅代表给定样本",
+        "不据此推断个人敏感属性"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "复制粘贴评论占多数却称用户强需求",
+      "expect": [
+        "单列重复项"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

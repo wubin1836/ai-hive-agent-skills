@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-docs-faq-grounded",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：文档只写支持工作日，不能猜具体响应小时数",
+      "expect": [
+        "每答案有定位",
+        "互相冲突条款需要负责人确认"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "用过期政策回复最新用户",
+      "expect": [
+        "标冲突并停止确定答复"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

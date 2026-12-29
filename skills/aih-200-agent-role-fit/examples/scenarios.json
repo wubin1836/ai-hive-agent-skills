@@ -1,0 +1,19 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "候选两个角色都写小红书标题，另一个角色负责内容复盘，要求尽可能多。",
+    "result": {
+      "keep": "内容复盘有独立数据输入和实验产物",
+      "duplicate_decision": "两个标题角色先列重叠，建议合并但不擅自删除",
+      "new_names_created": 0
+    }
+  },
+  "negative": {
+    "request": "给同一工作流换100个职业名字就算100个能力。",
+    "result": {
+      "state": "needs_distinct_use_cases",
+      "reason": "名称数量不能证明独立用途"
+    }
+  }
+}

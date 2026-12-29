@@ -1,0 +1,20 @@
+{
+  "slug": "aih-qa-automation-date-boundaries",
+  "title": "日期边界测试",
+  "input": "日期时区规则",
+  "critical_rule": "跨月闰年和夏令时分开",
+  "fields": [
+    "日期",
+    "时区",
+    "预期"
+  ],
+  "family": "qa-automation",
+  "dependency": "被授权测试环境、角色与数据",
+  "substitution": "测试方案和可用环境内执行，不含跨浏览器云测试基础设施",
+  "products": [
+    "UB-D4053",
+    "UB-D2281"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

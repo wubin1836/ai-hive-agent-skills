@@ -1,0 +1,4 @@
+interface:
+  display_name: "academic-writing-refiner · AI-HIVE 版"
+  short_description: "学术段落修订｜不改变统计显著性描述。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-academic-writing-refiner 请用「academic-writing-refiner」做学术段落修订，重点检查：不改变统计显著性描述。"

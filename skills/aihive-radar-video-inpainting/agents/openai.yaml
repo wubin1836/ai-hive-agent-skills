@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 视频局部修复清单"
+  short_description: "视频局部修复清单：追踪修补区域在相邻帧的移动，检查纹理闪烁，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-video-inpainting 制作视频局部修复清单。先检查缺陷帧区间与干净参考是否齐全。"

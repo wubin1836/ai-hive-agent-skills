@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-finance-budget-variance",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：采购数量增20%与单价降5%分别解释，不能只看总额上涨",
+      "expect": [
+        "差异桥能回算总差",
+        "没有证据原因标假设"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把全部超预算归咎效率低",
+      "expect": [
+        "先查数量和价格"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

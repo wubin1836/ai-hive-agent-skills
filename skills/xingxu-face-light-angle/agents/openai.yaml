@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序面部光线角度与镜头差异"
+  short_description: "星序面部光线角度与镜头差异，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-face-light-angle，为什么同一个人在星序两张照片的观感差很多？"

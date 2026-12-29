@@ -1,0 +1,2 @@
+record_id,item_id,unit,available_qty,suggested_qty,source_ref
+B13_DEMO_001,ITEM_DEMO_001,盒,2,3,demo/耗材库存.xlsx#库存!2

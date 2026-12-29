@@ -1,0 +1,23 @@
+{
+  "id": "food-appetite",
+  "slug": "aih-magi2-food-appetite",
+  "title": "MAGI-2 食品饮品感官广告｜AI-HIVE",
+  "category": "电商转化内容",
+  "mode": "reference",
+  "inputs": "真实配料、食物造型、烹饪步骤、份量、授权图",
+  "steps": [
+    "用蒸汽流动与切面展示真实属性",
+    "保持配料和份量",
+    "检查液体接触和切割因果"
+  ],
+  "outputs": [
+    "配料卡",
+    "感官动作",
+    "镜头表",
+    "物理异常"
+  ],
+  "check": "不增加不存在昂贵食材，不以生成图证明营养",
+  "negative": "普通饮品加真实配方没有的果肉→判误导",
+  "example": "咖啡倒入透明杯，杯型容量不变，热气适量而非夸张爆炸",
+  "uses_brief": true
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "羽毛球助手"
+  short_description: "羽毛球助手：根据你的水平、单双打偏好、陪练条件和失误记录，整理技术学习顺序、双打轮转示意、约练任务卡和失误归类。适用于羽毛球入门"
+  default_prompt: "请使用 $ai-hive-hobby-badminton，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

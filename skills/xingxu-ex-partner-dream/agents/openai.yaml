@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序梦见旧爱与现实边界"
+  short_description: "星序梦见旧爱与现实边界，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-ex-partner-dream，梦见前任了，星序能不能帮我整理自己的感受？"

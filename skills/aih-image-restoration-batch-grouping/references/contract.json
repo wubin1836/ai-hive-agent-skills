@@ -1,0 +1,22 @@
+{
+  "slug": "aih-image-restoration-batch-grouping",
+  "title": "批量照片质量分组",
+  "input": "授权照片集",
+  "critical_rule": "相似不等于重复照片",
+  "fields": [
+    "文件",
+    "问题",
+    "组别",
+    "处理"
+  ],
+  "family": "image-restoration",
+  "dependency": "授权原图；实际修复需图像工具",
+  "substitution": "图像任务与验收，不内置超分辨率/修复模型",
+  "products": [
+    "UB-D1980",
+    "UB-D2035",
+    "UB-D1484"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

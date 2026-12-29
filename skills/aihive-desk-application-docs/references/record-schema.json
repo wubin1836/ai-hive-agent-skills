@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "报名材料清单与缺件核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "requirement_id",
+    "matched_file",
+    "status"
+  ]
+}

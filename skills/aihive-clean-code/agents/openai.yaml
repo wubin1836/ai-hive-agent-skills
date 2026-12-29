@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clean Code · AI-HIVE 版"
+  short_description: "代码可读性｜重构前后行为一致。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-clean-code 请用「Clean Code」做代码可读性，重点检查：重构前后行为一致。"

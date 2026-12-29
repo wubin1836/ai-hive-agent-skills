@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 商品棚拍镜头组"
+  short_description: "商品棚拍镜头组：设计正面、结构细节和比例参照三张图，沿用同一机位高度，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-higgsfield-product-photoshoot 制作商品棚拍镜头组。先检查产品实物与可展示角度是否齐全。"

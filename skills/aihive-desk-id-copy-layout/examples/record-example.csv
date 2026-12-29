@@ -1,0 +1,2 @@
+record_id,source_ref,document_alias,output_layout,status
+P20-DEMO-001,synthetic://personal/P20/source-001,示例证件A,A4正反面一页,pending_review

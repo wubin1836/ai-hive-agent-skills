@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 异常分支指南"
+  short_description: "处理异常分支指南，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-process-guides-error-branches，根据我提供的真实错误与恢复方法完成异常分支指南，保留事实依据和未确定事项。"

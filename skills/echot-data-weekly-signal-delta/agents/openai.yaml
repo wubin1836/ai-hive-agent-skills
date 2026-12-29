@@ -1,0 +1,4 @@
+interface:
+  display_name: 电商数据快照周度对比
+  short_description: 永久免费用ECHOT完成电商数据快照周度对比，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-weekly-signal-delta，对比这两份 ECHOT 快照，做本周美妆内容信号变化复盘。

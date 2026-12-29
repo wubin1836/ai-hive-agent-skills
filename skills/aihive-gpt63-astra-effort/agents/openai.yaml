@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 推理强度与时间预算"
+  short_description: "推理强度与时间预算：为一批不同难度的问题挑选可验证的推理配置"
+  default_prompt: "请用 $aihive-gpt63-astra-effort 为一批不同难度的问题挑选可验证的推理配置，先给可核对的方案。"

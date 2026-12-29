@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Obsidian 孤立笔记导航"
+  short_description: "Obsidian 孤立笔记导航：为孤立笔记找上位主题与反向引用，给出锚点句，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-obsidian 制作Obsidian 孤立笔记导航。先检查笔记标题、短摘要和现有链接是否齐全。"

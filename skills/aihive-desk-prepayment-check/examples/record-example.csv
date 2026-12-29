@@ -1,0 +1,2 @@
+record_id,supplier_id,prepayment_id,currency,open_amount,source_ref
+B18_DEMO_001,SUPPLIER_DEMO_001,PREPAY_DEMO_001,CNY,1200.00,demo/预付流水.csv#row=2

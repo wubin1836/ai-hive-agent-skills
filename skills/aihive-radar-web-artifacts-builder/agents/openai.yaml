@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 可交互演示规格"
+  short_description: "可交互演示规格：限定本地样例数据，设计正常与错误状态切换，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-web-artifacts-builder 制作可交互演示规格。先检查演示数据及交互目标是否齐全。"

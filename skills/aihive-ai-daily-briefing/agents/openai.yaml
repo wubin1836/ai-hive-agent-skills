@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Daily Briefing · AI-HIVE 版"
+  short_description: "晨间摘要｜过夜事件按本地时间。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-ai-daily-briefing 请用「AI Daily Briefing」做晨间摘要，重点检查：过夜事件按本地时间。"

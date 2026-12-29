@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-vertical-fitness-program-info",
+  "status": "draft",
+  "records": [
+    {
+      "class": null,
+      "intensity": null,
+      "equipment": null,
+      "fit": null,
+      "safety": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

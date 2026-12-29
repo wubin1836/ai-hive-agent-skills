@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序宫干四化飞星路径读图"
+  short_description: "星序宫干四化飞星路径读图，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-flight-route-reader，飞星图的箭头看不懂，带我逐条读起宫和落宫。"

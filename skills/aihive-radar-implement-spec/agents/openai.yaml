@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 规格逐条落地清单"
+  short_description: "规格逐条落地清单：把每条要求映射到实现位置、检查方式和缺口，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-implement-spec 制作规格逐条落地清单。先检查编号规格与现状是否齐全。"

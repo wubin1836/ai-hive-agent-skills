@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-testing-file-import",
+  "title": "文件导入失败与恢复测试｜AI-HIVE",
+  "short_title": "文件导入失败与恢复测试",
+  "group": "testing",
+  "category": "软件测试与质量",
+  "type": "TEXT",
+  "description": "在需要文件导入失败与恢复测试时使用。准备格式损坏超大重复行等样本，形成可审核产物与证据。输入包括允许格式大小、字段映射、导入事务规则、错误报告；不自动发布或执行第三方写入。",
+  "outcome": "完成文件导入失败与恢复测试的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "允许格式大小、字段映射、导入事务规则、错误报告",
+  "dependencies": "测试环境、真实断言和运行器；外部接口默认mock，生产测试与负载测试另行授权",
+  "steps": [
+    "准备格式损坏超大重复行等样本",
+    "验证失败是否部分写入",
+    "测试重新导入幂等和行级错误回执"
+  ],
+  "fields": [
+    "fixture",
+    "fault",
+    "expected_state",
+    "report",
+    "recovery"
+  ],
+  "field_schema": {
+    "fixture": "样本",
+    "fault": "故障",
+    "expected_state": "状态",
+    "report": "错误信息",
+    "recovery": "恢复"
+  },
+  "checks": [
+    "不在真实客户库试坏文件",
+    "不隐瞒部分成功"
+  ],
+  "negative": "导入中断后全部重传造成重复→要求业务键或恢复位置",
+  "example": "示例：第50行坏值需知道前49行是否提交，不能仅看界面红字",
+  "source_line": 118,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

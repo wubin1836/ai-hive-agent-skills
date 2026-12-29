@@ -1,0 +1,22 @@
+{
+  "slug": "aih-creator-business-income-ledger",
+  "title": "创作者收入台账",
+  "input": "真实交易与费用",
+  "critical_rule": "毛收入净收入分列",
+  "fields": [
+    "订单",
+    "收入",
+    "费用",
+    "净额"
+  ],
+  "family": "creator-business",
+  "dependency": "真实可交付商品、受众数据、本人授权账号",
+  "substitution": "创作者资料与内容资产，不含支付、托管和商店账户",
+  "products": [
+    "UB-D1945",
+    "UB-D2090",
+    "UB-D2243"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

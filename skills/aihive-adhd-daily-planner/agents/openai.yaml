@@ -1,0 +1,4 @@
+interface:
+  display_name: "ADHD Daily Planner · AI-HIVE 版"
+  short_description: "专注时段拆解｜不推断诊断结论。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-adhd-daily-planner 请用「ADHD Daily Planner」做专注时段拆解，重点检查：不推断诊断结论。"

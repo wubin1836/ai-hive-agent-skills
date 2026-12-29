@@ -1,0 +1,4 @@
+interface:
+  display_name: "你画我猜团建比赛助手"
+  short_description: "当用户要组织团建、年会或班级的你画我猜比赛时使用。结合人数、场地与时间设计队伍轮换、题目分配、计分和加赛，给画者、猜者及"
+  default_prompt: "请使用 $ai-hive-organize-drawing-tournaments。给24人年会安排30分钟你画我猜，分4队，人人至少参与一次，做投屏计分板。"

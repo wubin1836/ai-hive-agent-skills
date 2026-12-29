@@ -1,0 +1,9 @@
+{
+  "request": "示例：痛点已确认但预算未知，下一步验证预算而不是发送签约催促",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,2 @@
+record_id,source_ref,candidate_version,restore_target,status
+P40-DEMO-001,synthetic://personal/P40/source-001,DEMO-BACKUP-20261001,示例恢复目录/示例.docx,pending_review

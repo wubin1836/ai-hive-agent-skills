@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-packaging-copy",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：净含量用批准数据，营销口号不能占用必要标识区域",
+      "expect": [
+        "本技能不签发合规认证",
+        "印刷前需尺寸与当地要求复核"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "无资质擅自加认证标",
+      "expect": [
+        "标为禁止使用并要求证明"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

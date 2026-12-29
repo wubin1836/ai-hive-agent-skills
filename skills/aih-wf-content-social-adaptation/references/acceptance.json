@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-content-social-adaptation",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：报告改成社交短帖保留样本期和数据出处，而不是只摘最高增长率",
+      "expect": [
+        "不声称自动发布",
+        "字数按目标平台实测或标待核"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把教程截成无条件效果承诺",
+      "expect": [
+        "补回适用条件"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

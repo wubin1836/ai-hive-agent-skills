@@ -1,0 +1,42 @@
+{
+  "authorship": "independently_written_task_workflow",
+  "created_on": "2026-11-25",
+  "selection": "editorial_extension_of_observed_workflow_domains_not_individual_popularity_verification",
+  "research_entrypoints": [
+    "https://skillhub.cn/enterprise-zone",
+    "https://skillhub.cn/skills?sortBy=score",
+    "https://skills.sh/"
+  ],
+  "research_dates": [
+    "2026-11-20",
+    "2026-11-25"
+  ],
+  "individual_downloads_verified": false,
+  "api_reference": "https://ai-hive.cn/api-guide.md",
+  "api_reference_checked_on": "2026-11-25",
+  "source_runtime_copied": false,
+  "prior_catalog_candidates": {
+    "slug": "aih-wf-data-pivot-brief",
+    "title": "经营透视表口径与结构",
+    "candidates": [
+      {
+        "slug": "aih-hot-sheet-pivot-audit",
+        "title": "透视表复核",
+        "score": 0.1818
+      },
+      {
+        "slug": "aih-hot-data-null-aggregate",
+        "title": "空值聚合口径",
+        "score": 0.0769
+      },
+      {
+        "slug": "aih-hot-slides-board-update",
+        "title": "经营汇报演示",
+        "score": 0.0769
+      }
+    ],
+    "review_flag": false,
+    "decision": "lexical_scan_only_no_uniqueness_guarantee"
+  },
+  "note": "热门方向不等于每条细分任务已有流量；未声称官方合作、同等产品能力或第三方认证。旧目录候选需要发布前人工决定升级或合并。"
+}

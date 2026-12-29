@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "微信账单与支付宝账单合并核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "transaction_id",
+    "amount",
+    "currency",
+    "status"
+  ]
+}

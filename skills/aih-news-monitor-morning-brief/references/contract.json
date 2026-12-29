@@ -1,0 +1,21 @@
+{
+  "slug": "aih-news-monitor-morning-brief",
+  "title": "行业晨读编排",
+  "input": "当日真实材料",
+  "critical_rule": "旧闻重发需注明原事件日",
+  "fields": [
+    "事件",
+    "时间",
+    "来源",
+    "意义"
+  ],
+  "family": "news-monitor",
+  "dependency": "真实RSS或授权新闻材料；联网仅查公开来源",
+  "substitution": "单次简报与订阅设计，不含常驻抓取或实时告警平台",
+  "products": [
+    "UB-D1940",
+    "UB-D1441"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

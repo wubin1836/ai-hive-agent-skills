@@ -1,0 +1,4 @@
+interface:
+  display_name: "客服专家：政策证据与升级分流"
+  short_description: "依据已批准政策为客服工单生成带证据的回复草稿和升级路线。用于售后、接入排障和账单解释，不自动退款、修改账户或承诺补偿。"
+  default_prompt: "使用 $aih-support-policy-agent，根据我提供的材料完成客服专家：政策证据与升级分流，区分实际结果、假设和未验证项。"

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-music-stems-residual-review",
+  "title": "分轨残留验收",
+  "input": "分离后的多轨",
+  "critical_rule": "漏声与原始混音效果分开",
+  "fields": [
+    "轨道",
+    "片段",
+    "残留",
+    "影响"
+  ],
+  "family": "music-stems",
+  "dependency": "有权处理素材；分离需专用模型或服务",
+  "substitution": "练习编排与验收，不含分轨/调性识别模型",
+  "products": [
+    "UB-D1479",
+    "UB-D2085",
+    "UB-D1962"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

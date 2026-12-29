@@ -1,0 +1,20 @@
+{
+  "slug": "aih-retrieval-engineering-dedupe-results",
+  "title": "重复结果去噪",
+  "input": "多段检索结果",
+  "critical_rule": "同源重复不算更多证据",
+  "fields": [
+    "结果ID",
+    "来源",
+    "重复组"
+  ],
+  "family": "retrieval-engineering",
+  "dependency": "授权语料、标注查询、实际检索结果",
+  "substitution": "检索配置与评测，不含向量数据库或嵌入服务",
+  "products": [
+    "UB-D2114",
+    "UB-D5303"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

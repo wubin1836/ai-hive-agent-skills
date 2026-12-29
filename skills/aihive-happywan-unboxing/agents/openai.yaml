@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 开箱与安装演示｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-unboxing，展示真实三件套收纳盒开箱，逐个取出，不凭空增加赠品。"

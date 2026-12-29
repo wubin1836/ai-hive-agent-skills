@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-support-refund-evidence",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：支付100退款回执80，需要解释差额依据而非默认成功全退",
+      "expect": [
+        "不承诺已退款",
+        "付款截图不自动等于到账"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只提交申请就通知退款完成",
+      "expect": [
+        "区分申请受理与到账"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

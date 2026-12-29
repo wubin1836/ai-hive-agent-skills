@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序秦始皇嬴政对话与问策"
+  short_description: "星序秦始皇嬴政对话与问策，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-qin-dialogue，我想和秦始皇聊聊现在的困局，给我一个有依据的问策方式。"

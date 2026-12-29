@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · SDK示例审查"
+  short_description: "处理SDK示例审查，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-developer-docs-sdk-samples，根据我提供的示例代码与依赖完成SDK示例审查，保留事实依据和未确定事项。"

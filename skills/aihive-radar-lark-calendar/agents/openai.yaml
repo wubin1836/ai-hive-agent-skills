@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书跨时区会议候选"
+  short_description: "飞书跨时区会议候选：先求工作时间交集，再扣除冲突并标本地日期，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-calendar 制作飞书跨时区会议候选。先检查双方时区和授权忙闲段是否齐全。"

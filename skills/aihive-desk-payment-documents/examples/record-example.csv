@@ -1,0 +1,2 @@
+record_id,payment_request_id,required_item,material_state,attachment_ref,source_ref
+B25_DEMO_001,PAYREQ_DEMO_001,收货确认单,已提供待复核,demo/收货确认.pdf#page=1,demo/付款申请.xlsx#申请!2

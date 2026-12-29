@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-learn-objectives",
+  "title": "课程学习目标与评价对齐｜AI-HIVE",
+  "short_title": "课程学习目标与评价对齐",
+  "group": "education",
+  "category": "教育课程与学习资源",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要课程学习目标与评价对齐时使用。把了解掌握改成可观察行为，形成可审核产物与证据。输入包括课程主题、学习者起点、时间、应用场景；不自动发布或执行第三方写入。",
+  "outcome": "完成课程学习目标与评价对齐的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "课程主题、学习者起点、时间、应用场景",
+  "dependencies": "可靠教材、学习者水平、授权内容；视频音频需实际媒体工具，不替代教师或资质认证",
+  "steps": [
+    "把了解掌握改成可观察行为",
+    "为目标配能证明能力的任务",
+    "删除目标与评价不匹配内容"
+  ],
+  "fields": [
+    "objective",
+    "behavior",
+    "assessment",
+    "prerequisite",
+    "scope"
+  ],
+  "field_schema": {
+    "objective": "目标",
+    "behavior": "行为",
+    "assessment": "评价",
+    "prerequisite": "前置",
+    "scope": "范围"
+  },
+  "checks": [
+    "目标难度与时间匹配",
+    "不以选择题证明实际操作熟练"
+  ],
+  "negative": "学会编程只用术语背诵测试→加入运行和修改任务",
+  "example": "示例：会清洗CSV需交可复现清洗结果及异常说明，而非解释CSV定义",
+  "source_line": 190,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

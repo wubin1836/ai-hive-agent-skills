@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-design-design-token",
+  "title": "设计变量与组件状态规范｜AI-HIVE",
+  "short_title": "设计变量与组件状态规范",
+  "group": "product-design",
+  "category": "产品与界面设计",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要设计变量与组件状态规范时使用。从用途命名语义token而非单纯色号，形成可审核产物与证据。输入包括现有样式、品牌色、组件清单、主题要求；不自动发布或执行第三方写入。",
+  "outcome": "完成设计变量与组件状态规范的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "现有样式、品牌色、组件清单、主题要求",
+  "dependencies": "真实页面与设计约束；UI实现/浏览器/可编辑设计文件需宿主实际工具，生成图不等于可运行界面",
+  "steps": [
+    "从用途命名语义token而非单纯色号",
+    "覆盖默认悬停焦点禁用和错误状态",
+    "检查主题切换是否破坏可读性"
+  ],
+  "fields": [
+    "token",
+    "purpose",
+    "value",
+    "states",
+    "validation"
+  ],
+  "field_schema": {
+    "token": "变量",
+    "purpose": "用途",
+    "value": "值",
+    "states": "状态",
+    "validation": "核对"
+  },
+  "checks": [
+    "不声称仅有色板就是设计系统",
+    "状态可区分"
+  ],
+  "negative": "错误状态只靠红色且无文字→补非颜色线索",
+  "example": "示例：危险按钮使用语义danger，暗色主题单独核对文字与背景",
+  "source_line": 143,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 实拍视频卖点取证"
+  short_description: "实拍视频卖点取证：从商品实拍中找出能支撑宣传语的画面"
+  default_prompt: "请用 $aihive-gpt63-astra-footage 从商品实拍中找出能支撑宣传语的画面，先给可核对的方案。"

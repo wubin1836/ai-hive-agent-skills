@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序梦境意象与个人联想"
+  short_description: "星序梦境意象与个人联想，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-dream-symbols，梦里有水和一座旧房子，想在星序里做文化解读。"

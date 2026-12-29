@@ -1,0 +1,21 @@
+{
+  "slug": "aih-qa-automation-retry-idempotency",
+  "title": "重试幂等测试",
+  "input": "可重复的提交动作",
+  "critical_rule": "重复操作不能累计副作用",
+  "fields": [
+    "请求",
+    "次数",
+    "结果",
+    "副作用"
+  ],
+  "family": "qa-automation",
+  "dependency": "被授权测试环境、角色与数据",
+  "substitution": "测试方案和可用环境内执行，不含跨浏览器云测试基础设施",
+  "products": [
+    "UB-D4053",
+    "UB-D2281"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

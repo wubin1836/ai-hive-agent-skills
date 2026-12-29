@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-agents-run-handoff",
+  "status": "draft",
+  "records": [
+    {
+      "state": null,
+      "artifact": null,
+      "receipt": null,
+      "do_not_repeat": null,
+      "next": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

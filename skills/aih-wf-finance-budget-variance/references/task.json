@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-finance-budget-variance",
+  "title": "预算实际差异拆解｜AI-HIVE",
+  "short_title": "预算实际差异拆解",
+  "group": "finance-ops",
+  "category": "财务与经营分析",
+  "type": "TEXT",
+  "description": "在需要预算实际差异拆解时使用。先对齐科目期间与含税口径，形成可审核产物与证据。输入包括批准预算、实际账表、科目映射、时间口径、一次性项；不自动发布或执行第三方写入。",
+  "outcome": "完成预算实际差异拆解的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "批准预算、实际账表、科目映射、时间口径、一次性项",
+  "dependencies": "经授权的脱敏经营数据与精确计算工具；仅管理分析，不作投资、税务、审计或法律专业结论",
+  "steps": [
+    "先对齐科目期间与含税口径",
+    "拆数量价格结构或时点原因",
+    "无法解释部分保留待查不强凑"
+  ],
+  "fields": [
+    "account",
+    "budget",
+    "actual",
+    "variance",
+    "driver"
+  ],
+  "field_schema": {
+    "account": "科目",
+    "budget": "预算",
+    "actual": "实际",
+    "variance": "差额",
+    "driver": "驱动"
+  },
+  "checks": [
+    "差异桥能回算总差",
+    "没有证据原因标假设"
+  ],
+  "negative": "把全部超预算归咎效率低→先查数量和价格",
+  "example": "示例：采购数量增20%与单价降5%分别解释，不能只看总额上涨",
+  "source_line": 202,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

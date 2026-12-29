@@ -1,0 +1,9 @@
+{
+  "request": "示例：便携水杯可映射保温杯前先确认用户是否要求保温属性",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

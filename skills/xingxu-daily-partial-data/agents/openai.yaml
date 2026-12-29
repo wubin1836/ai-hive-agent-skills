@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序时辰不详的每日简报解读"
+  short_description: "星序时辰不详的每日简报解读，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-daily-partial-data，我的每日运势提示时刻不详，这些分数应该怎么理解？"

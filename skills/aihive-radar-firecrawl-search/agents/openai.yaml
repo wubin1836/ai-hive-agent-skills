@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 网页资料候选短名单"
+  short_description: "网页资料候选短名单：按实体、时间、原始出处筛选搜索结果，去掉镜像页，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-firecrawl-search 制作网页资料候选短名单。先检查关键词和可信来源范围是否齐全。"

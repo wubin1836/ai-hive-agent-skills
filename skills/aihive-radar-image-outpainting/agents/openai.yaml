@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 横竖版扩图方案"
+  short_description: "横竖版扩图方案：按原始锚点计算补边方向，延续地平线和光源，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-image-outpainting 制作横竖版扩图方案。先检查原图尺寸和目标比例是否齐全。"

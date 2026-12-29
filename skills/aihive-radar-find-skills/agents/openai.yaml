@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 技能选型与接入对照"
+  short_description: "技能选型与接入对照：按输入、产物和实际权限筛候选，比较依赖与本地替代，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-find-skills 制作技能选型与接入对照。先检查目标任务和可用工具是否齐全。"

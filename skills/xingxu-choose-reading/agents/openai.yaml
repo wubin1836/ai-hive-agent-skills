@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序功能与角色选择"
+  short_description: "星序功能与角色选择，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-choose-reading，我想了解星序，主要想聊感情，不想先填很多资料。"

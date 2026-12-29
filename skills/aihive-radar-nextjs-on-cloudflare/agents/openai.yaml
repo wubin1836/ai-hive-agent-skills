@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Next.js 边缘兼容清单"
+  short_description: "Next.js 边缘兼容清单：标出构建期、请求期和客户端代码，列需要实测的平台依赖，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-nextjs-on-cloudflare 制作Next.js 边缘兼容清单。先检查路由目录和服务端依赖是否齐全。"

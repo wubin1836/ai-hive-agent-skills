@@ -1,0 +1,4 @@
+interface:
+  display_name: "机票酒店订单整理成行程单"
+  short_description: "机票酒店订单整理成行程单：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-trip-booking-itinerary 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

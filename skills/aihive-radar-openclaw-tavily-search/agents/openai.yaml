@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 联网搜索取证简报"
+  short_description: "联网搜索取证简报：按直接证据、背景、无关分组，给每项标最短可复核原文位置，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-openclaw-tavily-search 制作联网搜索取证简报。先检查Tavily 结果片段和需核实主张是否齐全。"

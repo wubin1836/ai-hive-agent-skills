@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 需求到最小补丁"
+  short_description: "需求到最小补丁：追到已有扩展点，给一个最小改动和新旧行为对照，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-implement 制作需求到最小补丁。先检查验收句和相关文件是否齐全。"

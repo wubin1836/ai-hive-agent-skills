@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-learn-lesson-plan",
+  "title": "单课教学流程与认知负荷｜AI-HIVE",
+  "short_title": "单课教学流程与认知负荷",
+  "group": "education",
+  "category": "教育课程与学习资源",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要单课教学流程与认知负荷时使用。按先备知识安排示范练习迁移，形成可审核产物与证据。输入包括学习目标、课长、已有材料、互动方式、学生背景；不自动发布或执行第三方写入。",
+  "outcome": "完成单课教学流程与认知负荷的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "学习目标、课长、已有材料、互动方式、学生背景",
+  "dependencies": "可靠教材、学习者水平、授权内容；视频音频需实际媒体工具，不替代教师或资质认证",
+  "steps": [
+    "按先备知识安排示范练习迁移",
+    "每段只引入必要新概念",
+    "为误解留检查点和回补路径"
+  ],
+  "fields": [
+    "segment",
+    "purpose",
+    "activity",
+    "check",
+    "fallback"
+  ],
+  "field_schema": {
+    "segment": "环节",
+    "purpose": "目的",
+    "activity": "活动",
+    "check": "理解检查",
+    "fallback": "回补"
+  },
+  "checks": [
+    "不能把整章塞进短课并保证学会",
+    "控制概念密度"
+  ],
+  "negative": "初学者课上同时引十个未解释术语→拆分前置",
+  "example": "示例：先给一个完整例子再变一个条件练习，而不是连续讲十种方法",
+  "source_line": 191,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aih-geo-evidence-competitor-mentions",
+  "title": "竞品提及比较",
+  "input": "同一问题多次观测",
+  "critical_rule": "随机回答需保留波动",
+  "fields": [
+    "问题",
+    "次数",
+    "提及",
+    "限制"
+  ],
+  "family": "geo-evidence",
+  "dependency": "真实模型回答快照、查询与采集条件",
+  "substitution": "可见度证据采样与内容审校，不是跨模型全量监测引擎",
+  "products": [
+    "UB-D5407"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

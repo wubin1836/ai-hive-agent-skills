@@ -1,0 +1,4 @@
+interface:
+  display_name: "ClawOps · AI-HIVE 版"
+  short_description: "代理运维巡检｜日志脱敏后再分析。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-clawops 请用「ClawOps」做代理运维巡检，重点检查：日志脱敏后再分析。"

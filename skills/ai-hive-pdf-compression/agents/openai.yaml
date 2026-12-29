@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF压缩助手"
+  short_description: "提供PDF、文件大小上限、可接受清晰度和页码范围，帮助你得到压缩文件、前后体积、重点页可读性对照与未达标说明。按已有材料逐"
+  default_prompt: "请使用 $ai-hive-pdf-compression，根据我提供的材料完成任务，先说明缺少的必要条件。"

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-support-knowledge-policy-conflicts",
+  "title": "冲突政策隔离",
+  "input": "多个版本说明",
+  "critical_rule": "生效时间不明交人工",
+  "fields": [
+    "政策",
+    "冲突",
+    "日期",
+    "处理"
+  ],
+  "family": "support-knowledge",
+  "dependency": "真实版本化文档、问题及权限",
+  "substitution": "知识整理与评测，不内置托管客服机器人",
+  "products": [
+    "UB-D1313",
+    "UB-D3326",
+    "UB-D3945"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

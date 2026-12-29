@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜Helium 10：免费扩展商品用户语言并交给站内词工具验证"
+  short_description: "用ECHOT免费数据完成免费扩展商品用户语言并交给站内词工具验证，保留专有指标边界"
+  default_prompt: "使用 $echot-helium10-research 帮我免费扩展商品用户语言并交给站内词工具验证，先确认范围和可用数据。"

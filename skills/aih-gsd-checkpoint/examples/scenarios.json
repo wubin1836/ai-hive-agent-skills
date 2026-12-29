@@ -1,0 +1,20 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "阶段2代码已改但测试未跑，发布请求超时，准备换会话继续。",
+    "result": {
+      "phase2": "implementation_done_tests_pending",
+      "publish": "pending_reconcile",
+      "next": "先核对发布请求，再运行阶段测试",
+      "must_not_repeat": "原发布写入"
+    }
+  },
+  "negative": {
+    "request": "摘要里没有成功回执，所以重新创建同一个远端资源。",
+    "result": {
+      "state": "reconcile_before_retry",
+      "new_resource": false
+    }
+  }
+}

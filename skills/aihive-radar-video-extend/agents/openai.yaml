@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 视频续写接缝稿"
+  short_description: "视频续写接缝稿：记录末帧速度、灯光与人物站位，从接缝向后写动作，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-video-extend 制作视频续写接缝稿。先检查结尾片段与目标剧情是否齐全。"

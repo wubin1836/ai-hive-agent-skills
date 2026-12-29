@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书白板梳理图"
+  short_description: "飞书白板梳理图：区分主题归类与先后关系，补出未闭合问题，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-whiteboard 制作飞书白板梳理图。先检查便签和已知连线是否齐全。"

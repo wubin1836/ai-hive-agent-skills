@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 项目经历压缩"
+  short_description: "处理项目经历压缩，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-resume-project-summary，根据我提供的超长项目说明完成项目经历压缩，保留事实依据和未确定事项。"

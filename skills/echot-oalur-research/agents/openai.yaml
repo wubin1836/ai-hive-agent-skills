@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜鸥鹭 Oalur：免费比较同类商品在不同渠道的研究证据"
+  short_description: "用ECHOT免费数据完成免费比较同类商品在不同渠道的研究证据，保留专有指标边界"
+  default_prompt: "使用 $echot-oalur-research 帮我免费比较同类商品在不同渠道的研究证据，先确认范围和可用数据。"

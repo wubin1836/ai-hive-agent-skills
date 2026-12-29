@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书文档重组稿"
+  short_description: "飞书文档重组稿：将正文改为结论、依据、行动并保留原段定位，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-doc 制作飞书文档重组稿。先检查授权文档和目标读者是否齐全。"

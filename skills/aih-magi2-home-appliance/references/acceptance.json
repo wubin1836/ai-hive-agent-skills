@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "机器人底座置于有通行空间的位置，慢速行进不穿过家具",
+      "expected": [
+        "场景尺度",
+        "交互动作",
+        "功能依据",
+        "错误检查",
+        "不得夸大清洁节能等性能；保留安全条件"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "机器未开启便自动清除全屋污渍→改可验证演示范围",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

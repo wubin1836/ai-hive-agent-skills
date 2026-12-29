@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 企业分镜精准执行单"
+  short_description: "企业分镜精准执行单：把客户锁定的脚本翻成可检查的指令层级"
+  default_prompt: "请用 $aihive-kling45-precision 把客户锁定的脚本翻成可检查的指令层级，先给可核对的方案。"

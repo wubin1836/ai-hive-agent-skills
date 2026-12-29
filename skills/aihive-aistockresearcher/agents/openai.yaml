@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票/基金/期货量化分析工具 · AI-HIVE 版"
+  short_description: "跨品种历史指标可比性｜区分合约换月和真实涨跌。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-aistockresearcher 请用「股票/基金/期货量化分析工具」做跨品种历史指标可比性，重点检查：区分合约换月和真实涨跌。"

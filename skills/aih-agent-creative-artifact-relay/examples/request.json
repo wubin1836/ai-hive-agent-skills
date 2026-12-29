@@ -1,0 +1,18 @@
+{
+  "example_only": true,
+  "target_online": false,
+  "shots": [
+    {
+      "shot_id": "shot-01",
+      "job_id": "synthetic-job",
+      "rights_ref": "synthetic-owned-test-pattern",
+      "path": "sample.mp4",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "width": 320,
+      "height": 240,
+      "duration_min": 0.9,
+      "duration_max": 1.1,
+      "audio_required": true
+    }
+  ]
+}

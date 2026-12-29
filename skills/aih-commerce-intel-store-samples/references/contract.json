@@ -1,0 +1,22 @@
+{
+  "slug": "aih-commerce-intel-store-samples",
+  "title": "竞争店铺样本",
+  "input": "授权观察记录",
+  "critical_rule": "不把抽样结果推成全市场",
+  "fields": [
+    "店铺",
+    "样本",
+    "差异",
+    "局限"
+  ],
+  "family": "commerce-intel",
+  "dependency": "授权商品/广告/订单数据与公开资料",
+  "substitution": "选品研究与证据分析，不含付费销量数据库",
+  "products": [
+    "UB-D047",
+    "UB-D1287",
+    "UB-D1391"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

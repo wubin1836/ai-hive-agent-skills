@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序八字紫微星座三盘对照"
+  short_description: "星序八字紫微星座三盘对照，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-three-chart-map，玄曜三盘看起来有不同结论，帮我分开整理。"

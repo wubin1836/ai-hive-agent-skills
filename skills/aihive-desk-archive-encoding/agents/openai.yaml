@@ -1,0 +1,4 @@
+interface:
+  display_name: "压缩包乱码修复与中文解压检查"
+  short_description: "压缩包乱码修复与中文解压检查：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-archive-encoding 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

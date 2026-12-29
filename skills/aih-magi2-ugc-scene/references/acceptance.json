@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "虚构通勤者把折叠伞放入包中，展示尺寸便利，不说亲测销量冠军",
+      "expected": [
+        "问题场景",
+        "动作证明",
+        "口播稿",
+        "真实性标注",
+        "不编客户反馈销量或亲身经历"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "虚拟角色声称用了三年→改情景演示语气",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

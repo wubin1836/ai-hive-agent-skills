@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-content-content-decay",
+  "status": "draft",
+  "records": [
+    {
+      "claim": null,
+      "state": null,
+      "evidence": null,
+      "action": null,
+      "priority": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

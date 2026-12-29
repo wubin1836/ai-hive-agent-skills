@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "顾客问杯子容量，店员按真实规格回答，顾客点头而非代说答案",
+      "expected": [
+        "角色台词映射",
+        "轮次",
+        "反应镜头",
+        "串音检查",
+        "不得把A台词分给B；检查多人互动错误"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "同一时间让两人说不同长句→错开轮次",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

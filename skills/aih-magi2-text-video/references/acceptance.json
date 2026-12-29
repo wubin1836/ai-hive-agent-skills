@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "12秒演示纸飞机从桌面滑翔到窗边，保留同一纸飞机外观与落点",
+      "expected": [
+        "创作简报",
+        "时间轴",
+        "生成提示词",
+        "核对表",
+        "事件因果可读，不用堆词替代镜头"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只写高级震撼却要求准确叙事→补可观察事件",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

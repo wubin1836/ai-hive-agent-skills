@@ -1,0 +1,9 @@
+{
+  "request": "示例：三次访谈只能支持受访者共同困扰，不写成90%用户需求",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

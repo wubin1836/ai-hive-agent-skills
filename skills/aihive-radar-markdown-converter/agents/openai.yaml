@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 网页转 Markdown 校对稿"
+  short_description: "网页转 Markdown 校对稿：保留标题层级、表头与相对链接上下文，去掉导航噪声，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-markdown-converter 制作网页转 Markdown 校对稿。先检查授权正文与页面结构是否齐全。"

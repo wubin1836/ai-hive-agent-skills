@@ -1,0 +1,9 @@
+{
+  "request": "示例：闲置席位可建议回收，但需核合同最低席位和实际负责人",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

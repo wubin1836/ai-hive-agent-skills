@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-engineering-dependency-upgrade",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：日期库默认时区变化需要业务时区回归而非仅单元导入成功",
+      "expect": [
+        "不默认最新一定兼容",
+        "不自动大范围升级"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "安装成功就声称升级通过",
+      "expect": [
+        "还需运行受影响路径"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 成片验收与问题定位｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-qa，检查一段 15 秒商品片里第 8 秒标签漂移与末尾台词被截断。"

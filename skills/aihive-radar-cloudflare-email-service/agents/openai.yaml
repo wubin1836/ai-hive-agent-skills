@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 事务邮件投递复盘"
+  short_description: "事务邮件投递复盘：把受理、排队、退信、到达分成互斥阶段，给补查问题，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-cloudflare-email-service 制作事务邮件投递复盘。先检查脱敏回执与消息状态是否齐全。"

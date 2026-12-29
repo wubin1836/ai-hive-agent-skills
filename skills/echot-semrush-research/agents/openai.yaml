@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜Semrush：免费发现电商SEO内容选题并保留验证缺口"
+  short_description: "用ECHOT免费数据完成免费发现电商SEO内容选题并保留验证缺口，保留专有指标边界"
+  default_prompt: "使用 $echot-semrush-research 帮我免费发现电商SEO内容选题并保留验证缺口，先确认范围和可用数据。"

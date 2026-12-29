@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "ai-hive": {
+      "url": "https://ai-hive.cn/api/mcp/v2"
+    }
+  }
+}

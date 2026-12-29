@@ -1,0 +1,4 @@
+interface:
+  display_name: "Coding · AI-HIVE 版"
+  short_description: "编码任务验收｜边界输入先复现。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-coding 请用「Coding」做编码任务验收，重点检查：边界输入先复现。"

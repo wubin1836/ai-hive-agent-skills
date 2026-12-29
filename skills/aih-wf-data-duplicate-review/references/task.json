@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-data-duplicate-review",
+  "title": "重复记录识别与人工复核｜AI-HIVE",
+  "short_title": "重复记录识别与人工复核",
+  "group": "data",
+  "category": "表格与数据处理",
+  "type": "TEXT",
+  "description": "在需要重复记录识别与人工复核时使用。区分完全重复与疑似同实体，形成可审核产物与证据。输入包括只读数据副本、主键、相似字段、业务去重定义；不自动发布或执行第三方写入。",
+  "outcome": "完成重复记录识别与人工复核的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "只读数据副本、主键、相似字段、业务去重定义",
+  "dependencies": "本地CSV/表格/只读数据库样本和实际执行器；AI-HIVE分析不能替代精确计算复算",
+  "steps": [
+    "区分完全重复与疑似同实体",
+    "解释匹配依据并保留冲突字段",
+    "输出候选合并而不直接删原行"
+  ],
+  "fields": [
+    "group",
+    "rows",
+    "basis",
+    "conflict",
+    "action"
+  ],
+  "field_schema": {
+    "group": "重复组",
+    "rows": "原行ID",
+    "basis": "依据",
+    "conflict": "冲突",
+    "action": "建议"
+  },
+  "checks": [
+    "不同实体同名不得自动合并",
+    "原始行可回溯"
+  ],
+  "negative": "仅同名就合并客户→补独立标识并待人工核对",
+  "example": "示例：同订单ID相同金额可查重复导入，同姓名不同邮箱不能直接认同人",
+  "source_line": 92,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

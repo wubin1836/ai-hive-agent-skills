@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-content-brand-voice",
+  "title": "品牌文案语气一致性校准｜AI-HIVE",
+  "short_title": "品牌文案语气一致性校准",
+  "group": "content",
+  "category": "图文内容与编辑",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要品牌文案语气一致性校准时使用。从样本提取句长称谓和证据用法，形成可审核产物与证据。输入包括已批准文案、目标渠道、禁用承诺、待改稿；不自动发布或执行第三方写入。",
+  "outcome": "完成品牌文案语气一致性校准的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "已批准文案、目标渠道、禁用承诺、待改稿",
+  "dependencies": "授权原稿与事实来源；配图生成另需可用 IMAGE 模型，发布需平台独立授权",
+  "steps": [
+    "从样本提取句长称谓和证据用法",
+    "逐条改写并解释偏离原因",
+    "保留价格事实与客户原话不能为统一口吻改事实"
+  ],
+  "fields": [
+    "rule",
+    "before",
+    "after",
+    "reason",
+    "exception"
+  ],
+  "field_schema": {
+    "rule": "语气规则",
+    "before": "原句",
+    "after": "改句",
+    "reason": "依据",
+    "exception": "保留例外"
+  },
+  "checks": [
+    "语气规则可举例",
+    "禁止机械加品牌名或关键词"
+  ],
+  "negative": "将严肃售后通知改成轻佻玩笑→按场景覆盖语气规则",
+  "example": "示例：品牌常用你但退款通知需明确主体与时限→清晰优先于俏皮",
+  "source_line": 19,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

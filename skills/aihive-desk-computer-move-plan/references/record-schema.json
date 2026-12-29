@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "电脑换机资料迁移与遗漏检查：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "source_path",
+    "target_path",
+    "status"
+  ]
+}

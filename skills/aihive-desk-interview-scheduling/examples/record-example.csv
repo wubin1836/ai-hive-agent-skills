@@ -1,0 +1,2 @@
+record_id,candidate_code,interview_start,interviewer_code,schedule_state,source_ref
+B10_DEMO_001,CANDIDATE_DEMO_01,2026-09-18T14:00:00+08:00,INTERVIEWER_DEMO_01,待确认,demo/面试空档.xlsx#空档!2

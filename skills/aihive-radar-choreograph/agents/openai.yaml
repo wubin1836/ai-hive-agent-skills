@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 多元素入场时间谱"
+  short_description: "多元素入场时间谱：将内容分组，控制主信息先到与交互可用时间，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-choreograph 制作多元素入场时间谱。先检查画面视觉层级和操作顺序是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 客户交付与二次修改包｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-handoff，为已确认的商品广告整理一个可审阅、可继续修改的交付目录。"

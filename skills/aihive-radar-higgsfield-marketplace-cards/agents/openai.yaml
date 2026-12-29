@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 电商商品卡套图"
+  short_description: "电商商品卡套图：将尺寸、用途、差异和包装清单各分配一张卡，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-higgsfield-marketplace-cards 制作电商商品卡套图。先检查SKU字段及展示位置是否齐全。"

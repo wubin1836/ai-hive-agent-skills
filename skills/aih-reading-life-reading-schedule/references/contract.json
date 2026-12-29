@@ -1,0 +1,20 @@
+{
+  "slug": "aih-reading-life-reading-schedule",
+  "title": "阅读计划分段",
+  "input": "页数章节和可用时长",
+  "critical_rule": "估时注明假设并可调整",
+  "fields": [
+    "章节",
+    "时间",
+    "目标"
+  ],
+  "family": "reading-life",
+  "dependency": "真实书目、用户笔记和明确偏好",
+  "substitution": "阅读规划与笔记，不含商业书摘版权库",
+  "products": [
+    "UB-D2003",
+    "UB-D4576"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-email-campaign-link-audit",
+  "title": "邮件链接审计",
+  "input": "草稿中的URL",
+  "critical_rule": "未实际访问不能标可用",
+  "fields": [
+    "链接",
+    "用途",
+    "检查",
+    "替代"
+  ],
+  "family": "email-campaign",
+  "dependency": "已许可订阅数据、产品材料；发送需另行批准",
+  "substitution": "邮件内容、名单检查与复盘，不含发送基础设施",
+  "products": [
+    "UB-D1944",
+    "UB-D1967",
+    "UB-D1977"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

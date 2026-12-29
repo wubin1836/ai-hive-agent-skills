@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 图片修改指令单"
+  short_description: "图片修改指令单：逐区标记可变内容、保护区及交界处理，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-image-edit 制作图片修改指令单。先检查原图与改动清单是否齐全。"

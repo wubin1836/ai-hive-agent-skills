@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 评论回复分流"
+  short_description: "处理评论回复分流，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-social-publishing-comment-triage，根据我提供的真实评论与政策完成评论回复分流，保留事实依据和未确定事项。"

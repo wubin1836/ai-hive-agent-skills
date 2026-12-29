@@ -1,0 +1,9 @@
+{
+  "request": "示例：品牌词被识别成同音词且词表已确认→更正品牌词但不改原时轴",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "产品图定外观，8秒自摄视频定运镜，6秒授权音频定节奏，不复制其人物",
+      "expected": [
+        "素材角色表",
+        "冲突决策",
+        "组合提示词",
+        "参考保留检查",
+        "素材多不等于更准；总量和时长需核实"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "20个参考都未标用途→先删冗余再分配角色",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

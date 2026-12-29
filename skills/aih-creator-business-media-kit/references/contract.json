@@ -1,0 +1,21 @@
+{
+  "slug": "aih-creator-business-media-kit",
+  "title": "媒体合作资料包",
+  "input": "真实受众和案例",
+  "critical_rule": "估计数据与平台导出分开",
+  "fields": [
+    "受众",
+    "案例",
+    "指标出处"
+  ],
+  "family": "creator-business",
+  "dependency": "真实可交付商品、受众数据、本人授权账号",
+  "substitution": "创作者资料与内容资产，不含支付、托管和商店账户",
+  "products": [
+    "UB-D1945",
+    "UB-D2090",
+    "UB-D2243"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

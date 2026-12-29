@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 单页网站交付规格"
+  short_description: "单页网站交付规格：列模块、链接去向、表单状态和移动布局，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-website-builder 制作单页网站交付规格。先检查产品事实和页面意图是否齐全。"

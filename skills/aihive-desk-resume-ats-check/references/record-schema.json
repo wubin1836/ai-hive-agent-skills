@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "简历ATS解析检查与字段丢失定位：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "resume_version",
+    "check_field",
+    "status"
+  ]
+}

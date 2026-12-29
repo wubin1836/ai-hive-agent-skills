@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 云渲染任务状态机"
+  short_description: "云渲染任务状态机：为受理、执行、回调和下载分别定义唯一键，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-remotion-saas 制作云渲染任务状态机。先检查队列和计费约束是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "标书制作·审查专家|全行业全流程标书助手 · AI-HIVE 版"
+  short_description: "标书交叉审查｜证照有效期逐项复核。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-biaoshuzhizuoshengchengshenchachachong 请用「标书制作·审查专家|全行业全流程标书助手」做标书交叉审查，重点检查：证照有效期逐项复核。"

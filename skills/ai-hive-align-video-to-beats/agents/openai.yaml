@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频卡点节奏复刻助手"
+  short_description: "当用户想依据授权音乐制作卡点视频，或学习参考视频的节奏切换方式时使用。结合实际音轨中的重拍、段落与能量变化标记剪辑锚点，"
+  default_prompt: "请使用 $ai-hive-align-video-to-beats。用这首已授权音乐和8段运动素材做20秒卡点，副歌第一拍落在跳跃最高点。"

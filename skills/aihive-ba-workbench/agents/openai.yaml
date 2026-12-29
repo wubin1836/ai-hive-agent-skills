@@ -1,0 +1,4 @@
+interface:
+  display_name: "商业分析超级工作台 （Business Analysis Super Workbench） · AI-HIVE 版"
+  short_description: "业务结构分析｜先定分析口径再解释。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-ba-workbench 请用「商业分析超级工作台 （Business Analysis Super Workbench）」做业务结构分析，重点检查：先定分析口径再解释。"

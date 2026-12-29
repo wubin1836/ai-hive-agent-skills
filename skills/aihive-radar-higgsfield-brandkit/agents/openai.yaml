@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 品牌视觉资产表"
+  short_description: "品牌视觉资产表：从重复出现的视觉元素提炼留白、字体与图形组合，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-higgsfield-brandkit 制作品牌视觉资产表。先检查已授权Logo、色板和成品是否齐全。"

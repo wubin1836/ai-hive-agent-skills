@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "12秒分成全景4秒、操作特写4秒、结果展示4秒，每段服务不同信息",
+      "expected": [
+        "分镜表",
+        "切点表",
+        "时间轴提示词",
+        "偏差记录",
+        "镜头总长一致，时间不重叠不留未知空白"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "要求30秒塞30个复杂镜头→删减或拆分",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

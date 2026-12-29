@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 示例数据脱敏"
+  short_description: "处理示例数据脱敏，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-developer-docs-example-redaction，根据我提供的文档样本完成示例数据脱敏，保留事实依据和未确定事项。"

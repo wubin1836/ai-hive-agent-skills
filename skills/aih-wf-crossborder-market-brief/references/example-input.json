@@ -1,0 +1,9 @@
+{
+  "request": "示例：有浏览热度但运费超过毛利→先验证本地履约可行性",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

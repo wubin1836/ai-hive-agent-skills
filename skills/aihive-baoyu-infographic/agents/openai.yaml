@@ -1,0 +1,4 @@
+interface:
+  display_name: "Baoyu Infographic · AI-HIVE 版"
+  short_description: "信息图布局｜图标含义与数值对应。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-baoyu-infographic 请用「Baoyu Infographic」做信息图布局，重点检查：图标含义与数值对应。"

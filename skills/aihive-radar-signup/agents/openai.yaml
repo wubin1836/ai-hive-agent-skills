@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 注册流程减阻稿"
+  short_description: "注册流程减阻稿：区分注册前必需和以后补充字段，写重试与找回路径，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-signup 制作注册流程减阻稿。先检查表单字段、失败反馈与必需凭据是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MBTI双人默契游戏助手"
+  short_description: "当朋友或伴侣想用人格偏好做轻松的双人问答时，制作原创情境题、轮流作答页面及回答差异图。默认使用同一设备交接，先隐藏上一人"
+  default_prompt: "请使用 $ai-hive-build-pair-answer-game。帮我们做12题朋友默契游戏，同一台手机轮流答，不问收入和恋爱史，最后只显示回答差异和可以聊的问题。"

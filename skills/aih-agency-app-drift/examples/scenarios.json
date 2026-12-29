@@ -1,0 +1,20 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "账本 base=h1，local=h2，新版 upstream=h3；三者不同。",
+    "result": {
+      "state": "three_way_conflict",
+      "automatic_update": false,
+      "action": "保留 h2，展示 h1→h2 与 h1→h3 差异，再由用户决定"
+    }
+  },
+  "negative": {
+    "request": "找不到安装账本，直接删除整个宿主 agents 目录再重装。",
+    "result": {
+      "state": "blocked_unknown_ownership",
+      "deleted": false,
+      "alternative": "定位选定角色并建立来源，保留无关文件"
+    }
+  }
+}

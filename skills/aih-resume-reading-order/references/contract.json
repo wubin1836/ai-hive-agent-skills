@@ -1,0 +1,21 @@
+{
+  "slug": "aih-resume-reading-order",
+  "title": "简历阅读顺序",
+  "input": "单栏简历或导出文本",
+  "critical_rule": "解析顺序与视觉顺序分开检查",
+  "fields": [
+    "文本位置",
+    "章节",
+    "顺序异常"
+  ],
+  "family": "resume",
+  "dependency": "文字材料即可；PDF排版另需文档工具",
+  "substitution": "简历内容与证据整理，不含招聘数据库或ATS商业评分引擎",
+  "products": [
+    "UB-D2099",
+    "UB-D2042",
+    "UB-D2050"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

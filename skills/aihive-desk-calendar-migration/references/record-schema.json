@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "日历搬家与重复日程核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "event_uid",
+    "recurrence_id",
+    "status"
+  ]
+}

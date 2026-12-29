@@ -1,0 +1,4 @@
+interface:
+  display_name: "塔罗体验活动主持助手"
+  short_description: "当用户组织塔罗或原创卡牌体验活动时，根据人数、时间和隐私边界制作轮次方案、主持口令与参与记录卡。参与者可只观察、跳过或不"
+  default_prompt: "请使用 $ai-hive-plan-card-reflection-salon。给12位成年朋友做50分钟卡牌体验活动，可以不说问题也不解释牌义，交主持稿、轮次和匿名打印卡。"

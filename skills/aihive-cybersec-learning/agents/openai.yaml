@@ -1,0 +1,4 @@
+interface:
+  display_name: "网安技能 · AI-HIVE 版"
+  short_description: "防护学习路径｜按防护目标列练习。交付：证据位置、必要性、风险分级及复核动作"
+  default_prompt: "$aihive-cybersec-learning 请用「网安技能」做防护学习路径，重点检查：按防护目标列练习。"

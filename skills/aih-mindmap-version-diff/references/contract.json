@@ -1,0 +1,19 @@
+{
+  "slug": "aih-mindmap-version-diff",
+  "title": "导图版本差异",
+  "input": "两版同一结构",
+  "critical_rule": "移动节点和删除节点区分",
+  "fields": [
+    "节点",
+    "变化",
+    "影响"
+  ],
+  "family": "mindmap",
+  "dependency": "文本笔记/提纲；图形导出可用本地渲染工具",
+  "substitution": "知识结构与图稿，不提供云端多人编辑服务",
+  "products": [
+    "UB-D1116"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-sales-crm-hygiene",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：已发报价但未确认需求，阶段取决正式定义而非邮件动作本身",
+      "expect": [
+        "不凭销售主观乐观自动升级",
+        "保护联系人信息"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "三个月无回复还标谈判中",
+      "expect": [
+        "建议复核而非删客户"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "authorship": "independently_written_task_workflow",
+  "created_on": "2026-11-25",
+  "selection": "editorial_extension_of_observed_workflow_domains_not_individual_popularity_verification",
+  "research_entrypoints": [
+    "https://skillhub.cn/enterprise-zone",
+    "https://skillhub.cn/skills?sortBy=score",
+    "https://skills.sh/"
+  ],
+  "research_dates": [
+    "2026-11-20",
+    "2026-11-25"
+  ],
+  "individual_downloads_verified": false,
+  "api_reference": "https://ai-hive.cn/api-guide.md",
+  "api_reference_checked_on": "2026-11-25",
+  "source_runtime_copied": false,
+  "prior_catalog_candidates": {
+    "slug": "aih-wf-engineering-code-review",
+    "title": "变更集风险驱动代码审查",
+    "candidates": [
+      {
+        "slug": "aih-hot-audio-silence-trim",
+        "title": "静音段审查",
+        "score": 0.0769
+      },
+      {
+        "slug": "aih-hot-code-float-compare",
+        "title": "数值容差审查",
+        "score": 0.0714
+      },
+      {
+        "slug": "aih-hot-ops-deployment-diff",
+        "title": "部署差异审查",
+        "score": 0.0714
+      }
+    ],
+    "review_flag": false,
+    "decision": "lexical_scan_only_no_uniqueness_guarantee"
+  },
+  "note": "热门方向不等于每条细分任务已有流量；未声称官方合作、同等产品能力或第三方认证。旧目录候选需要发布前人工决定升级或合并。"
+}

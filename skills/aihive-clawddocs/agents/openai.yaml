@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clawdbot Documentation Expert · AI-HIVE 版"
+  short_description: "按安装版本查使用文档｜对照客户端版本核验文档。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-clawddocs 请用「Clawdbot Documentation Expert」做按安装版本查使用文档，重点检查：对照客户端版本核验文档。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 多服务调用对照卡"
+  short_description: "多服务调用对照卡：分离第三方取数、模型加工与结果回写，列出每段数据去向，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-api-gateway 制作多服务调用对照卡。先检查接口说明和目标输入输出是否齐全。"

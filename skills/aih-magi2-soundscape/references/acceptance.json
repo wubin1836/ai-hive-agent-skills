@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "清晨花店保留近处剪枝声、远处街道声，不加无关欢呼",
+      "expected": [
+        "声场层表",
+        "空间关系",
+        "声音禁区",
+        "听检清单",
+        "发布模型承认复杂声场仍有限制，需实听"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "空旷房间出现未安排的人群声→删除无来源声层",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

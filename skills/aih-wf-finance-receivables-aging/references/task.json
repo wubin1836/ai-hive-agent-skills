@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-finance-receivables-aging",
+  "title": "应收账款账龄与核对｜AI-HIVE",
+  "short_title": "应收账款账龄与核对",
+  "group": "finance-ops",
+  "category": "财务与经营分析",
+  "type": "TEXT",
+  "description": "在需要应收账款账龄与核对时使用。按约定到期日而非开票日计算逾期，形成可审核产物与证据。输入包括发票、付款条款、到账、争议、基准日；不自动发布或执行第三方写入。",
+  "outcome": "完成应收账款账龄与核对的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "发票、付款条款、到账、争议、基准日",
+  "dependencies": "经授权的脱敏经营数据与精确计算工具；仅管理分析，不作投资、税务、审计或法律专业结论",
+  "steps": [
+    "按约定到期日而非开票日计算逾期",
+    "处理部分付款与冲销",
+    "给人工核对和许可内提醒草稿"
+  ],
+  "fields": [
+    "invoice",
+    "due",
+    "open",
+    "age",
+    "dispute"
+  ],
+  "field_schema": {
+    "invoice": "发票",
+    "due": "到期",
+    "open": "未收",
+    "age": "账龄",
+    "dispute": "争议"
+  },
+  "checks": [
+    "不自动催债或发信",
+    "争议款不能当确认坏账"
+  ],
+  "negative": "尚未到期就列严重逾期→按付款条款修正",
+  "example": "示例：1000已收400，账龄表仅剩600并保留部分付款记录",
+  "source_line": 204,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

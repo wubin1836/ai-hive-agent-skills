@@ -1,0 +1,22 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "100个注册只有20个完成首次调用，目标提高激活，暂无付费数据。",
+    "result": {
+      "baseline_activation": "20%",
+      "primary": "7日内首次成功调用率",
+      "experiment": "比较现有接入说明与任务型引导",
+      "payment_claim": "unknown",
+      "status": "draft_not_launched"
+    }
+  },
+  "negative": {
+    "request": "注册涨了就宣布广告带来付费翻倍。",
+    "result": {
+      "state": "insufficient_attribution",
+      "allowed_claim": "只能报告有证据的注册变化",
+      "paid_growth": "unknown"
+    }
+  }
+}

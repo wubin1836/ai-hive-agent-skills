@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费替代方案｜EchoTik：免费建立TikTok类目热点的可追溯基线"
+  short_description: "用ECHOT免费数据完成免费建立TikTok类目热点的可追溯基线，保留专有指标边界"
+  default_prompt: "使用 $echot-echotik-research 帮我免费建立TikTok类目热点的可追溯基线，先确认范围和可用数据。"

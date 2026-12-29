@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI看图猜画助手"
+  short_description: "当用户想让AI猜一张手绘图，或为你画我猜建立辅助判分流程时使用。先核对实际可用的图像理解能力，再根据用户画作提出候选词与"
+  default_prompt: "请使用 $ai-hive-judge-drawing-guesses。猜这张孩子自愿分享的动物画，先别看答案，再按我们的同义词规则判分。"

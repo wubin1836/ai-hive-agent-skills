@@ -1,0 +1,2 @@
+record_id,source_ref,sku,asset_ref,check_status
+DEMO-S23-001,DEMO:用户授权材料示例/S23#第1条,DEMO-SKU-BLUE,DEMO:素材示例#1,疑似错色待看图确认

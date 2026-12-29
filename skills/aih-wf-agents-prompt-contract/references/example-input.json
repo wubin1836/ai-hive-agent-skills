@@ -1,0 +1,9 @@
+{
+  "request": "示例：报价金额未知返回null而非0，避免下游误当免费",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

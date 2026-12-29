@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 语音邮件成稿"
+  short_description: "处理语音邮件成稿，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-dictation-email-draft，根据我提供的口述意图和收件背景完成语音邮件成稿，保留事实依据和未确定事项。"

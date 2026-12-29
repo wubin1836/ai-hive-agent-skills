@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序合盘五行对照与互补误区"
+  short_description: "星序合盘五行对照与互补误区，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-pair-five-elements，我们的五行能互补吗，星序图表实际能说明什么？"

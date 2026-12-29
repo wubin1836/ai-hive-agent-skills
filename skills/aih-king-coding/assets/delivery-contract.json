@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-coding",
+  "modes": {
+    "feature": {
+      "title": "需求到可运行功能",
+      "outputs": {
+        "artifact-1": "实现源码与差异",
+        "artifact-2": "运行及回归记录"
+      },
+      "checks": {
+        "check-1": "目标入口可实际完成业务并回读结果",
+        "check-2": "原有失败与本次回归分别记录"
+      }
+    },
+    "debug": {
+      "title": "复现到根因修复",
+      "outputs": {
+        "artifact-1": "根因与证据链",
+        "artifact-2": "修复差异或诊断结论",
+        "artifact-3": "复现及回归记录"
+      },
+      "checks": {
+        "check-1": "原始触发条件的前后行为可比较",
+        "check-2": "没有通过吞异常或删断言伪装修复"
+      }
+    },
+    "refactor": {
+      "title": "兼容性重构与性能",
+      "outputs": {
+        "artifact-1": "兼容矩阵与代码差异",
+        "artifact-2": "同口径前后比较"
+      },
+      "checks": {
+        "check-1": "旧调用者与边界数据仍满足行为合同",
+        "check-2": "性能提升不是减少数据或校验所得"
+      }
+    },
+    "release": {
+      "title": "交付接管与发布准备",
+      "outputs": {
+        "artifact-1": "可接续交接包",
+        "artifact-2": "构建及环境证据",
+        "artifact-3": "发布与回退说明"
+      },
+      "checks": {
+        "check-1": "接手者能凭记录重现启动过程",
+        "check-2": "发布、测试通过、设备验收没有混写"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

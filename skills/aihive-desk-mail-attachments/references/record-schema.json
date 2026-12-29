@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "邮件附件批量下载与来源登记：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "message_id",
+    "attachment_name",
+    "status"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文学术预审委员会 · AI-HIVE 版"
+  short_description: "论文模拟预审｜研究问题匹配方法。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-academic-pre-review-committee 请用「论文学术预审委员会」做论文模拟预审，重点检查：研究问题匹配方法。"

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "interview-positive",
+    "mode": "interview",
+    "kind": "positive",
+    "request": "准备一期节目",
+    "inputs": "受众、嘉宾公开背景、主题和时间",
+    "expected_artifacts": [
+      "节目提纲",
+      "采访及录音准备"
+    ],
+    "expected_checks": [
+      "问题服务主题",
+      "嘉宾资料有来源"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "interview-negative",
+    "mode": "interview",
+    "kind": "negative",
+    "situation": "网上可见声音不等于获准克隆或剪接。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "transcript-positive",
+    "mode": "transcript",
+    "kind": "positive",
+    "request": "整理采访或多人录音",
+    "inputs": "原音、说话人、语言和转写范围",
+    "expected_artifacts": [
+      "带定位转写",
+      "说话人与章节"
+    ],
+    "expected_checks": [
+      "关键句能回听",
+      "不确定识别未被隐去"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "transcript-negative",
+    "mode": "transcript",
+    "kind": "negative",
+    "situation": "两人重叠说话不能强行归属一位。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "edit-positive",
+    "mode": "edit",
+    "kind": "positive",
+    "request": "缩短节目或去重录",
+    "inputs": "原音、目标长度和可删范围",
+    "expected_artifacts": [
+      "编辑工程与音频",
+      "时间映射及监听记录"
+    ],
+    "expected_checks": [
+      "观点不被拼成相反含义",
+      "章节跟最终音频一致"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "edit-negative",
+    "mode": "edit",
+    "kind": "negative",
+    "situation": "删犹豫可改善节奏，但不能删掉核心保留意见。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "release-positive",
+    "mode": "release",
+    "kind": "positive",
+    "request": "输出介绍、章节和节目文件",
+    "inputs": "终版音频、封面权利、链接及平台要求",
+    "expected_artifacts": [
+      "节目文件与介绍",
+      "章节及交付检查"
+    ],
+    "expected_checks": [
+      "时码可定位终版音频",
+      "未虚构收听量或平台发布"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "release-negative",
+    "mode": "release",
+    "kind": "negative",
+    "situation": "只交shownotes不能称节目音频已制作。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

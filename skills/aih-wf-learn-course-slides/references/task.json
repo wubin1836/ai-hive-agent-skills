@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-learn-course-slides",
+  "title": "课程讲义到幻灯片脚本｜AI-HIVE",
+  "short_title": "课程讲义到幻灯片脚本",
+  "group": "education",
+  "category": "教育课程与学习资源",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要课程讲义到幻灯片脚本时使用。按讲述顺序拆页面核心结论，形成可审核产物与证据。输入包括批准讲义、时长、受众、品牌规范、配图授权；不自动发布或执行第三方写入。",
+  "outcome": "完成课程讲义到幻灯片脚本的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "批准讲义、时长、受众、品牌规范、配图授权",
+  "dependencies": "可靠教材、学习者水平、授权内容；视频音频需实际媒体工具，不替代教师或资质认证",
+  "steps": [
+    "按讲述顺序拆页面核心结论",
+    "把详解放讲者备注而非挤满屏",
+    "为演示和练习预留页面及时间"
+  ],
+  "fields": [
+    "slide",
+    "headline",
+    "visual",
+    "notes",
+    "timing"
+  ],
+  "field_schema": {
+    "slide": "页码",
+    "headline": "结论",
+    "visual": "示意",
+    "notes": "讲者备注",
+    "timing": "时间"
+  },
+  "checks": [
+    "幻灯片脚本不等于已生成PPT",
+    "生成文件需实际工具验收"
+  ],
+  "negative": "纯文本被声称可编辑演示文稿已完成→据实交脚本",
+  "example": "示例：一页只解释一个流程节点，完整定义放备注供讲师补充",
+  "source_line": 196,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

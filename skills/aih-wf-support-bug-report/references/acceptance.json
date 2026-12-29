@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-support-bug-report",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：只在安卓某版上传失败，应记录版本和文件类型而非归咎网络",
+      "expect": [
+        "错误不可仅写不能用",
+        "不要求客户发送密码"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "让客户提供完整Token复现",
+      "expect": [
+        "改脱敏请求ID"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

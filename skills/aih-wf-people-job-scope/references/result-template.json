@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-people-job-scope",
+  "status": "draft",
+  "records": [
+    {
+      "outcome": null,
+      "must": null,
+      "learnable": null,
+      "conditions": null,
+      "draft": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

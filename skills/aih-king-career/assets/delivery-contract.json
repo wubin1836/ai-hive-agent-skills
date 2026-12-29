@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-career",
+  "modes": {
+    "target": {
+      "title": "职业方向与岗位筛选",
+      "outputs": {
+        "artifact-1": "岗位比较",
+        "artifact-2": "证据缺口与行动"
+      },
+      "checks": {
+        "check-1": "筛选理由可追溯",
+        "check-2": "不把职位宣传当真实待遇保证"
+      }
+    },
+    "resume": {
+      "title": "真实履历与简历",
+      "outputs": {
+        "artifact-1": "定向简历与求职信",
+        "artifact-2": "事实核对"
+      },
+      "checks": {
+        "check-1": "必要条件无证据时如实标缺口",
+        "check-2": "排版不遮盖关键内容"
+      }
+    },
+    "portfolio": {
+      "title": "作品与项目讲述",
+      "outputs": {
+        "artifact-1": "作品案例包",
+        "artifact-2": "权利与贡献说明"
+      },
+      "checks": {
+        "check-1": "贡献归属清晰",
+        "check-2": "演示与真实上线状态区分"
+      }
+    },
+    "interview": {
+      "title": "面试与机会决策",
+      "outputs": {
+        "artifact-1": "面试练习与反馈",
+        "artifact-2": "条款比较或沟通稿"
+      },
+      "checks": {
+        "check-1": "故事来自真实经历",
+        "check-2": "法律/税务疑问转专业确认"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

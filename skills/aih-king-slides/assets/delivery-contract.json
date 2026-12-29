@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-slides",
+  "modes": {
+    "story": {
+      "title": "演示叙事",
+      "outputs": {
+        "artifact-1": "逐页叙事与讲述备注",
+        "artifact-2": "证据索引"
+      },
+      "checks": {
+        "check-1": "页间逻辑支持目标",
+        "check-2": "不用页数凑完整性"
+      }
+    },
+    "build": {
+      "title": "可编辑演示制作",
+      "outputs": {
+        "artifact-1": "实际演示源文件",
+        "artifact-2": "逐页预览"
+      },
+      "checks": {
+        "check-1": "格式真实且声明的元素可编辑",
+        "check-2": "每页经过渲染检查"
+      }
+    },
+    "revise": {
+      "title": "旧稿改版",
+      "outputs": {
+        "artifact-1": "改版文件",
+        "artifact-2": "内容及版式差异"
+      },
+      "checks": {
+        "check-1": "没有丢失需保留的事实和备注",
+        "check-2": "数值更新有来源"
+      }
+    },
+    "rehearse": {
+      "title": "汇报与交付验收",
+      "outputs": {
+        "artifact-1": "讲述与问答卡",
+        "artifact-2": "交付检查记录"
+      },
+      "checks": {
+        "check-1": "演讲承诺与证据一致",
+        "check-2": "媒体离线依赖明确"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

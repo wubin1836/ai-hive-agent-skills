@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-design-mobile-checkout",
+  "title": "移动端下单流程审查｜AI-HIVE",
+  "short_title": "移动端下单流程审查",
+  "group": "product-design",
+  "category": "产品与界面设计",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要移动端下单流程审查时使用。检查小屏触控和键盘遮挡，形成可审核产物与证据。输入包括移动页面、订单条件、输入字段、支付与返回规则；不自动发布或执行第三方写入。",
+  "outcome": "完成移动端下单流程审查的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "移动页面、订单条件、输入字段、支付与返回规则",
+  "dependencies": "真实页面与设计约束；UI实现/浏览器/可编辑设计文件需宿主实际工具，生成图不等于可运行界面",
+  "steps": [
+    "检查小屏触控和键盘遮挡",
+    "费用与必选项在确认前可见",
+    "保留返回编辑和支付未知状态恢复"
+  ],
+  "fields": [
+    "screen",
+    "issue",
+    "cost_visibility",
+    "recovery",
+    "test"
+  ],
+  "field_schema": {
+    "screen": "页面",
+    "issue": "问题",
+    "cost_visibility": "费用",
+    "recovery": "恢复",
+    "test": "验证"
+  },
+  "checks": [
+    "不自动完成真实订单",
+    "不使用隐藏费用或强制附加项"
+  ],
+  "negative": "默认勾选收费保险→改显式选择并显示价格",
+  "example": "示例：收起键盘后提交按钮可达，支付返回不清空已确认订单",
+  "source_line": 140,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

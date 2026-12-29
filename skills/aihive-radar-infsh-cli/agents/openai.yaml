@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 第三方模型CLI迁移表"
+  short_description: "第三方模型CLI迁移表：分离媒体输入、模型特有参数和输出路径，映射可替代环节，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-infsh-cli 制作第三方模型CLI迁移表。先检查脱敏命令与目标任务是否齐全。"

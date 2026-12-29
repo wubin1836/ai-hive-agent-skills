@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Memory · AI-HIVE 版"
+  short_description: "提取跨会话可用事实｜标出会话内与跨会话可见性。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-agent-memory 请用「Agent Memory」做提取跨会话可用事实，重点检查：标出会话内与跨会话可见性。"

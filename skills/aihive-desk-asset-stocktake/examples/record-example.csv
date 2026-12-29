@@ -1,0 +1,2 @@
+record_id,asset_id,book_location,counted_location,difference_type,source_ref
+B11_DEMO_001,ASSET_DEMO_001,A区,B区,位置不一致,demo/现场盘点.xlsx#盘点!2

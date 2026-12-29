@@ -1,0 +1,9 @@
+{
+  "request": "示例：净含量用批准数据，营销口号不能占用必要标识区域",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

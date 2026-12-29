@@ -1,0 +1,22 @@
+{
+  "slug": "aih-dictation-edit-commands",
+  "title": "口头删除指令",
+  "input": "带修改口令的转写",
+  "critical_rule": "先确认口令还是被引用内容",
+  "fields": [
+    "位置",
+    "口令",
+    "操作",
+    "依据"
+  ],
+  "family": "dictation",
+  "dependency": "原转写；从音频转写需ASR工具",
+  "substitution": "口述编辑与质检，不内置语音识别或系统输入法",
+  "products": [
+    "UB-D4191",
+    "UB-D1697",
+    "UB-D2611"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

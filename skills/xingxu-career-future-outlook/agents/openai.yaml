@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序事业前景预测与机会验证"
+  short_description: "星序事业前景预测与机会验证，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-career-future-outlook，请秦始皇帮我看事业前景，但要说明取决于什么。"

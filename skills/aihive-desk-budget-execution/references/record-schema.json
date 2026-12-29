@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "预算执行核对与超支明细：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "budget_item_id",
+    "currency",
+    "actual_amount",
+    "open_commitment",
+    "source_ref"
+  ]
+}

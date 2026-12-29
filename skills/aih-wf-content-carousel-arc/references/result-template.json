@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-content-carousel-arc",
+  "status": "draft",
+  "records": [
+    {
+      "page": null,
+      "headline": null,
+      "proof": null,
+      "visual": null,
+      "transition": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

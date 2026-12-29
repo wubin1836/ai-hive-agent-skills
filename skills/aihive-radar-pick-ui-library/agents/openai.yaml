@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · UI组件库比选"
+  short_description: "UI组件库比选：用最复杂交互筛掉不适用方案，再比较主题维护成本，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-pick-ui-library 制作UI组件库比选。先检查技术栈及关键控件需求是否齐全。"

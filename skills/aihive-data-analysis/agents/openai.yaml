@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Analysis · AI-HIVE 版"
+  short_description: "数据概览与异常解释｜列出过滤前后样本数。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-data-analysis 请用「Data Analysis」做数据概览与异常解释，重点检查：列出过滤前后样本数。"

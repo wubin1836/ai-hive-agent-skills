@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力 · Plan 模式改动范围审查"
+  short_description: "Plan 模式改动范围审查：先评估反重力开发计划的影响范围再决定是否执行"
+  default_prompt: "请用 $aihive-antigravity-plan-only 先评估反重力开发计划的影响范围再决定是否执行，先给可核对的方案。"

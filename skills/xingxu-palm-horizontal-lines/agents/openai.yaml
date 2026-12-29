@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序智慧线感情线与横纹对照"
+  short_description: "星序智慧线感情线与横纹对照，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-palm-horizontal-lines，智慧线感情线具体指哪一处，帮我在照片描述中区分。"

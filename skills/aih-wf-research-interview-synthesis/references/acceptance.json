@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-research-interview-synthesis",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：口头说愿付费与实际付款分开记录，不能混称购买意愿已验证",
+      "expect": [
+        "频次是样本内",
+        "不推断敏感身份"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "两人说方便就写大多数市场用户",
+      "expect": [
+        "限制为受访者"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

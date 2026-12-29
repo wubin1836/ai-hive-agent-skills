@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 中英混说排版"
+  short_description: "处理中英混说排版，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-dictation-bilingual-format，根据我提供的双语口述完成中英混说排版，保留事实依据和未确定事项。"

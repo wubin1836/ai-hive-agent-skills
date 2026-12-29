@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "日程冲突检查与空闲时段整理：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "event_a",
+    "event_b",
+    "overlap_minutes",
+    "status"
+  ]
+}

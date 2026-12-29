@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-sheets",
+  "modes": {
+    "model": {
+      "title": "业务工作簿搭建",
+      "outputs": {
+        "artifact-1": "实际工作簿",
+        "artifact-2": "字段与使用说明"
+      },
+      "checks": {
+        "check-1": "新增行能进入计算范围",
+        "check-2": "公式结果经真实引擎验证"
+      }
+    },
+    "formula": {
+      "title": "公式诊断与修复",
+      "outputs": {
+        "artifact-1": "公式差异与工作簿",
+        "artifact-2": "重算测试"
+      },
+      "checks": {
+        "check-1": "不是仅写公式字符串",
+        "check-2": "重复键策略明确"
+      }
+    },
+    "reconcile": {
+      "title": "逐笔对账",
+      "outputs": {
+        "artifact-1": "逐笔差异表",
+        "artifact-2": "数量与金额勾稽"
+      },
+      "checks": {
+        "check-1": "每条匹配可追原记录",
+        "check-2": "未匹配没有被删除掩盖"
+      }
+    },
+    "handoff": {
+      "title": "工作簿可用性交付",
+      "outputs": {
+        "artifact-1": "可用终稿",
+        "artifact-2": "回读和兼容报告"
+      },
+      "checks": {
+        "check-1": "文件可重开且计算状态明确",
+        "check-2": "无无关工作表被覆盖"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

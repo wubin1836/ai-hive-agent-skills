@@ -1,0 +1,4 @@
+interface:
+  display_name: "ArXiv Watcher · AI-HIVE 版"
+  short_description: "论文更新追踪｜论文新版本按编号归并。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-arxiv-watcher 请用「ArXiv Watcher」做论文更新追踪，重点检查：论文新版本按编号归并。"

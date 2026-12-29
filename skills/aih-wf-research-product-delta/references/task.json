@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-research-product-delta",
+  "title": "产品更新与版本差异简报｜AI-HIVE",
+  "short_title": "产品更新与版本差异简报",
+  "group": "research",
+  "category": "搜索研究与证据",
+  "type": "TEXT",
+  "description": "在需要产品更新与版本差异简报时使用。按新增变更移除分别列，形成可审核产物与证据。输入包括产品名、两个版本、官方发布说明、用户使用场景；不自动发布或执行第三方写入。",
+  "outcome": "完成产品更新与版本差异简报的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "产品名、两个版本、官方发布说明、用户使用场景",
+  "dependencies": "宿主实际可用的浏览器/搜索；引用可访问原始来源；AI-HIVE文字模型不等于搜索引擎",
+  "steps": [
+    "按新增变更移除分别列",
+    "把可用地区计划套餐与功能名一起核实",
+    "映射到具体迁移影响"
+  ],
+  "fields": [
+    "change",
+    "version",
+    "availability",
+    "impact",
+    "action"
+  ],
+  "field_schema": {
+    "change": "变化",
+    "version": "版本",
+    "availability": "可用性",
+    "impact": "影响",
+    "action": "迁移建议"
+  },
+  "checks": [
+    "预告不当已上线",
+    "截图只代表所见账号"
+  ],
+  "negative": "公测功能写全体用户可用→标开放范围",
+  "example": "示例：功能仅专业版测试，免费版用户先保留旧流程",
+  "source_line": 70,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

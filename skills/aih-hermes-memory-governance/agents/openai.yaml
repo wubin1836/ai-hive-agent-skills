@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hermes Agent 长期记忆与技能晋级"
+  short_description: "为 Hermes Agent 设计记忆保留、纠正和任务经验转技能的审核流程。用于长期助手治理，不默认保存秘密、敏感画像或"
+  default_prompt: "使用 $aih-hermes-memory-governance，根据我提供的材料完成Hermes Agent 长期记忆与技能晋级，区分实际结果、假设和未验证项。"

@@ -1,0 +1,2 @@
+record_id,seal_request_id,document_id,approved_copies,recorded_copies,source_ref
+B35_DEMO_001,SEALREQ_DEMO_001,DOC_DEMO_001,2,3,demo/用印登记.xlsx#登记!2

@@ -1,0 +1,7 @@
+{
+  "request": "给500mL杯子写一条20秒商品介绍，只有容量与开盖结构有资料，价格未知。",
+  "facts": {},
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

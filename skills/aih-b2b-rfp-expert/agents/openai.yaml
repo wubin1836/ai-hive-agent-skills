@@ -1,0 +1,4 @@
+interface:
+  display_name: "B2B 售前专家：需求与方案应答"
+  short_description: "将企业客户RFP或需求清单转成逐条可追踪的售前应答与试点方案。用于B2B方案准备，不代签合同、承诺未验证SLA或自动发销"
+  default_prompt: "使用 $aih-b2b-rfp-expert，根据我提供的材料完成B2B 售前专家：需求与方案应答，区分实际结果、假设和未验证项。"

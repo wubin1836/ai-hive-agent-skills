@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-supplier-brief",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：颜色按批准色卡在指定光源比对，不仅写高级蓝",
+      "expect": [
+        "没有标准的手感好标待确认",
+        "不代签采购合同"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "写无限次免费改样但未协商",
+      "expect": [
+        "列为待谈条款"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

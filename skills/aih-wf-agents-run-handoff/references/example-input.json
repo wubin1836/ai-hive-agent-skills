@@ -1,0 +1,9 @@
+{
+  "request": "示例：媒体已提交但未取结果，接力者只查taskId并检查文件",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

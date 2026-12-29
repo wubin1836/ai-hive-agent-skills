@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-browser-payment-boundary",
+  "title": "付款页面检查",
+  "decision": "只核订单摘要与支付状态；没有明确付款授权不点击支付或确认订阅。",
+  "group": "browser",
+  "category": "浏览器工作流",
+  "inputs": "明确页面、目标、获准操作、浏览器会话",
+  "workflow": "读当前页面；用稳定控件操作；提交前核对象；回读真实结果",
+  "mode": "TEXT",
+  "dependencies": "宿主浏览器控制能力；AI-HIVE文字API不提供浏览器会话",
+  "outputs": "页面与对象标识；实际操作记录；任务状态与回执；文件或截图及未完成项",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：只核订单摘要与支付状态；没有明确付款授权不点击支付或确认订阅。",
+    "negative": "若无法证明“只核订单摘要与支付状态；没有明确付款授权不点击支付或确认订阅。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

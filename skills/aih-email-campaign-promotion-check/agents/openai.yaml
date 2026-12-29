@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 促销邮件事实核对"
+  short_description: "处理促销邮件事实核对，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-email-campaign-promotion-check，根据我提供的价格与活动条款完成促销邮件事实核对，保留事实依据和未确定事项。"

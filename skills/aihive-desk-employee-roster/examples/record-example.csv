@@ -1,0 +1,2 @@
+record_id,employee_id,effective_date,department_code,employment_state,source_ref
+B07_DEMO_001,EMP_DEMO_001,2026-08-01,DEPT_DEMO_01,在职,demo/人员异动.csv#row=2

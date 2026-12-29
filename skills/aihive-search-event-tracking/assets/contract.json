@@ -1,0 +1,27 @@
+{
+  "events": {
+    "signup": {
+      "required": {
+        "event_id": "string",
+        "timestamp": "datetime",
+        "plan": "string"
+      },
+      "enums": {
+        "plan": [
+          "free",
+          "pro"
+        ]
+      },
+      "allow_extra": false
+    }
+  },
+  "identity_field": "event_id",
+  "expectations": [
+    {
+      "case_id": "signup-flow",
+      "event": "signup",
+      "min": 1,
+      "max": 1
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "capabilities": {
+    "models": {
+      "observed": true,
+      "result": "pass",
+      "http_status": 200,
+      "evidence_ref": "synthetic://models",
+      "details": {
+        "parsed_models": true
+      }
+    },
+    "inference": {
+      "observed": true,
+      "result": "pass",
+      "http_status": 200,
+      "evidence_ref": "synthetic://inference",
+      "details": {
+        "nonempty_output": true
+      }
+    },
+    "stream": {
+      "observed": true,
+      "result": "pass",
+      "http_status": 200,
+      "evidence_ref": "synthetic://stream",
+      "details": {
+        "delta_events": 2,
+        "terminal_event": true
+      }
+    },
+    "tools": {
+      "observed": true,
+      "result": "pass",
+      "http_status": 200,
+      "evidence_ref": "synthetic://tools",
+      "details": {
+        "tool_call_id": "call-demo",
+        "tool_result_call_id": "call-demo",
+        "final_answer": true
+      }
+    }
+  }
+}

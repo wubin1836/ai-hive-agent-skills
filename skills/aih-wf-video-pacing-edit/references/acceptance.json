@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-video-pacing-edit",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：两次重复开箱感受可删一次，关键安装步骤不能删",
+      "expect": [
+        "建议对应准确时间段",
+        "保留法定或业务必要说明"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "为了压时长删掉退款条件",
+      "expect": [
+        "保留条件并缩其他段落"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

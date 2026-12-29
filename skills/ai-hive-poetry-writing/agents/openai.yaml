@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI诗歌创作助手"
+  short_description: "提供主题、需要融入的文字、现代诗或指定诗体、情绪与长度，帮助你得到原创诗稿、逐行修改候选、明确规则的藏头与字数核对；可选诗"
+  default_prompt: "请使用 $ai-hive-poetry-writing，根据我提供的材料完成任务，先说明缺少的必要条件。"

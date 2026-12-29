@@ -1,0 +1,61 @@
+{
+  "relationship": "同类热门能力的细分任务；不是原技能全文复制，也不声称新技能已有这些下载量。",
+  "observed_on": "2026-11-20",
+  "sources": [
+    {
+      "platform": "skills.sh",
+      "key": "/heygen-com/hyperframes/hyperframes",
+      "name": "hyperframes",
+      "metric": "installs_all_time_display",
+      "value": "1.6M",
+      "url": "https://skills.sh/heygen-com/hyperframes/hyperframes",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/heygen-com/hyperframes/hyperframes",
+      "name": "hyperframes",
+      "metric": "trending_display",
+      "value": "14.4K",
+      "url": "https://skills.sh/heygen-com/hyperframes/hyperframes",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/remotion-dev/skills/remotion-best-practices",
+      "name": "remotion-best-practices",
+      "metric": "installs_all_time_display",
+      "value": "868.1K",
+      "url": "https://skills.sh/remotion-dev/skills/remotion-best-practices",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/remotion-dev/skills/remotion-best-practices",
+      "name": "remotion-best-practices",
+      "metric": "trending_display",
+      "value": "8.4K",
+      "url": "https://skills.sh/remotion-dev/skills/remotion-best-practices",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "SkillHub",
+      "key": "@clawhub_ivangdavila/video-generation",
+      "name": "AI Video Generation",
+      "metric": "downloads",
+      "value": 220632,
+      "url": "https://skillhub.cn/skills/clawhub_ivangdavila/video-generation",
+      "listing_url": "https://api.skillhub.cn/api/skills?page=2&pageSize=100&sortBy=downloads&order=desc",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 一镜开箱数量核对"
+  short_description: "一镜开箱数量核对：在开箱演示中追踪套装配件及已取出物品"
+  default_prompt: "请用 $aihive-kling45-unpack 在开箱演示中追踪套装配件及已取出物品，先给可核对的方案。"

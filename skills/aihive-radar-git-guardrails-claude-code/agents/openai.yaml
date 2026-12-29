@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Git 操作保护演练"
+  short_description: "Git 操作保护演练：按可恢复性分类，设计模拟拦截与人工放行场景，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-git-guardrails-claude-code 制作Git 操作保护演练。先检查团队分支规则与自动化动作清单是否齐全。"

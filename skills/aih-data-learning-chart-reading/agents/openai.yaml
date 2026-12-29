@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 统计图阅读练习"
+  short_description: "处理统计图阅读练习，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-data-learning-chart-reading，根据我提供的实际图表完成统计图阅读练习，保留事实依据和未确定事项。"

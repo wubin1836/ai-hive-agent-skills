@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cheso创意助手 · AI-HIVE 版"
+  short_description: "创意多尺寸交付｜按终端给两种画幅。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-cheso 请用「Cheso创意助手」做创意多尺寸交付，重点检查：按终端给两种画幅。"

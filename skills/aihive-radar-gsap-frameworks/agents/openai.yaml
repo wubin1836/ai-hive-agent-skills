@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 多框架动效适配表"
+  short_description: "多框架动效适配表：划分浏览器专用逻辑、挂载和路由切换，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-gsap-frameworks 制作多框架动效适配表。先检查组件框架与渲染时机是否齐全。"

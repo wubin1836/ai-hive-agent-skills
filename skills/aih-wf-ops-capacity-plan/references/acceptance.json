@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-ops-capacity-plan",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：开发空闲不能自动替代必须由财务审核的工作",
+      "expect": [
+        "不把100%排满当稳健",
+        "不擅改个人日程"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "10人总工时够却只有1人会关键系统",
+      "expect": [
+        "以关键技能排约束"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

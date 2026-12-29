@@ -1,0 +1,22 @@
+{
+  "slug": "aih-support-knowledge-topic-tree",
+  "title": "客服知识主题树",
+  "input": "文档与真实问题",
+  "critical_rule": "按用户任务而非公司部门组织",
+  "fields": [
+    "主题",
+    "问题",
+    "文档",
+    "缺口"
+  ],
+  "family": "support-knowledge",
+  "dependency": "真实版本化文档、问题及权限",
+  "substitution": "知识整理与评测，不内置托管客服机器人",
+  "products": [
+    "UB-D1313",
+    "UB-D3326",
+    "UB-D3945"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

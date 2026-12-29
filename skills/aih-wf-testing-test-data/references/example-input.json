@@ -1,0 +1,9 @@
+{
+  "request": "示例：10个客户20单含一位无订单，外键仍有效且统计可预测",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

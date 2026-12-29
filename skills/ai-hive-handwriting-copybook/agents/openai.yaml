@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI字帖助手"
+  short_description: "用指定文字做可打印练字页，自己决定格子、字体和重复次数。 适用于AI字帖生成、名字练字字帖、田字格字帖。 使用实际可用的A"
+  default_prompt: "请使用 $ai-hive-handwriting-copybook，根据我提供的材料完成任务，先说明缺少的必要条件。"

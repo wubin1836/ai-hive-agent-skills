@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 购买阻力卡"
+  short_description: "购买阻力卡：区分信息不足、执行麻烦和风险顾虑，分别配证明材料，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-marketing-psychology 制作购买阻力卡。先检查访谈摘录是否齐全。"

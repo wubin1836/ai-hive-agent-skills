@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · GPU空转排查"
+  short_description: "处理GPU空转排查，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-compute-jobs-idle-diagnosis，根据我提供的实际利用率日志完成GPU空转排查，保留事实依据和未确定事项。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-crossborder-catalog-feed",
+  "title": "跨境商品Feed字段清洗｜AI-HIVE",
+  "short_title": "跨境商品Feed字段清洗",
+  "group": "crossborder",
+  "category": "跨境本地化与商品运营",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要跨境商品Feed字段清洗时使用。锁定主键并检测重复，形成可审核产物与证据。输入包括导出Feed、目标字段规范、SKU目录、错误回执；不自动发布或执行第三方写入。",
+  "outcome": "完成跨境商品Feed字段清洗的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "导出Feed、目标字段规范、SKU目录、错误回执",
+  "dependencies": "授权商品资料、目标国家语言和平台当前官方规则；无报关税务法律结论能力",
+  "steps": [
+    "锁定主键并检测重复",
+    "把缺字段格式错和业务不匹配分开",
+    "在副本修复后生成行级差异"
+  ],
+  "fields": [
+    "row",
+    "field",
+    "old_new",
+    "reason",
+    "validation"
+  ],
+  "field_schema": {
+    "row": "行标",
+    "field": "字段",
+    "old_new": "变更",
+    "reason": "原因",
+    "validation": "验证"
+  },
+  "checks": [
+    "不自动提交Feed",
+    "货币与价格单位不可静默换算"
+  ],
+  "negative": "缺GTIN就随机生成→标缺失并按官方允许方式处理",
+  "example": "示例：价格12.99 USD与人民币价格不能仅换货币代码",
+  "source_line": 55,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-slides-deck-export",
+  "title": "演示导出验收",
+  "decision": "源文件与PDF页数一致；字体、公式和链接检查，截图不代替可编辑文件。",
+  "group": "slides",
+  "category": "演示汇报与信息设计",
+  "inputs": "论点、数据来源、受众、演讲时长及现有素材",
+  "workflow": "先建立论证顺序；一页一个主要结论；图表对照来源；渲染检查溢出",
+  "mode": "TEXT",
+  "dependencies": "演示文稿制作与渲染工具；图片生成需另核IMAGE模型",
+  "outputs": "可编辑演示或页面蓝图；来源数据；讲解顺序；导出与渲染检查结果",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：源文件与PDF页数一致；字体、公式和链接检查，截图不代替可编辑文件。",
+    "negative": "若无法证明“源文件与PDF页数一致；字体、公式和链接检查，截图不代替可编辑文件。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

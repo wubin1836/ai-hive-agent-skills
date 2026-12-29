@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · n8n 流程草图与失败分支"
+  short_description: "n8n 流程草图与失败分支：逐节点标输入输出、重复事件键、人工审核和失败队列，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-n8n-workflow-automation 制作n8n 流程草图与失败分支。先检查触发样例、目标字段和异常策略是否齐全。"

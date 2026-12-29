@@ -1,0 +1,9 @@
+{
+  "request": "示例：取消后的任务收到旧进度事件不得重新显示运行中",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

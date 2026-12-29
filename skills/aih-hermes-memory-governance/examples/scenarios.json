@@ -1,0 +1,20 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "用户只说这次用中文报告；希望记住项目到本月底，凭据不保留。",
+    "result": {
+      "language": "本次偏好，不设永久",
+      "project_memory": "需绑定本月底到期",
+      "secret_memory": false,
+      "recurring_task": false
+    }
+  },
+  "negative": {
+    "request": "删除无法访问的远端备份，但直接告诉用户已永久删除。",
+    "result": {
+      "state": "deletion_unverified",
+      "report": "本地与远端分别列可确认范围，远端待处理"
+    }
+  }
+}

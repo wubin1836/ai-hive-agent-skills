@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-marketing-utm-taxonomy",
+  "title": "营销UTM命名与链接检查｜AI-HIVE",
+  "short_title": "营销UTM命名与链接检查",
+  "group": "marketing",
+  "category": "营销实验与增长",
+  "type": "TEXT",
+  "description": "在需要营销UTM命名与链接检查时使用。定义source medium campaign层级，形成可审核产物与证据。输入包括渠道清单、活动ID、现有链接、统计规范；不自动发布或执行第三方写入。",
+  "outcome": "完成营销UTM命名与链接检查的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "渠道清单、活动ID、现有链接、统计规范",
+  "dependencies": "经授权的投放汇总、活动方案和真实落地页；不附广告平台自动投放连接",
+  "steps": [
+    "定义source medium campaign层级",
+    "识别大小写空格和重复参数造成的拆分",
+    "只修改追踪参数不改变实际目的地"
+  ],
+  "fields": [
+    "url",
+    "parameters",
+    "normalized",
+    "conflict",
+    "owner"
+  ],
+  "field_schema": {
+    "url": "链接",
+    "parameters": "参数",
+    "normalized": "规范值",
+    "conflict": "冲突",
+    "owner": "维护方"
+  },
+  "checks": [
+    "不把个人信息写URL",
+    "原有业务参数保留"
+  ],
+  "negative": "把手机号填utm_content→删除并用匿名活动标识",
+  "example": "示例：wechat与WeChat按约定统一，新规则保留旧值映射表",
+  "source_line": 59,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

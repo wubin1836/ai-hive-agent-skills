@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜eBay Product Research / Terapeak：免费补充二手与收藏商品的需求场景"
+  short_description: "用ECHOT免费数据完成免费补充二手与收藏商品的需求场景，保留专有指标边界"
+  default_prompt: "使用 $echot-ebay-research-research 帮我免费补充二手与收藏商品的需求场景，先确认范围和可用数据。"

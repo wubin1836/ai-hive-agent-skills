@@ -1,0 +1,2 @@
+record_id,source_ref,sample_request_id,sku,shipment_status
+DEMO-S12-001,DEMO:用户授权材料示例/S12#第1条,DEMO-SAMPLE-01,DEMO-SKU-01,待寄送

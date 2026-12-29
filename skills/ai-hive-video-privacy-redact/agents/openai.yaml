@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI视频打码助手"
+  short_description: "给视频里的指定人脸、车牌或屏幕信息持续打码，检查移动中是否漏出。 适用于AI视频打码、视频人脸模糊、视频车牌遮挡。 使用实"
+  default_prompt: "请使用 $ai-hive-video-privacy-redact，根据我提供的材料完成任务，先说明缺少的必要条件。"

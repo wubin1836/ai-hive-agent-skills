@@ -1,0 +1,23 @@
+{
+  "id": "auto-showcase",
+  "slug": "aih-magi2-auto-showcase",
+  "title": "MAGI-2 汽车外观与座舱展示｜AI-HIVE",
+  "category": "行业与叙事应用",
+  "mode": "reference",
+  "inputs": "授权车辆图、型号配置、真实功能、拍摄环境",
+  "steps": [
+    "先核实车型与可见配置",
+    "低速或静态镜头优先保持车身几何",
+    "内外景分别核对仪表与按钮"
+  ],
+  "outputs": [
+    "车型卡",
+    "展示路线",
+    "配置镜头",
+    "几何QA"
+  ],
+  "check": "不展示危险驾驶，不捏造自动驾驶能力",
+  "negative": "普通车型生成不存在的自动驾驶功能→删除",
+  "example": "静止车辆从车身细节到内饰特写，屏幕内容按真实资料后期替换",
+  "uses_brief": true
+}

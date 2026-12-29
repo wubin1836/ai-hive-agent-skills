@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "收货核对与送货单差异：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "order_line_id",
+    "ordered_qty",
+    "delivered_qty",
+    "counted_qty",
+    "source_ref"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-creator-business-link-health",
+  "title": "主页链接健康表",
+  "input": "所有公开链接",
+  "critical_rule": "未访问只标待查",
+  "fields": [
+    "位置",
+    "URL",
+    "状态",
+    "影响"
+  ],
+  "family": "creator-business",
+  "dependency": "真实可交付商品、受众数据、本人授权账号",
+  "substitution": "创作者资料与内容资产，不含支付、托管和商店账户",
+  "products": [
+    "UB-D1945",
+    "UB-D2090",
+    "UB-D2243"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

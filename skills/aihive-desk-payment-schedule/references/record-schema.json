@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "付款排期整理与日期冲突表：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "payment_request_id",
+    "batch_date",
+    "currency",
+    "scheduled_amount",
+    "source_ref"
+  ]
+}

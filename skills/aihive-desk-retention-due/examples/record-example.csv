@@ -1,0 +1,2 @@
+record_id,retention_id,trigger_date,due_date,open_amount,source_ref
+B34_DEMO_001,RETENTION_DEMO_001,2025-09-20,2026-09-20,3000.00,demo/质保金台账.xlsx#明细!2

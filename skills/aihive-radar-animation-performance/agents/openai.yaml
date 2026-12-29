@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 交互动效性能预算"
+  short_description: "交互动效性能预算：按刷新率算帧预算，定位超过预算的绘制和布局，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-animation-performance 制作交互动效性能预算。先检查设备与逐帧轨迹是否齐全。"

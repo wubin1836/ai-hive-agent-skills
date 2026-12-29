@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序关系推进与节奏协商"
+  short_description: "星序关系推进与节奏协商，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-dating-pace，刚开始约会，想结合星序整理一个不会给压力的节奏。"

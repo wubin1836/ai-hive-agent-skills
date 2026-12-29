@@ -1,0 +1,21 @@
+{
+  "slug": "aih-speaking-filler-markup",
+  "title": "填充词可听标注",
+  "input": "真实音频或逐字稿",
+  "critical_rule": "没有时间码不假装听过",
+  "fields": [
+    "片段",
+    "词",
+    "频次",
+    "建议"
+  ],
+  "family": "speaking",
+  "dependency": "本人稿件；声学测量需音频和播放/分析工具",
+  "substitution": "演讲与练习反馈，不含实时发音识别评分服务",
+  "products": [
+    "UB-D2253",
+    "UB-D1502"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

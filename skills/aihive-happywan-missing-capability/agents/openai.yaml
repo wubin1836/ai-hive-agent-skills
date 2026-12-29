@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 未开放能力的替代方案｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-missing-capability，AI-HIVE 当前线路只有图生，没有编辑，先设计可行的重生成加后期方案。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜TikTok Creative Center：免费对照官方广告案例与自然内容"
+  short_description: "用ECHOT免费数据完成免费对照官方广告案例与自然内容，保留专有指标边界"
+  default_prompt: "使用 $echot-tiktok-creative-research 帮我免费对照官方广告案例与自然内容，先确认范围和可用数据。"

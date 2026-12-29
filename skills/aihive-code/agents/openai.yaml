@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code · AI-HIVE 版"
+  short_description: "小步实现需求｜保留公开接口约定。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-code 请用「Code」做小步实现需求，重点检查：保留公开接口约定。"

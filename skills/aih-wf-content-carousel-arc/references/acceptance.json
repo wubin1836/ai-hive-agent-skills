@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-content-carousel-arc",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：5步收纳法用封面加5步加检查页，复杂步骤才拆页",
+      "expect": [
+        "页数服从信息量",
+        "无证据结论不可包装为数据"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "为了凑十页重复同一卖点",
+      "expect": [
+        "减少页数而非换词填充"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

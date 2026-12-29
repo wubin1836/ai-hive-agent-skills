@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力 · Artifact 审批意见落地"
+  short_description: "Artifact 审批意见落地：把反重力产物上的零散批注变成可验证的改动"
+  default_prompt: "请用 $aihive-antigravity-artifact-comments 把反重力产物上的零散批注变成可验证的改动，先给可核对的方案。"

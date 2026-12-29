@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏攻略助手"
+  short_description: "游戏攻略助手：根据你的游戏名称版本、当前进度、资源、卡点和剧透偏好，整理分层提示、机制解释、资源选择比较和下一步任务卡。适用于游"
+  default_prompt: "请使用 $ai-hive-hobby-game-guide，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

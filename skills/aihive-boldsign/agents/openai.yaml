@@ -1,0 +1,4 @@
+interface:
+  display_name: "BoldSign · AI-HIVE 版"
+  short_description: "电子签署流程｜签署次序按角色。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-boldsign 请用「BoldSign」做电子签署流程，重点检查：签署次序按角色。"

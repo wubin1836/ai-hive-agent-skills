@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "床侧慢推至窗边，只展示参考照片可确认区域，不凭空生成门外空间",
+      "expected": [
+        "房型图谱",
+        "设施清单",
+        "镜头路线",
+        "误导检查",
+        "生成漫游不是测量级重建；房型不可混用"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "普通房生成为海景套房→判不合格",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

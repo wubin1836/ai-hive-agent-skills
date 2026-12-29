@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-people-onboarding-plan",
+  "title": "员工入职学习与权限计划｜AI-HIVE",
+  "short_title": "员工入职学习与权限计划",
+  "group": "people",
+  "category": "招聘与人才发展",
+  "type": "TEXT",
+  "description": "在需要员工入职学习与权限计划时使用。按首次独立任务倒排学习，形成可审核产物与证据。输入包括岗位职责、已有材料、导师、系统权限清单、试岗目标；不自动发布或执行第三方写入。",
+  "outcome": "完成员工入职学习与权限计划的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "岗位职责、已有材料、导师、系统权限清单、试岗目标",
+  "dependencies": "岗位相关标准、经同意的最小候选资料、组织批准政策；不自动做录用淘汰或敏感画像",
+  "steps": [
+    "按首次独立任务倒排学习",
+    "权限最小化并注明审批人",
+    "检查是否能用实际任务证明学会"
+  ],
+  "fields": [
+    "week",
+    "task",
+    "resource",
+    "permission",
+    "evidence"
+  ],
+  "field_schema": {
+    "week": "阶段",
+    "task": "任务",
+    "resource": "材料",
+    "permission": "权限",
+    "evidence": "成果"
+  },
+  "checks": [
+    "不默认开全部管理员权限",
+    "不自动建账号"
+  ],
+  "negative": "为了方便给新人生产全权→按任务申请最小权限",
+  "example": "示例：先在沙箱完成一次工单，再申请受限生产查看",
+  "source_line": 182,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

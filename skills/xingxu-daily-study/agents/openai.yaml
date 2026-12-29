@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序今日学习运与复习安排"
+  short_description: "星序今日学习运与复习安排，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-daily-study，今天只有一小时复习，结合星序学习提示怎么安排？"

@@ -1,0 +1,23 @@
+{
+  "id": "background-change",
+  "slug": "aih-magi2-background-change",
+  "title": "MAGI-2 视频场景与背景改版｜AI-HIVE",
+  "category": "编辑控制与交付",
+  "mode": "reference",
+  "inputs": "授权原片、目标场景、主体保护、光照要求",
+  "steps": [
+    "匹配地面透视与光线方向",
+    "保持主体动作不随背景改写",
+    "检查边缘遮挡阴影和反射"
+  ],
+  "outputs": [
+    "背景简报",
+    "光照匹配",
+    "保护主体",
+    "边缘检查"
+  ],
+  "check": "不能把合成背景冒充真实拍摄地点",
+  "negative": "人物脚下地面替换后漂浮→返修或改构图",
+  "example": "原片桌上摆杯，背景改成原创暖色室内，桌面接触阴影仍须合理",
+  "uses_brief": true
+}

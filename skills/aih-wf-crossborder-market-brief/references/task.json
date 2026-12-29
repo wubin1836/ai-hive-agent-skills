@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-crossborder-market-brief",
+  "title": "跨境目标市场进入简报｜AI-HIVE",
+  "short_title": "跨境目标市场进入简报",
+  "group": "crossborder",
+  "category": "跨境本地化与商品运营",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要跨境目标市场进入简报时使用。区分需求迹象与实际可服务市场，形成可审核产物与证据。输入包括具体品类、国家、预算约束、公开数据、竞争样本；不自动发布或执行第三方写入。",
+  "outcome": "完成跨境目标市场进入简报的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "具体品类、国家、预算约束、公开数据、竞争样本",
+  "dependencies": "授权商品资料、目标国家语言和平台当前官方规则；无报关税务法律结论能力",
+  "steps": [
+    "区分需求迹象与实际可服务市场",
+    "列语言物流渠道和资质依赖",
+    "按低成本验证顺序给进入实验"
+  ],
+  "fields": [
+    "market",
+    "evidence",
+    "constraints",
+    "test",
+    "stop"
+  ],
+  "field_schema": {
+    "market": "市场",
+    "evidence": "需求证据",
+    "constraints": "限制",
+    "test": "验证动作",
+    "stop": "停止条件"
+  },
+  "checks": [
+    "不将搜索热度当销售额",
+    "地区法规仅列待核来源"
+  ],
+  "negative": "一个爆款视频就推断市场规模→标单点信号",
+  "example": "示例：有浏览热度但运费超过毛利→先验证本地履约可行性",
+  "source_line": 56,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

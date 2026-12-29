@@ -1,0 +1,21 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "摘要任务允许 A/B，A 的预算每次0.02元，B为0.03元，余额0.025元；A返回429等待60秒。",
+    "result": {
+      "decision": "wait_60_seconds",
+      "fallback": "B 超过剩余预算，不启动",
+      "spent": "unknown",
+      "retry": "后续重查 A，当前不循环提交"
+    }
+  },
+  "negative": {
+    "request": "订单创建超时，立刻换模型再创建一次。",
+    "result": {
+      "decision": "reconcile_original_order",
+      "new_write": false,
+      "reason": "工具副作用可能已发生，回退模型不能消除重复订单风险"
+    }
+  }
+}

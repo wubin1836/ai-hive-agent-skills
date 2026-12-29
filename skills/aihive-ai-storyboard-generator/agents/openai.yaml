@@ -1,0 +1,4 @@
+interface:
+  display_name: "分镜脚本·分镜生成器与故事板 · AI-HIVE 版"
+  short_description: "分镜故事板转场｜分镜标注镜号。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-ai-storyboard-generator 请用「分镜脚本·分镜生成器与故事板」做分镜故事板转场，重点检查：分镜标注镜号。"

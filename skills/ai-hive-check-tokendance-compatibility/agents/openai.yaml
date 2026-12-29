@@ -1,0 +1,4 @@
+interface:
+  display_name: "TokenDance接口兼容检查助手"
+  short_description: "用于检查词元跳动请求迁移后的协议兼容性，而不是只比较接口地址。根据脱敏请求与真实响应样本构造普通输出、流式事件、工具调用"
+  default_prompt: "请使用 $ai-hive-check-tokendance-compatibility。检查这些词元跳动请求换端点后会不会影响流式和工具调用，给我离线夹具、检查脚本和不兼容字段表。"

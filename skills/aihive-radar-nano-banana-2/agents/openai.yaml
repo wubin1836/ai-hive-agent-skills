@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Nano Banana 2 多图参考卡"
+  short_description: "Nano Banana 2 多图参考卡：按主体、配色、构图给每张图分工，写冲突优先级，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-nano-banana-2 制作Nano Banana 2 多图参考卡。先检查已授权商品与风格图是否齐全。"

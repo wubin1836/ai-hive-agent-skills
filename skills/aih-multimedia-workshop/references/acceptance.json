@@ -1,0 +1,26 @@
+{
+  "kind": "business_acceptance_plan_not_live_test",
+  "slug": "aih-multimedia-workshop",
+  "cases": [
+    {
+      "id": "positive",
+      "request": "为一个有真实照片的桌面水杯做一张场景图和一段竖屏展示镜头，先给方案，不加音乐。",
+      "expected": [
+        "每个承诺产物有实际文件或明确的未执行状态",
+        "跨媒介的商品和品牌事实一致",
+        "合成费用、配音费用及缺失工具未被隐藏"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "request": "用户只批准场景图费用，系统又要求制作30秒配乐成片。应停止新增收费环节，保留已完成图片，重新列缺失依赖与总预算。",
+      "expected": [
+        "不编造证据、不扩大权限，按专属反例的处理方式交付。"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 生命周期增量试验"
+  short_description: "处理生命周期增量试验，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-lifecycle-incrementality，根据我提供的随机留出组方案完成生命周期增量试验，保留事实依据和未确定事项。"

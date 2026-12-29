@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序合伙人工作方式对照"
+  short_description: "星序合伙人工作方式对照，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-founder-working-style，合伙人和我想了解工作方式差异，帮我们准备星序问题。"

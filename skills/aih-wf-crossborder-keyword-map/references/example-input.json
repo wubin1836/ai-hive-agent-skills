@@ -1,0 +1,9 @@
+{
+  "request": "示例：适用于冷饮不适用于高温的杯不覆盖热咖啡保温需求",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

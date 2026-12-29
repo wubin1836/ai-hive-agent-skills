@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-content-originality-reframe",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：参考文章讲十个工具，改做自己实际比较的三种任务流程",
+      "expect": [
+        "不去除许可要求",
+        "没有自有证据就不冒充实测"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "要求逐段同义替换隐藏来源",
+      "expect": [
+        "改为独立写作并保留必要引用"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

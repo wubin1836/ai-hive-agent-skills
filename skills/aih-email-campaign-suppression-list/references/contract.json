@@ -1,0 +1,21 @@
+{
+  "slug": "aih-email-campaign-suppression-list",
+  "title": "退订与抑制名单",
+  "input": "退订记录和名单",
+  "critical_rule": "抑制优先于其他分组",
+  "fields": [
+    "地址引用",
+    "状态",
+    "排除原因"
+  ],
+  "family": "email-campaign",
+  "dependency": "已许可订阅数据、产品材料；发送需另行批准",
+  "substitution": "邮件内容、名单检查与复盘，不含发送基础设施",
+  "products": [
+    "UB-D1944",
+    "UB-D1967",
+    "UB-D1977"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

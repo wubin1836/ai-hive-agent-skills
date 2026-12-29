@@ -1,0 +1,36 @@
+{
+  "example_only": true,
+  "task": {
+    "source": "synthetic-old",
+    "candidate": "synthetic-new",
+    "scope": "模型与工具迁移评估",
+    "paid_test_authorized": false
+  },
+  "matrix": [
+    {
+      "operation": "chat",
+      "dimension": "text-response",
+      "status": "untested",
+      "reason": "仅文档声明，未获准样本"
+    },
+    {
+      "operation": "lookup",
+      "dimension": "call_id",
+      "status": "incompatible",
+      "reason": "合成合同B没有工具结果关联ID"
+    }
+  ],
+  "orphan_tasks": [
+    {
+      "original_job_id": "synthetic-old-job-1",
+      "state": "pending",
+      "readback_route": "旧账户正式只读查询入口，执行前发现实际工具",
+      "billing_status": "unsettled"
+    }
+  ],
+  "decision": {
+    "production_cutover": false,
+    "rollback": "保留原配置",
+    "can_exit_old_provider": false
+  }
+}

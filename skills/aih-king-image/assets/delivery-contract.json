@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-image",
+  "modes": {
+    "create": {
+      "title": "原创生图",
+      "outputs": {
+        "artifact-1": "真实图片或明确未生成的简报",
+        "artifact-2": "约束及版本记录"
+      },
+      "checks": {
+        "check-1": "每个交付路径可打开且像素规格符合用途",
+        "check-2": "关键文字和主体数量逐项核对"
+      }
+    },
+    "edit": {
+      "title": "保真局部编辑",
+      "outputs": {
+        "artifact-1": "编辑后图片",
+        "artifact-2": "原图对应与改动清单"
+      },
+      "checks": {
+        "check-1": "指定区域以外关键事实保持一致",
+        "check-2": "修复推测与原始可见事实分开"
+      }
+    },
+    "series": {
+      "title": "成套视觉与尺寸适配",
+      "outputs": {
+        "artifact-1": "系列图组",
+        "artifact-2": "尺寸及一致性对照"
+      },
+      "checks": {
+        "check-1": "每图信息用途明确且不是仅换标题",
+        "check-2": "多比例输出无拉伸、切字和主体漂移"
+      }
+    },
+    "delivery": {
+      "title": "透明与生产交付",
+      "outputs": {
+        "artifact-1": "实际导出资产",
+        "artifact-2": "规格与回读报告"
+      },
+      "checks": {
+        "check-1": "棋盘格没有烘焙进所谓透明图片",
+        "check-2": "效果图与可生产图稿状态明确"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

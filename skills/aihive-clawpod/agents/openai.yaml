@@ -1,0 +1,4 @@
+interface:
+  display_name: "Clawpod · AI-HIVE 版"
+  short_description: "公开搜索与来源｜遇登录或限制停止读取。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-clawpod 请用「Clawpod」做公开搜索与来源，重点检查：遇登录或限制停止读取。"

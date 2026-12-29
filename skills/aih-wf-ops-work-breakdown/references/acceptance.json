@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-ops-work-breakdown",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：数据映射确认才能导入，界面文案可并行不必等导入完",
+      "expect": [
+        "工时为估计并注明依据",
+        "任务不能只有讨论一下"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "排上线早于安全验收",
+      "expect": [
+        "调整依赖关系"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

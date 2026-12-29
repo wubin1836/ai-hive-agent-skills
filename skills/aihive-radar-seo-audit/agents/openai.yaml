@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 技术SEO修复清单"
+  short_description: "技术SEO修复清单：按发现、抓取、收录三段定位断点，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-seo-audit 制作技术SEO修复清单。先检查站点地图和抓取记录是否齐全。"

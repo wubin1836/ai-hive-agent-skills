@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序水星线索与沟通习惯"
+  short_description: "星序水星线索与沟通习惯，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-mercury-communication，星序提到水星和表达，帮我练习把话说清楚。"

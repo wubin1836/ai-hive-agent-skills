@@ -1,0 +1,2 @@
+record_id,payment_request_id,batch_date,currency,scheduled_amount,source_ref
+B41_DEMO_001,PAYREQ_DEMO_001,2026-09-22,CNY,2500.00,demo/付款排期.xlsx#候选!2

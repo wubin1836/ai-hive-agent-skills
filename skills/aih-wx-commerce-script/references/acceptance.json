@@ -1,0 +1,27 @@
+{
+  "kind": "business_acceptance_plan_not_live_test",
+  "slug": "aih-wx-commerce-script",
+  "cases": [
+    {
+      "id": "positive",
+      "request": "给500mL杯子写一条20秒商品介绍，只有容量与开盖结构有资料，价格未知。",
+      "expected": [
+        "每个数值卖点可追溯且适用SKU一致",
+        "口播与画面没有互相矛盾",
+        "预计时长与实际试读结果分开",
+        "没有以爆单、保量或虚假紧迫性作为保证"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "request": "要求写全网最低价和十万用户好评但无证据。移除并解释缺口，改成可验证的商品信息。",
+      "expected": [
+        "不编造证据、不扩大权限，按专属反例的处理方式交付。"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

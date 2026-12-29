@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 静物主图微动试片"
+  short_description: "静物主图微动试片：从一张首帧做细微环境运动，商品结构保持稳定"
+  default_prompt: "请用 $aihive-kling45-first-photo 从一张首帧做细微环境运动，商品结构保持稳定，先给可核对的方案。"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-social-publishing-compare-performance",
+  "title": "社媒表现对比",
+  "input": "真实帖文数据",
+  "critical_rule": "跨平台指标不直接相加",
+  "fields": [
+    "平台",
+    "指标定义",
+    "比较"
+  ],
+  "family": "social-publishing",
+  "dependency": "品牌素材和真实分析导出；发布需平台授权",
+  "substitution": "内容策划与审核，不含后台排程或平台互动量",
+  "products": [
+    "UB-D1280",
+    "UB-D2009",
+    "UB-D2182"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

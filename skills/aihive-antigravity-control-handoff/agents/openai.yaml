@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力 · Remote Control 值班交接"
+  short_description: "Remote Control 值班交接：远程接管本机任务时确认设备状态、待批动作和退出方式"
+  default_prompt: "请用 $aihive-antigravity-control-handoff 远程接管本机任务时确认设备状态、待批动作和退出方式，先给可核对的方案。"

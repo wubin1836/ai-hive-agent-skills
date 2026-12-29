@@ -1,0 +1,4 @@
+interface:
+  display_name: "故事视频：镜头连续性与素材交付"
+  short_description: "围绕故事视频：镜头连续性与素材交付，交付明确流程、真实依据和可检查产物"
+  default_prompt: "请用 $aih-market-story-shot-pipeline 完成我给出的任务，说明事实依据、实际验证和未完成项。"

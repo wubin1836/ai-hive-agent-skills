@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序三庭五眼与照片比例术语"
+  short_description: "星序三庭五眼与照片比例术语，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-face-proportion-terms，三庭五眼是什么，帮我理解但不要给脸打分。"

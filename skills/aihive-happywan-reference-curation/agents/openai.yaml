@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 多角色多商品一致性｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-reference-curation，两名演员拿不同颜色的耳机入镜，镜头切换后仍保留各自分配。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-search-query-gap",
+  "title": "店内搜索零结果与导航修复｜AI-HIVE",
+  "short_title": "店内搜索零结果与导航修复",
+  "group": "commerce-ops",
+  "category": "电商经营与运营",
+  "type": "TEXT",
+  "description": "在需要店内搜索零结果与导航修复时使用。归类别名规格与真实无货需求，形成可审核产物与证据。输入包括匿名搜索词、结果数量、点击、在售商品目录；不自动发布或执行第三方写入。",
+  "outcome": "完成店内搜索零结果与导航修复的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "匿名搜索词、结果数量、点击、在售商品目录",
+  "dependencies": "经授权的订单库存及经营导出；可用表格或SQL执行器；不附平台后台凭据",
+  "steps": [
+    "归类别名规格与真实无货需求",
+    "只给存在商品建立同义映射",
+    "将缺品需求单独输出给选品而非伪造结果"
+  ],
+  "fields": [
+    "query",
+    "intent",
+    "match",
+    "fix",
+    "unmet"
+  ],
+  "field_schema": {
+    "query": "搜索词",
+    "intent": "意图",
+    "match": "真实商品",
+    "fix": "导航修复",
+    "unmet": "缺口"
+  },
+  "checks": [
+    "同义词不能跨不兼容规格",
+    "不欺骗用户有货"
+  ],
+  "negative": "用户搜替换滤芯却导向不适配型号→保持无匹配并解释",
+  "example": "示例：便携水杯可映射保温杯前先确认用户是否要求保温属性",
+  "source_line": 45,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

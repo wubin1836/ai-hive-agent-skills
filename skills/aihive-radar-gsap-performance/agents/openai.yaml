@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 动画掉帧诊断卡"
+  short_description: "动画掉帧诊断卡：拆主线程、布局和绘制耗时，优先改高成本属性，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-gsap-performance 制作动画掉帧诊断卡。先检查性能轨迹和卡顿位置是否齐全。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-data-reconciliation",
+  "title": "两份报表差异对账｜AI-HIVE",
+  "short_title": "两份报表差异对账",
+  "group": "data",
+  "category": "表格与数据处理",
+  "type": "TEXT",
+  "description": "在需要两份报表差异对账时使用。先统一统计范围与精度，形成可审核产物与证据。输入包括两表、匹配键、时间和币种口径、已知时差；不自动发布或执行第三方写入。",
+  "outcome": "完成两份报表差异对账的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "两表、匹配键、时间和币种口径、已知时差",
+  "dependencies": "本地CSV/表格/只读数据库样本和实际执行器；AI-HIVE分析不能替代精确计算复算",
+  "steps": [
+    "先统一统计范围与精度",
+    "按键找仅左仅右和值差",
+    "把时差汇率和真异常分开解释"
+  ],
+  "fields": [
+    "key",
+    "left",
+    "right",
+    "delta",
+    "reason"
+  ],
+  "field_schema": {
+    "key": "匹配键",
+    "left": "左值",
+    "right": "右值",
+    "delta": "差额",
+    "reason": "原因状态"
+  },
+  "checks": [
+    "总差额应等于明细差额汇总",
+    "不能强平账"
+  ],
+  "negative": "缺一笔就补造金额使总数相等→标未匹配",
+  "example": "示例：订单跨午夜入账可能是时间口径差，需保留两侧时间戳",
+  "source_line": 93,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

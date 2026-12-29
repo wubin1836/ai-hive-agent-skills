@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-sales-winloss-analysis",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：客户明确缺本地部署则为适配问题，不应简单增加折扣",
+      "expect": [
+        "不把未回复都算价格贵",
+        "不以单例代表市场"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "销售猜竞品便宜就当确定原因",
+      "expect": [
+        "标未验证假设"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

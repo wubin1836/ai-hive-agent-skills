@@ -1,0 +1,4 @@
+interface:
+  display_name: "AgentMail · AI-HIVE 版"
+  short_description: "代理邮箱任务分派｜同事件回复防循环。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-agentmail 请用「AgentMail」做代理邮箱任务分派，重点检查：同事件回复防循环。"

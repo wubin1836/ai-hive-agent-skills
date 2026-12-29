@@ -1,0 +1,20 @@
+{
+  "slug": "aih-qa-automation-sandbox-payment",
+  "title": "支付模拟场景",
+  "input": "测试支付环境",
+  "critical_rule": "未确认沙盒不得发支付请求",
+  "fields": [
+    "场景",
+    "测试参数",
+    "断言"
+  ],
+  "family": "qa-automation",
+  "dependency": "被授权测试环境、角色与数据",
+  "substitution": "测试方案和可用环境内执行，不含跨浏览器云测试基础设施",
+  "products": [
+    "UB-D4053",
+    "UB-D2281"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

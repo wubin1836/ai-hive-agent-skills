@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI背诵检查助手"
+  short_description: "把你背出来或默写的内容和原文逐句核对，只重练真正遗漏的部分。 适用于AI检查背诵、背书漏字检查、默写对照原文。 使用实际可"
+  default_prompt: "请使用 $ai-hive-recitation-check，根据我提供的材料完成任务，先说明缺少的必要条件。"

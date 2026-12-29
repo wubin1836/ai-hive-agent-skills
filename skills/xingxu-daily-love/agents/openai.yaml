@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序今日爱情运势与沟通准备"
+  short_description: "星序今日爱情运势与沟通准备，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-daily-love，今天爱情分高，我能做什么比较合适而不冒进？"

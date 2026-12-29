@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-docs-policy-diff",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：审批从经理变总监是流程变化，需调整负责人而非只是文案",
+      "expect": [
+        "无原版不声称完整比较",
+        "引用可定位"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "仅改标点就宣称责任改变",
+      "expect": [
+        "归为格式变化"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

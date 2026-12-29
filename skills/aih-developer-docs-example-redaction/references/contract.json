@@ -1,0 +1,20 @@
+{
+  "slug": "aih-developer-docs-example-redaction",
+  "title": "示例数据脱敏",
+  "input": "文档样本",
+  "critical_rule": "保留格式不保留真实身份",
+  "fields": [
+    "字段",
+    "敏感类",
+    "替代"
+  ],
+  "family": "developer-docs",
+  "dependency": "实际接口定义、版本和可运行示例",
+  "substitution": "文档与示例审查，不含文档托管/在线搜索服务",
+  "products": [
+    "UB-D2581",
+    "UB-D1399"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

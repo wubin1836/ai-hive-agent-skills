@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-sales-handoff-success",
+  "title": "销售到交付客户成功交接｜AI-HIVE",
+  "short_title": "销售到交付客户成功交接",
+  "group": "sales",
+  "category": "销售与CRM",
+  "type": "TEXT",
+  "description": "在需要销售到交付客户成功交接时使用。对照合同与口头承诺找偏差，形成可审核产物与证据。输入包括已签范围、客户目标、承诺清单、未决风险、联系人权限；不自动发布或执行第三方写入。",
+  "outcome": "完成销售到交付客户成功交接的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "已签范围、客户目标、承诺清单、未决风险、联系人权限",
+  "dependencies": "经许可的线索和公开企业资料、已批准产品与报价；不自动外联，不推断敏感个人属性",
+  "steps": [
+    "对照合同与口头承诺找偏差",
+    "将成功指标和验收责任转成计划",
+    "敏感联系人只给必要接手人"
+  ],
+  "fields": [
+    "commitment",
+    "scope",
+    "metric",
+    "risk",
+    "owner"
+  ],
+  "field_schema": {
+    "commitment": "承诺",
+    "scope": "签约范围",
+    "metric": "成功指标",
+    "risk": "风险",
+    "owner": "负责人"
+  },
+  "checks": [
+    "不把未批准赠送功能当交付义务",
+    "冲突升级确认"
+  ],
+  "negative": "口头无限支持写成交付既定范围→标合同冲突",
+  "example": "示例：客户期望上线一周见效但合同只约定部署，交接需显式校准",
+  "source_line": 164,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

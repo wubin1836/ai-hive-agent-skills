@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Browser · AI-HIVE 版｜网页连续操作"
+  short_description: "网页连续操作｜每步动作需有可见反馈。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-agent-browser-3 请用「Agent Browser」做网页连续操作，重点检查：每步动作需有可见反馈。"

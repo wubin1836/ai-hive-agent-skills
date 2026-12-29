@@ -1,0 +1,2 @@
+record_id,source_ref,portfolio_page,target_url,status
+P25-DEMO-001,synthetic://personal/P25/source-001,3,https://example.invalid/demo-portfolio,pending_review

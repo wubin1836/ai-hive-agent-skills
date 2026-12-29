@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 室内配色简报"
+  short_description: "处理室内配色简报，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-interior-color-material，根据我提供的实际光线和材料完成室内配色简报，保留事实依据和未确定事项。"

@@ -1,0 +1,23 @@
+{
+  "id": "two-speakers",
+  "slug": "aih-magi2-two-speakers",
+  "title": "MAGI-2 双人对话轮次编排｜AI-HIVE",
+  "category": "音画同步与声音设计",
+  "mode": "reference",
+  "inputs": "两位授权角色、台词归属、镜头关系、场景",
+  "steps": [
+    "用角色ID固定说话归属",
+    "避免重叠台词和无意义抢话",
+    "按反应镜头保留对话空间方向"
+  ],
+  "outputs": [
+    "角色台词映射",
+    "轮次",
+    "反应镜头",
+    "串音检查"
+  ],
+  "check": "不得把A台词分给B；检查多人互动错误",
+  "negative": "同一时间让两人说不同长句→错开轮次",
+  "example": "顾客问杯子容量，店员按真实规格回答，顾客点头而非代说答案",
+  "uses_brief": true
+}

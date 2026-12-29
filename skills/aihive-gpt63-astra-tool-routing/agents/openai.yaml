@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 工具误调用诊断"
+  short_description: "工具误调用诊断：解决模型在相似工具中选错读写路径的问题"
+  default_prompt: "请用 $aihive-gpt63-astra-tool-routing 解决模型在相似工具中选错读写路径的问题，先给可核对的方案。"

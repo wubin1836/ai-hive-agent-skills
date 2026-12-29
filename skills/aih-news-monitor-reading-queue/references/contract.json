@@ -1,0 +1,21 @@
+{
+  "slug": "aih-news-monitor-reading-queue",
+  "title": "研究阅读队列",
+  "input": "材料与研究问题",
+  "critical_rule": "优先级按任务而非标题煽动性",
+  "fields": [
+    "材料",
+    "问题",
+    "价值",
+    "顺序"
+  ],
+  "family": "news-monitor",
+  "dependency": "真实RSS或授权新闻材料；联网仅查公开来源",
+  "substitution": "单次简报与订阅设计，不含常驻抓取或实时告警平台",
+  "products": [
+    "UB-D1940",
+    "UB-D1441"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

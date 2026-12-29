@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-sales-demo-plan",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：沙箱导出成功只证明沙箱流程，不保证客户生产权限已配好",
+      "expect": [
+        "不能用录屏冒充实时",
+        "无功能不模拟已支持"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "客户要未上线集成就假装已接通",
+      "expect": [
+        "说明路线图不作现货承诺"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

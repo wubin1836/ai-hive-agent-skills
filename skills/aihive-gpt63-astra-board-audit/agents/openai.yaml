@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 董事会材料数字穿透"
+  short_description: "董事会材料数字穿透：查找演示稿、经营表和文字结论互相矛盾的地方"
+  default_prompt: "请用 $aihive-gpt63-astra-board-audit 查找演示稿、经营表和文字结论互相矛盾的地方，先给可核对的方案。"

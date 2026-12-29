@@ -1,0 +1,4 @@
+interface:
+  display_name: "你画我猜画板助手"
+  short_description: "当用户要制作本地你画我猜网页、同屏画板或朋友轮流画画小游戏时使用。把题目、画笔、倒计时和人工计分组织成明确回合，支持触屏"
+  default_prompt: "请使用 $ai-hive-build-local-drawing-game。做个平板上轮流玩的你画我猜画板，两队各五轮，每轮60秒，主持人手动计分。"

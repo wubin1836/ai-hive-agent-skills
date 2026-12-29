@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 录屏还原产品故障"
+  short_description: "录屏还原产品故障：把用户录屏转成工程师可复查的交互缺陷"
+  default_prompt: "请用 $aihive-gpt63-astra-screen-repro 把用户录屏转成工程师可复查的交互缺陷，先给可核对的方案。"

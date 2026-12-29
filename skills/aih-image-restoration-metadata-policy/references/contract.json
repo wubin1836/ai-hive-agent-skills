@@ -1,0 +1,22 @@
+{
+  "slug": "aih-image-restoration-metadata-policy",
+  "title": "照片元数据保留",
+  "input": "原片与交付副本",
+  "critical_rule": "公开副本可去地理隐私",
+  "fields": [
+    "字段",
+    "保留",
+    "移除",
+    "原因"
+  ],
+  "family": "image-restoration",
+  "dependency": "授权原图；实际修复需图像工具",
+  "substitution": "图像任务与验收，不内置超分辨率/修复模型",
+  "products": [
+    "UB-D1980",
+    "UB-D2035",
+    "UB-D1484"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

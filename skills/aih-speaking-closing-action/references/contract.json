@@ -1,0 +1,20 @@
+{
+  "slug": "aih-speaking-closing-action",
+  "title": "陈述结尾设计",
+  "input": "目标与已有内容",
+  "critical_rule": "结尾行动与内容承诺一致",
+  "fields": [
+    "回顾",
+    "行动",
+    "理由"
+  ],
+  "family": "speaking",
+  "dependency": "本人稿件；声学测量需音频和播放/分析工具",
+  "substitution": "演讲与练习反馈，不含实时发音识别评分服务",
+  "products": [
+    "UB-D2253",
+    "UB-D1502"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

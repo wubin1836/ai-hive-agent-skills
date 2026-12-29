@@ -1,0 +1,22 @@
+{
+  "slug": "aih-no-code-upload-constraints",
+  "title": "文件上传约束",
+  "input": "文件类别与用途",
+  "critical_rule": "类型大小与访问权限分别校验",
+  "fields": [
+    "类型",
+    "限额",
+    "归属",
+    "清理"
+  ],
+  "family": "no-code",
+  "dependency": "业务数据和角色；实际构建需选定运行环境",
+  "substitution": "应用设计与可用环境内实现，不提供平台运行时",
+  "products": [
+    "UB-D2105",
+    "UB-D1676",
+    "UB-D1668"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

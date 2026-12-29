@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序四化路径追问与现实核对"
+  short_description: "星序四化路径追问与现实核对，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-flight-path-question，某条四化路线我不懂，帮我向嬴政追问它的依据。"

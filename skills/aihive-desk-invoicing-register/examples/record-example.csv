@@ -1,0 +1,2 @@
+record_id,invoice_request_id,effective_invoice_amount,remaining_amount,currency,source_ref
+B27_DEMO_001,INVREQ_DEMO_001,1500.00,500.00,CNY,demo/开票结果.xlsx#结果!2

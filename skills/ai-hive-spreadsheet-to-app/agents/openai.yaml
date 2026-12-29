@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI表格转管理工具助手"
+  short_description: "提供脱敏样表、字段规则、查改流程、权限和保存要求，帮助你得到可新增查询修改记录的本地应用原型、导入导出、字段验证和测试。按"
+  default_prompt: "请使用 $ai-hive-spreadsheet-to-app，根据我提供的材料完成任务，先说明缺少的必要条件。"

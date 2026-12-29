@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 多角色研发分工表"
+  short_description: "多角色研发分工表：按不共享写目标划角色，指定冲突裁决与合并验证，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-subagent-driven-development 制作多角色研发分工表。先检查独立模块和写入范围是否齐全。"

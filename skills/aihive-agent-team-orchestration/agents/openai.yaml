@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Team Orchestration · AI-HIVE 版"
+  short_description: "多角色交接编排｜每步只交必要字段。交付：流程节点表、交接示例、失败恢复和人工确认点"
+  default_prompt: "$aihive-agent-team-orchestration 请用「Agent Team Orchestration」做多角色交接编排，重点检查：每步只交必要字段。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 文件化任务续接包"
+  short_description: "文件化任务续接包：拆出待办、事实和进度三张表，写下重启后的第一步，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-planning-with-files 制作文件化任务续接包。先检查任务目标、阶段记录与材料索引是否齐全。"

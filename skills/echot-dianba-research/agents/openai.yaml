@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜电霸/店霸：免费补充拼多多候选品的内容与消费场景证据"
+  short_description: "用ECHOT免费数据完成免费补充拼多多候选品的内容与消费场景证据，保留专有指标边界"
+  default_prompt: "使用 $echot-dianba-research 帮我免费补充拼多多候选品的内容与消费场景证据，先确认范围和可用数据。"

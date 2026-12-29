@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 表单字段最小化"
+  short_description: "处理表单字段最小化，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-forms-minimum-fields，根据我提供的字段与业务目的完成表单字段最小化，保留事实依据和未确定事项。"

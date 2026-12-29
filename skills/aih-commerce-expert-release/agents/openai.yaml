@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商专家团队：商品内容交付"
+  short_description: "将商品资料转为事实受控的详情文案、短视频脚本和素材简报，供电商专家团队交付。适用于一个SKU或明确批次，不自动上架或虚构"
+  default_prompt: "使用 $aih-commerce-expert-release，根据我提供的材料完成电商专家团队：商品内容交付，区分实际结果、假设和未验证项。"

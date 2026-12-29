@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-finance-expense-review",
+  "title": "报销材料完整性与政策检查｜AI-HIVE",
+  "short_title": "报销材料完整性与政策检查",
+  "group": "finance-ops",
+  "category": "财务与经营分析",
+  "type": "TEXT",
+  "description": "在需要报销材料完整性与政策检查时使用。按政策检查日期金额用途及附件，形成可审核产物与证据。输入包括批准报销政策、脱敏凭证、费用类型、审批范围；不自动发布或执行第三方写入。",
+  "outcome": "完成报销材料完整性与政策检查的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "批准报销政策、脱敏凭证、费用类型、审批范围",
+  "dependencies": "经授权的脱敏经营数据与精确计算工具；仅管理分析，不作投资、税务、审计或法律专业结论",
+  "steps": [
+    "按政策检查日期金额用途及附件",
+    "重复项仅标候选待核",
+    "输出补件清单不直接裁定违规"
+  ],
+  "fields": [
+    "expense",
+    "policy",
+    "missing",
+    "duplicate",
+    "next"
+  ],
+  "field_schema": {
+    "expense": "费用",
+    "policy": "条款",
+    "missing": "缺件",
+    "duplicate": "疑似重复",
+    "next": "补件"
+  },
+  "checks": [
+    "不能把疑似重复称欺诈",
+    "凭证不外发未经授权"
+  ],
+  "negative": "同金额两张票自动认定重复→核日期商户编号",
+  "example": "示例：同一天两次同额交通费可能真实发生，需票据标识与行程说明",
+  "source_line": 205,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

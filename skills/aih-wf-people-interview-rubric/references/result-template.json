@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-people-interview-rubric",
+  "status": "draft",
+  "records": [
+    {
+      "competency": null,
+      "question": null,
+      "anchor": null,
+      "evidence": null,
+      "uncertainty": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

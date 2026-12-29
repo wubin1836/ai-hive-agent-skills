@@ -1,0 +1,22 @@
+{
+  "slug": "aih-logo-system-color-contrast",
+  "title": "品牌配色对比",
+  "input": "颜色与文字场景",
+  "critical_rule": "对比检查基于实际颜色值",
+  "fields": [
+    "前景",
+    "背景",
+    "对比",
+    "建议"
+  ],
+  "family": "logo-system",
+  "dependency": "授权视觉资产；制作需图形工具",
+  "substitution": "视觉规范和工具内制作，不含一键专有Logo引擎",
+  "products": [
+    "UB-D1995",
+    "UB-D2020",
+    "UB-D2109"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

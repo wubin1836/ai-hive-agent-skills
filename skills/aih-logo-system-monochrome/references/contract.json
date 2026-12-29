@@ -1,0 +1,22 @@
+{
+  "slug": "aih-logo-system-monochrome",
+  "title": "单色标识方案",
+  "input": "授权标识",
+  "critical_rule": "单色版仍应保留识别结构",
+  "fields": [
+    "原版",
+    "单色",
+    "差异",
+    "用途"
+  ],
+  "family": "logo-system",
+  "dependency": "授权视觉资产；制作需图形工具",
+  "substitution": "视觉规范和工具内制作，不含一键专有Logo引擎",
+  "products": [
+    "UB-D1995",
+    "UB-D2020",
+    "UB-D2109"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

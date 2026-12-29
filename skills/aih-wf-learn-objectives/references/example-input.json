@@ -1,0 +1,9 @@
+{
+  "request": "示例：会清洗CSV需交可复现清洗结果及异常说明，而非解释CSV定义",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

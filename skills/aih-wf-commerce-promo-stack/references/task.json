@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-promo-stack",
+  "title": "促销叠加与到手价校验｜AI-HIVE",
+  "short_title": "促销叠加与到手价校验",
+  "group": "commerce-ops",
+  "category": "电商经营与运营",
+  "type": "TEXT",
+  "description": "在需要促销叠加与到手价校验时使用。明确各折扣顺序与互斥条件，形成可审核产物与证据。输入包括满减券规则、商品折扣、门槛、适用人群、舍入规则；不自动发布或执行第三方写入。",
+  "outcome": "完成促销叠加与到手价校验的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "满减券规则、商品折扣、门槛、适用人群、舍入规则",
+  "dependencies": "经授权的订单库存及经营导出；可用表格或SQL执行器；不附平台后台凭据",
+  "steps": [
+    "明确各折扣顺序与互斥条件",
+    "按边界购物车逐步计算",
+    "输出用户可理解的到手价及不适用场景"
+  ],
+  "fields": [
+    "cart",
+    "eligibility",
+    "steps",
+    "final",
+    "exception"
+  ],
+  "field_schema": {
+    "cart": "购物车",
+    "eligibility": "资格",
+    "steps": "计算链",
+    "final": "到手价",
+    "exception": "例外"
+  },
+  "checks": [
+    "计算可复算",
+    "不默认所有券可叠加"
+  ],
+  "negative": "只有新客可用却写人人到手价→注明资格并给普通价",
+  "example": "示例：100元先9折后满100减10，门槛按折后则不满足，不能直接算80",
+  "source_line": 40,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

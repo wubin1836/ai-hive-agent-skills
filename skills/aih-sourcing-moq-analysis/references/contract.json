@@ -1,0 +1,19 @@
+{
+  "slug": "aih-sourcing-moq-analysis",
+  "title": "最小起订量评估",
+  "input": "MOQ和需求预测",
+  "critical_rule": "不能用乐观预测掩盖库存",
+  "fields": [
+    "MOQ",
+    "需求区间",
+    "库存风险"
+  ],
+  "family": "sourcing",
+  "dependency": "真实规格、报价与供应商材料",
+  "substitution": "采购文件与报价比较，不提供供应商库存或采购代执行",
+  "products": [
+    "UB-D1133"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

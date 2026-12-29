@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-design-design-token",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：危险按钮使用语义danger，暗色主题单独核对文字与背景",
+      "expect": [
+        "不声称仅有色板就是设计系统",
+        "状态可区分"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "错误状态只靠红色且无文字",
+      "expect": [
+        "补非颜色线索"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

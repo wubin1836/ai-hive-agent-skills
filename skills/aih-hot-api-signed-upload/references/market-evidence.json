@@ -1,0 +1,39 @@
+{
+  "relationship": "同类热门能力的细分任务；不是原技能全文复制，也不声称新技能已有这些下载量。",
+  "observed_on": "2026-11-20",
+  "sources": [
+    {
+      "platform": "SkillHub",
+      "key": "@clawhub_byungkyu/api-gateway",
+      "name": "API Gateway",
+      "metric": "downloads",
+      "value": 159810,
+      "url": "https://skillhub.cn/skills/clawhub_byungkyu/api-gateway",
+      "listing_url": "https://api.skillhub.cn/api/skills?page=3&pageSize=100&sortBy=downloads&order=desc",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/prisma/skills/prisma-client-api",
+      "name": "prisma-client-api",
+      "metric": "installs_all_time_display",
+      "value": "439.1K",
+      "url": "https://skills.sh/prisma/skills/prisma-client-api",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/prisma/skills/prisma-client-api",
+      "name": "prisma-client-api",
+      "metric": "trending_display",
+      "value": "2.0K",
+      "url": "https://skills.sh/prisma/skills/prisma-client-api",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    }
+  ]
+}

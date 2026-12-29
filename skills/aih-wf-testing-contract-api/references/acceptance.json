@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-testing-contract-api",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：data为null时客户端需明确失败或空态，不能访问字段崩溃",
+      "expect": [
+        "HTTP200不自动等于业务成功",
+        "样例不能替代全部schema"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "响应success=false仍判通过",
+      "expect": [
+        "修正业务断言"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

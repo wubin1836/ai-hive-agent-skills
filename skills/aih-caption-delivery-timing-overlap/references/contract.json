@@ -1,0 +1,22 @@
+{
+  "slug": "aih-caption-delivery-timing-overlap",
+  "title": "字幕时间重叠修正",
+  "input": "SRT或VTT",
+  "critical_rule": "修正不能移出原视频时长",
+  "fields": [
+    "段号",
+    "原时间",
+    "新时间",
+    "原因"
+  ],
+  "family": "caption-delivery",
+  "dependency": "SRT/VTT、视频时长；逐字回听需播放工具",
+  "substitution": "字幕编辑与质检，不含自动转写、翻译API或视频托管",
+  "products": [
+    "UB-D1264",
+    "UB-D1335",
+    "UB-D1297"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

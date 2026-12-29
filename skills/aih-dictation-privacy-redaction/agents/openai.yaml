@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 隐私片段脱敏"
+  short_description: "处理隐私片段脱敏，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-dictation-privacy-redaction，根据我提供的转写与发布范围完成隐私片段脱敏，保留事实依据和未确定事项。"

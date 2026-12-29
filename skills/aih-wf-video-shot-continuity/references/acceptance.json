@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-video-shot-continuity",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：上一镜右手拿杯下一镜左手且杯盖变色→分别标手位与产品身份问题",
+      "expect": [
+        "每个冲突有镜头定位",
+        "不能凭文本声称实拍检查通过"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "两个镜头产品容量不同",
+      "expect": [
+        "不能用转场掩盖事实差异"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

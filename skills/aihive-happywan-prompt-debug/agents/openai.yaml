@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 提示词冲突排查｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-prompt-debug，人物在切镜后拿错商品，检查素材编号与出场分配后修正引用。"

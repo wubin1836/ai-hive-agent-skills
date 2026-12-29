@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-data-metric-dictionary",
+  "title": "业务指标字典与冲突处理｜AI-HIVE",
+  "short_title": "业务指标字典与冲突处理",
+  "group": "data",
+  "category": "表格与数据处理",
+  "type": "TEXT",
+  "description": "在需要业务指标字典与冲突处理时使用。查同名异义和异名同义，形成可审核产物与证据。输入包括多团队报表、指标名称、公式、数据源、负责人；不自动发布或执行第三方写入。",
+  "outcome": "完成业务指标字典与冲突处理的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "多团队报表、指标名称、公式、数据源、负责人",
+  "dependencies": "本地CSV/表格/只读数据库样本和实际执行器；AI-HIVE分析不能替代精确计算复算",
+  "steps": [
+    "查同名异义和异名同义",
+    "为每项固定粒度过滤时间与单位",
+    "保留争议版本待负责人裁定"
+  ],
+  "fields": [
+    "metric",
+    "formula",
+    "filters",
+    "owner",
+    "conflict"
+  ],
+  "field_schema": {
+    "metric": "指标",
+    "formula": "公式",
+    "filters": "过滤",
+    "owner": "负责人",
+    "conflict": "冲突"
+  },
+  "checks": [
+    "名称一致不代表口径一致",
+    "不擅自覆盖历史报表"
+  ],
+  "negative": "GMV含取消单与不含取消单被合成一列→保留版本",
+  "example": "示例：付款额与净收入分别列，退款处理方式写进字典",
+  "source_line": 98,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

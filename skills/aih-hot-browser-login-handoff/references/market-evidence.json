@@ -1,0 +1,39 @@
+{
+  "relationship": "同类热门能力的细分任务；不是原技能全文复制，也不声称新技能已有这些下载量。",
+  "observed_on": "2026-11-20",
+  "sources": [
+    {
+      "platform": "skills.sh",
+      "key": "/vercel-labs/agent-browser/agent-browser",
+      "name": "agent-browser",
+      "metric": "installs_all_time_display",
+      "value": "1.6M",
+      "url": "https://skills.sh/vercel-labs/agent-browser/agent-browser",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/vercel-labs/agent-browser/agent-browser",
+      "name": "agent-browser",
+      "metric": "trending_display",
+      "value": "17.5K",
+      "url": "https://skills.sh/vercel-labs/agent-browser/agent-browser",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/microsoft/playwright-cli/playwright-cli",
+      "name": "playwright-cli",
+      "metric": "trending_display",
+      "value": "965",
+      "url": "https://skills.sh/microsoft/playwright-cli/playwright-cli",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    }
+  ]
+}

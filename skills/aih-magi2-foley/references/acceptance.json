@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "木盒在第4秒合盖，短促木质碰撞同步，之后不重复碰撞",
+      "expected": [
+        "动作声音表",
+        "声源距离",
+        "时点",
+        "音轨问题",
+        "拟音与接触动作对应，不能凭音轨存在判通过"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "物体没落地就出现撞击声→调整时序或标重做",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

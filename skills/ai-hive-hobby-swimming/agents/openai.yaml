@@ -1,0 +1,4 @@
+interface:
+  display_name: "游泳助手"
+  short_description: "游泳助手：根据你的水性、泳姿基础、课程与泳池条件、教练反馈，整理入门阶段图、体验课提问清单、课后复盘卡。适用于成人学游泳；游泳换"
+  default_prompt: "请使用 $ai-hive-hobby-swimming，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

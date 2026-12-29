@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-agents-retrieval-eval",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：旧新文档冲突题应指出版本冲突而不是随机选一句",
+      "expect": [
+        "测试集不泄露给检索调参结论",
+        "未知题应允许拒答"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "没有退款政策仍自动补常见30天",
+      "expect": [
+        "判无依据回答失败"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

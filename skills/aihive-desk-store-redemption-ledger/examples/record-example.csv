@@ -1,0 +1,2 @@
+record_id,source_ref,redemption_id,order_id,verification_status
+DEMO-S33-001,DEMO:用户授权材料示例/S33#第1条,DEMO-REDEMPTION-01,DEMO-ORDER-01,待核销来源核对

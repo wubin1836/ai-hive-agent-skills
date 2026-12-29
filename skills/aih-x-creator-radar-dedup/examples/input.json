@@ -1,0 +1,30 @@
+{
+  "window_start": "2026-10-05T00:00:00+00:00",
+  "window_end": "2026-10-12T00:00:00+00:00",
+  "verified_handles": [
+    "demo_author"
+  ],
+  "posts": [
+    {
+      "id": "1",
+      "origin_id": "1",
+      "author": "demo_author",
+      "published_at": "2026-10-10T12:00:00+00:00",
+      "url": "https://x.com/demo_author/status/1"
+    },
+    {
+      "id": "2",
+      "origin_id": "1",
+      "author": "demo_author",
+      "published_at": "2026-10-11T12:00:00+00:00",
+      "url": "https://x.com/demo_author/status/2"
+    },
+    {
+      "id": "3",
+      "origin_id": "3",
+      "author": "demo_author",
+      "published_at": null,
+      "url": "https://x.com/demo_author/status/3"
+    }
+  ]
+}

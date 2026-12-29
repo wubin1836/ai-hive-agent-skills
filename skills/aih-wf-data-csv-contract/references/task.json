@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-data-csv-contract",
+  "title": "CSV字段与类型契约｜AI-HIVE",
+  "short_title": "CSV字段与类型契约",
+  "group": "data",
+  "category": "表格与数据处理",
+  "type": "TEXT",
+  "description": "在需要CSV字段与类型契约时使用。检测主键空值单位与日期歧义，形成可审核产物与证据。输入包括样本CSV、字段业务含义、编码分隔符、下游用途；不自动发布或执行第三方写入。",
+  "outcome": "完成CSV字段与类型契约的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "样本CSV、字段业务含义、编码分隔符、下游用途",
+  "dependencies": "本地CSV/表格/只读数据库样本和实际执行器；AI-HIVE分析不能替代精确计算复算",
+  "steps": [
+    "检测主键空值单位与日期歧义",
+    "建立字段类型允许值与失败行策略",
+    "用实际样本检验契约不过度收窄"
+  ],
+  "fields": [
+    "column",
+    "type",
+    "nullable",
+    "rule",
+    "bad_rows"
+  ],
+  "field_schema": {
+    "column": "字段",
+    "type": "类型",
+    "nullable": "空值",
+    "rule": "规则",
+    "bad_rows": "异常行"
+  },
+  "checks": [
+    "不因样本全数字就把订单号转整数",
+    "保留前导零"
+  ],
+  "negative": "编号00123自动变123→按字符串处理",
+  "example": "示例：邮编为文本，金额为带币种的精确小数而不是浮点猜测",
+  "source_line": 91,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

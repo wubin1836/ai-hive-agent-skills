@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-design-design-token",
+  "status": "draft",
+  "records": [
+    {
+      "token": null,
+      "purpose": null,
+      "value": null,
+      "states": null,
+      "validation": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-authorship-writing-practice",
+  "title": "原创写作练习",
+  "input": "主题与作者观点",
+  "critical_rule": "教结构不承诺降低检测分",
+  "fields": [
+    "观点",
+    "例子",
+    "草稿",
+    "反馈"
+  ],
+  "family": "authorship",
+  "dependency": "真实草稿版本、引用与用户提供检测报告",
+  "substitution": "过程与引用审查；明确不提供GPTZero等专有AI检测器或绕过服务",
+  "products": [
+    "UB-D1291",
+    "UB-D1990",
+    "UB-D2119"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

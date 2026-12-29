@@ -1,0 +1,2 @@
+record_id,source_ref,message_id,attachment_name,status
+P01-DEMO-001,synthetic://personal/P01/source-001,DEMO-M001,示例报名通知.pdf,pending_review

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-crossborder-market-brief",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：有浏览热度但运费超过毛利→先验证本地履约可行性",
+      "expect": [
+        "不将搜索热度当销售额",
+        "地区法规仅列待核来源"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "一个爆款视频就推断市场规模",
+      "expect": [
+        "标单点信号"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

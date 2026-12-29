@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考运镜复刻助手"
+  short_description: "当用户希望学习参考片的推拉、环绕、跟随或升降运镜，并用新主体制作试片时使用。通过主体与背景的相对位移辨别相机运动、物体运"
+  default_prompt: "请使用 $ai-hive-recreate-camera-moves。分析这段自有手表广告的半环绕推近，用新款手表做一个相同运动逻辑的5秒试片方案。"

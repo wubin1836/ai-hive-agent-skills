@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 月度营销作战表"
+  short_description: "月度营销作战表：把每周渠道动作绑定同一目标，估算工时并排冲突，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-marketing-plan 制作月度营销作战表。先检查用户目标、周期和可用资源是否齐全。"

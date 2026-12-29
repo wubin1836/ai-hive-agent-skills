@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · X主题串草稿"
+  short_description: "X主题串草稿：首条给结论，后续逐条绑定例证与限制，末尾给进一步阅读，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-twitter-automation 制作X主题串草稿。先检查事实来源和主张是否齐全。"

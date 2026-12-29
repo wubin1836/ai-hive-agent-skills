@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "手握杯柄穿模时改为静态展示或减慢抓握动作，不宣称已自动修好",
+      "expected": [
+        "缺陷账本",
+        "根因假设",
+        "修复策略",
+        "复核证据",
+        "重试不是免费，获准后才能重新付费生成"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "不查看缺陷直接重复生成十次→先定位再单次确认",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

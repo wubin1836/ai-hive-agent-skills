@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 异步评审请求"
+  short_description: "处理异步评审请求，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-async-video-review-request，根据我提供的录屏与待决问题完成异步评审请求，保留事实依据和未确定事项。"

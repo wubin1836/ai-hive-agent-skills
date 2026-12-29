@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "物品领用台账与借用归还核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "loan_id",
+    "item_id",
+    "outstanding_qty",
+    "due_date",
+    "source_ref"
+  ]
+}

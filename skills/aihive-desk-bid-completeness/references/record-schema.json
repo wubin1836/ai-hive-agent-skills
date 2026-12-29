@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "投标自查与招标资料目录：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "requirement_id",
+    "applicability",
+    "response_ref",
+    "review_state",
+    "source_ref"
+  ]
+}

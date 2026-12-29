@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI送礼顾问"
+  short_description: "提供对象明确表达的兴趣、场合、关系、预算、时间与禁忌，以及可选商品信息，帮助你得到礼物类别和备选对比、适配理由、不宜选择项"
+  default_prompt: "请使用 $ai-hive-gift-selection，根据我提供的材料完成任务，先说明缺少的必要条件。"

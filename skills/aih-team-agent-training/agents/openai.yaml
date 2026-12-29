@@ -1,0 +1,4 @@
+interface:
+  display_name: "企业培训专家：Agent 上手与能力验收"
+  short_description: "为企业岗位设计基于真实任务的Agent培训、练习和验收，覆盖安全接入与交付判断。用于团队推广，不把参加培训等同于专业认证"
+  default_prompt: "使用 $aih-team-agent-training，根据我提供的材料完成企业培训专家：Agent 上手与能力验收，区分实际结果、假设和未验证项。"

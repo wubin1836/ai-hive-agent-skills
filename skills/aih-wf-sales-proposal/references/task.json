@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-sales-proposal",
+  "title": "销售方案与范围边界｜AI-HIVE",
+  "short_title": "销售方案与范围边界",
+  "group": "sales",
+  "category": "销售与CRM",
+  "type": "TEXT",
+  "description": "在需要销售方案与范围边界时使用。逐项映射需求到产物，形成可审核产物与证据。输入包括已确认需求、交付能力、报价政策、依赖和排除项；不自动发布或执行第三方写入。",
+  "outcome": "完成销售方案与范围边界的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "已确认需求、交付能力、报价政策、依赖和排除项",
+  "dependencies": "经许可的线索和公开企业资料、已批准产品与报价；不自动外联，不推断敏感个人属性",
+  "steps": [
+    "逐项映射需求到产物",
+    "将假设依赖和客户责任写清",
+    "用里程碑验收避免模糊承诺"
+  ],
+  "fields": [
+    "requirement",
+    "deliverable",
+    "scope",
+    "acceptance",
+    "exclusion"
+  ],
+  "field_schema": {
+    "requirement": "需求",
+    "deliverable": "产物",
+    "scope": "范围",
+    "acceptance": "验收",
+    "exclusion": "排除"
+  },
+  "checks": [
+    "不擅自承诺开发排期",
+    "报价未经批准备选标识"
+  ],
+  "negative": "一句全包涵盖无限修改→明确轮次与变更流程",
+  "example": "示例：只含数据导入不含历史脏数据清洗，必须在范围处说明",
+  "source_line": 160,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

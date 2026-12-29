@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-detail-page",
+  "title": "商品详情页决策顺序设计｜AI-HIVE",
+  "short_title": "商品详情页决策顺序设计",
+  "group": "commerce-assets",
+  "category": "电商商品与素材",
+  "type": "TEXT；可选 IMAGE/VIDEO",
+  "description": "在需要商品详情页决策顺序设计时使用。按购买疑问组织卖点规格证据与限制，形成可审核产物与证据。输入包括商品事实、客群疑问、售后规则、原始素材；不自动发布或执行第三方写入。",
+  "outcome": "完成商品详情页决策顺序设计的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "商品事实、客群疑问、售后规则、原始素材",
+  "dependencies": "商品实物资料和授权图片；平台规范查当前官方页；无库存订单或上架内置连接",
+  "steps": [
+    "按购买疑问组织卖点规格证据与限制",
+    "把售后条件放到相关决策位置",
+    "输出每屏信息与素材缺口"
+  ],
+  "fields": [
+    "screen",
+    "question",
+    "content",
+    "asset",
+    "constraint"
+  ],
+  "field_schema": {
+    "screen": "屏序",
+    "question": "用户疑问",
+    "content": "事实内容",
+    "asset": "素材",
+    "constraint": "限制"
+  },
+  "checks": [
+    "不将待拍素材写成已有",
+    "规格与SKU表一致"
+  ],
+  "negative": "无依据添加全网第一→删除并用可核实规格说明",
+  "example": "示例：鞋类详情先解决尺码与脚型，再讲材质，注明测量方式",
+  "source_line": 27,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

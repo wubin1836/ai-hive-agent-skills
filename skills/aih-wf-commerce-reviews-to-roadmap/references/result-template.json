@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-commerce-reviews-to-roadmap",
+  "status": "draft",
+  "records": [
+    {
+      "issue": null,
+      "evidence": null,
+      "scope": null,
+      "priority": null,
+      "experiment": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

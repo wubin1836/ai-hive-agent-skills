@@ -1,0 +1,98 @@
+[
+  {
+    "id": "map-positive",
+    "mode": "map",
+    "kind": "positive",
+    "request": "确定哪些步骤值得自动化",
+    "inputs": "现流程、事件、输入输出与人工例外",
+    "expected_artifacts": [
+      "流程状态与字段合同",
+      "试点及权限范围"
+    ],
+    "expected_checks": [
+      "每个副作用有明确边界",
+      "人工例外有接管路径"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "map-negative",
+    "mode": "map",
+    "kind": "negative",
+    "situation": "含审批的步骤不能被无条件跳过。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "build-positive",
+    "mode": "build",
+    "kind": "positive",
+    "request": "实现文件处理或业务触发",
+    "inputs": "确定合同、工具、目标系统和授权",
+    "expected_artifacts": [
+      "脚本或工作流实现",
+      "试跑及回执"
+    ],
+    "expected_checks": [
+      "重复事件不产生重复外部动作",
+      "实现与设计状态分开"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "build-negative",
+    "mode": "build",
+    "kind": "negative",
+    "situation": "成功打印日志不等于下游真的写入。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "recover-positive",
+    "mode": "recover",
+    "kind": "positive",
+    "request": "处理超时、限流或流程中断",
+    "inputs": "事件ID、上次状态、远端回执及重试政策",
+    "expected_artifacts": [
+      "故障分类与恢复路径",
+      "故障注入测试"
+    ],
+    "expected_checks": [
+      "未知写入不会盲重发",
+      "恢复不丢失已完成状态"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "recover-negative",
+    "mode": "recover",
+    "kind": "negative",
+    "situation": "网络超时后重复收费是关键失败，不能自动重试。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "enable-positive",
+    "mode": "enable",
+    "kind": "positive",
+    "request": "把测试流程交生产运行",
+    "inputs": "试跑证据、权限、预算和调度需求",
+    "expected_artifacts": [
+      "运维与回退说明",
+      "真实启用回执或待办"
+    ],
+    "expected_checks": [
+      "测试环境与生产证据区分",
+      "不会擅自长期运行"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "enable-negative",
+    "mode": "enable",
+    "kind": "negative",
+    "situation": "一次手动试跑不能宣称24小时自动运行。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

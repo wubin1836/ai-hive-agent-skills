@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Video Script Generator · AI-HIVE 版"
+  short_description: "视频开场到收尾｜台词按试读计时。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-ai-video-script 请用「AI Video Script Generator」做视频开场到收尾，重点检查：台词按试读计时。"

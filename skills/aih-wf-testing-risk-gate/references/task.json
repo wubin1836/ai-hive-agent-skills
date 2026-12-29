@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-testing-risk-gate",
+  "title": "发布风险分级与准入检查｜AI-HIVE",
+  "short_title": "发布风险分级与准入检查",
+  "group": "testing",
+  "category": "软件测试与质量",
+  "type": "TEXT",
+  "description": "在需要发布风险分级与准入检查时使用。按资金数据权限风险定必测项，形成可审核产物与证据。输入包括变更范围、测试结果、故障影响、回滚方案、发布窗口；不自动发布或执行第三方写入。",
+  "outcome": "完成发布风险分级与准入检查的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "变更范围、测试结果、故障影响、回滚方案、发布窗口",
+  "dependencies": "测试环境、真实断言和运行器；外部接口默认mock，生产测试与负载测试另行授权",
+  "steps": [
+    "按资金数据权限风险定必测项",
+    "把跳过失败受阻明确区分",
+    "形成带证据和例外批准的准入建议"
+  ],
+  "fields": [
+    "risk",
+    "required",
+    "evidence",
+    "exception",
+    "decision"
+  ],
+  "field_schema": {
+    "risk": "风险",
+    "required": "必测",
+    "evidence": "证据",
+    "exception": "例外批准",
+    "decision": "建议"
+  },
+  "checks": [
+    "没有证据不标通过",
+    "技能不自动部署"
+  ],
+  "negative": "80%测试通过就忽略支付失败→按关键路径阻断",
+  "example": "示例：非关键文案缺陷可记录延期，数据丢失风险不能用总通过率掩盖",
+  "source_line": 122,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

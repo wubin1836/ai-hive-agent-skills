@@ -1,0 +1,10 @@
+{
+  "seconds": 3601,
+  "billing_seconds": 60,
+  "hourly_rate": "2.40",
+  "fixed_fees": "0.60",
+  "reserve_fraction": "0.20",
+  "budget": "4",
+  "currency": "USD",
+  "price_source": "synthetic-test-rate; not a live provider price"
+}

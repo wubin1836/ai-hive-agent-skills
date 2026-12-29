@@ -1,0 +1,20 @@
+{
+  "slug": "aih-async-video-review-request",
+  "title": "异步评审请求",
+  "input": "录屏与待决问题",
+  "critical_rule": "每个请求有具体反馈点",
+  "fields": [
+    "片段",
+    "问题",
+    "期限"
+  ],
+  "family": "async-video",
+  "dependency": "真实产品状态；录制/剪辑需媒体工具",
+  "substitution": "脚本、交接与可用工具制作，不含录屏存储/分享平台",
+  "products": [
+    "UB-D1333",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

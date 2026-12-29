@@ -1,0 +1,4 @@
+interface:
+  display_name: "露营助手"
+  short_description: "露营助手：根据你的人数、营地条件、日期天气、预算、现有装备，整理装备查漏、采购清单、搭撤营分工、餐食与雨天备选。适用于新手露营；"
+  default_prompt: "请使用 $ai-hive-hobby-camping，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

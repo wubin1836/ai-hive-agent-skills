@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序财富预测与收入条件问询"
+  short_description: "星序财富预测与收入条件问询，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-wealth-forecast，想在星序做财富预测，帮我看可能条件而不是保证发财。"

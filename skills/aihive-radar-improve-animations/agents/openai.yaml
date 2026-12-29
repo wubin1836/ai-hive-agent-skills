@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 动效修订方案"
+  short_description: "动效修订方案：分开处理速度、轨迹和视觉层级，每次只换一项，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-improve-animations 制作动效修订方案。先检查旧版操作与新目标是否齐全。"

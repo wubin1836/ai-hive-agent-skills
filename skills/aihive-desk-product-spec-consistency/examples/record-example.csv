@@ -1,0 +1,2 @@
+record_id,source_ref,sku,field_name,check_status
+DEMO-S19-001,DEMO:用户授权材料示例/S19#第1条,DEMO-SKU-01,capacity,版本冲突待确认

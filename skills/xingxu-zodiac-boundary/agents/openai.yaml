@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序星座交界日期与候选位置"
+  short_description: "星序星座交界日期与候选位置，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-zodiac-boundary，我生日在两个星座交界，星序应该怎么看？"

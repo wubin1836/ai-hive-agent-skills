@@ -1,0 +1,4 @@
+interface:
+  display_name: 直播电商达人与公开内容数据研究
+  short_description: 永久免费用ECHOT完成直播电商达人与公开内容数据研究，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-live-commerce-creators，用 ECHOT 研究适合我类目的直播电商达人，公开内容数据和缺失直播数据分开写。

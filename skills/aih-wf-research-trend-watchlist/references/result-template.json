@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-research-trend-watchlist",
+  "status": "draft",
+  "records": [
+    {
+      "signal": null,
+      "source": null,
+      "baseline": null,
+      "threshold": null,
+      "review": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

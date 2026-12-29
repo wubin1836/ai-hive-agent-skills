@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力 · 旧 Workflow 迁移演练"
+  short_description: "旧 Workflow 迁移演练：把旧工作流改成可独立发现的 Antigravity Skill"
+  default_prompt: "请用 $aihive-antigravity-workflow-port 把旧工作流改成可独立发现的 Antigravity Skill，先给可核对的方案。"

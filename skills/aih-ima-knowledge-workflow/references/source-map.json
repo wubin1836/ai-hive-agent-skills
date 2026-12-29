@@ -1,0 +1,16 @@
+{
+  "adaptation": "Original AI-HIVE workflow; general task naming and product structure were studied. No competitor runtime, brand identity, API or billing claims reused.",
+  "sources": [
+    {
+      "canonical": "@tencent-adm/ima-skills",
+      "title": "ima-skills",
+      "version": "1.1.10",
+      "url": "https://skillhub.cn/skills/tencent-adm/ima-skills",
+      "source_sha256": "2e6b773625bad07e8589f8515d8be835a9ebcdc104083b1cdc8711c2a89c447a",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "Redistribution license not confirmed",
+      "source_body_or_code_copied": false
+    }
+  ],
+  "boundary": "实际可用的ima官方连接器/接口及其独立凭据；用户导出文件也可作为本地来源。AI-HIVE不替代ima的存储、检索或权限。"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-fiction-craft-subplot-closure",
+  "title": "支线收束清单",
+  "input": "已出现支线",
+  "critical_rule": "未回收支线不强造结局",
+  "fields": [
+    "支线",
+    "承诺",
+    "进度",
+    "处理"
+  ],
+  "family": "fiction-craft",
+  "dependency": "原创/授权章节和设定",
+  "substitution": "原创叙事辅助，不复制第三方长篇文本",
+  "products": [
+    "UB-D2138",
+    "UB-D1971",
+    "UB-D2231"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

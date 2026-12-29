@@ -1,0 +1,22 @@
+{
+  "slug": "aih-image-restoration-print-fit",
+  "title": "印刷图片适配",
+  "input": "图像与印刷规格",
+  "critical_rule": "像素尺寸和DPI元数据分开",
+  "fields": [
+    "尺寸",
+    "像素",
+    "出血",
+    "检查"
+  ],
+  "family": "image-restoration",
+  "dependency": "授权原图；实际修复需图像工具",
+  "substitution": "图像任务与验收，不内置超分辨率/修复模型",
+  "products": [
+    "UB-D1980",
+    "UB-D2035",
+    "UB-D1484"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

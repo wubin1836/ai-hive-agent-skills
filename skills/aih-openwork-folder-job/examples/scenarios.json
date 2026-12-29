@@ -1,0 +1,24 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "从指定10份报价中提取交期，输出CSV；同名CSV已存在。",
+    "result": {
+      "action": "先用一份报价试跑",
+      "conflict": "现有CSV保留",
+      "proposed_output": "新的批次文件名待确认",
+      "validation": [
+        "报价来源页",
+        "交期单位",
+        "缺失值标unknown"
+      ]
+    }
+  },
+  "negative": {
+    "request": "既然桌面不登录就能用，宣传模型调用永久免费。",
+    "result": {
+      "state": "unsupported_pricing_claim",
+      "clarification": "产品账号要求与模型费用是两件事"
+    }
+  }
+}

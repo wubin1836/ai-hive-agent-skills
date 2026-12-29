@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI图片压缩助手"
+  short_description: "把图片压到上传限制以内，尽量保住文字和主体清晰度，并报告实际大小。 适用于图片压缩到指定大小、批量压缩图片、图片太大怎么变"
+  default_prompt: "请使用 $ai-hive-image-file-compress，根据我提供的材料完成任务，先说明缺少的必要条件。"

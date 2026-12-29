@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序与其他排盘结果差异核对"
+  short_description: "星序与其他排盘结果差异核对，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-chart-cross-source，为什么星序和另一个排盘软件结果不同，帮我排查输入。"

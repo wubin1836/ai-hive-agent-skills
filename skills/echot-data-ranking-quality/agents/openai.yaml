@@ -1,0 +1,4 @@
+interface:
+  display_name: 电商热点数据相关性分析
+  short_description: 永久免费用ECHOT完成电商热点数据相关性分析，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-ranking-quality，帮我从 ECHOT 热点榜选真正适合母婴用品的素材，排除泛亲子日常。

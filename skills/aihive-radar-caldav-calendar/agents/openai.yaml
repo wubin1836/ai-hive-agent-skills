@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 跨时区可约时间窗"
+  short_description: "跨时区可约时间窗：统一到同一时间轴求交集，扣除缓冲再换回各地时间，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-caldav-calendar 制作跨时区可约时间窗。先检查匿名忙闲时段、时区和会议长度是否齐全。"

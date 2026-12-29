@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-agents-mcp-inventory",
+  "title": "MCP工具权限与能力盘点｜AI-HIVE",
+  "short_title": "MCP工具权限与能力盘点",
+  "group": "agents",
+  "category": "API与智能体编排",
+  "type": "TEXT",
+  "description": "在需要MCP工具权限与能力盘点时使用。只枚举授权可见的工具，形成可审核产物与证据。输入包括实际连接列表、工具schema、账户角色、目标任务；不自动发布或执行第三方写入。",
+  "outcome": "完成MCP工具权限与能力盘点的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "实际连接列表、工具schema、账户角色、目标任务",
+  "dependencies": "宿主实际工具清单与安全HTTP能力；AI-HIVE API和远程MCP凭据独立，工具写操作另需授权",
+  "steps": [
+    "只枚举授权可见的工具",
+    "分类只读写入和高成本能力",
+    "给缺失连接与凭据隔离建议而不自动安装"
+  ],
+  "fields": [
+    "server",
+    "tool",
+    "effect",
+    "auth",
+    "gap"
+  ],
+  "field_schema": {
+    "server": "服务",
+    "tool": "工具",
+    "effect": "副作用",
+    "auth": "授权范围",
+    "gap": "缺口"
+  },
+  "checks": [
+    "AI-HIVE API Key不等于MCP Key",
+    "无连接不称集成完成"
+  ],
+  "negative": "知道MCP名称就声称能操作平台→需实际发现工具证据",
+  "example": "示例：文档只读工具不能承担创建页面步骤，应交手工操作草稿",
+  "source_line": 132,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

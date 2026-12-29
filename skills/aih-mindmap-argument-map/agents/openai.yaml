@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 文章论证导图"
+  short_description: "处理文章论证导图，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-mindmap-argument-map，根据我提供的文章正文完成文章论证导图，保留事实依据和未确定事项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序十二星座标签去刻板化"
+  short_description: "星序十二星座标签去刻板化，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-sign-stereotypes，大家说我这个星座都很冷漠，可我不觉得，帮我梳理。"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-developer-docs-faq-map",
+  "title": "开发者FAQ整理",
+  "input": "真实支持问题",
+  "critical_rule": "答案关联准确版本",
+  "fields": [
+    "问题",
+    "版本",
+    "答案",
+    "来源"
+  ],
+  "family": "developer-docs",
+  "dependency": "实际接口定义、版本和可运行示例",
+  "substitution": "文档与示例审查，不含文档托管/在线搜索服务",
+  "products": [
+    "UB-D2581",
+    "UB-D1399"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

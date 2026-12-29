@@ -1,0 +1,21 @@
+{
+  "slug": "aih-outreach-optout-intent",
+  "title": "退订意图归类",
+  "input": "回复文本",
+  "critical_rule": "模糊拒绝交人工不继续追发",
+  "fields": [
+    "原句",
+    "意图",
+    "处理"
+  ],
+  "family": "outreach",
+  "dependency": "有权联系的对象、抑制记录及产品事实",
+  "substitution": "业务沟通草稿，不含冷邮件群发或轮换账号服务",
+  "products": [
+    "UB-D1289",
+    "UB-D1329",
+    "UB-D2317"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

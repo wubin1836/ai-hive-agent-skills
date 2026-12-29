@@ -1,0 +1,9 @@
+{
+  "request": "示例：同款三颜色用同机位但各自参考图，不能给无实拍的蓝色伪造准确色值",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

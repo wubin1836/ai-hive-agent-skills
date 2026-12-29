@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "include": [
+    "M1"
+  ],
+  "exclude": [
+    "M2"
+  ],
+  "decision": "M2不得因它在旧上下文中出现就再次导出；context仅草稿，上传需单独确认。"
+}

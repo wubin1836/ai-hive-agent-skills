@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-marketing-utm-taxonomy",
+  "status": "draft",
+  "records": [
+    {
+      "url": null,
+      "parameters": null,
+      "normalized": null,
+      "conflict": null,
+      "owner": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

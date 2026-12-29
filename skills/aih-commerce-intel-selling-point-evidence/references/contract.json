@@ -1,0 +1,21 @@
+{
+  "slug": "aih-commerce-intel-selling-point-evidence",
+  "title": "爆款卖点证据",
+  "input": "评论与产品说明",
+  "critical_rule": "用户评论不证明普遍疗效",
+  "fields": [
+    "卖点",
+    "依据",
+    "限制"
+  ],
+  "family": "commerce-intel",
+  "dependency": "授权商品/广告/订单数据与公开资料",
+  "substitution": "选品研究与证据分析，不含付费销量数据库",
+  "products": [
+    "UB-D047",
+    "UB-D1287",
+    "UB-D1391"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

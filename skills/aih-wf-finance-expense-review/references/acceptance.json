@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-finance-expense-review",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：同一天两次同额交通费可能真实发生，需票据标识与行程说明",
+      "expect": [
+        "不能把疑似重复称欺诈",
+        "凭证不外发未经授权"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "同金额两张票自动认定重复",
+      "expect": [
+        "核日期商户编号"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

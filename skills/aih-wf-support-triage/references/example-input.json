@@ -1,0 +1,9 @@
+{
+  "request": "示例：重复扣款即使文字平静也需账务核验而非通用FAQ",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

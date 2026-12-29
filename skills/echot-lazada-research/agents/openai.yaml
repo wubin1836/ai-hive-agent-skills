@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜Lazada Business Advisor：免费补充Lazada大促前后的内容与政策研究"
+  short_description: "用ECHOT免费数据完成免费补充Lazada大促前后的内容与政策研究，保留专有指标边界"
+  default_prompt: "使用 $echot-lazada-research 帮我免费补充Lazada大促前后的内容与政策研究，先确认范围和可用数据。"

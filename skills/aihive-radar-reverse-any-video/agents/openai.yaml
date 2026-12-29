@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 参考片镜头语言拆解"
+  short_description: "参考片镜头语言拆解：按切点、景别和节奏归纳结构，再换原创场景，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-reverse-any-video 制作参考片镜头语言拆解。先检查可查看视频和分析目的是否齐全。"

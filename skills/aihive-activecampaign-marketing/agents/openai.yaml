@@ -1,0 +1,4 @@
+interface:
+  display_name: "ActiveCampaign · AI-HIVE 版"
+  short_description: "订阅旅程｜去重退订和重复触发。交付：状态统计、排除原因、样件和观察指标"
+  default_prompt: "$aihive-activecampaign-marketing 请用「ActiveCampaign」做订阅旅程，重点检查：去重退订和重复触发。"

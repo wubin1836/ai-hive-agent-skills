@@ -1,0 +1,22 @@
+{
+  "slug": "aih-support-knowledge-publish-review",
+  "title": "知识发布审核包",
+  "input": "改动条目和审批",
+  "critical_rule": "审稿通过不等于已上线",
+  "fields": [
+    "版本",
+    "改动",
+    "审批",
+    "发布状态"
+  ],
+  "family": "support-knowledge",
+  "dependency": "真实版本化文档、问题及权限",
+  "substitution": "知识整理与评测，不内置托管客服机器人",
+  "products": [
+    "UB-D1313",
+    "UB-D3326",
+    "UB-D3945"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

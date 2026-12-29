@@ -1,0 +1,4 @@
+interface:
+  display_name: "书骨：将一本书的内容蒸馏为可运行的思维框架Skill · AI-HIVE 版"
+  short_description: "书籍方法卡｜区分作者原意与应用。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-bookbone 请用「书骨：将一本书的内容蒸馏为可运行的思维框架Skill」做书籍方法卡，重点检查：区分作者原意与应用。"

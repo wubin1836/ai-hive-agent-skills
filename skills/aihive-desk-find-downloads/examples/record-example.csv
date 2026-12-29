@@ -1,0 +1,2 @@
+record_id,source_ref,candidate_path,download_state,status
+P39-DEMO-001,synthetic://personal/P39/source-001,示例下载目录/报名表(1).pdf,待核对记录,pending_review

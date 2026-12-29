@@ -1,0 +1,4 @@
+interface:
+  display_name: "学科专家生成 · AI-HIVE 版"
+  short_description: "学科教辅角色｜学科范围明确到年级。交付：可复用指令、触发边界、三个样例的预期行为"
+  default_prompt: "$aihive-academic-learning-assistant 请用「学科专家生成」做学科教辅角色，重点检查：学科范围明确到年级。"

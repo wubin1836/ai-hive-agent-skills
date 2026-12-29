@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书事件订阅蓝图"
+  short_description: "飞书事件订阅蓝图：为重放、乱序和缺失字段设计幂等分支，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-event 制作飞书事件订阅蓝图。先检查事件样例与业务动作是否齐全。"

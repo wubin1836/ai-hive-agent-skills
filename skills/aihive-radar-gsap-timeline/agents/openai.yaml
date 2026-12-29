@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · GSAP时间线标签表"
+  short_description: "GSAP时间线标签表：用语义标签关联动作和停顿，算出末帧时间，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-gsap-timeline 制作GSAP时间线标签表。先检查场景顺序与重叠要求是否齐全。"

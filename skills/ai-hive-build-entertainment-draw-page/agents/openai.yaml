@@ -1,0 +1,4 @@
+interface:
+  display_name: "抽签盲盒娱乐网页助手"
+  short_description: "用于将原创灵感签或活动任务制作成可检查的娱乐抽签网页。整理签文、权重与抽取规则，明确有放回、每轮不重复及重置条件，生成本"
+  default_prompt: "请使用 $ai-hive-build-entertainment-draw-page。把我写的三十条灵感签做成离线抽签网页，每轮不重复，抽完再重置，还能保存签卡。"

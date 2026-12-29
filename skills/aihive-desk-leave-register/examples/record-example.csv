@@ -1,0 +1,2 @@
+record_id,employee_id,leave_request_id,approval_state,leave_hours,source_ref
+B04_DEMO_001,EMP_DEMO_001,LEAVE_DEMO_001,已批准,4.0,demo/请假记录.csv#row=2

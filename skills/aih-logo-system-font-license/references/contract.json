@@ -1,0 +1,22 @@
+{
+  "slug": "aih-logo-system-font-license",
+  "title": "文字标字体清点",
+  "input": "字体和商用需求",
+  "critical_rule": "许可未知不能声称商用可用",
+  "fields": [
+    "字体",
+    "来源",
+    "许可",
+    "替代"
+  ],
+  "family": "logo-system",
+  "dependency": "授权视觉资产；制作需图形工具",
+  "substitution": "视觉规范和工具内制作，不含一键专有Logo引擎",
+  "products": [
+    "UB-D1995",
+    "UB-D2020",
+    "UB-D2109"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

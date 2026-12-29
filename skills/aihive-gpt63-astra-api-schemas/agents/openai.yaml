@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 结构化输出契约迁移"
+  short_description: "结构化输出契约迁移：让生成结果在新旧业务系统间保持可解析"
+  default_prompt: "请用 $aihive-gpt63-astra-api-schemas 让生成结果在新旧业务系统间保持可解析，先给可核对的方案。"

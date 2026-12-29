@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-finance-subscription-audit",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：闲置席位可建议回收，但需核合同最低席位和实际负责人",
+      "expect": [
+        "不自动取消",
+        "低频不等于无价值"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "灾备工具低使用就删订阅",
+      "expect": [
+        "先评估业务连续性"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

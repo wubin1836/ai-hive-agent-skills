@@ -1,0 +1,9 @@
+{
+  "request": "示例：价格标签被截断虽像素面积小，也应阻断交付",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

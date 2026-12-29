@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜Similarweb：免费补充独立站竞品的社媒内容线索"
+  short_description: "用ECHOT免费数据完成免费补充独立站竞品的社媒内容线索，保留专有指标边界"
+  default_prompt: "使用 $echot-similarweb-research 帮我免费补充独立站竞品的社媒内容线索，先确认范围和可用数据。"

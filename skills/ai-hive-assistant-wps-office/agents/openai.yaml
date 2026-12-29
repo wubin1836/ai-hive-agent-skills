@@ -1,0 +1,13 @@
+interface:
+  display_name: "WPS办公助手"
+  short_description: "处理WPS文档、表格和演示的格式、兼容性与交付检查"
+  default_prompt: "请使用 $ai-hive-assistant-wps-office，WPS里打开这张Excel表打印总少两列，帮我检查并给出可打印版。"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "ai-hive"
+      description: "按需使用 AI-HIVE 的模型能力；优先使用宿主文件工具，纯本地办公任务不要求生成"
+      transport: "streamable_http"
+      url: "https://ai-hive.cn/api/mcp/v2"
+policy:
+  allow_implicit_invocation: true

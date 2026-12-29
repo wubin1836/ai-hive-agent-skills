@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-hero-image",
+  "title": "商品主图构图与事实保护｜AI-HIVE",
+  "short_title": "商品主图构图与事实保护",
+  "group": "commerce-assets",
+  "category": "电商商品与素材",
+  "type": "TEXT；可选 IMAGE/VIDEO",
+  "description": "在需要商品主图构图与事实保护时使用。锁定外观颜色数量与包装文字，形成可审核产物与证据。输入包括原商品图、SKU信息、目标画幅、当前平台主图要求；不自动发布或执行第三方写入。",
+  "outcome": "完成商品主图构图与事实保护的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "原商品图、SKU信息、目标画幅、当前平台主图要求",
+  "dependencies": "商品实物资料和授权图片；平台规范查当前官方页；无库存订单或上架内置连接",
+  "steps": [
+    "锁定外观颜色数量与包装文字",
+    "设计一个主视觉层级和可选卖点层",
+    "生成后逐项核对外观与文字，不用美观掩盖失真"
+  ],
+  "fields": [
+    "sku",
+    "layout",
+    "protected",
+    "prompt",
+    "qa"
+  ],
+  "field_schema": {
+    "sku": "商品身份",
+    "layout": "构图",
+    "protected": "保护项",
+    "prompt": "视觉简报",
+    "qa": "核对结果"
+  },
+  "checks": [
+    "套装数量不变",
+    "示意配件不能被误解为随赠"
+  ],
+  "negative": "单件产品生成成三件套→退回重做而非只改文案",
+  "example": "示例：销售一只杯子可旁放场景道具，但需避免展示两个同款杯子",
+  "source_line": 26,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

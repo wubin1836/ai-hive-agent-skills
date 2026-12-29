@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "排班冲突检查与空岗清单：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "employee_id",
+    "shift_start",
+    "shift_end",
+    "conflict_code",
+    "source_ref"
+  ]
+}

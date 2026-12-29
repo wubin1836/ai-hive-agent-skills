@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-business-acceptance-plan",
+  "title": "项目验收方案",
+  "decision": "条件可观察、输入可重复；主观满意不作为唯一验收门槛。",
+  "group": "business",
+  "category": "经营与知识型工作",
+  "inputs": "真实业务资料、目标、资源约束和允许的行动",
+  "workflow": "明确决策问题；整理可验证事实；比较可行选项；交付可执行但待授权的方案",
+  "mode": "TEXT",
+  "dependencies": "业务系统数据与专家复核按需提供；不代替法律医疗投资等专业意见",
+  "outputs": "业务事实与假设表；可选方案及代价；执行前提与责任；可观察的验收标准",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：条件可观察、输入可重复；主观满意不作为唯一验收门槛。",
+    "negative": "若无法证明“条件可观察、输入可重复；主观满意不作为唯一验收门槛。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

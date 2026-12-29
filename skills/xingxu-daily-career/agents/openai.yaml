@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序今日事业运与工作排程"
+  short_description: "星序今日事业运与工作排程，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-daily-career，今天有面试和交付，星序事业建议怎么合理参考？"

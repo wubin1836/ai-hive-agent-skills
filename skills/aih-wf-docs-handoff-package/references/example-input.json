@@ -1,0 +1,9 @@
+{
+  "request": "示例：有代码无数据库迁移证据→标部署未验并列迁移依赖",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

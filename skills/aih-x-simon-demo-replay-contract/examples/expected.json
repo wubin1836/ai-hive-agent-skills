@@ -1,0 +1,6 @@
+{
+  "synthetic": true,
+  "status": "not_verified",
+  "reason": "进程退出0不证明文件存在或JSON可解析",
+  "next": "检查真实文件、解析JSON并在临时目录重放"
+}

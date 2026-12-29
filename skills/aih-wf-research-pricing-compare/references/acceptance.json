@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-research-pricing-compare",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：年付1200不能写月付100随时取消，需说明年度承诺",
+      "expect": [
+        "价格有日期和官方来源",
+        "缺超额规则不算无限"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "月付与年付折月价直接混比",
+      "expect": [
+        "并列周期现金支出"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · MCP 工具选型与试跑单"
+  short_description: "MCP 工具选型与试跑单：挑最小只读工具，给合法参数样例、异常响应和停止条件，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-mcporter 制作MCP 工具选型与试跑单。先检查已授权工具说明和输入结构是否齐全。"

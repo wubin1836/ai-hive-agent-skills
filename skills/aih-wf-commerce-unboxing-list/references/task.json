@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-unboxing-list",
+  "title": "开箱配件与包装核对｜AI-HIVE",
+  "short_title": "开箱配件与包装核对",
+  "group": "commerce-assets",
+  "category": "电商商品与素材",
+  "type": "TEXT；可选 IMAGE/VIDEO",
+  "description": "在需要开箱配件与包装核对时使用。逐层列开箱次序和数量，形成可审核产物与证据。输入包括真实装箱单、包装照片、配件用途、缺件处理流程；不自动发布或执行第三方写入。",
+  "outcome": "完成开箱配件与包装核对的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "真实装箱单、包装照片、配件用途、缺件处理流程",
+  "dependencies": "商品实物资料和授权图片；平台规范查当前官方页；无库存订单或上架内置连接",
+  "steps": [
+    "逐层列开箱次序和数量",
+    "把运输保护件与功能配件分开",
+    "生成拍摄镜头和消费者核对表"
+  ],
+  "fields": [
+    "layer",
+    "part",
+    "quantity",
+    "purpose",
+    "issue"
+  ],
+  "field_schema": {
+    "layer": "包装层",
+    "part": "配件",
+    "quantity": "数量",
+    "purpose": "用途",
+    "issue": "缺件动作"
+  },
+  "checks": [
+    "展示数量等于装箱单",
+    "不虚构赠品"
+  ],
+  "negative": "活动赠品已结束仍写标配→删除或标活动限定",
+  "example": "示例：备用螺丝2颗与安装用4颗分开标注，避免误认为缺件",
+  "source_line": 31,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

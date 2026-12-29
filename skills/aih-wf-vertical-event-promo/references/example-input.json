@@ -1,0 +1,9 @@
+{
+  "request": "示例：早鸟票截止按实际时区写明，不用虚假倒计时制造紧迫",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

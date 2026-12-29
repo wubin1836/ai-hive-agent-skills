@@ -1,0 +1,4 @@
+interface:
+  display_name: "Baidu web search · AI-HIVE 版"
+  short_description: "中文网页搜索与证据摘要｜保留中文实体别名。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-baidu-search 请用「Baidu web search」做中文网页搜索与证据摘要，重点检查：保留中文实体别名。"

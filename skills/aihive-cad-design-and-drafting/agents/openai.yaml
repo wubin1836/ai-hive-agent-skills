@@ -1,0 +1,4 @@
+interface:
+  display_name: "CAD 设计与制图 · AI-HIVE 版"
+  short_description: "制图尺寸与图层｜尺寸单位不混用。交付：可编辑图示描述、节点或尺寸表与校对项"
+  default_prompt: "$aihive-cad-design-and-drafting 请用「CAD 设计与制图」做制图尺寸与图层，重点检查：尺寸单位不混用。"

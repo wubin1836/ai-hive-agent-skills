@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 重复劳动自动化测算"
+  short_description: "重复劳动自动化测算：算月节省时间减维护与复核耗时，再决定先自动化哪一步，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-automation-workflows 制作重复劳动自动化测算。先检查操作频次、人工耗时和出错样例是否齐全。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-engineering-dependency-upgrade",
+  "title": "依赖升级风险与回归清单｜AI-HIVE",
+  "short_title": "依赖升级风险与回归清单",
+  "group": "engineering",
+  "category": "编程开发与迁移",
+  "type": "TEXT",
+  "description": "在需要依赖升级风险与回归清单时使用。找直接与传递依赖影响，形成可审核产物与证据。输入包括锁文件、目标版本、官方变更记录、测试、兼容要求；不自动发布或执行第三方写入。",
+  "outcome": "完成依赖升级风险与回归清单的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "锁文件、目标版本、官方变更记录、测试、兼容要求",
+  "dependencies": "目标仓库、语言运行时、依赖锁和测试命令；只在用户授权范围内修改，部署另行确认",
+  "steps": [
+    "找直接与传递依赖影响",
+    "核对破坏性变更和弃用",
+    "小范围升级后运行相关回归并保留锁差异"
+  ],
+  "fields": [
+    "dependency",
+    "breaking",
+    "callsite",
+    "test",
+    "rollback"
+  ],
+  "field_schema": {
+    "dependency": "依赖",
+    "breaking": "破坏变化",
+    "callsite": "调用点",
+    "test": "回归",
+    "rollback": "恢复"
+  },
+  "checks": [
+    "不默认最新一定兼容",
+    "不自动大范围升级"
+  ],
+  "negative": "安装成功就声称升级通过→还需运行受影响路径",
+  "example": "示例：日期库默认时区变化需要业务时区回归而非仅单元导入成功",
+  "source_line": 109,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

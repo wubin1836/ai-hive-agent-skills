@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "退订邮件盘点与订阅来源核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "list_id",
+    "observed_count",
+    "status"
+  ]
+}

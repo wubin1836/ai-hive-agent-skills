@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 不等式解集"
+  short_description: "处理不等式解集，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-math-reasoning-inequality-interval，根据我提供的不等式与定义域完成不等式解集，保留事实依据和未确定事项。"

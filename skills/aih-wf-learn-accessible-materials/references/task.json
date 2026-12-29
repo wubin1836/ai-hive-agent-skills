@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-learn-accessible-materials",
+  "title": "教学材料可访问性改版｜AI-HIVE",
+  "short_title": "教学材料可访问性改版",
+  "group": "education",
+  "category": "教育课程与学习资源",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要教学材料可访问性改版时使用。为信息图写传达关系的替代文本，形成可审核产物与证据。输入包括原讲义、图片表格、学习者需求、目标格式；不自动发布或执行第三方写入。",
+  "outcome": "完成教学材料可访问性改版的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "原讲义、图片表格、学习者需求、目标格式",
+  "dependencies": "可靠教材、学习者水平、授权内容；视频音频需实际媒体工具，不替代教师或资质认证",
+  "steps": [
+    "为信息图写传达关系的替代文本",
+    "检查阅读顺序标题层级和颜色依赖",
+    "将活动规则改成多种参与方式"
+  ],
+  "fields": [
+    "asset",
+    "barrier",
+    "alternative",
+    "order",
+    "check"
+  ],
+  "field_schema": {
+    "asset": "材料",
+    "barrier": "障碍",
+    "alternative": "替代",
+    "order": "阅读序",
+    "check": "验证"
+  },
+  "checks": [
+    "不是自动合规认证",
+    "需实际文件与辅助工具验证"
+  ],
+  "negative": "把复杂图替代文本只写一张图→补关键关系",
+  "example": "示例：红绿分类表增加文字标签，读屏顺序按真实阅读任务排列",
+  "source_line": 199,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

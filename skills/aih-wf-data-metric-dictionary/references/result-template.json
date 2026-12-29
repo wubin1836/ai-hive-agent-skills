@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-data-metric-dictionary",
+  "status": "draft",
+  "records": [
+    {
+      "metric": null,
+      "formula": null,
+      "filters": null,
+      "owner": null,
+      "conflict": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

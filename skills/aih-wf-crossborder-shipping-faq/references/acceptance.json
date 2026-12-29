@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-crossborder-shipping-faq",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：仓库2天处理加运输7至12天，不能只写7天送达",
+      "expect": [
+        "不编造海关状态",
+        "不承诺不可控清关时间"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "物流无更新就称已丢失",
+      "expect": [
+        "按承运规则核查"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

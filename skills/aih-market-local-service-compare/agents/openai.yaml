@@ -1,0 +1,5 @@
+interface:
+  display_name: "本地生活：真实选项比较与办事交接"
+  short_description: "围绕本地生活：真实选项比较与办事交接，交付有依据的比较、处理边界与真实未完成项"
+  default_prompt: "请用 $aih-market-local-service-compare 处理我的资料，明确事实、推测与待核验项。"
+

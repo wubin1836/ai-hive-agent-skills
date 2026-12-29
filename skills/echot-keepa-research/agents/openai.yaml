@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜Keepa：免费对照商品内容热度与用户提供的价格历史"
+  short_description: "用ECHOT免费数据完成免费对照商品内容热度与用户提供的价格历史，保留专有指标边界"
+  default_prompt: "使用 $echot-keepa-research 帮我免费对照商品内容热度与用户提供的价格历史，先确认范围和可用数据。"

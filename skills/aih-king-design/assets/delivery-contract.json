@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-design",
+  "modes": {
+    "journey": {
+      "title": "任务与信息架构",
+      "outputs": {
+        "artifact-1": "任务流与信息架构",
+        "artifact-2": "走查记录"
+      },
+      "checks": {
+        "check-1": "每项主任务有明确路径",
+        "check-2": "模拟不能写成真实用户反馈"
+      }
+    },
+    "prototype": {
+      "title": "可点击状态原型",
+      "outputs": {
+        "artifact-1": "交互原型",
+        "artifact-2": "状态矩阵"
+      },
+      "checks": {
+        "check-1": "核心路径可操作",
+        "check-2": "静态图没有伪装成可交互文件"
+      }
+    },
+    "system": {
+      "title": "组件与设计系统",
+      "outputs": {
+        "artifact-1": "设计规范与组件样例",
+        "artifact-2": "变体检查"
+      },
+      "checks": {
+        "check-1": "同语义组件使用一致",
+        "check-2": "超长文本与对比度可接受"
+      }
+    },
+    "handoff": {
+      "title": "设计验收与研发交接",
+      "outputs": {
+        "artifact-1": "实现差异清单",
+        "artifact-2": "资产及交接包"
+      },
+      "checks": {
+        "check-1": "每条问题能定位具体状态",
+        "check-2": "资产格式与可编辑性如实标注"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

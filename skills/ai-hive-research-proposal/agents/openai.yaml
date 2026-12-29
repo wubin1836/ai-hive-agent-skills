@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI开题报告助手"
+  short_description: "提供已确认的研究题目、学校模板、真实文献、数据获取条件、拟用方法与时间安排，帮助你得到按模板组织的开题草稿、研究问题与方法"
+  default_prompt: "请使用 $ai-hive-research-proposal，根据我提供的材料完成任务，先说明缺少的必要条件。"

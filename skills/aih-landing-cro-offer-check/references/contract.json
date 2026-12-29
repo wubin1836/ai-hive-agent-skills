@@ -1,0 +1,21 @@
+{
+  "slug": "aih-landing-cro-offer-check",
+  "title": "报价呈现核对",
+  "input": "真实价格与限制",
+  "critical_rule": "周期总额和附加费同时说明",
+  "fields": [
+    "价格",
+    "周期",
+    "限制",
+    "披露"
+  ],
+  "family": "landing-cro",
+  "dependency": "真实页面、活动事实及分析数据",
+  "substitution": "页面文案与实验设计，不含流量分配或转化率承诺",
+  "products": [
+    "UB-D2139",
+    "UB-D2164"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

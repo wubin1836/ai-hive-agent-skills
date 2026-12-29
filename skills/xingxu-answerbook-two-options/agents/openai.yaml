@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序答案之书两难选择启发"
+  short_description: "星序答案之书两难选择启发，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-answerbook-two-options，周末想独处又想见朋友，帮我用星序答案之书整理取舍。"

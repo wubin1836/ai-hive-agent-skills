@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-live",
+  "modes": {
+    "rundown": {
+      "title": "直播场次设计",
+      "outputs": {
+        "artifact-1": "直播流程与口播稿",
+        "artifact-2": "主张及素材表"
+      },
+      "checks": {
+        "check-1": "口播承诺有证据",
+        "check-2": "互动不是伪装真实评论"
+      }
+    },
+    "demo": {
+      "title": "演示与彩排",
+      "outputs": {
+        "artifact-1": "演示脚本与彩排记录",
+        "artifact-2": "备用方案"
+      },
+      "checks": {
+        "check-1": "彩排结果来自真实运行",
+        "check-2": "预录不冒充实时测试"
+      }
+    },
+    "control": {
+      "title": "控场与异常处理",
+      "outputs": {
+        "artifact-1": "控场卡与问答",
+        "artifact-2": "异常及升级预案"
+      },
+      "checks": {
+        "check-1": "错误信息有纠正机制",
+        "check-2": "敏感订单信息不公开"
+      }
+    },
+    "replay": {
+      "title": "直播复盘与切片",
+      "outputs": {
+        "artifact-1": "直播复盘",
+        "artifact-2": "切片候选或实际片段"
+      },
+      "checks": {
+        "check-1": "销量口径含退款影响说明",
+        "check-2": "切片保留原话限定"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

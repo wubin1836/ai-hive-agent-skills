@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序正缘预测与择偶需求"
+  short_description: "星序正缘预测与择偶需求，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-true-love-profile，想问正缘，帮我在星序明确自己适合怎样的相处。"

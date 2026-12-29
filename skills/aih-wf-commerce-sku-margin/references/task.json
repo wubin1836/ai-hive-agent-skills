@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-sku-margin",
+  "title": "SKU贡献毛利拆解｜AI-HIVE",
+  "short_title": "SKU贡献毛利拆解",
+  "group": "commerce-ops",
+  "category": "电商经营与运营",
+  "type": "TEXT",
+  "description": "在需要SKU贡献毛利拆解时使用。将收入费用统一含税或未税口径，形成可审核产物与证据。输入包括订单明细、货成本、平台费、运费、退款与促销分摊；不自动发布或执行第三方写入。",
+  "outcome": "完成SKU贡献毛利拆解的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "订单明细、货成本、平台费、运费、退款与促销分摊",
+  "dependencies": "经授权的订单库存及经营导出；可用表格或SQL执行器；不附平台后台凭据",
+  "steps": [
+    "将收入费用统一含税或未税口径",
+    "按订单分摊共同成本并说明方法",
+    "区分贡献毛利和未扣固定成本的结果"
+  ],
+  "fields": [
+    "sku",
+    "net_sales",
+    "variable_cost",
+    "contribution",
+    "allocation"
+  ],
+  "field_schema": {
+    "sku": "商品",
+    "net_sales": "净收入",
+    "variable_cost": "变动成本",
+    "contribution": "贡献",
+    "allocation": "分摊依据"
+  },
+  "checks": [
+    "退款回溯原单",
+    "不把贡献毛利称净利润"
+  ],
+  "negative": "缺广告费却报完整盈利→标成本未覆盖范围",
+  "example": "示例：售价100货成本40运费10手续费5→贡献45，未计广告和固定成本",
+  "source_line": 37,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

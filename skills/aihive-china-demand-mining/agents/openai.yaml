@@ -1,0 +1,4 @@
+interface:
+  display_name: "国内需求挖掘 · AI-HIVE 版"
+  short_description: "国内用户痛点采样｜同一用户只计一次。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-china-demand-mining 请用「国内需求挖掘」做国内用户痛点采样，重点检查：同一用户只计一次。"

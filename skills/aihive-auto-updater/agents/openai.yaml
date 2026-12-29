@@ -1,0 +1,4 @@
+interface:
+  display_name: "Auto-Updater Skill · AI-HIVE 版"
+  short_description: "升级前后兼容性核查｜先冻结可恢复的已装版本。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-auto-updater 请用「Auto-Updater Skill」做升级前后兼容性核查，重点检查：先冻结可恢复的已装版本。"

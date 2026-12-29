@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pieter Levels 延伸｜创业业绩口径拆账"
+  short_description: "把公开业绩自述分成经营营收、一次性收入、投资收益、成本和未披露项，判断哪些数据能用于；保留来源与待核项。"
+  default_prompt: "请使用 $aih-x-levels-revenue-reconciliation，读取我有权使用的材料，按专属流程生成实际产物，注明来源、未核实信息与未执行动作，不仿冒本人或自动发布。"

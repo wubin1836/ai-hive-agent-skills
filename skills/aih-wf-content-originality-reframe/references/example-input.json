@@ -1,0 +1,9 @@
+{
+  "request": "示例：参考文章讲十个工具，改做自己实际比较的三种任务流程",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

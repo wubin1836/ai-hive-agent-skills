@@ -1,0 +1,4 @@
+interface:
+  display_name: "内容捕手 Content Hunter · AI-HIVE 版"
+  short_description: "网页片段摘录｜摘录带原网址。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-content-hunter 请用「内容捕手 Content Hunter」做网页片段摘录，重点检查：摘录带原网址。"

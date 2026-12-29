@@ -1,0 +1,4 @@
+interface:
+  display_name: "运营起号·账号拆解与账号诊断 · AI-HIVE 版"
+  short_description: "账号定位诊断｜对比同发布时长的作品。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-creator-account-teardown 请用「运营起号·账号拆解与账号诊断」做账号定位诊断，重点检查：对比同发布时长的作品。"

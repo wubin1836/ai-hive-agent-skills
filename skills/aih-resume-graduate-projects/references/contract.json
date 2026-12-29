@@ -1,0 +1,21 @@
+{
+  "slug": "aih-resume-graduate-projects",
+  "title": "应届生项目简历",
+  "input": "课程项目和实习记录",
+  "critical_rule": "练习项目不得改成正式工作",
+  "fields": [
+    "项目类型",
+    "技能证据",
+    "段落"
+  ],
+  "family": "resume",
+  "dependency": "文字材料即可；PDF排版另需文档工具",
+  "substitution": "简历内容与证据整理，不含招聘数据库或ATS商业评分引擎",
+  "products": [
+    "UB-D2099",
+    "UB-D2042",
+    "UB-D2050"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

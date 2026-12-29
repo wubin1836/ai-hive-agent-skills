@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-learn-misconception-map",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：连续混淆比例分母，可用两组不同总量的例子检验",
+      "expect": [
+        "不凭一次错题贴能力标签",
+        "允许解释作答思路"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "错一次就判不适合学数学",
+      "expect": [
+        "拒绝标签化"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

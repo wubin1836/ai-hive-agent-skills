@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI商家搜索优化 · AI-HIVE 版"
+  short_description: "商家搜索可见性｜先查品牌词是否歧义。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-ai-business-search 请用「AI商家搜索优化」做商家搜索可见性，重点检查：先查品牌词是否歧义。"

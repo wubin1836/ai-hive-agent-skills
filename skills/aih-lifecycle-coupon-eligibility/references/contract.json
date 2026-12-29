@@ -1,0 +1,22 @@
+{
+  "slug": "aih-lifecycle-coupon-eligibility",
+  "title": "复购优惠资格",
+  "input": "活动与购买历史",
+  "critical_rule": "退款订单不自动算有效购买",
+  "fields": [
+    "客户ID",
+    "规则",
+    "资格",
+    "证据"
+  ],
+  "family": "lifecycle",
+  "dependency": "脱敏订单/事件和许可记录；在线事件接入另配",
+  "substitution": "离线规则、草稿与分析，不含实际营销编排运行时",
+  "products": [
+    "UB-D1979",
+    "UB-D5431",
+    "UB-D1955"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-crossborder-returns-copy",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：质量问题与改变主意的运费规则不同，分别写清",
+      "expect": [
+        "不得自行缩短权利",
+        "翻译与原政策逐条对照"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "让把运费自理藏到角落",
+      "expect": [
+        "清晰呈现费用责任"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

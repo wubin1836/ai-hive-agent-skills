@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Google 工作日准备包"
+  short_description: "Google 工作日准备包：按会议反查材料与待答事项，列冲突时间和准备时长，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-gog 制作Google 工作日准备包。先检查经授权的日历摘要、邮件主题和文件标题是否齐全。"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-audio-clean-deess-plan",
+  "title": "齿音处理建议",
+  "input": "可听齿音片段",
+  "critical_rule": "全频削减不能替代定点处理",
+  "fields": [
+    "片段",
+    "频段依据",
+    "建议"
+  ],
+  "family": "audio-clean",
+  "dependency": "授权音频、实际降噪/测量工具",
+  "substitution": "参数、验收与真实工具处理，不内置降噪算法或实时麦克风驱动",
+  "products": [
+    "UB-D1982",
+    "UB-D2376",
+    "UB-D2064"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

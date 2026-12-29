@@ -1,0 +1,98 @@
+[
+  {
+    "id": "quality-positive",
+    "mode": "quality",
+    "kind": "positive",
+    "request": "数据混乱或来源不一",
+    "inputs": "文件、主键、字段、时间与单位",
+    "expected_artifacts": [
+      "清洗结果与脚本",
+      "质量及差异报告"
+    ],
+    "expected_checks": [
+      "合并没有无意扩增金额",
+      "每类异常有处置依据"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "quality-negative",
+    "mode": "quality",
+    "kind": "negative",
+    "situation": "多对多join导致收入翻倍必须阻断指标输出。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "metrics-positive",
+    "mode": "metrics",
+    "kind": "positive",
+    "request": "需要漏斗、留存或分组比较",
+    "inputs": "业务问题、事件定义、分母与观察窗口",
+    "expected_artifacts": [
+      "指标计算与结果",
+      "口径和局限"
+    ],
+    "expected_checks": [
+      "分子分母与来源一致",
+      "零和未知分开"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "metrics-negative",
+    "mode": "metrics",
+    "kind": "negative",
+    "situation": "把注册人数当活跃用户分母会歪曲留存。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "visual-positive",
+    "mode": "visual",
+    "kind": "positive",
+    "request": "需要报告图或看板",
+    "inputs": "分析结果、受众、图表用途",
+    "expected_artifacts": [
+      "图表或看板",
+      "数值与显示核对"
+    ],
+    "expected_checks": [
+      "图值可回算原始记录",
+      "切片之间分母变化可见"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "visual-negative",
+    "mode": "visual",
+    "kind": "negative",
+    "situation": "跨图同名指标不同口径必须标版本。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "forecast-positive",
+    "mode": "forecast",
+    "kind": "positive",
+    "request": "需要预测或解释影响",
+    "inputs": "历史数据、时点、评估窗和业务损失",
+    "expected_artifacts": [
+      "可复现分析",
+      "基线及留出结果"
+    ],
+    "expected_checks": [
+      "无时间泄漏",
+      "优于基线的证据真实存在"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "forecast-negative",
+    "mode": "forecast",
+    "kind": "negative",
+    "situation": "用未来退款状态预测历史购买意愿属于泄漏。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

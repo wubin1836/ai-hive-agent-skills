@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · API快速上手稿"
+  short_description: "处理API快速上手稿，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-developer-docs-quickstart，根据我提供的实际最小成功请求完成API快速上手稿，保留事实依据和未确定事项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力 · MCP 与 API 凭证分流"
+  short_description: "MCP 与 API 凭证分流：诊断反重力工具连接和模型调用属于哪一层"
+  default_prompt: "请用 $aihive-antigravity-mcp-contract 诊断反重力工具连接和模型调用属于哪一层，先给可核对的方案。"

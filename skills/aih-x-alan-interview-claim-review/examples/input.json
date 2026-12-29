@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "segments": [
+    {
+      "id": "T1",
+      "speaker": "主持人",
+      "time": "00:12:00",
+      "text": "你说的收入是否包括其他收益？"
+    },
+    {
+      "id": "T2",
+      "speaker": "嘉宾",
+      "time": "00:12:10",
+      "text": "是的，包含非主营收益。"
+    }
+  ],
+  "proposed_headline": "这家公司主营收入全部来自订阅"
+}

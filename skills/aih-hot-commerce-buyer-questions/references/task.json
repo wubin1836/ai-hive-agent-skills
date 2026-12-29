@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-commerce-buyer-questions",
+  "title": "购买前问题解答",
+  "decision": "回答来自说明书和商家政策；未知保修、物流不承诺。",
+  "group": "commerce",
+  "category": "电商商品与交易内容",
+  "inputs": "真实SKU、规格、图片授权、渠道及商品事实",
+  "workflow": "梳理商品事实；设计内容结构；检查承诺与规格；交待发布素材和证据",
+  "mode": "TEXT",
+  "dependencies": "店铺数据或授权导出；图像视频另选AI-HIVE对应模型，不自动上架",
+  "outputs": "商品内容草稿；SKU/规格事实表；待确认承诺；逐项上架前检查（不自动上架）",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：回答来自说明书和商家政策；未知保修、物流不承诺。",
+    "negative": "若无法证明“回答来自说明书和商家政策；未知保修、物流不承诺。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

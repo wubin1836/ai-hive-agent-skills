@@ -1,0 +1,16 @@
+{
+  "adaptation": "Original AI-HIVE workflow; general task naming and product structure were studied. No competitor runtime, brand identity, API or billing claims reused.",
+  "sources": [
+    {
+      "canonical": "@beatra-ai/talking-avatar-video",
+      "title": "AI数字人口播与虚拟主播视频",
+      "version": "0.3.7",
+      "url": "https://skillhub.cn/skills/beatra-ai/talking-avatar-video",
+      "source_sha256": "695e1c30a9b0c974c1540b982c26dfcff74695bae60ba1d15287780a88482365",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "Redistribution license not confirmed",
+      "source_body_or_code_copied": false
+    }
+  ],
+  "boundary": "AI-HIVE TEXT负责稿件；必须另行验证TTS/数字人驱动器是否实际可用、支持声音与人像输入。没有这些工具时可完成脚本和生产方案，不能完成口型视频。"
+}

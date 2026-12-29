@@ -1,0 +1,22 @@
+{
+  "slug": "aih-music-stems-loop-segments",
+  "title": "循环练习段落",
+  "input": "乐句起止与拍点",
+  "critical_rule": "循环点不能切断起音",
+  "fields": [
+    "段落",
+    "起止",
+    "衔接",
+    "用途"
+  ],
+  "family": "music-stems",
+  "dependency": "有权处理素材；分离需专用模型或服务",
+  "substitution": "练习编排与验收，不含分轨/调性识别模型",
+  "products": [
+    "UB-D1479",
+    "UB-D2085",
+    "UB-D1962"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "笔记搬家与附件链接修复：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "note_id",
+    "target_path",
+    "status"
+  ]
+}

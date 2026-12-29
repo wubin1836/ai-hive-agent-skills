@@ -1,0 +1,4 @@
+interface:
+  display_name: "B站 (bilibili) 热门视频监控 · AI-HIVE 版"
+  short_description: "热门视频跟踪｜观察榜单名次变动。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-bilibili-hot-monitor 请用「B站 (bilibili) 热门视频监控」做热门视频跟踪，重点检查：观察榜单名次变动。"

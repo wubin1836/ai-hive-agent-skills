@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "定制需求确认：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "custom_project_id",
+    "requirement_version",
+    "confirmation_status"
+  ]
+}

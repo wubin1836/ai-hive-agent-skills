@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序主业副业取舍"
+  short_description: "星序主业副业取舍，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-side-business，星序提到副业，我想知道现实里怎样小规模验证。"

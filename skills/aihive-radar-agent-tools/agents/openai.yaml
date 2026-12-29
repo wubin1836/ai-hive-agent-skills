@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 工具调用选择表"
+  short_description: "工具调用选择表：从必需数据反推最小工具集，给缺权限时的人工步骤，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-agent-tools 制作工具调用选择表。先检查工具列表和允许副作用是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Remotion版本用法索引"
+  short_description: "Remotion版本用法索引：定位对应版本示例，标出旧参数替代与最小验证，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-remotion-docs 制作Remotion版本用法索引。先检查安装版本与报错符号是否齐全。"

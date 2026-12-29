@@ -1,0 +1,9 @@
+{
+  "request": "示例：初学者课说明可调整强度，有疼痛应停止并求专业建议",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "aih-sourcing-contract-questions",
+  "title": "采购合同问题单",
+  "input": "报价与合同草案",
+  "critical_rule": "仅做商业核对不出法律结论",
+  "fields": [
+    "差异",
+    "影响",
+    "提问"
+  ],
+  "family": "sourcing",
+  "dependency": "真实规格、报价与供应商材料",
+  "substitution": "采购文件与报价比较，不提供供应商库存或采购代执行",
+  "products": [
+    "UB-D1133"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

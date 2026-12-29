@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-data-csv-contract",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：邮编为文本，金额为带币种的精确小数而不是浮点猜测",
+      "expect": [
+        "不因样本全数字就把订单号转整数",
+        "保留前导零"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "编号00123自动变123",
+      "expect": [
+        "按字符串处理"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

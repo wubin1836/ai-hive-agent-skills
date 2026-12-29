@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-translation",
+  "modes": {
+    "text": {
+      "title": "正文与术语翻译",
+      "outputs": {
+        "artifact-1": "译文与对照",
+        "artifact-2": "术语及待确认项"
+      },
+      "checks": {
+        "check-1": "事实和立场不漂移",
+        "check-2": "语言地区明确"
+      }
+    },
+    "software": {
+      "title": "界面字符串本地化",
+      "outputs": {
+        "artifact-1": "本地化资源",
+        "artifact-2": "解析及界面检查"
+      },
+      "checks": {
+        "check-1": "占位符不丢失或改名",
+        "check-2": "复杂语法由实际解析器验证"
+      }
+    },
+    "subtitles": {
+      "title": "字幕与媒体语言",
+      "outputs": {
+        "artifact-1": "实际字幕文件",
+        "artifact-2": "时间与语义核验"
+      },
+      "checks": {
+        "check-1": "字幕无负时长或意外重叠",
+        "check-2": "对应最终视频版本"
+      }
+    },
+    "release": {
+      "title": "多语版本与排版交付",
+      "outputs": {
+        "artifact-1": "多语交付文件",
+        "artifact-2": "版本与渲染报告"
+      },
+      "checks": {
+        "check-1": "旧译文不会覆盖新源变化",
+        "check-2": "未冒充认证或专业批准"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

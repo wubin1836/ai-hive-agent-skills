@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 权限接入说明"
+  short_description: "处理权限接入说明，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-developer-docs-permission-guide，根据我提供的实际权限列表完成权限接入说明，保留事实依据和未确定事项。"

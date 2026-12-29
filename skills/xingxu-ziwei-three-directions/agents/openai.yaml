@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序三方四正概念与盘图标注"
+  short_description: "星序三方四正概念与盘图标注，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ziwei-three-directions，我想学三方四正，帮我在星序盘上认清位置。"

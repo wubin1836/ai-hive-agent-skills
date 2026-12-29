@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 弹窗触发决策表"
+  short_description: "弹窗触发决策表：仅在有上下文的动作后提示，写关闭、冷却和排除规则，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-popups 制作弹窗触发决策表。先检查页面状态和触发目的是否齐全。"

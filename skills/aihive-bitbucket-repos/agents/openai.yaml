@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bitbucket · AI-HIVE 版"
+  short_description: "代码分支比较｜目标分支保护状态。交付：差异摘要、阻断项和建议的验证顺序"
+  default_prompt: "$aihive-bitbucket-repos 请用「Bitbucket」做代码分支比较，重点检查：目标分支保护状态。"

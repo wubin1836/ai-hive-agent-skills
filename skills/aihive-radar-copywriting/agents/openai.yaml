@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 落地页首屏文案"
+  short_description: "落地页首屏文案：提取购买触发点，写结果型与证据型两个首屏，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-copywriting 制作落地页首屏文案。先检查客户原话和产品演示是否齐全。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-data-pivot-brief",
+  "title": "经营透视表口径与结构｜AI-HIVE",
+  "short_title": "经营透视表口径与结构",
+  "group": "data",
+  "category": "表格与数据处理",
+  "type": "TEXT",
+  "description": "在需要经营透视表口径与结构时使用。确认粒度避免一单多行重复计数，形成可审核产物与证据。输入包括明细表、分析问题、维度、指标定义、汇总限制；不自动发布或执行第三方写入。",
+  "outcome": "完成经营透视表口径与结构的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "明细表、分析问题、维度、指标定义、汇总限制",
+  "dependencies": "本地CSV/表格/只读数据库样本和实际执行器；AI-HIVE分析不能替代精确计算复算",
+  "steps": [
+    "确认粒度避免一单多行重复计数",
+    "区分可加总与需重算比率",
+    "设计透视布局并抽样复算"
+  ],
+  "fields": [
+    "grain",
+    "dimension",
+    "measure",
+    "aggregation",
+    "check"
+  ],
+  "field_schema": {
+    "grain": "粒度",
+    "dimension": "维度",
+    "measure": "指标",
+    "aggregation": "聚合",
+    "check": "抽查"
+  },
+  "checks": [
+    "比例不能简单平均",
+    "去重规则显式"
+  ],
+  "negative": "平均各店转化率当总体转化→按总分子总分母计算",
+  "example": "示例：两店10/100与1/10总体11/110，而非无条件平均店铺值",
+  "source_line": 94,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

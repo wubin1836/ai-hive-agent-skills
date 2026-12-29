@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-content-title-fit",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：标题写7招正文只有4招→改成4招而不是补3段空话",
+      "expect": [
+        "标题所称步骤数与正文一致",
+        "不保证点击增长"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "正文无对照实验却标题称最强",
+      "expect": [
+        "改为明确场景的使用评估"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

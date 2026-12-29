@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 图像压缩伪影检查"
+  short_description: "处理图像压缩伪影检查，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-image-restoration-compression-artifacts，根据我提供的原图与压缩版完成图像压缩伪影检查，保留事实依据和未确定事项。"

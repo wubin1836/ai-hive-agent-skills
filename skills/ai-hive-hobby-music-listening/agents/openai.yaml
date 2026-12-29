@@ -1,0 +1,4 @@
+interface:
+  display_name: "音乐欣赏助手"
+  short_description: "音乐欣赏助手：根据你的作品名称或合法片段、基础、想听懂的部分，整理听赏路线、乐器和结构提示、术语解释、比较聆听记录卡。适用于古典"
+  default_prompt: "请使用 $ai-hive-hobby-music-listening，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

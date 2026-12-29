@@ -1,0 +1,2 @@
+record_id,source_ref,sku,asset_role,target_channel
+DEMO-S05-001,DEMO:用户授权材料示例/S05#第1条,DEMO-SKU-BLUE,side_view,DEMO-STORE-A

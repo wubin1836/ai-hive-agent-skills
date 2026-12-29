@@ -1,0 +1,22 @@
+{
+  "slug": "aih-compute-jobs-inference-batches",
+  "title": "批量推理作业切分",
+  "input": "输入样本与吞吐",
+  "critical_rule": "失败批次可独立重跑",
+  "fields": [
+    "批ID",
+    "输入",
+    "输出",
+    "状态"
+  ],
+  "family": "compute-jobs",
+  "dependency": "实际脚本、镜像、日志；执行需用户已有算力",
+  "substitution": "作业设计和日志分析，不含GPU租赁/模型权重",
+  "products": [
+    "UB-D2156",
+    "UB-D1382",
+    "UB-D2125"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

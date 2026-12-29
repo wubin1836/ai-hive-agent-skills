@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Expo手势动画草图"
+  short_description: "Expo手势动画草图：画出滑动阈值、取消回弹和手势冲突处理，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-animate-expo 制作Expo手势动画草图。先检查触摸路径和平台是否齐全。"

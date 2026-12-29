@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-content-anti-slop",
+  "title": "空泛表达清理",
+  "decision": "将模糊形容替成证据或具体动作；没有证据就删，不编数字显得专业。",
+  "group": "content",
+  "category": "内容创作与编辑",
+  "inputs": "原始事实、受众、渠道、口吻和可引用素材",
+  "workflow": "提炼读者问题；建立证据化提纲；原创表达；逐项核对事实和发布边界",
+  "mode": "TEXT",
+  "dependencies": "真实素材和可核查来源；发布需独立授权",
+  "outputs": "原创内容；证据和引用对应；编辑修改说明；未核实事实与发布前检查",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：将模糊形容替成证据或具体动作；没有证据就删，不编数字显得专业。",
+    "negative": "若无法证明“将模糊形容替成证据或具体动作；没有证据就删，不编数字显得专业。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

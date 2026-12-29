@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 技能组合启用清单"
+  short_description: "技能组合启用清单：找触发语冲突及不必要依赖，给分批启用顺序，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-setup-matt-pocock-skills 制作技能组合启用清单。先检查当前技能清单和典型任务是否齐全。"

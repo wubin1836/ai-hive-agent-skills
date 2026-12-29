@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序化禄化权化科化忌辨读"
+  short_description: "星序化禄化权化科化忌辨读，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-four-transformation-types，化禄化权化科化忌分别出现在我的哪条路线？"

@@ -1,0 +1,9 @@
+{
+  "request": "示例：口头说愿付费与实际付款分开记录，不能混称购买意愿已验证",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

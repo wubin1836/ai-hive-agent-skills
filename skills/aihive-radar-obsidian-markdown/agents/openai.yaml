@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Obsidian双链笔记"
+  short_description: "Obsidian双链笔记：抽取可复用概念，给每条双链补一行关联理由，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-obsidian-markdown 制作Obsidian双链笔记。先检查个人授权笔记和现有标题是否齐全。"

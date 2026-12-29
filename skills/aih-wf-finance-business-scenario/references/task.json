@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-finance-business-scenario",
+  "title": "经营计划情景与关键假设｜AI-HIVE",
+  "short_title": "经营计划情景与关键假设",
+  "group": "finance-ops",
+  "category": "财务与经营分析",
+  "type": "TEXT",
+  "description": "在需要经营计划情景与关键假设时使用。从业务驱动构建收入成本而非先定增长率，形成可审核产物与证据。输入包括目标、历史业务驱动、资源、约束、风险区间；不自动发布或执行第三方写入。",
+  "outcome": "完成经营计划情景与关键假设的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "目标、历史业务驱动、资源、约束、风险区间",
+  "dependencies": "经授权的脱敏经营数据与精确计算工具；仅管理分析，不作投资、税务、审计或法律专业结论",
+  "steps": [
+    "从业务驱动构建收入成本而非先定增长率",
+    "建立保守基准积极情景",
+    "找最影响结论的假设给验证动作"
+  ],
+  "fields": [
+    "driver",
+    "scenario",
+    "result",
+    "sensitivity",
+    "validation"
+  ],
+  "field_schema": {
+    "driver": "驱动",
+    "scenario": "情景",
+    "result": "结果",
+    "sensitivity": "敏感项",
+    "validation": "验证"
+  },
+  "checks": [
+    "情景非预测承诺",
+    "假设与观测数据分开"
+  ],
+  "negative": "老板希望翻倍就当事实输入→标目标并反推所需条件",
+  "example": "示例：收入翻倍需要客数或客单变化，需说明各自获取成本与产能",
+  "source_line": 209,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 商品主图构图稿"
+  short_description: "商品主图构图稿：锁定轮廓、标签和配件，分别设计白底与情境背景，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-ai-image-generation 制作商品主图构图稿。先检查商品原图与渠道画幅是否齐全。"

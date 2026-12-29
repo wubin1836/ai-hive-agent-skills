@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 调查问卷分支稿"
+  short_description: "调查问卷分支稿：从想做的决策倒推题目，按资格题跳转，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-to-questionnaire 制作调查问卷分支稿。先检查决策问题和目标样本是否齐全。"

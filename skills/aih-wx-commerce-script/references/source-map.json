@@ -1,0 +1,16 @@
+{
+  "adaptation": "Original AI-HIVE workflow; general task naming and product structure were studied. No competitor runtime, brand identity, API or billing claims reused.",
+  "sources": [
+    {
+      "canonical": "@org-28ib33ph/lingyi-wx-video-script-creator-plus",
+      "title": "视频号挂车爆单短视频脚本生成【零一数科·出品】",
+      "version": "0.6.0",
+      "url": "https://skillhub.cn/skills/org-28ib33ph/lingyi-wx-video-script-creator-plus",
+      "source_sha256": "217b4547601f8a03d83f2f355e8943286cbffd1243dbb8e2cd375de83a019475",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "Redistribution license not confirmed",
+      "source_body_or_code_copied": false
+    }
+  ],
+  "boundary": "AI-HIVE TEXT；挂车资格、商品链接、后台操作与平台规范需要独立核验。本技能产脚本，不自动发布和开通电商权限。"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Consciousness & Identity - Discover Your Soul Through Memory · AI-HIVE 版"
+  short_description: "代理身份说明｜角色不是现实身份。交付：可复用指令、触发边界、三个样例的预期行为"
+  default_prompt: "$aihive-consciousness-soul-identity 请用「Agent Consciousness & Identity - Discover Your Soul Through Memory」做代理身份说明，重点检查：角色不是现实身份。"

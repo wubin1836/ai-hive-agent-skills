@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-finance-cash-runway",
+  "status": "draft",
+  "records": [
+    {
+      "period": null,
+      "inflow": null,
+      "outflow": null,
+      "balance": null,
+      "assumption": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

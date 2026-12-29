@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-crossborder-ad-transcreation",
+  "title": "跨境广告创意文化转写｜AI-HIVE",
+  "short_title": "跨境广告创意文化转写",
+  "group": "crossborder",
+  "category": "跨境本地化与商品运营",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要跨境广告创意文化转写时使用。保留事实与报价约束，形成可审核产物与证据。输入包括已核实卖点、原稿、目标文化语境、品牌边界；不自动发布或执行第三方写入。",
+  "outcome": "完成跨境广告创意文化转写的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "已核实卖点、原稿、目标文化语境、品牌边界",
+  "dependencies": "授权商品资料、目标国家语言和平台当前官方规则；无报关税务法律结论能力",
+  "steps": [
+    "保留事实与报价约束",
+    "替换不成立的典故或幽默而非直译",
+    "分别给本地审读问题和转化动作"
+  ],
+  "fields": [
+    "source_intent",
+    "local_copy",
+    "cultural_risk",
+    "claim_check",
+    "review"
+  ],
+  "field_schema": {
+    "source_intent": "原意",
+    "local_copy": "转写",
+    "cultural_risk": "风险",
+    "claim_check": "事实",
+    "review": "审读"
+  },
+  "checks": [
+    "不得冒充母语用户背书",
+    "敏感节庆先核查"
+  ],
+  "negative": "把当地文化刻板印象作为笑点→换为使用场景",
+  "example": "示例：国内谐音折扣梗在英语无效→改成清晰优惠条件",
+  "source_line": 51,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

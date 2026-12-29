@@ -1,0 +1,22 @@
+{
+  "slug": "aih-resume-quantify-impact",
+  "title": "简历量化改稿",
+  "input": "缺少数字的成果条目",
+  "critical_rule": "没有原始数字就保留定性结果",
+  "fields": [
+    "原句",
+    "证据",
+    "改句",
+    "待确认数字"
+  ],
+  "family": "resume",
+  "dependency": "文字材料即可；PDF排版另需文档工具",
+  "substitution": "简历内容与证据整理，不含招聘数据库或ATS商业评分引擎",
+  "products": [
+    "UB-D2099",
+    "UB-D2042",
+    "UB-D2050"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

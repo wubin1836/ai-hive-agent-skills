@@ -1,0 +1,22 @@
+{
+  "slug": "aih-creator-business-digital-catalog",
+  "title": "数字商品目录",
+  "input": "现有可交付文件",
+  "critical_rule": "没有文件的商品不得标现货",
+  "fields": [
+    "商品",
+    "文件",
+    "许可",
+    "交付"
+  ],
+  "family": "creator-business",
+  "dependency": "真实可交付商品、受众数据、本人授权账号",
+  "substitution": "创作者资料与内容资产，不含支付、托管和商店账户",
+  "products": [
+    "UB-D1945",
+    "UB-D2090",
+    "UB-D2243"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

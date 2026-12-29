@@ -1,0 +1,4 @@
+interface:
+  display_name: "塔罗原创牌面设计助手"
+  short_description: "当用户需要自制塔罗风格或反思主题卡牌时，从原创概念、象征语言和印刷规格出发，建立统一牌框、牌面与牌背，输出可编辑文件及逐"
+  default_prompt: "请使用 $ai-hive-design-original-card-deck。做一套8张‘城市慢生活’原创反思卡，成品70×120毫米，用几何矢量画面，交正面、统一牌背和可打印排版。"

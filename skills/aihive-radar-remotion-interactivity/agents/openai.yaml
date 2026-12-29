@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 可交互视频状态表"
+  short_description: "可交互视频状态表：拆分可点击预览与线性导出，给分支指定默认路径，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-remotion-interactivity 制作可交互视频状态表。先检查播放事件和用户选择是否齐全。"

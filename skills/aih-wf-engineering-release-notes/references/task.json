@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-engineering-release-notes",
+  "title": "发布说明与用户升级指南｜AI-HIVE",
+  "short_title": "发布说明与用户升级指南",
+  "group": "engineering",
+  "category": "编程开发与迁移",
+  "type": "TEXT",
+  "description": "在需要发布说明与用户升级指南时使用。按用户可见变化分组，形成可审核产物与证据。输入包括已合并变更、版本差异、已知问题、迁移要求；不自动发布或执行第三方写入。",
+  "outcome": "完成发布说明与用户升级指南的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "已合并变更、版本差异、已知问题、迁移要求",
+  "dependencies": "目标仓库、语言运行时、依赖锁和测试命令；只在用户授权范围内修改，部署另行确认",
+  "steps": [
+    "按用户可见变化分组",
+    "区分修复新增和行为变化",
+    "为需要动作的用户列验证与回退条件"
+  ],
+  "fields": [
+    "change",
+    "audience",
+    "action",
+    "known_issue",
+    "verification"
+  ],
+  "field_schema": {
+    "change": "变化",
+    "audience": "受影响者",
+    "action": "升级动作",
+    "known_issue": "已知问题",
+    "verification": "验证"
+  },
+  "checks": [
+    "未合并功能不列已发布",
+    "版本号以实际产物为准"
+  ],
+  "negative": "计划功能写进稳定版发布说明→移到未来计划并标未发布",
+  "example": "示例：配置键改名需给旧新映射和兼容期，不能只写体验优化",
+  "source_line": 111,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

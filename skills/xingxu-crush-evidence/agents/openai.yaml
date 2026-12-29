@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序暧昧信号与事实区分"
+  short_description: "星序暧昧信号与事实区分，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-crush-evidence，忽冷忽热让我困惑，帮我用星序梳理而不是猜他的心。"

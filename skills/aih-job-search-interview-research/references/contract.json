@@ -1,0 +1,20 @@
+{
+  "slug": "aih-job-search-interview-research",
+  "title": "面试前研究包",
+  "input": "公司产品和岗位任务",
+  "critical_rule": "猜测面试题明确标推测",
+  "fields": [
+    "公司事实",
+    "任务假设",
+    "练习题"
+  ],
+  "family": "job-search",
+  "dependency": "用户岗位材料；实时在招核验需公开网页读取",
+  "substitution": "求职分析与草稿，不含自动海投、职位库或代面试",
+  "products": [
+    "UB-D1646",
+    "UB-D1400"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

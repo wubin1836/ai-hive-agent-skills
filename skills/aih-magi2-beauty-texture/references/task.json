@@ -1,0 +1,23 @@
+{
+  "id": "beauty-texture",
+  "slug": "aih-magi2-beauty-texture",
+  "title": "MAGI-2 美妆质地与包装展示｜AI-HIVE",
+  "category": "电商转化内容",
+  "mode": "reference",
+  "inputs": "包装图、允许宣传内容、质地实拍、授权手部",
+  "steps": [
+    "区分外观和功效证明",
+    "以涂抹流动反光讲质地",
+    "保留包装字样并检查肤色与手部形变"
+  ],
+  "outputs": [
+    "包装锚点",
+    "质地动作",
+    "允许文案",
+    "功效边界"
+  ],
+  "check": "合成画面不能证明真实护肤功效",
+  "negative": "制作前后对比假装真实祛斑试验→改质地展示",
+  "example": "展示乳液在玻璃板上的延展，标示创意演示，不承诺治疗效果",
+  "uses_brief": true
+}

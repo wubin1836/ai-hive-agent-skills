@@ -1,0 +1,9 @@
+{
+  "request": "请完成ORM重复查询优化，先核对以下输入是否足够。",
+  "facts": {},
+  "constraints": [
+    "只处理本任务获准资料",
+    "没有事实证据时先列缺口"
+  ],
+  "example_type": "synthetic_input_format_not_a_completed_case"
+}

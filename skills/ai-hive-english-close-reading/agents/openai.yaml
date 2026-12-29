@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI英文精读助手"
+  short_description: "提供有权使用的英文短文、难句位置、阅读水平与想弄懂的问题，帮助你得到主从句与指代关系、难句拆分、论证转折、按段理解检查及必"
+  default_prompt: "请使用 $ai-hive-english-close-reading，根据我提供的材料完成任务，先说明缺少的必要条件。"

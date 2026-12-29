@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-research-product-delta",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：功能仅专业版测试，免费版用户先保留旧流程",
+      "expect": [
+        "预告不当已上线",
+        "截图只代表所见账号"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "公测功能写全体用户可用",
+      "expect": [
+        "标开放范围"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

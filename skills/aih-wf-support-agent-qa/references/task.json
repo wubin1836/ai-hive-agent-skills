@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-support-agent-qa",
+  "title": "客服答复质量与权限审查｜AI-HIVE",
+  "short_title": "客服答复质量与权限审查",
+  "group": "support",
+  "category": "客户服务与售后",
+  "type": "TEXT",
+  "description": "在需要客服答复质量与权限审查时使用。核对事实准确和问题覆盖，形成可审核产物与证据。输入包括工单上下文、已发或待发回复、批准政策、评分标准；不自动发布或执行第三方写入。",
+  "outcome": "完成客服答复质量与权限审查的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "工单上下文、已发或待发回复、批准政策、评分标准",
+  "dependencies": "批准知识库、去标识工单和真实服务权限；无自动退款、发信或订单修改能力",
+  "steps": [
+    "核对事实准确和问题覆盖",
+    "检查越权承诺及隐私",
+    "给具体改句和理由而非只打总分"
+  ],
+  "fields": [
+    "dimension",
+    "evidence",
+    "issue",
+    "revision",
+    "severity"
+  ],
+  "field_schema": {
+    "dimension": "维度",
+    "evidence": "原句",
+    "issue": "问题",
+    "revision": "改句",
+    "severity": "等级"
+  },
+  "checks": [
+    "不以礼貌掩盖错答",
+    "评分标准显式且可复核"
+  ],
+  "negative": "回复很热情但退款规则错误仍高分→按实质错误处理",
+  "example": "示例：有问尺寸和物流，答复只讲物流，需补尺寸而非增加客套",
+  "source_line": 155,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

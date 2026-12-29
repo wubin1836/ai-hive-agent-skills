@@ -1,0 +1,4 @@
+interface:
+  display_name: "Akshare Finance · AI-HIVE 版"
+  short_description: "公开市场指标｜复权方式单列。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-akshare-finance 请用「Akshare Finance」做公开市场指标，重点检查：复权方式单列。"

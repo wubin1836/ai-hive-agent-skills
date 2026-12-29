@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cursor CLI Agent · AI-HIVE 版"
+  short_description: "命令行编码任务｜本地改动先确认。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-cursor-agent 请用「Cursor CLI Agent」做命令行编码任务，重点检查：本地改动先确认。"

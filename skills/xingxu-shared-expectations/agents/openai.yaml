@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序长期关系期待盘点"
+  short_description: "星序长期关系期待盘点，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-shared-expectations，我们相处很久了，想用星序整理未来需要谈清楚的事。"

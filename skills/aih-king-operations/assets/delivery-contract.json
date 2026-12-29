@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-operations",
+  "modes": {
+    "weekly": {
+      "title": "经营周报",
+      "outputs": {
+        "artifact-1": "经营复盘",
+        "artifact-2": "责任行动单"
+      },
+      "checks": {
+        "check-1": "不混收入与利润",
+        "check-2": "行动由证据导出"
+      }
+    },
+    "capacity": {
+      "title": "任务与容量排程",
+      "outputs": {
+        "artifact-1": "任务依赖与排程",
+        "artifact-2": "冲突及交接"
+      },
+      "checks": {
+        "check-1": "总负荷不超过可用容量",
+        "check-2": "不能凭计划虚构他人已接受"
+      }
+    },
+    "sop": {
+      "title": "业务SOP与异常",
+      "outputs": {
+        "artifact-1": "可操作SOP",
+        "artifact-2": "异常与验收案例"
+      },
+      "checks": {
+        "check-1": "新人能识别何时停止",
+        "check-2": "凭据只用安全引用"
+      }
+    },
+    "improve": {
+      "title": "运营问题复盘",
+      "outputs": {
+        "artifact-1": "问题复盘",
+        "artifact-2": "改进试点与验证"
+      },
+      "checks": {
+        "check-1": "措施对应可证实原因",
+        "check-2": "责任分配不冒充批准"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

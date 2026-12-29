@@ -1,0 +1,4 @@
+interface:
+  display_name: "无酒精鸡尾酒菜单助手"
+  short_description: "当用户想为聚会制作无酒精鸡尾酒菜单、配方卡或批量备料清单时使用。结合已有原料、甜酸偏好、杯型、人数和明确过敏原，把每杯配"
+  default_prompt: "请使用 $ai-hive-plan-mocktail-menus。用柠檬、薄荷、苏打水和莓果给12人做3款严格无酒精饮品，标清每杯和整场用量。"

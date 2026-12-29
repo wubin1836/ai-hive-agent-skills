@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 架构耦合拆分图"
+  short_description: "架构耦合拆分图：统计跨边界修改，选一个隐藏易变细节的入口，画出改造前后的依赖，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-improve-codebase-architecture 制作架构耦合拆分图。先检查变动频繁的模块和调用方是否齐全。"

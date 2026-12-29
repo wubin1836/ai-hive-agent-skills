@@ -1,0 +1,2 @@
+record_id,source_ref,promotion_id,rule_field,check_status
+DEMO-S29-001,DEMO:用户授权材料示例/S29#第1条,DEMO-PROMOTION-01,minimum_spend,待核对

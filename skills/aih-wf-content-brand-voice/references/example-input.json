@@ -1,0 +1,9 @@
+{
+  "request": "示例：品牌常用你但退款通知需明确主体与时限→清晰优先于俏皮",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "aih-mindmap-concept-disambiguation",
+  "title": "概念同名消歧",
+  "input": "重复术语",
+  "critical_rule": "按定义而非词形合并",
+  "fields": [
+    "术语",
+    "定义",
+    "上下文"
+  ],
+  "family": "mindmap",
+  "dependency": "文本笔记/提纲；图形导出可用本地渲染工具",
+  "substitution": "知识结构与图稿，不提供云端多人编辑服务",
+  "products": [
+    "UB-D1116"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

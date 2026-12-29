@@ -1,0 +1,20 @@
+{
+  "slug": "aih-academic-writing-academic-tone",
+  "title": "学术语气校准",
+  "input": "论文原稿",
+  "critical_rule": "谨慎表述不能改变研究结论",
+  "fields": [
+    "原句",
+    "证据强度",
+    "修订"
+  ],
+  "family": "academic-writing",
+  "dependency": "作者真实研究记录和引用材料",
+  "substitution": "研究写作辅助，不代造研究或购买论文",
+  "products": [
+    "UB-D1288",
+    "UB-D2234"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

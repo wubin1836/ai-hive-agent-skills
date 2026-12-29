@@ -1,0 +1,7 @@
+{
+  "request": "修复商品数量为0仍能结算的问题，保留当前未提交的样式修改。",
+  "facts": {},
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

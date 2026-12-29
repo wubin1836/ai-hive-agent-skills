@@ -1,0 +1,9 @@
+{
+  "request": "示例：上一镜右手拿杯下一镜左手且杯盖变色→分别标手位与产品身份问题",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

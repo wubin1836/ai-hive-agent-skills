@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-engineering-api-client",
+  "title": "API客户端错误与重试设计｜AI-HIVE",
+  "short_title": "API客户端错误与重试设计",
+  "group": "engineering",
+  "category": "编程开发与迁移",
+  "type": "TEXT",
+  "description": "在需要API客户端错误与重试设计时使用。区分读取与有副作用请求，形成可审核产物与证据。输入包括官方API契约、认证方式、幂等规则、超时限制；不自动发布或执行第三方写入。",
+  "outcome": "完成API客户端错误与重试设计的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "官方API契约、认证方式、幂等规则、超时限制",
+  "dependencies": "目标仓库、语言运行时、依赖锁和测试命令；只在用户授权范围内修改，部署另行确认",
+  "steps": [
+    "区分读取与有副作用请求",
+    "为错误状态设计可观察返回",
+    "仅按服务契约对安全操作重试并保留业务ID"
+  ],
+  "fields": [
+    "operation",
+    "error",
+    "retry",
+    "idempotency",
+    "logging"
+  ],
+  "field_schema": {
+    "operation": "操作",
+    "error": "错误",
+    "retry": "重试",
+    "idempotency": "幂等",
+    "logging": "脱敏日志"
+  },
+  "checks": [
+    "未知写入不自动重发",
+    "认证头不跨域转发"
+  ],
+  "negative": "POST超时无幂等保障却指数重试→先回核服务状态",
+  "example": "示例：创建订单断线需查业务ID，不立即新建第二单",
+  "source_line": 104,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

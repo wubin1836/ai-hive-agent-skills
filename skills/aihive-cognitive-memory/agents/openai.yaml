@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cognitive Memory · AI-HIVE 版"
+  short_description: "认知记忆召回｜保留遗忘请求入口。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-cognitive-memory 请用「Cognitive Memory」做认知记忆召回，重点检查：保留遗忘请求入口。"

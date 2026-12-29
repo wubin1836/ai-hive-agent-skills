@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Slack动图分镜稿"
+  short_description: "Slack动图分镜稿：选低帧数可读姿态，压缩颜色并检查透明边缘，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-slack-gif-creator 制作Slack动图分镜稿。先检查核心动作和文件限制是否齐全。"

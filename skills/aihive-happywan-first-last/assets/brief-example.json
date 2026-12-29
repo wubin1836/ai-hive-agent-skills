@@ -1,0 +1,44 @@
+{
+  "schema": "local-brief-not-provider-api",
+  "goal": "示例测试计划，不是已生成作品",
+  "mode": "frames",
+  "duration_s": 8,
+  "refs": [
+    {
+      "id": "素材1",
+      "type": "first",
+      "role": "虚构测试素材，用于验证本地结构",
+      "preserve": "主体轮廓",
+      "rights_confirmed": true
+    },
+    {
+      "id": "素材2",
+      "type": "last",
+      "role": "虚构测试素材，用于验证本地结构",
+      "preserve": "主体轮廓",
+      "rights_confirmed": true
+    }
+  ],
+  "shots": [
+    {
+      "start": 0,
+      "end": 3,
+      "visual": "展示主体与空间关系",
+      "audio": "安静环境，无台词",
+      "refs": [
+        "素材1",
+        "素材2"
+      ]
+    },
+    {
+      "start": 3,
+      "end": 8,
+      "visual": "单个动作后停留，检查外观不变量",
+      "audio": "动作对应轻响或静音",
+      "refs": [
+        "素材1",
+        "素材2"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-research-gap-log",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：价格缺失会改变采购决定，先查报价而非继续收集用户口号",
+      "expect": [
+        "不能把缺口表伪装已完成研究",
+        "允许无答案"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "持续搜到支持预设立场",
+      "expect": [
+        "加入反证查询和时间上限"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

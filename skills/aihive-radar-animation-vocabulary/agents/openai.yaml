@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 动效用词转参数表"
+  short_description: "动效用词转参数表：将轻快或沉稳等描述映射成位移、时长和缓动范围，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-animation-vocabulary 制作动效用词转参数表。先检查设计形容词与目标组件是否齐全。"

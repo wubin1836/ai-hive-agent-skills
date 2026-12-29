@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · HyperFrames 渲染检查单"
+  short_description: "HyperFrames 渲染检查单：将素材缺失、帧定位、导出编码问题分层定位，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-hyperframes-cli 制作HyperFrames 渲染检查单。先检查渲染日志及工程结构是否齐全。"

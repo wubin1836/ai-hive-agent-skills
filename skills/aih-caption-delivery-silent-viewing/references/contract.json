@@ -1,0 +1,21 @@
+{
+  "slug": "aih-caption-delivery-silent-viewing",
+  "title": "静音观看信息补充",
+  "input": "视频中的关键非语音信息",
+  "critical_rule": "只描述实际可见动作",
+  "fields": [
+    "时间",
+    "动作",
+    "说明"
+  ],
+  "family": "caption-delivery",
+  "dependency": "SRT/VTT、视频时长；逐字回听需播放工具",
+  "substitution": "字幕编辑与质检，不含自动转写、翻译API或视频托管",
+  "products": [
+    "UB-D1264",
+    "UB-D1335",
+    "UB-D1297"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

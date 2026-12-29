@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜Google Trends：免费交叉验证电商话题的搜索与内容信号"
+  short_description: "用ECHOT免费数据完成免费交叉验证电商话题的搜索与内容信号，保留专有指标边界"
+  default_prompt: "使用 $echot-google-trends-research 帮我免费交叉验证电商话题的搜索与内容信号，先确认范围和可用数据。"

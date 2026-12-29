@@ -1,0 +1,21 @@
+{
+  "slug": "aih-social-publishing-repurpose-map",
+  "title": "社媒内容复用地图",
+  "input": "已有内容资产",
+  "critical_rule": "复用需保留原始语境",
+  "fields": [
+    "原资产",
+    "新用途",
+    "改写"
+  ],
+  "family": "social-publishing",
+  "dependency": "品牌素材和真实分析导出；发布需平台授权",
+  "substitution": "内容策划与审核，不含后台排程或平台互动量",
+  "products": [
+    "UB-D1280",
+    "UB-D2009",
+    "UB-D2182"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

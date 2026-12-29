@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序项目交付与范围管理"
+  short_description: "星序项目交付与范围管理，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-delivery-boundary，项目不停加需求，我想借星序生意主题整理交付边界。"

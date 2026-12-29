@@ -1,0 +1,4 @@
+interface:
+  display_name: "瑜伽助手"
+  short_description: "瑜伽助手：根据你的经验、课程目标、已有运动限制、课堂笔记，整理流派与课程比较、术语图解、课堂重点和练习记录。适用于瑜伽入门；瑜伽"
+  default_prompt: "请使用 $ai-hive-hobby-yoga，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

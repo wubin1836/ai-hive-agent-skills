@@ -1,0 +1,20 @@
+{
+  "slug": "aih-interior-storage-plan",
+  "title": "小空间收纳",
+  "input": "现有物品和空间",
+  "critical_rule": "建议不能阻挡设备检修",
+  "fields": [
+    "物品类",
+    "位置",
+    "容量",
+    "限制"
+  ],
+  "family": "interior",
+  "dependency": "实测尺寸、照片、约束；渲染需图像/3D工具",
+  "substitution": "空间建议与渲染任务，不替代施工/结构设计或CAD引擎",
+  "products": [
+    "UB-D2045"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

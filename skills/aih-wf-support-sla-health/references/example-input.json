@@ -1,0 +1,9 @@
+{
+  "request": "示例：周五下班后的工单在周一营业开始计时，是否适用需看批准SLA",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

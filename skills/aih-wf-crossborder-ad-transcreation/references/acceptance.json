@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-crossborder-ad-transcreation",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：国内谐音折扣梗在英语无效→改成清晰优惠条件",
+      "expect": [
+        "不得冒充母语用户背书",
+        "敏感节庆先核查"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把当地文化刻板印象作为笑点",
+      "expect": [
+        "换为使用场景"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

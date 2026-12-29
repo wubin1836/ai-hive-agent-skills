@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-learn-lesson-plan",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：先给一个完整例子再变一个条件练习，而不是连续讲十种方法",
+      "expect": [
+        "不能把整章塞进短课并保证学会",
+        "控制概念密度"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "初学者课上同时引十个未解释术语",
+      "expect": [
+        "拆分前置"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

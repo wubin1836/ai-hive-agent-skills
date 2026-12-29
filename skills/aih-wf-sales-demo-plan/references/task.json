@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-sales-demo-plan",
+  "title": "按场景定制产品演示｜AI-HIVE",
+  "short_title": "按场景定制产品演示",
+  "group": "sales",
+  "category": "销售与CRM",
+  "type": "TEXT",
+  "description": "在需要按场景定制产品演示时使用。只选择能证明核心价值的路径，形成可审核产物与证据。输入包括客户任务、真实可用产品、演示数据、时间限制；不自动发布或执行第三方写入。",
+  "outcome": "完成按场景定制产品演示的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "客户任务、真实可用产品、演示数据、时间限制",
+  "dependencies": "经许可的线索和公开企业资料、已批准产品与报价；不自动外联，不推断敏感个人属性",
+  "steps": [
+    "只选择能证明核心价值的路径",
+    "预设失败备选但如实披露演示性质",
+    "每段映射客户验收问题"
+  ],
+  "fields": [
+    "scenario",
+    "feature",
+    "data",
+    "proof",
+    "fallback"
+  ],
+  "field_schema": {
+    "scenario": "场景",
+    "feature": "真实功能",
+    "data": "合成数据",
+    "proof": "演示证据",
+    "fallback": "备选"
+  },
+  "checks": [
+    "不能用录屏冒充实时",
+    "无功能不模拟已支持"
+  ],
+  "negative": "客户要未上线集成就假装已接通→说明路线图不作现货承诺",
+  "example": "示例：沙箱导出成功只证明沙箱流程，不保证客户生产权限已配好",
+  "source_line": 159,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

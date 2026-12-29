@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 用户挽留分流表"
+  short_description: "用户挽留分流表：区分不再需要、暂时停用与功能缺口，分别给退出或支持路线，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-churn-prevention 制作用户挽留分流表。先检查脱敏退订理由和产品条件是否齐全。"

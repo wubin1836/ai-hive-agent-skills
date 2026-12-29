@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 召回遗漏定位"
+  short_description: "处理召回遗漏定位，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-retrieval-engineering-recall-gaps，根据我提供的相关文档与前K结果完成召回遗漏定位，保留事实依据和未确定事项。"

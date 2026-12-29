@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Prisma 命令选择器"
+  short_description: "Prisma 命令选择器：区分生成客户端、结构检查和实际变更，给命令前提与后果，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-prisma-cli 制作Prisma 命令选择器。先检查目标变更与当前迁移状态是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序本命流年大运三层盘对照"
+  short_description: "星序本命流年大运三层盘对照，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-chart-layer-compare，本命盘流年盘大运盘为什么看起来不一样？"

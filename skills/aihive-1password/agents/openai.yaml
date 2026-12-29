@@ -1,0 +1,4 @@
+interface:
+  display_name: "1password · AI-HIVE 版"
+  short_description: "密码库授权清单｜只核权限不读秘密。交付：证据位置、必要性、风险分级及复核动作"
+  default_prompt: "$aihive-1password 请用「1password」做密码库授权清单，重点检查：只核权限不读秘密。"

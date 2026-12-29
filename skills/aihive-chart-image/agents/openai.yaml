@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chart Image · AI-HIVE 版"
+  short_description: "图表静态导出｜图例导出不裁切。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-chart-image 请用「Chart Image」做图表静态导出，重点检查：图例导出不裁切。"

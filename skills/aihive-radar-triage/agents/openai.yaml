@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 反馈分诊表"
+  short_description: "反馈分诊表：按复现条件合并相似报告，分影响范围与紧急度，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-triage 制作反馈分诊表。先检查脱敏反馈与影响面是否齐全。"

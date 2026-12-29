@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 原创音乐卡点转场"
+  short_description: "原创音乐卡点转场：让音乐结构服务产品揭示而不是随意快切"
+  default_prompt: "请用 $aihive-kling45-score-beat 让音乐结构服务产品揭示而不是随意快切，先给可核对的方案。"

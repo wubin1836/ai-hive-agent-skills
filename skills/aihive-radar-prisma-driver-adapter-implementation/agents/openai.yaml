@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 数据库适配器兼容表"
+  short_description: "数据库适配器兼容表：枚举空值、时间、精度和事务回滚四组映射测试，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-prisma-driver-adapter-implementation 制作数据库适配器兼容表。先检查目标驱动和接口契约是否齐全。"

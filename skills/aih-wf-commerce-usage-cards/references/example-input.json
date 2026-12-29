@@ -1,0 +1,9 @@
+{
+  "request": "示例：清洁前断电必须先于拆盖，不能为了画面简洁省略",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

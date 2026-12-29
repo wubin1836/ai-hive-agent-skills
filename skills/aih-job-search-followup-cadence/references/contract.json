@@ -1,0 +1,20 @@
+{
+  "slug": "aih-job-search-followup-cadence",
+  "title": "求职跟进节奏",
+  "input": "已授权联系和最后互动",
+  "critical_rule": "拒绝或退订后不再生成追发计划",
+  "fields": [
+    "联系人",
+    "状态",
+    "建议日期"
+  ],
+  "family": "job-search",
+  "dependency": "用户岗位材料；实时在招核验需公开网页读取",
+  "substitution": "求职分析与草稿，不含自动海投、职位库或代面试",
+  "products": [
+    "UB-D1646",
+    "UB-D1400"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

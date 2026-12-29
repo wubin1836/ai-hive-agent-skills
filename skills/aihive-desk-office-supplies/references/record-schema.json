@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "办公耗材补货与库存核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "item_id",
+    "unit",
+    "available_qty",
+    "suggested_qty",
+    "source_ref"
+  ]
+}

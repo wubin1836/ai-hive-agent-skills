@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-research-claim-verification",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：市场第一无市场和时间定义→要求口径或改为已核实销售事实",
+      "expect": [
+        "无法查证不等于虚假",
+        "不能只匹配相似关键词"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "用别的型号测试支持当前型号",
+      "expect": [
+        "判证据不适配"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

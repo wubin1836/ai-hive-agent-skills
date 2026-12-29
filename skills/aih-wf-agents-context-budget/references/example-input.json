@@ -1,0 +1,9 @@
+{
+  "request": "示例：合同例外条件跨两段，切分时相邻上下文必须关联",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MBTI十六型人格图鉴制作助手"
+  short_description: "当用户要把自愿提供的人格偏好说明做成十六型图鉴、社团展示卡或系列海报时，统一信息层级、角色符号与版式，输出逐型可编辑图稿"
+  default_prompt: "请使用 $ai-hive-compose-mbti-type-atlas。把我写的16类社交偏好做成A5竖版图鉴，用原创几何小人，每张放一个反例，交可编辑SVG和整套浏览页。"

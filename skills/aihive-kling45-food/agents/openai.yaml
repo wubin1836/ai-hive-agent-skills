@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 食品切面与流动特写"
+  short_description: "食品切面与流动特写：让切开、倾倒或拉开过程符合物态连续性"
+  default_prompt: "请用 $aihive-kling45-food 让切开、倾倒或拉开过程符合物态连续性，先给可核对的方案。"

@@ -1,0 +1,2 @@
+record_id,supplier_id,document_type,version_date,material_state,source_ref
+B33_DEMO_001,SUPPLIER_DEMO_001,主体资料,2026-08-01,待更新,demo/供应商目录.xlsx#资料!2

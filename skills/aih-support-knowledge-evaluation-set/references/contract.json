@@ -1,0 +1,22 @@
+{
+  "slug": "aih-support-knowledge-evaluation-set",
+  "title": "客服问答评测集",
+  "input": "真实问题与政策",
+  "critical_rule": "包含不可答和冲突问题",
+  "fields": [
+    "问题",
+    "证据",
+    "预期",
+    "禁止项"
+  ],
+  "family": "support-knowledge",
+  "dependency": "真实版本化文档、问题及权限",
+  "substitution": "知识整理与评测，不内置托管客服机器人",
+  "products": [
+    "UB-D1313",
+    "UB-D3326",
+    "UB-D3945"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

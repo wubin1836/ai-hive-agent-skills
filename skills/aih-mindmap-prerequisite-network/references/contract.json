@@ -1,0 +1,19 @@
+{
+  "slug": "aih-mindmap-prerequisite-network",
+  "title": "课程先修网络",
+  "input": "知识点与先修条件",
+  "critical_rule": "循环依赖先报错",
+  "fields": [
+    "知识点",
+    "先修",
+    "循环"
+  ],
+  "family": "mindmap",
+  "dependency": "文本笔记/提纲；图形导出可用本地渲染工具",
+  "substitution": "知识结构与图稿，不提供云端多人编辑服务",
+  "products": [
+    "UB-D1116"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

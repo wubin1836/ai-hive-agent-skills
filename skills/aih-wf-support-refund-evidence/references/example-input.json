@@ -1,0 +1,9 @@
+{
+  "request": "示例：支付100退款回执80，需要解释差额依据而非默认成功全退",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

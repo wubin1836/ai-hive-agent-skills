@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 服装动态垂坠展示"
+  short_description: "服装动态垂坠展示：展示转身与停步时衣料运动而不改动款式"
+  default_prompt: "请用 $aihive-kling45-apparel 展示转身与停步时衣料运动而不改动款式，先给可核对的方案。"

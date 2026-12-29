@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-crossborder-listing-locale",
+  "title": "跨境Listing自然语言本地化｜AI-HIVE",
+  "short_title": "跨境Listing自然语言本地化",
+  "group": "crossborder",
+  "category": "跨境本地化与商品运营",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要跨境Listing自然语言本地化时使用。先统一术语和单位，形成可审核产物与证据。输入包括原商品事实、目标语言地区、平台字段、禁用宣称；不自动发布或执行第三方写入。",
+  "outcome": "完成跨境Listing自然语言本地化的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "原商品事实、目标语言地区、平台字段、禁用宣称",
+  "dependencies": "授权商品资料、目标国家语言和平台当前官方规则；无报关税务法律结论能力",
+  "steps": [
+    "先统一术语和单位",
+    "按本地购买疑问重排要点",
+    "用回译检查容量用途与条件未改变"
+  ],
+  "fields": [
+    "field",
+    "localized",
+    "term",
+    "fact_check",
+    "pending"
+  ],
+  "field_schema": {
+    "field": "字段",
+    "localized": "译稿",
+    "term": "术语",
+    "fact_check": "回译核对",
+    "pending": "待核项"
+  },
+  "checks": [
+    "不添加未经证明功能",
+    "不把美式英语当所有英语区"
+  ],
+  "negative": "美码尺码直接标成欧码→保留原码并另核换算",
+  "example": "示例：英国家用规格必须核对真实插头与电压，不仅翻译标题",
+  "source_line": 47,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

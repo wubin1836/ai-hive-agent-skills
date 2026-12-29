@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 线索交接规则"
+  short_description: "线索交接规则：给每阶段定义进入、退回和负责人，演练重复线索，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-revops 制作线索交接规则。先检查阶段表和脱敏事件是否齐全。"

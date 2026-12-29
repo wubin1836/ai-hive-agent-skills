@@ -1,0 +1,22 @@
+{
+  "slug": "aih-math-reasoning-dimensional-check",
+  "title": "单位量纲核对",
+  "input": "应用题与公式",
+  "critical_rule": "单位不同先转换再代入",
+  "fields": [
+    "量",
+    "单位",
+    "公式",
+    "校验"
+  ],
+  "family": "math-reasoning",
+  "dependency": "完整题目；复杂符号计算需真实计算工具",
+  "substitution": "推导辅导与可检查计算，不含专有计算知识引擎",
+  "products": [
+    "UB-D1956",
+    "UB-D1320",
+    "UB-D1422"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

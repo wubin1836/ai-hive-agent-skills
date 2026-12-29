@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 同品价格带"
+  short_description: "处理同品价格带，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-commerce-intel-price-bands，根据我提供的同规格商品样本完成同品价格带，保留事实依据和未确定事项。"

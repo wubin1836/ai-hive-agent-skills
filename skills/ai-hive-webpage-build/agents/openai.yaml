@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI网页制作助手"
+  short_description: "提供页面用途、真实文案、品牌素材、参考布局，帮助你得到响应式静态网页源码、本地预览、移动端和链接检查结果。按已有材料逐步完"
+  default_prompt: "请使用 $ai-hive-webpage-build，根据我提供的材料完成任务，先说明缺少的必要条件。"

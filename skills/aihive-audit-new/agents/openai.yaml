@@ -1,0 +1,4 @@
+interface:
+  display_name: "合同审查Pro · AI-HIVE 版"
+  short_description: "合同义务对照｜付款触发与期限区分。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-audit-new 请用「合同审查Pro」做合同义务对照，重点检查：付款触发与期限区分。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 颜色校准对照"
+  short_description: "处理颜色校准对照，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-image-restoration-color-reference，根据我提供的原片和参考色完成颜色校准对照，保留事实依据和未确定事项。"

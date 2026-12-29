@@ -1,0 +1,4 @@
+interface:
+  display_name: "包拯.SKILL · AI-HIVE 版"
+  short_description: "案情时间轴与诉求｜时间和诉求分开。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-baozheng 请用「包拯.SKILL」做案情时间轴与诉求，重点检查：时间和诉求分开。"

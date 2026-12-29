@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "里程碑核对与延期依赖清单：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "milestone_id",
+    "baseline_date",
+    "forecast_date",
+    "evidence_state",
+    "source_ref"
+  ]
+}

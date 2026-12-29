@@ -1,0 +1,4 @@
+interface:
+  display_name: "Competitive Analysis · AI-HIVE 版"
+  short_description: "竞争格局｜价格统一计费周期。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-competitive-analysis 请用「Competitive Analysis」做竞争格局，重点检查：价格统一计费周期。"

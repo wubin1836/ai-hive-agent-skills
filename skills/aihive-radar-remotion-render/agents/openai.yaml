@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Remotion导出参数卡"
+  short_description: "Remotion导出参数卡：按透明度、音轨、尺寸选输出配置，先列短片段验证方法，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-remotion-render 制作Remotion导出参数卡。先检查合成ID和目标播放器是否齐全。"

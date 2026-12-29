@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 多人合写提纲"
+  short_description: "多人合写提纲：对齐目标读者后标共识、冲突和待补证据，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-doc-coauthoring 制作多人合写提纲。先检查不同作者的材料与立场是否齐全。"

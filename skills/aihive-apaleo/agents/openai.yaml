@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apaleo · AI-HIVE 版"
+  short_description: "酒店预订核查｜入住日和当地夜数核对。交付：可比报价表、关键时间和待确认的附加费"
+  default_prompt: "$aihive-apaleo 请用「Apaleo」做酒店预订核查，重点检查：入住日和当地夜数核对。"

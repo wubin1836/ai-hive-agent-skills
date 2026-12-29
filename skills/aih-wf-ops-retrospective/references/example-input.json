@@ -1,0 +1,9 @@
+{
+  "request": "示例：发布误配源于环境名称相同，可先改明确标识再评估效果",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

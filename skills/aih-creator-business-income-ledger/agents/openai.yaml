@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 创作者收入台账"
+  short_description: "处理创作者收入台账，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-creator-business-income-ledger，根据我提供的真实交易与费用完成创作者收入台账，保留事实依据和未确定事项。"

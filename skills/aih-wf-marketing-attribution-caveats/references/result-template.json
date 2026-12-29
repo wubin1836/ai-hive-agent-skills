@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-marketing-attribution-caveats",
+  "status": "draft",
+  "records": [
+    {
+      "platform": null,
+      "window": null,
+      "definition": null,
+      "overlap": null,
+      "business_total": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

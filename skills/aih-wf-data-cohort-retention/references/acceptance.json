@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-data-cohort-retention",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：周一注册到下周一活跃算何周先明确自然周或相对7天",
+      "expect": [
+        "一用户一期去重",
+        "不把未来未观察写0%"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "本周新用户计算第30天留存",
+      "expect": [
+        "留空并标未成熟"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

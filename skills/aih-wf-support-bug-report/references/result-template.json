@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-support-bug-report",
+  "status": "draft",
+  "records": [
+    {
+      "environment": null,
+      "steps": null,
+      "expected": null,
+      "actual": null,
+      "attachments": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

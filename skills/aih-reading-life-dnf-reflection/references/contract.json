@@ -1,0 +1,21 @@
+{
+  "slug": "aih-reading-life-dnf-reflection",
+  "title": "弃读原因复盘",
+  "input": "用户真实反馈",
+  "critical_rule": "不把弃读当失败",
+  "fields": [
+    "书目",
+    "原因",
+    "替代",
+    "选择"
+  ],
+  "family": "reading-life",
+  "dependency": "真实书目、用户笔记和明确偏好",
+  "substitution": "阅读规划与笔记，不含商业书摘版权库",
+  "products": [
+    "UB-D2003",
+    "UB-D4576"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

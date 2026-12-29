@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 公开网页检索摘要"
+  short_description: "公开网页检索摘要：构造正反查询，优先原始发布，按论断附原文链接，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-web-search 制作公开网页检索摘要。先检查问题及时间边界是否齐全。"

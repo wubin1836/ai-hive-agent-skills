@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-design-dashboard-priority",
+  "title": "经营仪表盘层级与动作｜AI-HIVE",
+  "short_title": "经营仪表盘层级与动作",
+  "group": "product-design",
+  "category": "产品与界面设计",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要经营仪表盘层级与动作时使用。优先呈现会触发行动的指标，形成可审核产物与证据。输入包括决策角色、指标字典、刷新频率、异常处理流程；不自动发布或执行第三方写入。",
+  "outcome": "完成经营仪表盘层级与动作的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "决策角色、指标字典、刷新频率、异常处理流程",
+  "dependencies": "真实页面与设计约束；UI实现/浏览器/可编辑设计文件需宿主实际工具，生成图不等于可运行界面",
+  "steps": [
+    "优先呈现会触发行动的指标",
+    "主指标保留口径和比较基线",
+    "异常卡片能追溯到数据与负责人"
+  ],
+  "fields": [
+    "metric",
+    "priority",
+    "baseline",
+    "drilldown",
+    "action"
+  ],
+  "field_schema": {
+    "metric": "指标",
+    "priority": "层级",
+    "baseline": "基线",
+    "drilldown": "下钻",
+    "action": "动作"
+  },
+  "checks": [
+    "不把装饰性大数字当决策价值",
+    "刷新延迟明确"
+  ],
+  "negative": "累计总用户作为今天增长唯一指标→增加同期新增与口径",
+  "example": "示例：库存风险卡显示货号覆盖天数与采购联系人，而非仅红色警报",
+  "source_line": 139,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

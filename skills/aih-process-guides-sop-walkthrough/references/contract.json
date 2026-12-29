@@ -1,0 +1,21 @@
+{
+  "slug": "aih-process-guides-sop-walkthrough",
+  "title": "SOP试走验收",
+  "input": "操作手册与测试环境",
+  "critical_rule": "只记录实际走通的步骤",
+  "fields": [
+    "步骤",
+    "观察",
+    "阻断",
+    "修订"
+  ],
+  "family": "process-guides",
+  "dependency": "真实界面、权限和可试走环境",
+  "substitution": "SOP与操作文档，不含自动截图/云录制平台",
+  "products": [
+    "UB-D2370",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

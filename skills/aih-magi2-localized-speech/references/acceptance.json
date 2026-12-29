@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "将一句产品欢迎语转为英语，型号原样保留，允许更长停顿",
+      "expected": [
+        "译文对照",
+        "发音表",
+        "分镜时长",
+        "逐版听检",
+        "跨语能力不当成专业翻译保证；不可改价格条件"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "中文20字照搬到长英文仍限2秒→缩稿或延长镜头",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

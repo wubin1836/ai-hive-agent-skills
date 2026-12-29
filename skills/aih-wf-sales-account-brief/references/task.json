@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-sales-account-brief",
+  "title": "企业客户售前研究简报｜AI-HIVE",
+  "short_title": "企业客户售前研究简报",
+  "group": "sales",
+  "category": "销售与CRM",
+  "type": "TEXT",
+  "description": "在需要企业客户售前研究简报时使用。仅采集与业务相关公开信息，形成可审核产物与证据。输入包括目标企业公开资料、业务场景、产品适配范围、日期；不自动发布或执行第三方写入。",
+  "outcome": "完成企业客户售前研究简报的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "目标企业公开资料、业务场景、产品适配范围、日期",
+  "dependencies": "经许可的线索和公开企业资料、已批准产品与报价；不自动外联，不推断敏感个人属性",
+  "steps": [
+    "仅采集与业务相关公开信息",
+    "区分事实和需求假设",
+    "形成待验证问题而非假装了解内部预算"
+  ],
+  "fields": [
+    "account",
+    "facts",
+    "hypothesis",
+    "fit",
+    "questions"
+  ],
+  "field_schema": {
+    "account": "企业",
+    "facts": "公开事实",
+    "hypothesis": "需求假设",
+    "fit": "适配",
+    "questions": "待问"
+  },
+  "checks": [
+    "不挖私人敏感资料",
+    "公开增长不等于采购预算"
+  ],
+  "negative": "凭员工社交隐私推测决策偏好→移除",
+  "example": "示例：企业新增多地区服务可产生协作假设，需访谈确认真实痛点",
+  "source_line": 157,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

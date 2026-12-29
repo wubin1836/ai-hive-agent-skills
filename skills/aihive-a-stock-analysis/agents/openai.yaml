@@ -1,0 +1,4 @@
+interface:
+  display_name: "A股分时量能分析 · AI-HIVE 版"
+  short_description: "同分钟量能对照｜同时刻累计量对比。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-a-stock-analysis 请用「A股分时量能分析」做同分钟量能对照，重点检查：同时刻累计量对比。"

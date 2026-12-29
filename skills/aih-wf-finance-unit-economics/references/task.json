@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-finance-unit-economics",
+  "title": "单客单单经济模型｜AI-HIVE",
+  "short_title": "单客单单经济模型",
+  "group": "finance-ops",
+  "category": "财务与经营分析",
+  "type": "TEXT",
+  "description": "在需要单客单单经济模型时使用。明确单位是订单客户或订阅，形成可审核产物与证据。输入包括净收入、变动成本、获客费用、复购与流失观察期；不自动发布或执行第三方写入。",
+  "outcome": "完成单客单单经济模型的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "净收入、变动成本、获客费用、复购与流失观察期",
+  "dependencies": "经授权的脱敏经营数据与精确计算工具；仅管理分析，不作投资、税务、审计或法律专业结论",
+  "steps": [
+    "明确单位是订单客户或订阅",
+    "避免把预测终身价值与已实现收入混合",
+    "给关键参数敏感性和盈亏边界"
+  ],
+  "fields": [
+    "unit",
+    "revenue",
+    "cost",
+    "contribution",
+    "sensitivity"
+  ],
+  "field_schema": {
+    "unit": "单位",
+    "revenue": "收入",
+    "cost": "成本",
+    "contribution": "贡献",
+    "sensitivity": "敏感性"
+  },
+  "checks": [
+    "不凭短期数据保证LTV",
+    "成本缺失明确列出"
+  ],
+  "negative": "只用客单价除广告费叫盈利→扣商品履约退款成本",
+  "example": "示例：首次订单亏损需真实复购贡献证明回本，不能假设人人复购",
+  "source_line": 203,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

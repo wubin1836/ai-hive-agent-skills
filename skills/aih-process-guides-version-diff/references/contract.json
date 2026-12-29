@@ -1,0 +1,21 @@
+{
+  "slug": "aih-process-guides-version-diff",
+  "title": "操作指南版本差异",
+  "input": "旧新界面",
+  "critical_rule": "按钮改名与逻辑改变分开",
+  "fields": [
+    "步骤",
+    "旧版",
+    "新版",
+    "影响"
+  ],
+  "family": "process-guides",
+  "dependency": "真实界面、权限和可试走环境",
+  "substitution": "SOP与操作文档，不含自动截图/云录制平台",
+  "products": [
+    "UB-D2370",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

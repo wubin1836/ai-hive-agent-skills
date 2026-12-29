@@ -1,0 +1,2 @@
+record_id,source_ref,sku,location_id,difference_quantity
+DEMO-S37-001,DEMO:用户授权材料示例/S37#第1条,DEMO-SKU-01,DEMO-SHELF-A,2

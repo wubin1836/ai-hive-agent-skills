@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 自建销售页上线演练"
+  short_description: "自建销售页上线演练：演练支付成功、取消和回执迟到，安排恢复步骤，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-self-hosted-funnel-launch 制作自建销售页上线演练。先检查站点结构与测试环境是否齐全。"

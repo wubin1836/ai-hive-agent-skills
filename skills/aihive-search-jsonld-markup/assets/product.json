@@ -1,0 +1,9 @@
+{
+  "type": "Product",
+  "facts": {
+    "name": "虚构示例纸杯",
+    "sku": "DEMO-CUP-01",
+    "description": "用于离线测试的虚构商品。",
+    "url": "https://example.invalid/cup"
+  }
+}

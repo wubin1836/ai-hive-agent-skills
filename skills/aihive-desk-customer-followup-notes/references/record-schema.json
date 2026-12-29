@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "回访记录归档：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "followup_id",
+    "customer_id",
+    "contact_status"
+  ]
+}

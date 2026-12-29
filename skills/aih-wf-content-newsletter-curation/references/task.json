@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-content-newsletter-curation",
+  "title": "行业邮件简报编辑｜AI-HIVE",
+  "short_title": "行业邮件简报编辑",
+  "group": "content",
+  "category": "图文内容与编辑",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要行业邮件简报编辑时使用。按影响读者决策程度筛选而非热度堆砌，形成可审核产物与证据。输入包括候选链接、读者职责、时间窗口、发送限制；不自动发布或执行第三方写入。",
+  "outcome": "完成行业邮件简报编辑的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "候选链接、读者职责、时间窗口、发送限制",
+  "dependencies": "授权原稿与事实来源；配图生成另需可用 IMAGE 模型，发布需平台独立授权",
+  "steps": [
+    "按影响读者决策程度筛选而非热度堆砌",
+    "合并同一事件重复报道",
+    "为每条提供发生时间与可执行关注点"
+  ],
+  "fields": [
+    "item",
+    "event_date",
+    "why",
+    "link",
+    "action"
+  ],
+  "field_schema": {
+    "item": "条目",
+    "event_date": "事件日",
+    "why": "相关性",
+    "link": "主来源",
+    "action": "关注动作"
+  },
+  "checks": [
+    "旧闻重发注明原日期",
+    "不自动群发"
+  ],
+  "negative": "转载日期新但事件已过半年→放背景栏而非本周新闻",
+  "example": "示例：两篇报道同一产品更新→合并为一条并给官方变更链接",
+  "source_line": 18,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

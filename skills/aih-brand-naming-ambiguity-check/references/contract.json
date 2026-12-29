@@ -1,0 +1,22 @@
+{
+  "slug": "aih-brand-naming-ambiguity-check",
+  "title": "品牌名称歧义",
+  "input": "候选与语境",
+  "critical_rule": "负面含义需具体语境证据",
+  "fields": [
+    "名称",
+    "歧义",
+    "语境",
+    "替代"
+  ],
+  "family": "brand-naming",
+  "dependency": "定位和候选；实时域名/商标需相应查询",
+  "substitution": "原创命名与检索准备，不是注册可用性或法律保证",
+  "products": [
+    "UB-D2046",
+    "UB-D2570",
+    "UB-D2135"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

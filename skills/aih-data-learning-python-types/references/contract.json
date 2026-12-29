@@ -1,0 +1,22 @@
+{
+  "slug": "aih-data-learning-python-types",
+  "title": "Python数据类型练习",
+  "input": "字段样本",
+  "critical_rule": "字符串数字转换需保留失败项",
+  "fields": [
+    "字段",
+    "类型",
+    "转换",
+    "异常"
+  ],
+  "family": "data-learning",
+  "dependency": "小样本数据、学习目标；执行代码需本地解释器",
+  "substitution": "练习和讲解，不含课程订阅或认证",
+  "products": [
+    "UB-D1965",
+    "UB-D5451",
+    "UB-D2184"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

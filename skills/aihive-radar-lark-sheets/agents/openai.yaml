@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书表格公式核查"
+  short_description: "飞书表格公式核查：以原始分母重算关键指标，检查跨行引用与空值，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-sheets 制作飞书表格公式核查。先检查列定义与示例值是否齐全。"

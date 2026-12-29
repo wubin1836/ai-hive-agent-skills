@@ -1,0 +1,4 @@
+interface:
+  display_name: "法律研究：法域、时效与条文证据"
+  short_description: "针对法律研究：法域、时效与条文证据，提供专用流程、产物与边界验收"
+  default_prompt: "请用 $aih-market-legal-source-map 处理我提供的资料，交付结果并明确未验证项。"

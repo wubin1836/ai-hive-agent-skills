@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Prisma Postgres 连接选型"
+  short_description: "Prisma Postgres 连接选型：比较直连和池化在长事务与短请求中的适用性，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-prisma-postgres 制作Prisma Postgres 连接选型。先检查运行环境与连接峰值是否齐全。"

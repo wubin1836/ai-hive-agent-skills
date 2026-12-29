@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-marketing-experiment-card",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：只改首屏行动按钮文本，守住退款率并按用户而非会话分组",
+      "expect": [
+        "样本不足标探索",
+        "不把无显著差异写成一样有效"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "同时改价格受众文案却归因标题",
+      "expect": [
+        "拆实验或承认混杂"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

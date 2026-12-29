@@ -1,0 +1,22 @@
+{
+  "slug": "aih-brand-naming-pronunciation",
+  "title": "多语言发音筛查",
+  "input": "候选及目标语言",
+  "critical_rule": "不懂语言标需母语核验",
+  "fields": [
+    "名称",
+    "语言",
+    "读法",
+    "风险"
+  ],
+  "family": "brand-naming",
+  "dependency": "定位和候选；实时域名/商标需相应查询",
+  "substitution": "原创命名与检索准备，不是注册可用性或法律保证",
+  "products": [
+    "UB-D2046",
+    "UB-D2570",
+    "UB-D2135"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

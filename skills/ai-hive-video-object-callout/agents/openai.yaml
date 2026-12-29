@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI视频跟踪标注助手"
+  short_description: "让说明标签跟着指定物体移动，检查转向或遮挡后有没有跟错。 适用于视频物体跟踪标注、箭头跟着物体移动、AI跟踪标签。 使用实"
+  default_prompt: "请使用 $ai-hive-video-object-callout，根据我提供的材料完成任务，先说明缺少的必要条件。"

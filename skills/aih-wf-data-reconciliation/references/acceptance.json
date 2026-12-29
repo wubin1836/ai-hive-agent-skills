@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-data-reconciliation",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：订单跨午夜入账可能是时间口径差，需保留两侧时间戳",
+      "expect": [
+        "总差额应等于明细差额汇总",
+        "不能强平账"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "缺一笔就补造金额使总数相等",
+      "expect": [
+        "标未匹配"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-agents-tool-selection",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：文字可起草订单说明，库存事实必须来自有权限的实际接口",
+      "expect": [
+        "没有工具不编造调用",
+        "保留用户指定供应商"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只有文本模型却声称已查实时库存",
+      "expect": [
+        "标缺查询连接"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

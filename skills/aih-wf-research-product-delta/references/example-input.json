@@ -1,0 +1,9 @@
+{
+  "request": "示例：功能仅专业版测试，免费版用户先保留旧流程",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

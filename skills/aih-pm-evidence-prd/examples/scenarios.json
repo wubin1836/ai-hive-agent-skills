@@ -1,0 +1,21 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "三张工单说找不到模型ID，团队提出开发自动充值。",
+    "result": {
+      "problem": "模型选择与接入信息不可见",
+      "evidence_count": 3,
+      "scope": "模型ID展示与复制流程",
+      "out_of_scope": "自动充值",
+      "acceptance": "用户能定位 API model 字段；缺映射时显示待确认"
+    }
+  },
+  "negative": {
+    "request": "把 Product Manager Skills 全部复制改名进付费合集。",
+    "result": {
+      "state": "license_review_required",
+      "action": "只保留原创工作流与参考链接，不复制受限内容"
+    }
+  }
+}

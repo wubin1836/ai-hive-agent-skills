@@ -1,0 +1,22 @@
+{
+  "slug": "aih-fiction-craft-action-geography",
+  "title": "动作场面空间",
+  "input": "场景布局与动作",
+  "critical_rule": "移动路线不穿越未设入口",
+  "fields": [
+    "位置",
+    "动作",
+    "路线",
+    "冲突"
+  ],
+  "family": "fiction-craft",
+  "dependency": "原创/授权章节和设定",
+  "substitution": "原创叙事辅助，不复制第三方长篇文本",
+  "products": [
+    "UB-D2138",
+    "UB-D1971",
+    "UB-D2231"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

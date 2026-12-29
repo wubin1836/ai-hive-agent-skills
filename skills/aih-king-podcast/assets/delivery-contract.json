@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-podcast",
+  "modes": {
+    "interview": {
+      "title": "选题与采访",
+      "outputs": {
+        "artifact-1": "节目提纲",
+        "artifact-2": "采访及录音准备"
+      },
+      "checks": {
+        "check-1": "问题服务主题",
+        "check-2": "嘉宾资料有来源"
+      }
+    },
+    "transcript": {
+      "title": "转写与结构",
+      "outputs": {
+        "artifact-1": "带定位转写",
+        "artifact-2": "说话人与章节"
+      },
+      "checks": {
+        "check-1": "关键句能回听",
+        "check-2": "不确定识别未被隐去"
+      }
+    },
+    "edit": {
+      "title": "语义保真的精剪",
+      "outputs": {
+        "artifact-1": "编辑工程与音频",
+        "artifact-2": "时间映射及监听记录"
+      },
+      "checks": {
+        "check-1": "观点不被拼成相反含义",
+        "check-2": "章节跟最终音频一致"
+      }
+    },
+    "release": {
+      "title": "节目包装与交付",
+      "outputs": {
+        "artifact-1": "节目文件与介绍",
+        "artifact-2": "章节及交付检查"
+      },
+      "checks": {
+        "check-1": "时码可定位终版音频",
+        "check-2": "未虚构收听量或平台发布"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

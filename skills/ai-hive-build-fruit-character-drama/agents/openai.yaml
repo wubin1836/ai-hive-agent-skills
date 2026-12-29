@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI水果拟人短剧助手"
+  short_description: "用于创作水果拟人短剧的原创角色资产和关系连续性文件。根据水果材质、表情范围与用户故事设定，建立可替换脸部状态、角色关系变"
+  default_prompt: "请使用 $ai-hive-build-fruit-character-drama。做三个原创水果角色的误会和解短剧，给我表情状态图鉴、关系变化表和可合成的分镜包。"

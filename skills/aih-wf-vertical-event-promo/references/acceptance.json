@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-vertical-event-promo",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：早鸟票截止按实际时区写明，不用虚假倒计时制造紧迫",
+      "expect": [
+        "不冒称嘉宾已确认",
+        "不自动售票收款"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "邀请中嘉宾放已确定海报",
+      "expect": [
+        "标待确认或暂不使用"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

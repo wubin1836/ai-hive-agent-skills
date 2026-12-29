@@ -1,0 +1,4 @@
+interface:
+  display_name: "星座主题活动视觉助手"
+  short_description: "当用户举办星座主题生日会或社群活动，需要邀请函、签到海报、桌卡和屏幕背景协调一致时，依据实际活动信息与物料尺寸制作可编辑"
+  default_prompt: "请使用 $ai-hive-design-zodiac-event-kit。给一场星空生日会做电子邀请函、A3签到海报和8张桌卡，活动信息以这份表为准，先交可编辑SVG，不发邀请。"

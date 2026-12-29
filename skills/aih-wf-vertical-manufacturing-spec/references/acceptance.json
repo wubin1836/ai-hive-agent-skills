@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-vertical-manufacturing-spec",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：公差与检测温度工具一起记录，不只写超高精度",
+      "expect": [
+        "不得虚构认证与产能",
+        "不公开机密图纸"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "一次样品达标就承诺批量零缺陷",
+      "expect": [
+        "给真实质量控制条件"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

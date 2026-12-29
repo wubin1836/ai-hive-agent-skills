@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-commerce-search-query-gap",
+  "status": "draft",
+  "records": [
+    {
+      "query": null,
+      "intent": null,
+      "match": null,
+      "fix": null,
+      "unmet": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-people-training-path",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：学数据分析需能解释一份表的口径与误差，不只是完成播放",
+      "expect": [
+        "不保证就业或升职",
+        "资源可用性需核实"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "堆100小时视频称完成培养",
+      "expect": [
+        "增加真实任务练习"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序八字合冲刑害术语阅读"
+  short_description: "星序八字合冲刑害术语阅读，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-bazi-combination-terms，报告出现相冲这样的词，怎么查依据而不是被吓到？"

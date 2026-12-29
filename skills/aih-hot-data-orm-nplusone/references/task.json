@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-data-orm-nplusone",
+  "title": "ORM重复查询优化",
+  "decision": "统计单请求查询次数；批量读取后分页和权限结果不变。",
+  "group": "data",
+  "category": "数据库与查询可靠性",
+  "inputs": "只读样本、schema、查询计划、数据规模与权限",
+  "workflow": "先确认口径；用只读查询定位；在副本验证变更；保留迁移与回滚计划",
+  "mode": "TEXT",
+  "dependencies": "数据库只读连接或导出文件；生产写入另行授权",
+  "outputs": "口径与schema依据；只读查询或迁移方案；结果一致性检查；回滚与权限前提",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：统计单请求查询次数；批量读取后分页和权限结果不变。",
+    "negative": "若无法证明“统计单请求查询次数；批量读取后分页和权限结果不变。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

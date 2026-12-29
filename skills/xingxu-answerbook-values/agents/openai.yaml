@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序答案之书价值取舍自省"
+  short_description: "星序答案之书价值取舍自省，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-answerbook-values，我在自由和稳定之间摇摆，想用星序做一次自省。"

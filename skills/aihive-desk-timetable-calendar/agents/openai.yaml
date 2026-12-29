@@ -1,0 +1,4 @@
+interface:
+  display_name: "课表导入日历与单双周排课"
+  short_description: "课表导入日历与单双周排课：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-timetable-calendar 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

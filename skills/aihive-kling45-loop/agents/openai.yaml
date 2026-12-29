@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 商品 Live 图循环衔接"
+  short_description: "商品 Live 图循环衔接：为电商动态封面设计可无缝循环的短视频底片"
+  default_prompt: "请用 $aihive-kling45-loop 为电商动态封面设计可无缝循环的短视频底片，先给可核对的方案。"

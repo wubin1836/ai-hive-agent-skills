@@ -1,0 +1,4 @@
+interface:
+  display_name: "MBTI沟通演练工具助手"
+  short_description: "当用户想练习表达需求、拒绝邀请或澄清误会，并希望以自报人格偏好作为轻松背景时，将脱敏情境制作成可选择回应的分支练习。每轮"
+  default_prompt: "请使用 $ai-hive-build-communication-branches。把这段脱敏的同事临时加任务对话做成五回合练习，我想礼貌拒绝并说明时间边界，别把问题归因于我是I人。"

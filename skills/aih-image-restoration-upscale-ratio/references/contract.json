@@ -1,0 +1,22 @@
+{
+  "slug": "aih-image-restoration-upscale-ratio",
+  "title": "放大倍率选择",
+  "input": "原始像素和输出尺寸",
+  "critical_rule": "插值不代表新增真实细节",
+  "fields": [
+    "原尺寸",
+    "目标",
+    "倍率",
+    "限制"
+  ],
+  "family": "image-restoration",
+  "dependency": "授权原图；实际修复需图像工具",
+  "substitution": "图像任务与验收，不内置超分辨率/修复模型",
+  "products": [
+    "UB-D1980",
+    "UB-D2035",
+    "UB-D1484"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

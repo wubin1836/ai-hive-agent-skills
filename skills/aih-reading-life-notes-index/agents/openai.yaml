@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 读书笔记索引"
+  short_description: "处理读书笔记索引，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-reading-life-notes-index，根据我提供的本人笔记完成读书笔记索引，保留事实依据和未确定事项。"

@@ -1,0 +1,20 @@
+{
+  "slug": "aih-job-search-cover-letter",
+  "title": "求职信事实匹配",
+  "input": "JD与个人事例",
+  "critical_rule": "公司新闻与个人贡献分别引用",
+  "fields": [
+    "需求",
+    "事例",
+    "求职信"
+  ],
+  "family": "job-search",
+  "dependency": "用户岗位材料；实时在招核验需公开网页读取",
+  "substitution": "求职分析与草稿，不含自动海投、职位库或代面试",
+  "products": [
+    "UB-D1646",
+    "UB-D1400"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

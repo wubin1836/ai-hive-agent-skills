@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · PDF 定点勘误清单"
+  short_description: "PDF 定点勘误清单：定位页码、原句和替换区，检查换行后是否遮挡图注，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-nano-pdf 制作PDF 定点勘误清单。先检查目标页截图与定稿文本是否齐全。"

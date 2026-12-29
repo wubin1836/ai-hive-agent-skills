@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 重复账户保护"
+  short_description: "处理重复账户保护，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-account-research-account-protection，根据我提供的现有客户和目标清单完成重复账户保护，保留事实依据和未确定事项。"

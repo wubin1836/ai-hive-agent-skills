@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-marketing-attribution-caveats",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：两个7日点击窗口可能认领同一订单，需要标重叠而非认定欺诈",
+      "expect": [
+        "平台归因不能相加当净新增",
+        "无标识不强行用户级匹配"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "平台各100单就称新增200单",
+      "expect": [
+        "核业务去重订单"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

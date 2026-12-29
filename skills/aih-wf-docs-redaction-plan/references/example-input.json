@@ -1,0 +1,9 @@
+{
+  "request": "示例：客户名改编号仍有唯一地址→地址也需按目的最小化",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

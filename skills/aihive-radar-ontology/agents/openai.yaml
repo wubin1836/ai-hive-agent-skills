@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 业务实体关系词典"
+  short_description: "业务实体关系词典：统一同义实体，定义关系方向、基数与不可合并的同名项，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-ontology 制作业务实体关系词典。先检查业务名词与匿名示例是否齐全。"

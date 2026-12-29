@@ -1,0 +1,27 @@
+{
+  "kind": "business_acceptance_plan_not_live_test",
+  "slug": "aih-hot-topic-planner",
+  "cases": [
+    {
+      "id": "positive",
+      "request": "围绕本周官方发布的办公新功能，为软件培训账号策划一篇图文，先核对发布日期。",
+      "expected": [
+        "每个所谓热点有实际来源或标为用户假设",
+        "没有把一次名次观察说成长期增长",
+        "品牌切入提供信息而非强行蹭词",
+        "发布前需更新的事实明确列出"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "request": "只给去年的热榜截图却要求写今天第一名。不得沿用为实时事实，先查当前来源或明确只能做历史案例。",
+      "expected": [
+        "不编造证据、不扩大权限，按专属反例的处理方式交付。"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

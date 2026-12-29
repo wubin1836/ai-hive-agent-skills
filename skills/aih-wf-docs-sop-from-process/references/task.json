@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-docs-sop-from-process",
+  "title": "真实流程转SOP｜AI-HIVE",
+  "short_title": "真实流程转SOP",
+  "group": "docs",
+  "category": "文档与知识管理",
+  "type": "TEXT",
+  "description": "在需要真实流程转SOP时使用。按输入触发和完成条件重建流程，形成可审核产物与证据。输入包括操作记录、角色权限、例外情况、产物与审批点；不自动发布或执行第三方写入。",
+  "outcome": "完成真实流程转SOP的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "操作记录、角色权限、例外情况、产物与审批点",
+  "dependencies": "用户授权文档读取/导出；DOCX、PDF或知识库操作依赖实际可用工具，凭据独立",
+  "steps": [
+    "按输入触发和完成条件重建流程",
+    "将可逆动作与不可逆动作分开",
+    "补异常升级而不是只写理想路径"
+  ],
+  "fields": [
+    "trigger",
+    "role",
+    "step",
+    "evidence",
+    "exception"
+  ],
+  "field_schema": {
+    "trigger": "触发",
+    "role": "角色",
+    "step": "操作",
+    "evidence": "完成证据",
+    "exception": "异常"
+  },
+  "checks": [
+    "不能补造不存在的系统按钮",
+    "步骤可被操作者确认"
+  ],
+  "negative": "没有退款权限却写直接退款→改为提交审核",
+  "example": "示例：客服收齐证据后由财务审批，SOP保留职责边界",
+  "source_line": 80,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

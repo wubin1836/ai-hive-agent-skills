@@ -1,0 +1,4 @@
+interface:
+  display_name: "B 站数据助手 · AI-HIVE 版"
+  short_description: "视频弹幕主题｜弹幕时点对应具体片段。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-bilibili 请用「B 站数据助手」做视频弹幕主题，重点检查：弹幕时点对应具体片段。"

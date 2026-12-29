@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI小程序原型助手"
+  short_description: "提供用户任务、页面、字段、目标小程序环境，帮助你得到可在开发工具导入的原型源码、模拟数据、关键交互和运行检查。按已有材料逐"
+  default_prompt: "请使用 $ai-hive-miniapp-prototype，根据我提供的材料完成任务，先说明缺少的必要条件。"

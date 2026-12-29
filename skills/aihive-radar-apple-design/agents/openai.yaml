@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 苹果风界面适配表"
+  short_description: "苹果风界面适配表：按原生导航、安全区域和动态字级重排内容，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-apple-design 制作苹果风界面适配表。先检查平台与屏幕规格是否齐全。"

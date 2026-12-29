@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 陌生项目导航卡"
+  short_description: "陌生项目导航卡：从用户操作逆向定位入口与核心模块，给最短阅读路线，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-wayfinder 制作陌生项目导航卡。先检查目标问题和目录清单是否齐全。"

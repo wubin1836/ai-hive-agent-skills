@@ -1,0 +1,15 @@
+# Changelog
+
+## 1.1.0
+
+- 搜索覆盖：Nano Banana、NanoBanana、Nano Banana 2、香蕉模型、Gemini 图片、图片编辑、AI修图、改图、P图、局部修改、图片重绘、照片编辑、AI图片、AIGC图片
+- 独立模型与能力入口，不与其他 Skill 合并
+- 保持 Seedance 2.5 参考包的目录与文档风格
+- 实时读取模型配置、路由和价格快照
+
+## 1.0.0
+
+- 基于 AI Hive SDK 裸接口模板派生
+- 固定 Skill 名称：`nano-banana-image-edit`
+- 固定底层图片模型映射
+- 自动上传媒体、轮询任务和下载结果

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-testing-boundary-cases",
+  "title": "输入边界与等价类测试｜AI-HIVE",
+  "short_title": "输入边界与等价类测试",
+  "group": "testing",
+  "category": "软件测试与质量",
+  "type": "TEXT",
+  "description": "在需要输入边界与等价类测试时使用。按规则拆有效和无效等价类，形成可审核产物与证据。输入包括输入schema、业务上下限、正常样本、错误契约；不自动发布或执行第三方写入。",
+  "outcome": "完成输入边界与等价类测试的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "输入schema、业务上下限、正常样本、错误契约",
+  "dependencies": "测试环境、真实断言和运行器；外部接口默认mock，生产测试与负载测试另行授权",
+  "steps": [
+    "按规则拆有效和无效等价类",
+    "对上下限及相邻值设计断言",
+    "补组合边界而非无目的随机值"
+  ],
+  "fields": [
+    "class",
+    "input",
+    "expected",
+    "boundary",
+    "result"
+  ],
+  "field_schema": {
+    "class": "等价类",
+    "input": "输入",
+    "expected": "预期",
+    "boundary": "边界",
+    "result": "实测"
+  },
+  "checks": [
+    "断言来自契约不是当前错误实现",
+    "未执行标未运行"
+  ],
+  "negative": "只有正数例子却称输入全部覆盖→补空负数类型错与上限",
+  "example": "示例：允许1至10，需测0、1、10、11且预期明确",
+  "source_line": 113,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

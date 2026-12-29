@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · UI风格选型卡"
+  short_description: "UI风格选型卡：比较两套密度与层级，用最长标题试排，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-ui-ux-pro-max 制作UI风格选型卡。先检查目标用户、场景和现有视觉是否齐全。"

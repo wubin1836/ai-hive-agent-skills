@@ -1,0 +1,9 @@
+{
+  "request": "示例：连续三期需求增长且退货不升才触发人工评估，阈值标为业务选择",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-compute-jobs-idle-diagnosis",
+  "title": "GPU空转排查",
+  "input": "实际利用率日志",
+  "critical_rule": "低利用率不直接认定GPU故障",
+  "fields": [
+    "时间",
+    "利用率",
+    "瓶颈假设"
+  ],
+  "family": "compute-jobs",
+  "dependency": "实际脚本、镜像、日志；执行需用户已有算力",
+  "substitution": "作业设计和日志分析，不含GPU租赁/模型权重",
+  "products": [
+    "UB-D2156",
+    "UB-D1382",
+    "UB-D2125"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

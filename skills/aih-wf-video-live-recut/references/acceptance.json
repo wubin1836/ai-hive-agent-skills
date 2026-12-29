@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-video-live-recut",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：第12分钟讲优惠但第13分钟说明仅会员→两个信息一起保留",
+      "expect": [
+        "每段观点完整",
+        "时效促销必须显示适用时间"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "截掉不适用人群只留推荐句",
+      "expect": [
+        "拒绝该裁切并延长上下文"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

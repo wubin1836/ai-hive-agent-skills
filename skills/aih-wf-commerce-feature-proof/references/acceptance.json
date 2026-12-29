@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-feature-proof",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：5000mAh只可写标称容量，续航小时需独立测试",
+      "expect": [
+        "每条效果主张有证据层级",
+        "认证不可凭包装图猜"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "普通防泼水写成可水下使用",
+      "expect": [
+        "按实际等级收窄"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

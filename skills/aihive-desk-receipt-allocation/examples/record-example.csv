@@ -1,0 +1,2 @@
+record_id,receipt_id,receivable_id,currency,allocated_amount,source_ref
+B19_DEMO_001,RECEIPT_DEMO_001,AR_DEMO_001,CNY,3500.00,demo/收款流水.csv#row=2

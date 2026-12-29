@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序关系修复道歉草稿"
+  short_description: "星序关系修复道歉草稿，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-apology-draft，我想为一次具体伤害道歉，帮我写得有责任而不逼复合。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力 · 多任务预算分配"
+  short_description: "多任务预算分配：用当前可见的额度和优先级安排反重力长任务"
+  default_prompt: "请用 $aihive-antigravity-quota-split 用当前可见的额度和优先级安排反重力长任务，先给可核对的方案。"

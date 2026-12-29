@@ -1,0 +1,9 @@
+{
+  "request": "示例：5步收纳法用封面加5步加检查页，复杂步骤才拆页",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

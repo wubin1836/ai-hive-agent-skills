@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "浏览器书签整理与失效链接检查：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "original_url",
+    "target_folder",
+    "status"
+  ]
+}

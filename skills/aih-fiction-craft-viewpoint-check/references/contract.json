@@ -1,0 +1,21 @@
+{
+  "slug": "aih-fiction-craft-viewpoint-check",
+  "title": "叙事视角检查",
+  "input": "章节与视角规则",
+  "critical_rule": "限知视角不能知道他人秘密",
+  "fields": [
+    "位置",
+    "信息",
+    "可知性"
+  ],
+  "family": "fiction-craft",
+  "dependency": "原创/授权章节和设定",
+  "substitution": "原创叙事辅助，不复制第三方长篇文本",
+  "products": [
+    "UB-D2138",
+    "UB-D1971",
+    "UB-D2231"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

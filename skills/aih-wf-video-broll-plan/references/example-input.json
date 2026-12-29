@@ -1,0 +1,9 @@
+{
+  "request": "示例：讲接口位置有产品实拍但无特写→列补拍特写，不用相似产品替换",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

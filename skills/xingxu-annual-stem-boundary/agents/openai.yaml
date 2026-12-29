@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序流年干支与年份分界"
+  short_description: "星序流年干支与年份分界，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-annual-stem-boundary，同一年不同页面的流年说法不同，先帮我看年界。"

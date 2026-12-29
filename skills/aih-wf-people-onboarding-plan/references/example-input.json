@@ -1,0 +1,9 @@
+{
+  "request": "示例：先在沙箱完成一次工单，再申请受限生产查看",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

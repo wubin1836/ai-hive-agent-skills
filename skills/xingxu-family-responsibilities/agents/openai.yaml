@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序家庭分工与支持协商"
+  short_description: "星序家庭分工与支持协商，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-family-responsibilities，家里事务都落到我身上，想和家人借星序谈清分工。"

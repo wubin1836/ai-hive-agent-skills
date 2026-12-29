@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-design-error-recovery",
+  "title": "表单错误与恢复文案｜AI-HIVE",
+  "short_title": "表单错误与恢复文案",
+  "group": "product-design",
+  "category": "产品与界面设计",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要表单错误与恢复文案时使用。错误定位到字段或整体，形成可审核产物与证据。输入包括字段规则、服务端错误、用户输入保留策略、提交副作用；不自动发布或执行第三方写入。",
+  "outcome": "完成表单错误与恢复文案的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "字段规则、服务端错误、用户输入保留策略、提交副作用",
+  "dependencies": "真实页面与设计约束；UI实现/浏览器/可编辑设计文件需宿主实际工具，生成图不等于可运行界面",
+  "steps": [
+    "错误定位到字段或整体",
+    "告诉用户可修动作而非泛错",
+    "重复提交时先核结果避免双写"
+  ],
+  "fields": [
+    "error",
+    "location",
+    "message",
+    "recovery",
+    "state"
+  ],
+  "field_schema": {
+    "error": "错误",
+    "location": "位置",
+    "message": "文案",
+    "recovery": "恢复",
+    "state": "保留内容"
+  },
+  "checks": [
+    "不在错误消息泄露密钥或内部堆栈",
+    "不重复收费提交"
+  ],
+  "negative": "付款超时提示再点一次→改查订单状态",
+  "example": "示例：地址格式错只修该字段，其他填写内容应保留",
+  "source_line": 137,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

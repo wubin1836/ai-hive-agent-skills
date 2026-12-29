@@ -1,0 +1,18 @@
+{
+  "synthetic": true,
+  "claims": [
+    {
+      "value": 25,
+      "unit": "percent",
+      "population": "受访者每日使用",
+      "n": 100
+    },
+    {
+      "value": 5,
+      "unit": "percent",
+      "population": "全部网民付费",
+      "n": null
+    }
+  ],
+  "draft": "从25%跌到5%，市场萎缩80%"
+}

@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-research-source-chain",
+  "status": "draft",
+  "records": [
+    {
+      "claim": null,
+      "chain": null,
+      "primary": null,
+      "independence": null,
+      "confidence": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

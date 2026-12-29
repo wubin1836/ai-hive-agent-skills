@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 递进练习题组"
+  short_description: "递进练习题组：分示范、半开放、独立完成三层，逐步撤去提示，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-scaffold-exercises 制作递进练习题组。先检查技能目标和起始难度是否齐全。"

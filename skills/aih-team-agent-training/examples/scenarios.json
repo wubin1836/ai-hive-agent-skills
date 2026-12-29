@@ -1,0 +1,26 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "销售团队90分钟培训，只允许合成报价数据，用桌面Agent整理交期。",
+    "result": {
+      "schedule_minutes": {
+        "接入与权限": 15,
+        "示范": 20,
+        "独立练习": 30,
+        "故障与复盘": 25
+      },
+      "artifact": "带报价来源的交期表",
+      "data": "synthetic",
+      "certification": "非官方能力练习记录"
+    }
+  },
+  "negative": {
+    "request": "课堂上成功运行就给学员所有客户目录和自动发送邮件权限。",
+    "result": {
+      "state": "training_not_authorization",
+      "production_access": false,
+      "required": "负责人按岗位最小权限单独批准"
+    }
+  }
+}

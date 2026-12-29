@@ -1,0 +1,13 @@
+interface:
+  display_name: "PPT美化助手"
+  short_description: "在文字和数据不变的前提下统一PPT对齐、字号、配色与留白"
+  default_prompt: "请使用 $ai-hive-assistant-ppt-beautify，这份销售PPT只做美化，不许改数字和结论，风格简洁统一。"
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "ai-hive"
+      description: "按需使用 AI-HIVE 的视觉辅助能力；优先使用宿主演示文件工具"
+      transport: "streamable_http"
+      url: "https://ai-hive.cn/api/mcp/v2"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "代码审查 · AI-HIVE 版"
+  short_description: "差异代码审阅｜审查意见附复现。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-code-reviewer 请用「代码审查」做差异代码审阅，重点检查：审查意见附复现。"

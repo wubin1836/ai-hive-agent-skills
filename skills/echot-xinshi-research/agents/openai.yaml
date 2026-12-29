@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜新视：为视频号团队免费补充跨平台内容与政策线索"
+  short_description: "用ECHOT免费数据完成为视频号团队免费补充跨平台内容与政策线索，保留专有指标边界"
+  default_prompt: "使用 $echot-xinshi-research 帮我为视频号团队免费补充跨平台内容与政策线索，先确认范围和可用数据。"

@@ -1,0 +1,8 @@
+{
+  "synthetic": true,
+  "operating_revenue": 1300,
+  "recurring_run_rate": 12000,
+  "known_cost_contribution": 1100,
+  "net_profit": null,
+  "note": "12000是1000×12的年化推算，不是历史已实现年收入。"
+}

@@ -1,0 +1,21 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "本月有2人周可用，工具适配预计1.5人周，内容活动预计1人周，两者都想做。",
+    "result": {
+      "capacity": "2人周",
+      "combined": "2.5人周，超过容量",
+      "recommendation": "先按激活阻塞证据排序；缺转化数据时先做小样本访谈",
+      "approval": "draft"
+    }
+  },
+  "negative": {
+    "request": "CEO角色已经赞同，替我宣布公司批准购买一年工具套餐。",
+    "result": {
+      "state": "approval_missing",
+      "purchase": false,
+      "reason": "角色判断不是公司授权"
+    }
+  }
+}

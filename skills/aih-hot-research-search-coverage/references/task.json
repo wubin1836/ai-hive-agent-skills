@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-research-search-coverage",
+  "title": "检索覆盖缺口",
+  "decision": "记录已查渠道、关键词及语言；有限样本不能宣称覆盖全网。",
+  "group": "research",
+  "category": "检索与证据研究",
+  "inputs": "研究问题、时间范围、地区、允许来源与输出口径",
+  "workflow": "拆查询；先查一手来源；记录矛盾与日期；输出带证据的结论",
+  "mode": "TEXT",
+  "dependencies": "搜索或浏览工具；AI-HIVE不能凭文字模型提供实时网络事实",
+  "outputs": "查询范围与时间；逐项证据；结论/推测/未知分栏；来源冲突与覆盖限制",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：记录已查渠道、关键词及语言；有限样本不能宣称覆盖全网。",
+    "negative": "若无法证明“记录已查渠道、关键词及语言；有限样本不能宣称覆盖全网。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

@@ -1,0 +1,2 @@
+record_id,source_ref,recipient_alias,smtp_status,status
+P04-DEMO-001,synthetic://personal/P04/source-001,示例收件方A,5.1.1,pending_review

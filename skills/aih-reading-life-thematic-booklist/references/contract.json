@@ -1,0 +1,21 @@
+{
+  "slug": "aih-reading-life-thematic-booklist",
+  "title": "主题阅读书单",
+  "input": "研究主题与真实书目",
+  "critical_rule": "每本书对应不同问题",
+  "fields": [
+    "书目",
+    "问题",
+    "依据",
+    "顺序"
+  ],
+  "family": "reading-life",
+  "dependency": "真实书目、用户笔记和明确偏好",
+  "substitution": "阅读规划与笔记，不含商业书摘版权库",
+  "products": [
+    "UB-D2003",
+    "UB-D4576"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

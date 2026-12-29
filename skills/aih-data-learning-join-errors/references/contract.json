@@ -1,0 +1,22 @@
+{
+  "slug": "aih-data-learning-join-errors",
+  "title": "数据连接错因",
+  "input": "两表与错误结果",
+  "critical_rule": "多对多扩张要可复现",
+  "fields": [
+    "键",
+    "基数",
+    "错误",
+    "修正"
+  ],
+  "family": "data-learning",
+  "dependency": "小样本数据、学习目标；执行代码需本地解释器",
+  "substitution": "练习和讲解，不含课程订阅或认证",
+  "products": [
+    "UB-D1965",
+    "UB-D5451",
+    "UB-D2184"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

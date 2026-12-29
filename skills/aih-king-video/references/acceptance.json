@@ -1,0 +1,98 @@
+[
+  {
+    "id": "plan-positive",
+    "mode": "plan",
+    "kind": "positive",
+    "request": "从主题、产品或资料组织视频",
+    "inputs": "受众、目的、时长、平台比例、事实来源与可用素材",
+    "expected_artifacts": [
+      "脚本与分镜",
+      "素材权利及缺件清单"
+    ],
+    "expected_checks": [
+      "镜头、旁白与总时长能对齐",
+      "脚本状态与已拍摄状态分开"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "plan-negative",
+    "mode": "plan",
+    "kind": "negative",
+    "situation": "用产品宣传资料中的未测效果写成现场实测：必须降为待证实主张。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "edit-positive",
+    "mode": "edit",
+    "kind": "positive",
+    "request": "剪口播、访谈、教程或素材混剪",
+    "inputs": "授权源文件、保留顺序、目标节奏、删改范围和现有工程",
+    "expected_artifacts": [
+      "剪辑工程及时间映射",
+      "实际成片或明确待渲染工程"
+    ],
+    "expected_checks": [
+      "剪辑前后语义一致且切口可听可看",
+      "字幕及声音跟随最终时间线"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "edit-negative",
+    "mode": "edit",
+    "kind": "negative",
+    "situation": "删掉“并不是”让采访变成相反结论：必须恢复完整语义。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "generate-positive",
+    "mode": "generate",
+    "kind": "positive",
+    "request": "要生成画面、动效或产品演示",
+    "inputs": "确认分镜、角色/产品参考、真实工具能力、预算及失败替代",
+    "expected_artifacts": [
+      "真实镜头与合成工程",
+      "任务及预算记录"
+    ],
+    "expected_checks": [
+      "媒体文件真实存在并可解码",
+      "一致性失败有逐镜修订证据"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "generate-negative",
+    "mode": "generate",
+    "kind": "negative",
+    "situation": "供应商只返回排队 ID：标已提交，不能把任务地址当成成片。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "qc-positive",
+    "mode": "qc",
+    "kind": "positive",
+    "request": "完成视频后做规格、字幕与播放验收",
+    "inputs": "最终工程、目标分辨率/帧率、字幕语言、封面和音频约定",
+    "expected_artifacts": [
+      "可播放视频与字幕",
+      "媒体检查与交付索引"
+    ],
+    "expected_checks": [
+      "成片非空白、无丢媒体且可完整播放",
+      "每个变体的规格和实际观察有记录"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "qc-negative",
+    "mode": "qc",
+    "kind": "negative",
+    "situation": "仅渲染退出码为零但视频全黑：成片验收失败。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-video-caption-repair",
+  "title": "短视频字幕错字与时间轴修复｜AI-HIVE",
+  "short_title": "短视频字幕错字与时间轴修复",
+  "group": "video",
+  "category": "短视频与分镜",
+  "type": "TEXT；可选 VIDEO",
+  "description": "在需要短视频字幕错字与时间轴修复时使用。先保留原字幕编号与时轴副本，形成可审核产物与证据。输入包括SRT或VTT、可核对音频、专有词表、帧率；不自动发布或执行第三方写入。",
+  "outcome": "完成短视频字幕错字与时间轴修复的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "SRT或VTT、可核对音频、专有词表、帧率",
+  "dependencies": "本地播放器/时间码转录；成片另需实际剪辑器、合法音轨和媒体生成权限",
+  "steps": [
+    "先保留原字幕编号与时轴副本",
+    "将听写错误和阅读断句分开修订",
+    "检查重叠、负时长和画面遮挡后导出新字幕"
+  ],
+  "fields": [
+    "cue_id",
+    "original",
+    "corrected",
+    "start_end",
+    "reason"
+  ],
+  "field_schema": {
+    "cue_id": "字幕块",
+    "original": "原句",
+    "corrected": "修订句",
+    "start_end": "时间段",
+    "reason": "修改证据"
+  },
+  "checks": [
+    "字幕时段非负且不过界",
+    "专名不能仅凭语言模型猜"
+  ],
+  "negative": "无音频却要求校准字级时间→仅修文本并标时轴未验",
+  "example": "示例：品牌词被识别成同音词且词表已确认→更正品牌词但不改原时轴",
+  "source_line": 5,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

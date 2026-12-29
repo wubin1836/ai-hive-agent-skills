@@ -1,0 +1,22 @@
+{
+  "slug": "aih-expert-work-time-estimate",
+  "title": "任务工时估算",
+  "input": "试做计时记录",
+  "critical_rule": "区分实测与估算区间",
+  "fields": [
+    "任务类",
+    "样本量",
+    "区间"
+  ],
+  "family": "expert-work",
+  "dependency": "项目合同范围、授权样本、真实支付/标注记录",
+  "substitution": "专家工作流与验收，不提供专家劳动力或平台职位",
+  "products": [
+    "UB-D1245",
+    "UB-D1948",
+    "UB-D3991",
+    "UB-D3919"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

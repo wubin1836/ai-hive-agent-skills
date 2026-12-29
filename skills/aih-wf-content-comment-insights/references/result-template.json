@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-content-comment-insights",
+  "status": "draft",
+  "records": [
+    {
+      "cluster": null,
+      "count": null,
+      "examples": null,
+      "topic": null,
+      "missing": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

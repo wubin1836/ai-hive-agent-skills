@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Remotion升级风险表"
+  short_description: "Remotion升级风险表：区分不兼容接口、模板和导出变化，按依赖顺序迁移，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-remotion-upgrade 制作Remotion升级风险表。先检查依赖锁文件与旧基准帧是否齐全。"

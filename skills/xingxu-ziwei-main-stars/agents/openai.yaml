@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序紫微十四主星完整索引"
+  short_description: "星序紫微十四主星完整索引，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ziwei-main-stars，紫微、天机、武曲这些主星在我的盘里分别在哪？"

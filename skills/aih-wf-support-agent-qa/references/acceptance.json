@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-support-agent-qa",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：有问尺寸和物流，答复只讲物流，需补尺寸而非增加客套",
+      "expect": [
+        "不以礼貌掩盖错答",
+        "评分标准显式且可复核"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "回复很热情但退款规则错误仍高分",
+      "expect": [
+        "按实质错误处理"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

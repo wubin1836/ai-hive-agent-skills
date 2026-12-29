@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-learn-quiz-distractors",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：考平均数与中位数时用偏态数据，干扰项对应混淆而非随机数",
+      "expect": [
+        "答案可由材料推出",
+        "多解题不得强标单选"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "题干条件不足仍唯一答案",
+      "expect": [
+        "补条件或允许多解"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

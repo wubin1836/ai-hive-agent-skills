@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序紫微命盘完整性核对"
+  short_description: "星序紫微命盘完整性核对，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-chart-integrity，帮我看看这份星序盘的数据是否完整，而不是直接解命。"

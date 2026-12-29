@@ -1,0 +1,9 @@
+{
+  "request": "示例：收起键盘后提交按钮可达，支付返回不清空已确认订单",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

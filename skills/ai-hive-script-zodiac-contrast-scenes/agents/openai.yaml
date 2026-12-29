@@ -1,0 +1,4 @@
+interface:
+  display_name: "星座反差短剧助手"
+  short_description: "当用户要用星座标签创作生活反差短剧时，把标签转成角色自己选择的表演设定，围绕具体事件写对比台词、动作与分镜，并交付可执行"
+  default_prompt: "请使用 $ai-hive-script-zodiac-contrast-scenes。写一个处女座和射手座标签朋友收拾行李的40秒原创短剧，结尾两人都打破刻板印象，交对白、分镜和字幕。"

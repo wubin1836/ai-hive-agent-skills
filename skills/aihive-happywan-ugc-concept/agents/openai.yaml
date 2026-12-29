@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan UGC 风格种草创意｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-ugc-concept，原创虚拟演示者介绍收纳技巧，说明为 AI 情景演示而非买家评价。"

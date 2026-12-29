@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-sales-winloss-analysis",
+  "title": "赢单输单复盘｜AI-HIVE",
+  "short_title": "赢单输单复盘",
+  "group": "sales",
+  "category": "销售与CRM",
+  "type": "TEXT",
+  "description": "在需要赢单输单复盘时使用。区分客户明确原因和销售猜测，形成可审核产物与证据。输入包括成交与流失样本、客户反馈、报价与产品范围、时间；不自动发布或执行第三方写入。",
+  "outcome": "完成赢单输单复盘的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "成交与流失样本、客户反馈、报价与产品范围、时间",
+  "dependencies": "经许可的线索和公开企业资料、已批准产品与报价；不自动外联，不推断敏感个人属性",
+  "steps": [
+    "区分客户明确原因和销售猜测",
+    "按客户类型对比但保留样本偏差",
+    "提出能验证的流程或产品改进"
+  ],
+  "fields": [
+    "case",
+    "outcome",
+    "reason",
+    "evidence_level",
+    "action"
+  ],
+  "field_schema": {
+    "case": "案例",
+    "outcome": "结果",
+    "reason": "原因",
+    "evidence_level": "证据级别",
+    "action": "改进"
+  },
+  "checks": [
+    "不把未回复都算价格贵",
+    "不以单例代表市场"
+  ],
+  "negative": "销售猜竞品便宜就当确定原因→标未验证假设",
+  "example": "示例：客户明确缺本地部署则为适配问题，不应简单增加折扣",
+  "source_line": 166,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

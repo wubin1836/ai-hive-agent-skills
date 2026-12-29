@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-learn-project-rubric",
+  "title": "项目制学习评价量规｜AI-HIVE",
+  "short_title": "项目制学习评价量规",
+  "group": "education",
+  "category": "教育课程与学习资源",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要项目制学习评价量规时使用。为各档写可观察产物特征，形成可审核产物与证据。输入包括项目目标、产物形式、能力维度、评分用途；不自动发布或执行第三方写入。",
+  "outcome": "完成项目制学习评价量规的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "项目目标、产物形式、能力维度、评分用途",
+  "dependencies": "可靠教材、学习者水平、授权内容；视频音频需实际媒体工具，不替代教师或资质认证",
+  "steps": [
+    "为各档写可观察产物特征",
+    "区分过程证据与最终表现",
+    "试评同一作品校准评分差异"
+  ],
+  "fields": [
+    "dimension",
+    "levels",
+    "evidence",
+    "weight",
+    "calibration"
+  ],
+  "field_schema": {
+    "dimension": "维度",
+    "levels": "等级",
+    "evidence": "证据",
+    "weight": "权重",
+    "calibration": "校准"
+  },
+  "checks": [
+    "不按审美偏好代替目标",
+    "评分需说明依据"
+  ],
+  "negative": "漂亮封面抵消错误计算→把正确性设独立标准",
+  "example": "示例：数据报告引用准确与图表美观分项评分，不用总印象替代",
+  "source_line": 195,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

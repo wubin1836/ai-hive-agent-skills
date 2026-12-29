@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-crossborder-returns-copy",
+  "title": "跨境退换货政策可读化｜AI-HIVE",
+  "short_title": "跨境退换货政策可读化",
+  "group": "crossborder",
+  "category": "跨境本地化与商品运营",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要跨境退换货政策可读化时使用。逐条保留资格期限费用，形成可审核产物与证据。输入包括已经批准的政策、地区、商品例外、退货费用条件；不自动发布或执行第三方写入。",
+  "outcome": "完成跨境退换货政策可读化的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "已经批准的政策、地区、商品例外、退货费用条件",
+  "dependencies": "授权商品资料、目标国家语言和平台当前官方规则；无报关税务法律结论能力",
+  "steps": [
+    "逐条保留资格期限费用",
+    "用消费者问题重排但不改变权利",
+    "标出原政策含糊处交法务确认"
+  ],
+  "fields": [
+    "question",
+    "answer",
+    "basis",
+    "exception",
+    "ambiguity"
+  ],
+  "field_schema": {
+    "question": "问题",
+    "answer": "答复",
+    "basis": "原条款",
+    "exception": "例外",
+    "ambiguity": "歧义"
+  },
+  "checks": [
+    "不得自行缩短权利",
+    "翻译与原政策逐条对照"
+  ],
+  "negative": "让把运费自理藏到角落→清晰呈现费用责任",
+  "example": "示例：质量问题与改变主意的运费规则不同，分别写清",
+  "source_line": 54,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,19 @@
+{
+  "slug": "aih-mindmap-notes-concept-tree",
+  "title": "笔记到概念树",
+  "input": "混杂主题笔记",
+  "critical_rule": "每个节点只表达一个概念",
+  "fields": [
+    "节点",
+    "父级",
+    "来源"
+  ],
+  "family": "mindmap",
+  "dependency": "文本笔记/提纲；图形导出可用本地渲染工具",
+  "substitution": "知识结构与图稿，不提供云端多人编辑服务",
+  "products": [
+    "UB-D1116"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

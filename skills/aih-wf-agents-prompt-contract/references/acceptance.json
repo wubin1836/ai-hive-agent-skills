@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-agents-prompt-contract",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：报价金额未知返回null而非0，避免下游误当免费",
+      "expect": [
+        "JSON可解析不等于内容真实",
+        "不得编字段填满"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "未知日期被强填今日",
+      "expect": [
+        "允许null并说明未知"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

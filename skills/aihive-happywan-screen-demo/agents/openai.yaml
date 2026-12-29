@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 产品操作与屏幕演示｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-screen-demo，用真实软件录屏做主线，HappyWan 只生成桌面环境与过场。"

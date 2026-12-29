@@ -1,0 +1,4 @@
+interface:
+  display_name: "腾讯云 CloudBase · Tencent CloudBase · AI-HIVE 版"
+  short_description: "云开发部署检查｜区分测试环境与生产。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-cloudbase 请用「腾讯云 CloudBase · Tencent CloudBase」做云开发部署检查，重点检查：区分测试环境与生产。"

@@ -1,0 +1,9 @@
+{
+  "request": "示例：打开对话框后焦点进入，关闭后回触发按钮并核屏幕阅读名称",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

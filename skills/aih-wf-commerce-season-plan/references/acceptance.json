@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-season-plan",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：拍摄需最终样品，样品晚一周则先上线无实拍依赖的内容",
+      "expect": [
+        "日历依据目标地区",
+        "不默认节假日和物流时效固定"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "开售前一天才排打样",
+      "expect": [
+        "标不可行并调整范围"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

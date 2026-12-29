@@ -1,0 +1,4 @@
+interface:
+  display_name: "A股多因子量化选股 · AI-HIVE 版"
+  short_description: "多因子历史分层｜因子同一时点可见。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-a-stock-multi-factor-screener 请用「A股多因子量化选股」做多因子历史分层，重点检查：因子同一时点可见。"

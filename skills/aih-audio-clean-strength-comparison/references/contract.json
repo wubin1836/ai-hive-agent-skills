@@ -1,0 +1,22 @@
+{
+  "slug": "aih-audio-clean-strength-comparison",
+  "title": "降噪强度试验",
+  "input": "同一片段多档处理",
+  "critical_rule": "不能以音量变小当降噪更好",
+  "fields": [
+    "参数",
+    "对照",
+    "伪影",
+    "选择"
+  ],
+  "family": "audio-clean",
+  "dependency": "授权音频、实际降噪/测量工具",
+  "substitution": "参数、验收与真实工具处理，不内置降噪算法或实时麦克风驱动",
+  "products": [
+    "UB-D1982",
+    "UB-D2376",
+    "UB-D2064"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

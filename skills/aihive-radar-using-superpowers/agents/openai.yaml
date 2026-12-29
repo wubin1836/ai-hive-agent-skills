@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 工作流启用判断表"
+  short_description: "工作流启用判断表：按前置条件筛到最小必要能力组合，说明不启用项，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-using-superpowers 制作工作流启用判断表。先检查可用流程列表和当前目标是否齐全。"

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "水电燃气账单与抄表记录核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "meter_alias",
+    "billing_period",
+    "usage_kwh",
+    "status"
+  ]
+}

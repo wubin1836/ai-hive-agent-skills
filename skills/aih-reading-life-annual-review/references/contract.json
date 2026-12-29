@@ -1,0 +1,21 @@
+{
+  "slug": "aih-reading-life-annual-review",
+  "title": "阅读年度回顾",
+  "input": "真实阅读记录",
+  "critical_rule": "部分阅读与读完分列",
+  "fields": [
+    "书目",
+    "进度",
+    "收获",
+    "证据"
+  ],
+  "family": "reading-life",
+  "dependency": "真实书目、用户笔记和明确偏好",
+  "substitution": "阅读规划与笔记，不含商业书摘版权库",
+  "products": [
+    "UB-D2003",
+    "UB-D4576"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

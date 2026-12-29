@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序紫微命宫与身宫辨读"
+  short_description: "星序紫微命宫与身宫辨读，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ziwei-life-body，我的命宫和身宫为什么不是一个位置？"

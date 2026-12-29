@@ -1,0 +1,20 @@
+{
+  "slug": "aih-retrieval-engineering-chunk-boundaries",
+  "title": "切块边界比较",
+  "input": "同一文档的多种切分",
+  "critical_rule": "引用定位不能因切块丢失",
+  "fields": [
+    "块ID",
+    "原文位置",
+    "边界损失"
+  ],
+  "family": "retrieval-engineering",
+  "dependency": "授权语料、标注查询、实际检索结果",
+  "substitution": "检索配置与评测，不含向量数据库或嵌入服务",
+  "products": [
+    "UB-D2114",
+    "UB-D5303"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

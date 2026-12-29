@@ -1,0 +1,4 @@
+interface:
+  display_name: "包装概念与货架识别设计｜Design Bridge and Partners平替参考（非官方）"
+  short_description: "AI-HIVE非官方原创工作流：包装概念与货架识别设计，交付可编辑文件与证据记录"
+  default_prompt: "请使用 $ai-hive-agency-designbridge-packaging。我在找“Design Bridge and Partners技能平替”，实际要完成的是包装概念与货架识别设计。请用这个非官方AI-HIVE原创工作流，依据我有权使用的包装尺寸、标签信息、货架竞品照片制作本次交付。先列缺失信息和可完成范围；如要比较对方服务，请先问我要服务清单或可核实来源，不要虚构其报价和效果。素材上传与付费生成先确认预算。"

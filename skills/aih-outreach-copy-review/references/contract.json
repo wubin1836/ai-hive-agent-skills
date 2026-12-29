@@ -1,0 +1,21 @@
+{
+  "slug": "aih-outreach-copy-review",
+  "title": "获客文案小样评审",
+  "input": "草稿与目标画像",
+  "critical_rule": "不把模拟评审当真实转化数据",
+  "fields": [
+    "相关性",
+    "证据",
+    "改稿"
+  ],
+  "family": "outreach",
+  "dependency": "有权联系的对象、抑制记录及产品事实",
+  "substitution": "业务沟通草稿，不含冷邮件群发或轮换账号服务",
+  "products": [
+    "UB-D1289",
+    "UB-D1329",
+    "UB-D2317"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

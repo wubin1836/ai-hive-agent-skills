@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Phone Call · AI-HIVE 版"
+  short_description: "授权电话脚本｜通话内容先获确认。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-agent-phone-call 请用「Agent Phone Call」做授权电话脚本，重点检查：通话内容先获确认。"

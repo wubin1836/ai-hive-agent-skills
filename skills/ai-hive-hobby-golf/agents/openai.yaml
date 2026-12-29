@@ -1,0 +1,4 @@
+interface:
+  display_name: "高尔夫入门助手"
+  short_description: "高尔夫入门助手：根据你的基础、练习场与课程条件、目标和日志，整理球杆用途说明、礼仪与规则速查、课程问题和练习复盘。适用于高尔夫入"
+  default_prompt: "请使用 $ai-hive-hobby-golf，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

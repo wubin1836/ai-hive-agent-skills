@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "咖啡倒入透明杯，杯型容量不变，热气适量而非夸张爆炸",
+      "expected": [
+        "配料卡",
+        "感官动作",
+        "镜头表",
+        "物理异常",
+        "不增加不存在昂贵食材，不以生成图证明营养"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "普通饮品加真实配方没有的果肉→判误导",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

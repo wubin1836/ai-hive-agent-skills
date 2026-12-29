@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-learn-microlearning",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：表格课程分导入检查和异常处理，两节对应不同操作产物",
+      "expect": [
+        "不能割裂必须连贯的安全步骤",
+        "不同单元不重复凑数"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把同一知识点换标题拆五节",
+      "expect": [
+        "合并"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

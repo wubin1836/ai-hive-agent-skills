@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · GPT Image 商品编辑卡"
+  short_description: "GPT Image 商品编辑卡：把主体保真和环境融合拆成两轮，核对投影方向，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-gpt-image-edit 制作GPT Image 商品编辑卡。先检查商品图及环境参考是否齐全。"

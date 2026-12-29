@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-support-bug-report",
+  "title": "客服问题转工程缺陷单｜AI-HIVE",
+  "short_title": "客服问题转工程缺陷单",
+  "group": "support",
+  "category": "客户服务与售后",
+  "type": "TEXT",
+  "description": "在需要客服问题转工程缺陷单时使用。去除账号敏感信息，形成可审核产物与证据。输入包括用户允许分享的描述、设备版本、复现步骤、截图；不自动发布或执行第三方写入。",
+  "outcome": "完成客服问题转工程缺陷单的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "用户允许分享的描述、设备版本、复现步骤、截图",
+  "dependencies": "批准知识库、去标识工单和真实服务权限；无自动退款、发信或订单修改能力",
+  "steps": [
+    "去除账号敏感信息",
+    "把预期实际和影响分开",
+    "给最小复现与无法复现信息不猜根因"
+  ],
+  "fields": [
+    "environment",
+    "steps",
+    "expected",
+    "actual",
+    "attachments"
+  ],
+  "field_schema": {
+    "environment": "环境",
+    "steps": "步骤",
+    "expected": "预期",
+    "actual": "实际",
+    "attachments": "脱敏附件"
+  },
+  "checks": [
+    "错误不可仅写不能用",
+    "不要求客户发送密码"
+  ],
+  "negative": "让客户提供完整Token复现→改脱敏请求ID",
+  "example": "示例：只在安卓某版上传失败，应记录版本和文件类型而非归咎网络",
+  "source_line": 149,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

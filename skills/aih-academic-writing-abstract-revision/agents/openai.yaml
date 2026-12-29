@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 摘要结构改稿"
+  short_description: "处理摘要结构改稿，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-academic-writing-abstract-revision，根据我提供的实际研究报告完成摘要结构改稿，保留事实依据和未确定事项。"

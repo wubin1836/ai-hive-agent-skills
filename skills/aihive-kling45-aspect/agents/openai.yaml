@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 横竖屏同脚本重构"
+  short_description: "横竖屏同脚本重构：把同一条产品叙事改成横屏和竖屏两套原生构图"
+  default_prompt: "请用 $aihive-kling45-aspect 把同一条产品叙事改成横屏和竖屏两套原生构图，先给可核对的方案。"

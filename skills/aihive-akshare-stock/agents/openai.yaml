@@ -1,0 +1,4 @@
+interface:
+  display_name: "A股量化 AkShare · AI-HIVE 版"
+  short_description: "复权行情与策略历史回放｜写明复权基准与停牌规则。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-akshare-stock 请用「A股量化 AkShare」做复权行情与策略历史回放，重点检查：写明复权基准与停牌规则。"

@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-audio-lip-sync-brief",
+  "title": "口型同步任务准备",
+  "decision": "有真人授权且工具支持才执行；AI-HIVE文字接口不冒充口型服务。",
+  "group": "audio",
+  "category": "音频与口播工作流",
+  "inputs": "授权录音、脚本、声音许可、语种与目标时长",
+  "workflow": "分清文字策划和实际音频处理；用真实工具处理；回听关键片段；保留来源",
+  "mode": "TEXT",
+  "dependencies": "ASR/TTS/音频编辑需独立验证的工具；AI-HIVE本指南仅确认文字、图片、视频",
+  "outputs": "脚本/时间码/音轨处理方案；授权记录；实际音频或未生成声明；回听与格式验收",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：有真人授权且工具支持才执行；AI-HIVE文字接口不冒充口型服务。",
+    "negative": "若无法证明“有真人授权且工具支持才执行；AI-HIVE文字接口不冒充口型服务。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

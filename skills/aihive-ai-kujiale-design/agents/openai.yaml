@@ -1,0 +1,4 @@
+interface:
+  display_name: "酷家乐智能设计 · AI-HIVE 版"
+  short_description: "室内布局约束｜门窗开合不能冲突。交付：可编辑图示描述、节点或尺寸表与校对项"
+  default_prompt: "$aihive-ai-kujiale-design 请用「酷家乐智能设计」做室内布局约束，重点检查：门窗开合不能冲突。"
