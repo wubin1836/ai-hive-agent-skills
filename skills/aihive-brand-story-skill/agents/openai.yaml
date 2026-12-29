@@ -1,0 +1,4 @@
+interface:
+  display_name: "品牌故事大师.Skill · AI-HIVE"
+  short_description: "品牌起源 · 让细节代替口号。交付品牌简介、包装短句与事实出处表"
+  default_prompt: "$aihive-brand-story-skill 用创办故事和实物记录写一版品牌介绍，别神化创业过程。"

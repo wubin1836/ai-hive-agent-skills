@@ -1,0 +1,4 @@
+interface:
+  display_name: "写歌·Suno歌词成曲与音乐 · AI-HIVE 版"
+  short_description: "原创歌词主题草稿｜只写原创歌词不还原曲调。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-suno-lyrics-to-song 请用「写歌·Suno歌词成曲与音乐」做原创歌词主题草稿，重点检查：只写原创歌词不还原曲调。"

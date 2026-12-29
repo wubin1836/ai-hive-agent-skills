@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 动态图与 Live Photo 交付｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-live-photo，用花束静帧做轻微风动，先交短视频，用户选择后再封装手机实况照片。"

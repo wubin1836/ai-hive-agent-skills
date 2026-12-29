@@ -1,0 +1,4 @@
+interface:
+  display_name: "架构图与流程图绘制专家 · AI-HIVE 版"
+  short_description: "业务流程与异常回路｜区分同步调用和异步通知。交付：可编辑图示描述、节点或尺寸表与校对项"
+  default_prompt: "$aihive-diagram-builder 请用「架构图与流程图绘制专家」做业务流程与异常回路，重点检查：区分同步调用和异步通知。"

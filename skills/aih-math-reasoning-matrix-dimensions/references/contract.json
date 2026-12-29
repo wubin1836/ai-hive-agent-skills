@@ -1,0 +1,22 @@
+{
+  "slug": "aih-math-reasoning-matrix-dimensions",
+  "title": "线性代数维度",
+  "input": "矩阵与运算",
+  "critical_rule": "维度不合法先停止运算",
+  "fields": [
+    "矩阵",
+    "维度",
+    "运算",
+    "判定"
+  ],
+  "family": "math-reasoning",
+  "dependency": "完整题目；复杂符号计算需真实计算工具",
+  "substitution": "推导辅导与可检查计算，不含专有计算知识引擎",
+  "products": [
+    "UB-D1956",
+    "UB-D1320",
+    "UB-D1422"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

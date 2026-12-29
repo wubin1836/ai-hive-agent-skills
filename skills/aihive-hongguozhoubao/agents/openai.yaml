@@ -1,0 +1,4 @@
+interface:
+  display_name: "红果短剧市场周报 · AI-HIVE 版"
+  short_description: "短剧市场周报｜周报注明样本窗口。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-hongguozhoubao 请用「红果短剧市场周报」做短剧市场周报，重点检查：周报注明样本窗口。"

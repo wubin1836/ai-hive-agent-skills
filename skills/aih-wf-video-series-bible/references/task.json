@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-video-series-bible",
+  "title": "短视频系列人物与风格手册｜AI-HIVE",
+  "short_title": "短视频系列人物与风格手册",
+  "group": "video",
+  "category": "短视频与分镜",
+  "type": "TEXT；可选 VIDEO",
+  "description": "在需要短视频系列人物与风格手册时使用。抽取持续不变的人设事实和可变化情节，形成可审核产物与证据。输入包括系列定位、授权人物设定、已发布样本、禁用表达；不自动发布或执行第三方写入。",
+  "outcome": "完成短视频系列人物与风格手册的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "系列定位、授权人物设定、已发布样本、禁用表达",
+  "dependencies": "本地播放器/时间码转录；成片另需实际剪辑器、合法音轨和媒体生成权限",
+  "steps": [
+    "抽取持续不变的人设事实和可变化情节",
+    "规定视觉声音与叙事重复元素",
+    "用新一集检验规则是否过度限制选题"
+  ],
+  "fields": [
+    "canon",
+    "style",
+    "episode_slots",
+    "exceptions",
+    "continuity"
+  ],
+  "field_schema": {
+    "canon": "不变事实",
+    "style": "表现约束",
+    "episode_slots": "单集结构",
+    "exceptions": "例外",
+    "continuity": "连续性检查"
+  },
+  "checks": [
+    "规则可以被一集样稿验证",
+    "不凭空设定真人经历"
+  ],
+  "negative": "借名人身份冒充主持人→改原创角色并标示性质",
+  "example": "示例：每集30秒讲一个工具，不允许编造主持人使用经历→用演示视角开场",
+  "source_line": 10,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

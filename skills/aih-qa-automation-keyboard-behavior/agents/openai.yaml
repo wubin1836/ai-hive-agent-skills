@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 可访问性行为测试"
+  short_description: "处理可访问性行为测试，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-qa-automation-keyboard-behavior，根据我提供的可运行界面完成可访问性行为测试，保留事实依据和未确定事项。"

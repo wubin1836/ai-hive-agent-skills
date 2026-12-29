@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resume Assistant · AI-HIVE 版"
+  short_description: "岗位简历校准｜量化经历有本人依据。交付：匹配差距、表述样例和面试追问"
+  default_prompt: "$aihive-resume-assistant 请用「Resume Assistant」做岗位简历校准，重点检查：量化经历有本人依据。"

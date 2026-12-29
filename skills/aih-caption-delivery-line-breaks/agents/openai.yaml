@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 字幕断行优化"
+  short_description: "处理字幕断行优化，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-caption-delivery-line-breaks，根据我提供的字幕与屏幕范围完成字幕断行优化，保留事实依据和未确定事项。"

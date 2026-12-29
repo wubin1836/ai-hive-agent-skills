@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "相册导出完整性与原片配对检查：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "asset_id",
+    "companion_file",
+    "status"
+  ]
+}

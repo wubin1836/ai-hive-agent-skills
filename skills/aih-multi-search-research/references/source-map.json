@@ -1,0 +1,16 @@
+{
+  "adaptation": "Original AI-HIVE workflow; general task naming and product structure were studied. No competitor runtime, brand identity, API or billing claims reused.",
+  "sources": [
+    {
+      "canonical": "@zcwl/multi-search-engine",
+      "title": "多引擎搜索",
+      "version": "3.0.4",
+      "url": "https://skillhub.cn/skills/zcwl/multi-search-engine",
+      "source_sha256": "dc9811c521041658efff95cd4fa06b2db07b8e7759f2a915e3ef908812127d6f",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "MIT declared in frontmatter; no license file retrieved",
+      "source_body_or_code_copied": false
+    }
+  ],
+  "boundary": "至少一种真实可用的搜索或浏览工具；跨引擎时记录实际使用的入口。AI-HIVE TEXT负责有来源的综合，不替代检索授权。"
+}

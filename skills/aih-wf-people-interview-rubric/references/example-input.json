@@ -1,0 +1,9 @@
+{
+  "request": "示例：代码排错依据复现定位验证过程评分，不因学校名额外加分",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

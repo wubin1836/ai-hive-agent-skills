@@ -1,0 +1,4 @@
+interface:
+  display_name: "kdocs skill · AI-HIVE 版"
+  short_description: "多人表格汇总｜编辑冲突保留版本。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-kdocs-skill 请用「kdocs skill」做多人表格汇总，重点检查：编辑冲突保留版本。"

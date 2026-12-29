@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-ops-status-update",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：代码已合并但未部署，周报分别标开发完成和上线待做",
+      "expect": [
+        "不能用忙碌活动代替成果",
+        "不编完成百分比"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "开了会就标迁移完成",
+      "expect": [
+        "列会议决定与未完成迁移"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

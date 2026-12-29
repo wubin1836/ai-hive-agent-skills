@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Sonner提示消息表"
+  short_description: "Sonner提示消息表：区分进行中、成功、失败和撤销，绑定同一操作标识，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-ask-sonner 制作Sonner提示消息表。先检查异步操作清单是否齐全。"

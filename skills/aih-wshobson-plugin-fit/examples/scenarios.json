@@ -1,0 +1,25 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "Python API 项目要找回归，已有通用代码助手，目标宿主只支持 SKILL.md。",
+    "result": {
+      "selection": [
+        "测试设计能力",
+        "Python定位能力"
+      ],
+      "unsupported": [
+        "自动 hooks"
+      ],
+      "acceptance": "用失败输入复现回归，再验证修复后的测试",
+      "install_all": false
+    }
+  },
+  "negative": {
+    "request": "宿主不支持钩子，仍把原插件标成100%兼容。",
+    "result": {
+      "state": "partial_compatibility",
+      "required": "列出未支持钩子与手动替代步骤"
+    }
+  }
+}

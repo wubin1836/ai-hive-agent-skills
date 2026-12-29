@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit · AI-HIVE 版｜社区议题分析"
+  short_description: "社区议题分析｜按原帖归并子评论。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-reddit 请用「Reddit」做社区议题分析，重点检查：按原帖归并子评论。"

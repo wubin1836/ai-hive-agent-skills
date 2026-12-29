@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 新品发布节奏表"
+  short_description: "新品发布节奏表：倒排预热、试用、答疑和回访依赖，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-launch 制作新品发布节奏表。先检查上线日期、试用门槛和负责方是否齐全。"

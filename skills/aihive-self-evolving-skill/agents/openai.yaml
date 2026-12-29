@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self Evolving Skill · AI-HIVE 版"
+  short_description: "技能版本优化｜保留可还原旧版。交付：可复用指令、触发边界、三个样例的预期行为"
+  default_prompt: "$aihive-self-evolving-skill 请用「Self Evolving Skill」做技能版本优化，重点检查：保留可还原旧版。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "直播带货大神.Skill · AI-HIVE"
+  short_description: "直播脚本 · 现场演示不乱承诺。交付180 秒台本、道具单与备选说法"
+  default_prompt: "$aihive-live-sale-skill 给这个商品写一轮三分钟直播话术，标出手上要做什么。"

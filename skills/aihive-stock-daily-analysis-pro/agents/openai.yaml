@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票每日分析 · AI-HIVE 版"
+  short_description: "每日行情复盘｜交易日不跨时段。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-stock-daily-analysis-pro 请用「股票每日分析」做每日行情复盘，重点检查：交易日不跨时段。"

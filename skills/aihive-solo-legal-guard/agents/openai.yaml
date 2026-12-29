@@ -1,0 +1,4 @@
+interface:
+  display_name: "一人公司法务助手 V2.0 · AI-HIVE 版"
+  short_description: "小团队法务资料｜法规版本与地区对应。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-solo-legal-guard 请用「一人公司法务助手 V2.0」做小团队法务资料，重点检查：法规版本与地区对应。"

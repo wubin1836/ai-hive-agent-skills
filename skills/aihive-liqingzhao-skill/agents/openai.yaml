@@ -1,0 +1,4 @@
+interface:
+  display_name: "李清照.Skill · AI-HIVE"
+  short_description: "情绪写作 · 不替当事人下判断。交付两版短消息及语气变化说明"
+  default_prompt: "$aihive-liqingzhao-skill 帮我把这封难开口的消息改得真诚一点，不指责，也不用讨好。"

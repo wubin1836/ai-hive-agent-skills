@@ -1,0 +1,4 @@
+interface:
+  display_name: "PaddleOCR Document Parsing · AI-HIVE 版"
+  short_description: "扫描页版面恢复｜验证双栏阅读顺序。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-paddleocr-doc-parsing 请用「PaddleOCR Document Parsing」做扫描页版面恢复，重点检查：验证双栏阅读顺序。"

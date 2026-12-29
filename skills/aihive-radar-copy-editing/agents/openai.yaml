@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 品牌文案精修稿"
+  short_description: "品牌文案精修稿：先删无证据的比较级，再改重复句与模糊动词，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-copy-editing 制作品牌文案精修稿。先检查初稿和事实底表是否齐全。"

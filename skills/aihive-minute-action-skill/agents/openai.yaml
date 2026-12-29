@@ -1,0 +1,4 @@
+interface:
+  display_name: "会议纪要大师.Skill · AI-HIVE"
+  short_description: "行动追踪 · 从讨论里捞出承诺。交付决议清单、行动卡与待确认消息"
+  default_prompt: "$aihive-minute-action-skill 从会议原话找已决定、未决定和谁答应做什么。"

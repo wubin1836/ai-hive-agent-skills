@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 品牌口吻自然化改写"
+  short_description: "品牌口吻自然化改写：找空泛形容词换成真实动作和具体证据，交一版短稿一版解释稿，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-humanizer 制作品牌口吻自然化改写。先检查原稿与获准使用的语气样本是否齐全。"

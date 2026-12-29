@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "备份校验与恢复演练：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "backup_set_id",
+    "sample_path",
+    "status"
+  ]
+}

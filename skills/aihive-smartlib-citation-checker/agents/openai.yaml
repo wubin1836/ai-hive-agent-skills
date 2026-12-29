@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考文献验真、AI引用核查（12亿全球文献，有原始文献链接可核验） · AI-HIVE 版"
+  short_description: "文献真实性核验｜核作者与文章标识匹配。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-smartlib-citation-checker 请用「参考文献验真、AI引用核查（12亿全球文献，有原始文献链接可核验）」做文献真实性核验，重点检查：核作者与文章标识匹配。"

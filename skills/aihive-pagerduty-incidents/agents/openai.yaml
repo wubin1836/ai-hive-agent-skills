@@ -1,0 +1,4 @@
+interface:
+  display_name: "PagerDuty Incidents · AI-HIVE 版"
+  short_description: "值班事件复盘｜事件恢复不代表根因明确。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-pagerduty-incidents 请用「PagerDuty Incidents」做值班事件复盘，重点检查：事件恢复不代表根因明确。"

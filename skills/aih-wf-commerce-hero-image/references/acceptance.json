@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-hero-image",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：销售一只杯子可旁放场景道具，但需避免展示两个同款杯子",
+      "expect": [
+        "套装数量不变",
+        "示意配件不能被误解为随赠"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "单件产品生成成三件套",
+      "expect": [
+        "退回重做而非只改文案"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

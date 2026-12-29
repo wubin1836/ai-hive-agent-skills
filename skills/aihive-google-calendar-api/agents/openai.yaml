@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Calendar · AI-HIVE 版"
+  short_description: "会议邀请冲突｜跨日会议按原时区。交付：候选时段、冲突原因和待确认日历草稿"
+  default_prompt: "$aihive-google-calendar-api 请用「Google Calendar」做会议邀请冲突，重点检查：跨日会议按原时区。"

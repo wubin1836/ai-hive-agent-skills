@@ -1,0 +1,4 @@
+interface:
+  display_name: "千问办公 直播货盘变成提词卡"
+  short_description: "AI-HIVE · 交付可按时间排序的提词卡、分钟合计和场控提醒，不能模拟真实下单人气。办公与电商"
+  default_prompt: "$aihive-qianwen-live 在千问办公把 8 款商品整理成 30 分钟直播串词，赠品有库存限制。"

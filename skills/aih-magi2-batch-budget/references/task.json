@@ -1,0 +1,24 @@
+{
+  "id": "batch-budget",
+  "slug": "aih-magi2-batch-budget",
+  "title": "MAGI-2 多任务预算与回核管理｜AI-HIVE",
+  "category": "编辑控制与交付",
+  "mode": "review",
+  "inputs": "任务清单、账号实际报价、预算上限、已提交回执",
+  "steps": [
+    "先去重业务意图并分小批",
+    "每条先预检再确认费用，保存稳定业务ID",
+    "提交不明时回查原任务而不自动再发"
+  ],
+  "outputs": [
+    "任务账本",
+    "报价",
+    "批准范围",
+    "任务ID",
+    "状态"
+  ],
+  "check": "AI-HIVE与Sand原生协议不同，不混用重试和ID；未授权不扣费",
+  "negative": "POST超时换ID重发→暂停写入并回核",
+  "example": "3条广告各自保存报价和taskId，第二条等待时不重复发同一条",
+  "uses_brief": false
+}

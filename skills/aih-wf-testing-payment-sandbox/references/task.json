@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-testing-payment-sandbox",
+  "title": "支付流程沙箱验收｜AI-HIVE",
+  "short_title": "支付流程沙箱验收",
+  "group": "testing",
+  "category": "软件测试与质量",
+  "type": "TEXT",
+  "description": "在需要支付流程沙箱验收时使用。仅在确认的沙箱构造支付事件，形成可审核产物与证据。输入包括官方沙箱、订单状态、回调规范、测试账号、金额规则；不自动发布或执行第三方写入。",
+  "outcome": "完成支付流程沙箱验收的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "官方沙箱、订单状态、回调规范、测试账号、金额规则",
+  "dependencies": "测试环境、真实断言和运行器；外部接口默认mock，生产测试与负载测试另行授权",
+  "steps": [
+    "仅在确认的沙箱构造支付事件",
+    "覆盖重复回调与金额币种不符",
+    "验证订单状态和回执不靠前端成功页"
+  ],
+  "fields": [
+    "case",
+    "environment",
+    "event",
+    "ledger",
+    "assertion"
+  ],
+  "field_schema": {
+    "case": "用例",
+    "environment": "环境",
+    "event": "事件",
+    "ledger": "状态",
+    "assertion": "断言"
+  },
+  "checks": [
+    "不扣真钱",
+    "禁止在未知环境试支付"
+  ],
+  "negative": "没看到沙箱标识仍点击付款→停止并确认环境",
+  "example": "示例：金额不匹配回调应拒绝入账，重复同回调不能重复发货",
+  "source_line": 119,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

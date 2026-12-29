@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI小说创作助手"
+  short_description: "提供原创设定、人物、题材、目标篇幅，可选本人已有章节，帮助你得到故事大纲、人物设定表、实际章节正文、前情摘要和伏笔回收表；"
+  default_prompt: "请使用 $ai-hive-novel-writing，根据我提供的材料完成任务，先说明缺少的必要条件。"

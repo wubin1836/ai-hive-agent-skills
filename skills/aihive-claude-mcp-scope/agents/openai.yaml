@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code 项目里的蜂巢工具为什么消失"
+  short_description: "AI-HIVE · 交付两项目对照表及最小范围修复。客户端接入"
+  default_prompt: "$aihive-claude-mcp-scope Claude Code 在项目 A 能看到 AI-HIVE，切换到项目 B 后找不到了。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "编程专家.Skill · AI-HIVE"
+  short_description: "报错定位 · 最小修复和回归验证。交付定位证据、最小补丁、回归矩阵与撤回方法"
+  default_prompt: "$aihive-code-expert-skill 帮我从报错复现到修复，给出最小改动和能抓到旧问题的测试。"

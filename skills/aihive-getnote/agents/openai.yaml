@@ -1,0 +1,4 @@
+interface:
+  display_name: "得到大脑（Get笔记） · AI-HIVE 版"
+  short_description: "读书笔记关联｜划线对应书名章节。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-getnote 请用「得到大脑（Get笔记）」做读书笔记关联，重点检查：划线对应书名章节。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "闲鱼虚拟商品上架助手 · AI-HIVE 版"
+  short_description: "虚拟商品上架清单｜核对虚拟物品交付范围。交付：待审发布包、差异和人工确认项"
+  default_prompt: "$aihive-xianyu-virtual-shelf 请用「闲鱼虚拟商品上架助手」做虚拟商品上架清单，重点检查：核对虚拟物品交付范围。"

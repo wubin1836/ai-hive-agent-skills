@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-video-caption-repair",
+  "status": "draft",
+  "records": [
+    {
+      "cue_id": null,
+      "original": null,
+      "corrected": null,
+      "start_end": null,
+      "reason": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

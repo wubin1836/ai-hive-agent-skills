@@ -1,0 +1,4 @@
+interface:
+  display_name: "skill-assistant · AI-HIVE 版"
+  short_description: "技能推荐｜发现和安装分开。交付：候选选择表、淘汰原因与一条可操作的验收题"
+  default_prompt: "$aihive-skill-assistant-pro 请用「skill-assistant」做技能推荐，重点检查：发现和安装分开。"

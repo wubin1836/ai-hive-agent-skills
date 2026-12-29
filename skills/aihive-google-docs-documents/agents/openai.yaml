@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Docs · AI-HIVE 版"
+  short_description: "共享文档修订｜建议模式不直接采纳。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-google-docs-documents 请用「Google Docs」做共享文档修订，重点检查：建议模式不直接采纳。"

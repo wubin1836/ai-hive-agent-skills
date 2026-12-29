@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "静音展示收纳盒展开到收起，关键标签计划后期清晰叠加",
+      "expected": [
+        "静音分镜",
+        "后期音轨位置",
+        "字幕区",
+        "音轨检查",
+        "关闭音轨不等于参照音频不能参与，按通道契约；不伪造检查"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "静音版角色嘴动解释关键步骤却无可读信息→用动作与字幕补齐",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

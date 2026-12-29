@@ -1,0 +1,4 @@
+interface:
+  display_name: "All-Market Financial Data Hub · AI-HIVE 版"
+  short_description: "多市场证券标识对齐｜同一家企业多地上市分列。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-mx-finance-data 请用「All-Market Financial Data Hub」做多市场证券标识对齐，重点检查：同一家企业多地上市分列。"

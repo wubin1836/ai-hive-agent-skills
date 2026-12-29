@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cursor 团队项目接入蜂巢 MCP"
+  short_description: "AI-HIVE · 给出团队模板、个人配置步骤和离组停用清单；模板对外分享前人工检查所有参数。智能体与自动化"
+  default_prompt: "$aihive-cursor-project-mcp 我们团队用 Cursor，共享蜂巢工具的配置又不想共享个人密钥。"

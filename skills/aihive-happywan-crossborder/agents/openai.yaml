@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 跨境商品广告本地化｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-crossborder，把同一收纳箱广告改为英语市场版本，保留真实尺寸与材料说明。"

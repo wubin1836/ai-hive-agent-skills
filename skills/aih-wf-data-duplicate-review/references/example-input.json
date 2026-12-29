@@ -1,0 +1,9 @@
+{
+  "request": "示例：同订单ID相同金额可查重复导入，同姓名不同邮箱不能直接认同人",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

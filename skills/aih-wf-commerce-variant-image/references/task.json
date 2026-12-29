@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-variant-image",
+  "title": "多SKU变体图一致性管理｜AI-HIVE",
+  "short_title": "多SKU变体图一致性管理",
+  "group": "commerce-assets",
+  "category": "电商商品与素材",
+  "type": "TEXT；可选 IMAGE/VIDEO",
+  "description": "在需要多SKU变体图一致性管理时使用。建立SKU与图片一对一映射，形成可审核产物与证据。输入包括SKU表、每变体参考图、固定机位标准、文件命名约定；不自动发布或执行第三方写入。",
+  "outcome": "完成多SKU变体图一致性管理的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "SKU表、每变体参考图、固定机位标准、文件命名约定",
+  "dependencies": "商品实物资料和授权图片；平台规范查当前官方页；无库存订单或上架内置连接",
+  "steps": [
+    "建立SKU与图片一对一映射",
+    "固定光线比例只变化真实SKU差异",
+    "逐张比对颜色标签与命名避免错配"
+  ],
+  "fields": [
+    "sku",
+    "reference",
+    "variation",
+    "filename",
+    "check"
+  ],
+  "field_schema": {
+    "sku": "变体",
+    "reference": "依据图",
+    "variation": "允许差异",
+    "filename": "文件名",
+    "check": "一致性"
+  },
+  "checks": [
+    "不能凭颜色名臆造实物颜色",
+    "缺参考标待补"
+  ],
+  "negative": "把米白和纯白当成同一SKU自动合并→保留差异待确认",
+  "example": "示例：同款三颜色用同机位但各自参考图，不能给无实拍的蓝色伪造准确色值",
+  "source_line": 28,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-classroom-family-message",
+  "title": "家校沟通草稿",
+  "input": "教师确认的观察",
+  "critical_rule": "观察与解释分开",
+  "fields": [
+    "事实",
+    "支持",
+    "请求",
+    "草稿"
+  ],
+  "family": "classroom",
+  "dependency": "课程目标、阶段、教师确认观察",
+  "substitution": "教学材料与评价设计，不包含学校账号和成绩系统",
+  "products": [
+    "UB-D5317",
+    "UB-D1407"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

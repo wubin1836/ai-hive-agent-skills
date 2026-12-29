@@ -1,0 +1,16 @@
+{
+  "adaptation": "Original AI-HIVE workflow; general task naming and product structure were studied. No competitor runtime, brand identity, API or billing claims reused.",
+  "sources": [
+    {
+      "canonical": "@tencent-adm/tencent-docs",
+      "title": "腾讯文档 TENCENT DOCS",
+      "version": "1.0.42",
+      "url": "https://skillhub.cn/skills/tencent-adm/tencent-docs",
+      "source_sha256": "90f880726113dd0813a85d9e84831bf7434eb0a16dd6b36abdd0fa4f786cb343",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "Redistribution license not confirmed",
+      "source_body_or_code_copied": false
+    }
+  ],
+  "boundary": "腾讯文档官方MCP/API或用户可操作的官方界面；只使用当前宿主真实列出的工具与schema。不伪造安装脚本、Token或接口。"
+}

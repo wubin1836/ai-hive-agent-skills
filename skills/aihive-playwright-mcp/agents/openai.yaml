@@ -1,0 +1,4 @@
+interface:
+  display_name: "Playwright MCP · AI-HIVE 版"
+  short_description: "按无障碍角色定位控件｜同名按钮加区域约束。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-playwright-mcp 请用「Playwright MCP」做按无障碍角色定位控件，重点检查：同名按钮加区域约束。"

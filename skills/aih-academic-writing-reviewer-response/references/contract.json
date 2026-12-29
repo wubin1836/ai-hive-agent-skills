@@ -1,0 +1,21 @@
+{
+  "slug": "aih-academic-writing-reviewer-response",
+  "title": "审稿意见应答",
+  "input": "真实评审与修改",
+  "critical_rule": "未做实验不得声称补做",
+  "fields": [
+    "意见",
+    "处理",
+    "证据",
+    "回复"
+  ],
+  "family": "academic-writing",
+  "dependency": "作者真实研究记录和引用材料",
+  "substitution": "研究写作辅助，不代造研究或购买论文",
+  "products": [
+    "UB-D1288",
+    "UB-D2234"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

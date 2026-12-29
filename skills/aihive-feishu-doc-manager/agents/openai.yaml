@@ -1,0 +1,4 @@
+interface:
+  display_name: "📄 Feishu Doc Manager | 飞书文档管理器 · AI-HIVE 版"
+  short_description: "协作文档区块｜区块引用权限。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-feishu-doc-manager 请用「📄 Feishu Doc Manager | 飞书文档管理器」做协作文档区块，重点检查：区块引用权限。"

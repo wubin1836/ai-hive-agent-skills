@@ -1,0 +1,16 @@
+{
+  "adaptation": "Original AI-HIVE workflow; general task naming and product structure were studied. No competitor runtime, brand identity, API or billing claims reused.",
+  "sources": [
+    {
+      "canonical": "@beatra-ai/hot-topic-content-maker",
+      "title": "热点选题",
+      "version": "0.3.8",
+      "url": "https://skillhub.cn/skills/beatra-ai/hot-topic-content-maker",
+      "source_sha256": "815b4e5afb2fdb499fec3fd73d0f6865419c220d22c1e2ee716244c7df52d2e7",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "Redistribution license not confirmed",
+      "source_body_or_code_copied": false
+    }
+  ],
+  "boundary": "宿主网页搜索或用户提供的热榜证据；AI-HIVE只负责证据上的策划与经确认的媒体生成，不自带全网热榜。"
+}

@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "退款询问草稿交付记录",
+  "type": "object",
+  "required": [
+    "task",
+    "scope",
+    "records",
+    "unresolved"
+  ],
+  "properties": {
+    "task": {
+      "const": "退款询问草稿"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "条件",
+          "依据",
+          "回答",
+          "升级"
+        ],
+        "properties": {
+          "条件": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "依据": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "回答": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "升级": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

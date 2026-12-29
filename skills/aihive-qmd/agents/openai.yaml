@@ -1,0 +1,4 @@
+interface:
+  display_name: "Qmd · AI-HIVE 版"
+  short_description: "本地文档语义检索｜结果带文件定位。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-qmd 请用「Qmd」做本地文档语义检索，重点检查：结果带文件定位。"

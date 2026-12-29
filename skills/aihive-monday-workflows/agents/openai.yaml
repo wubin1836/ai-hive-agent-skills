@@ -1,0 +1,4 @@
+interface:
+  display_name: "Monday · AI-HIVE 版"
+  short_description: "看板任务状态｜阻塞任务不改完成。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-monday-workflows 请用「Monday」做看板任务状态，重点检查：阻塞任务不改完成。"

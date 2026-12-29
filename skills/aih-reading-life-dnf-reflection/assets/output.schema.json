@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "弃读原因复盘交付记录",
+  "type": "object",
+  "required": [
+    "task",
+    "scope",
+    "records",
+    "unresolved"
+  ],
+  "properties": {
+    "task": {
+      "const": "弃读原因复盘"
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "书目",
+          "原因",
+          "替代",
+          "选择"
+        ],
+        "properties": {
+          "书目": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "原因": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "替代": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          },
+          "选择": {
+            "type": "string",
+            "minLength": 1,
+            "description": "写可追溯结果；无法确定时写待确认及原因，不填虚构数值。"
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "unresolved": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AIGC 创作过程留档 · 从成片回溯素材"
+  short_description: "AIGC 创作过程留档，从成片回溯素材：输出逐镜来源、需补授权列表与对外可读的简版创作说明"
+  default_prompt: "$aihive-aigc-lineage 客户要知道广告片哪些是实拍、哪些是 AI 生成，帮我做交付台账。"

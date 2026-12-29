@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频号爆款拆解 · 从钩子还原证据链"
+  short_description: "视频号爆款拆解，从钩子还原证据链：交付带时间码的证据表、自有商品新分镜和一个可检验的开场假设"
+  default_prompt: "$aihive-wx-proof-cut 拆解一条清洁品视频，找出观众为什么相信演示，换成我的商品怎么拍？"

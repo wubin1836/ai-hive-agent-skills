@@ -1,0 +1,4 @@
+interface:
+  display_name: "知乎数据助手 · AI-HIVE 版"
+  short_description: "问答社区主题｜高票回答不当共识。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-maxhub-zhihu-search 请用「知乎数据助手」做问答社区主题，重点检查：高票回答不当共识。"

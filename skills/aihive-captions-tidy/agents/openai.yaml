@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频转文字 · SRT 双语字幕验收"
+  short_description: "视频转文字，SRT 双语字幕验收：给出精确编号、问题类型、建议修订和需听原声的位置"
+  default_prompt: "$aihive-captions-tidy 检查这份中英双语 SRT，找叠字幕和阅读过快的段落。"

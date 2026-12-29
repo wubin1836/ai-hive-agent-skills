@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-api-sse-client",
+  "title": "SSE事件消费",
+  "decision": "处理拆包与多行事件；收到明确done才成功，断线保留已收内容与未知状态。",
+  "group": "api",
+  "category": "接口与集成契约",
+  "inputs": "正式API文档、请求样本、权限及测试环境",
+  "workflow": "识别协议和状态；构建最小请求；使用假服务验证异常；授权后做单次真实验收",
+  "mode": "TEXT",
+  "dependencies": "HTTP客户端、官方测试环境；不自带第三方订阅",
+  "outputs": "端点/字段合同；请求或客户端实现；假服务正反例结果；真实联调状态",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：处理拆包与多行事件；收到明确done才成功，断线保留已收内容与未知状态。",
+    "negative": "若无法证明“处理拆包与多行事件；收到明确done才成功，断线保留已收内容与未知状态。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

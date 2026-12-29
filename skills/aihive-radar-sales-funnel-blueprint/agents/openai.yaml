@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 销售漏斗蓝图"
+  short_description: "销售漏斗蓝图：划分自助与咨询路径，给每一步设置可观察退出事件，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-sales-funnel-blueprint 制作销售漏斗蓝图。先检查客单区间与决策周期是否齐全。"

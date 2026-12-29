@@ -1,0 +1,4 @@
+interface:
+  display_name: "Microsoft Excel · AI-HIVE 版｜表格区域更新"
+  short_description: "表格区域更新｜公式更新保留绝对引用。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-microsoft-excel-spreadsheets 请用「Microsoft Excel」做表格区域更新，重点检查：公式更新保留绝对引用。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 研究结果复现实验单"
+  short_description: "研究结果复现实验单：还原基线、随机种子和指标，先设计小样本对照再估算全量成本，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-ai-research-reproduction 制作研究结果复现实验单。先检查论文方法、数据许可与计算预算是否齐全。"

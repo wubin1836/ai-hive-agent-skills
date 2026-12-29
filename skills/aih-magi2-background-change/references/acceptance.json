@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "原片桌上摆杯，背景改成原创暖色室内，桌面接触阴影仍须合理",
+      "expected": [
+        "背景简报",
+        "光照匹配",
+        "保护主体",
+        "边缘检查",
+        "不能把合成背景冒充真实拍摄地点"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "人物脚下地面替换后漂浮→返修或改构图",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-caption-delivery-reading-speed",
+  "title": "字幕阅读速度",
+  "input": "时间码与文本",
+  "critical_rule": "超速项需压缩或延长而非硬塞",
+  "fields": [
+    "段号",
+    "时长",
+    "字数",
+    "建议"
+  ],
+  "family": "caption-delivery",
+  "dependency": "SRT/VTT、视频时长；逐字回听需播放工具",
+  "substitution": "字幕编辑与质检，不含自动转写、翻译API或视频托管",
+  "products": [
+    "UB-D1264",
+    "UB-D1335",
+    "UB-D1297"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

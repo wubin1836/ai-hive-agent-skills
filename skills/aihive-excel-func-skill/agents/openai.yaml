@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel公式大师.Skill · AI-HIVE"
+  short_description: "查找匹配 · 查不到与重复命中分开。交付可复制的公式、区域说明和四组预期结果"
+  default_prompt: "$aihive-excel-func-skill 帮我给这张表写可下拉的查找公式，同时处理缺失和重名。"

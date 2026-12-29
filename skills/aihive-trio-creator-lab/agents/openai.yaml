@@ -1,0 +1,4 @@
+interface:
+  display_name: "三款协同 · 达人素材二创实验"
+  short_description: "达人素材二创实验：从授权样片提炼有效结构，生成不同内容并比较试投结果"
+  default_prompt: "请用 $aihive-trio-creator-lab 从授权样片提炼有效结构，生成不同内容并比较试投结果，先给可核对的方案。"

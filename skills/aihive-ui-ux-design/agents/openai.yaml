@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI/UX Design Guide · AI-HIVE 版"
+  short_description: "设计规范评审｜控件禁用有原因。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-ui-ux-design 请用「UI/UX Design Guide」做设计规范评审，重点检查：控件禁用有原因。"

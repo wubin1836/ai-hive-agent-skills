@@ -1,0 +1,20 @@
+{
+  "slug": "aih-async-video-accessible-description",
+  "title": "录屏无障碍说明",
+  "input": "视频与文字脚本",
+  "critical_rule": "重要视觉信息需文字说明",
+  "fields": [
+    "时间",
+    "视觉信息",
+    "替代文字"
+  ],
+  "family": "async-video",
+  "dependency": "真实产品状态；录制/剪辑需媒体工具",
+  "substitution": "脚本、交接与可用工具制作，不含录屏存储/分享平台",
+  "products": [
+    "UB-D1333",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

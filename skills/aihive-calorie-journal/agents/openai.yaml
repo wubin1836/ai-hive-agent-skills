@@ -1,0 +1,4 @@
+interface:
+  display_name: "卡路里手账工厂 · AI-HIVE 版"
+  short_description: "饮食记录｜只记自报不推断健康。交付：记录表、来源说明与开放问题"
+  default_prompt: "$aihive-calorie-journal 请用「卡路里手账工厂」做饮食记录，重点检查：只记自报不推断健康。"

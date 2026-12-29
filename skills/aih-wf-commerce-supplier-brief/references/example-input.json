@@ -1,0 +1,9 @@
+{
+  "request": "示例：颜色按批准色卡在指定光源比对，不仅写高级蓝",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

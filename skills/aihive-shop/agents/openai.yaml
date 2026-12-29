@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shop · AI-HIVE 版"
+  short_description: "购物比价与复购｜复购前核对规格。交付：商品或订单对照表、异常原因与下一步验证"
+  default_prompt: "$aihive-shop 请用「Shop」做购物比价与复购，重点检查：复购前核对规格。"

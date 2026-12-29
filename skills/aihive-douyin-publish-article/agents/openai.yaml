@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音全类型发布预览 · AI-HIVE 版"
+  short_description: "抖音发布预览｜多渠道分开审批。交付：待审发布包、差异和人工确认项"
+  default_prompt: "$aihive-douyin-publish-article 请用「抖音全类型发布预览」做抖音发布预览，重点检查：多渠道分开审批。"

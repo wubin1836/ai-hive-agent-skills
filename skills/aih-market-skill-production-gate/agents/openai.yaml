@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill 制作：独立用途、资源与验收包"
+  short_description: "围绕Skill 制作：独立用途、资源与验收包，交付可核验的产物、测试与未完成项"
+  default_prompt: "请用 $aih-market-skill-production-gate 完成我提供的任务，保留真实验证证据。"

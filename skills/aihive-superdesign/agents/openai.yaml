@@ -1,0 +1,4 @@
+interface:
+  display_name: "SuperDesign · AI-HIVE 版"
+  short_description: "从低保真稿到视觉方案｜空数据和首次加载分别设计。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-superdesign 请用「SuperDesign」做从低保真稿到视觉方案，重点检查：空数据和首次加载分别设计。"

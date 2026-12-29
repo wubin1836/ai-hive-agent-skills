@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gemini Deep Research · AI-HIVE 版"
+  short_description: "专题研究引证｜给出反向搜索词。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-gemini-deep-research 请用「Gemini Deep Research」做专题研究引证，重点检查：给出反向搜索词。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zendesk · AI-HIVE 版"
+  short_description: "客服工单优先级｜合并重复请求保留编号。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-zendesk-support 请用「Zendesk」做客服工单优先级，重点检查：合并重复请求保留编号。"

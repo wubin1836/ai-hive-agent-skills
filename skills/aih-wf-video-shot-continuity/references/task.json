@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-video-shot-continuity",
+  "title": "产品视频分镜连续性检查｜AI-HIVE",
+  "short_title": "产品视频分镜连续性检查",
+  "group": "video",
+  "category": "短视频与分镜",
+  "type": "TEXT；可选 VIDEO",
+  "description": "在需要产品视频分镜连续性检查时使用。提取产品颜色标识和持握手作为不变量，形成可审核产物与证据。输入包括分镜表、产品参考图、镜头顺序、角色与道具清单；不自动发布或执行第三方写入。",
+  "outcome": "完成产品视频分镜连续性检查的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "分镜表、产品参考图、镜头顺序、角色与道具清单",
+  "dependencies": "本地播放器/时间码转录；成片另需实际剪辑器、合法音轨和媒体生成权限",
+  "steps": [
+    "提取产品颜色标识和持握手作为不变量",
+    "逐镜检查出入画位置与动作衔接",
+    "将跨镜修复拆为重拍、裁切或转场建议"
+  ],
+  "fields": [
+    "shot_id",
+    "invariant",
+    "mismatch",
+    "repair",
+    "proof"
+  ],
+  "field_schema": {
+    "shot_id": "镜头编号",
+    "invariant": "连续性约束",
+    "mismatch": "冲突",
+    "repair": "修复方式",
+    "proof": "核对帧"
+  },
+  "checks": [
+    "每个冲突有镜头定位",
+    "不能凭文本声称实拍检查通过"
+  ],
+  "negative": "两个镜头产品容量不同→不能用转场掩盖事实差异",
+  "example": "示例：上一镜右手拿杯下一镜左手且杯盖变色→分别标手位与产品身份问题",
+  "source_line": 4,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

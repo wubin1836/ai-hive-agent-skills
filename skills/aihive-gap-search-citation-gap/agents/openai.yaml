@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE AI搜索引用缺口诊断"
+  short_description: "AI-HIVE AI搜索引用缺口诊断：明确输入、操作、证据与交付范围"
+  default_prompt: "使用 $aihive-gap-search-citation-gap，根据我的资料完成本次任务，并区分证据、建议和未验证部分。"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-brand-naming-trademark-preparation",
+  "title": "商标检索准备",
+  "input": "候选与业务地区",
+  "critical_rule": "只准备检索项不作法律保证",
+  "fields": [
+    "名称",
+    "地区",
+    "类别问题"
+  ],
+  "family": "brand-naming",
+  "dependency": "定位和候选；实时域名/商标需相应查询",
+  "substitution": "原创命名与检索准备，不是注册可用性或法律保证",
+  "products": [
+    "UB-D2046",
+    "UB-D2570",
+    "UB-D2135"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

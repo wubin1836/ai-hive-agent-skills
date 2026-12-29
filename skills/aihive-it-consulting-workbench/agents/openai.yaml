@@ -1,0 +1,4 @@
+interface:
+  display_name: "IT咨询顾问 / AI咨询顾问 / 数字化转型顾问 / CIO顾问超级工作台（IT Consulting & AI Transformation Advisor Workbench） · AI-HIVE 版"
+  short_description: "数字化转型路线｜区分业务痛点和技术选择。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-it-consulting-workbench 请用「IT咨询顾问 / AI咨询顾问 / 数字化转型顾问 / CIO顾问超级工作台（IT Consulting & AI Transformation Advisor Workbench）」做数字化转型路线，重点检查：区分业务痛点和技术选择。"

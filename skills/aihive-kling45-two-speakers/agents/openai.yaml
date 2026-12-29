@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 双人对白和听者反应"
+  short_description: "双人对白和听者反应：让对话中的说话者、倾听者、停顿和视线不串位"
+  default_prompt: "请用 $aihive-kling45-two-speakers 让对话中的说话者、倾听者、停顿和视线不串位，先给可核对的方案。"

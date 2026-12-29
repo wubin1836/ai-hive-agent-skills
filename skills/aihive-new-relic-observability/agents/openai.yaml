@@ -1,0 +1,4 @@
+interface:
+  display_name: "New Relic · AI-HIVE 版"
+  short_description: "性能告警研判｜看分位数而非平均值。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-new-relic-observability 请用「New Relic」做性能告警研判，重点检查：看分位数而非平均值。"

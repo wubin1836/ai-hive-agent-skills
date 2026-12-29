@@ -1,0 +1,4 @@
+interface:
+  display_name: "MCP调试专家.Skill · AI-HIVE"
+  short_description: "已连接却没工具 · 分层定位。交付故障定位表、下一步最小验证和停止条件"
+  default_prompt: "$aihive-mcp-diagnosis-skill 帮我查为什么客户端显示已连接却找不到蜂巢工具。"

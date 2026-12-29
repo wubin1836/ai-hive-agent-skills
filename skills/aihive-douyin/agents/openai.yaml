@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音数据助手 · AI-HIVE 版"
+  short_description: "抖音内容样本分析｜直播与短视频分开。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-douyin 请用「抖音数据助手」做抖音内容样本分析，重点检查：直播与短视频分开。"

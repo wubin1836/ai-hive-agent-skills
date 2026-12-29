@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 触达频率审计"
+  short_description: "处理触达频率审计，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-outreach-contact-frequency，根据我提供的实际接触记录完成触达频率审计，保留事实依据和未确定事项。"

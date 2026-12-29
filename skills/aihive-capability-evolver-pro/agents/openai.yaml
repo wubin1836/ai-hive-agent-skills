@@ -1,0 +1,4 @@
+interface:
+  display_name: "Capability Evolver · AI-HIVE 版"
+  short_description: "能力进化评测｜固定一组旧案例。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-capability-evolver-pro 请用「Capability Evolver」做能力进化评测，重点检查：固定一组旧案例。"

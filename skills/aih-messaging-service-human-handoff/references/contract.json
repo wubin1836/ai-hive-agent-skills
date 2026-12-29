@@ -1,0 +1,21 @@
+{
+  "slug": "aih-messaging-service-human-handoff",
+  "title": "人工转接摘要",
+  "input": "授权会话与问题",
+  "critical_rule": "只带必要上下文",
+  "fields": [
+    "问题",
+    "已做",
+    "证据",
+    "下一步"
+  ],
+  "family": "messaging-service",
+  "dependency": "授权会话、真实政策；发送另需明确许可",
+  "substitution": "会话设计与草稿，不含跨平台消息收发运行时",
+  "products": [
+    "UB-D1274",
+    "UB-D1978"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

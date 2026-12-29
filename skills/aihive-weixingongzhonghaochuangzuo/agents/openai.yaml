@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号全域创作专家 · AI-HIVE 版"
+  short_description: "全域内容改写｜同题核对不同版本。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-weixingongzhonghaochuangzuo 请用「微信公众号全域创作专家」做全域内容改写，重点检查：同题核对不同版本。"

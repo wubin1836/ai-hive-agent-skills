@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-stock-alert",
+  "title": "库存覆盖天数与补货预警｜AI-HIVE",
+  "short_title": "库存覆盖天数与补货预警",
+  "group": "commerce-ops",
+  "category": "电商经营与运营",
+  "type": "TEXT",
+  "description": "在需要库存覆盖天数与补货预警时使用。用正常供货日估计需求避免缺货日压低均值，形成可审核产物与证据。输入包括可售库存、在途、日销量、交期、缺货记录；不自动发布或执行第三方写入。",
+  "outcome": "完成库存覆盖天数与补货预警的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "可售库存、在途、日销量、交期、缺货记录",
+  "dependencies": "经授权的订单库存及经营导出；可用表格或SQL执行器；不附平台后台凭据",
+  "steps": [
+    "用正常供货日估计需求避免缺货日压低均值",
+    "区分可售锁定与在途库存",
+    "给交期情景与建议量而不自动下单"
+  ],
+  "fields": [
+    "sku",
+    "demand",
+    "coverage",
+    "lead_time",
+    "suggestion"
+  ],
+  "field_schema": {
+    "sku": "货号",
+    "demand": "需求基线",
+    "coverage": "覆盖天数",
+    "lead_time": "交期",
+    "suggestion": "补货建议"
+  },
+  "checks": [
+    "零销量不算无限健康",
+    "建议量说明假设"
+  ],
+  "negative": "把已锁定订单库存算可售→从可售中扣除",
+  "example": "示例：可售30日销5交期10天→6天覆盖存在缺货风险，建议待确认",
+  "source_line": 38,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "CC Switch 导入 AI-HIVE 前检查"
+  short_description: "AI-HIVE · 交付导入前检查表、确认框预期和回退到原供应商的步骤。客户端接入"
+  default_prompt: "$aihive-ccswitch-import 我想让用户从蜂巢控制台导入 CC Switch，哪些字段最容易填错？"

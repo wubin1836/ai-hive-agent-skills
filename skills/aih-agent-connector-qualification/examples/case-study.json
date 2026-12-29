@@ -1,0 +1,21 @@
+{
+  "example_only": true,
+  "task": {
+    "expected_tenant": "demo-company-B",
+    "requested_action": "crm.read",
+    "resource": "demo-customer-1"
+  },
+  "observations": {
+    "observed_tenant": "demo-company-A",
+    "identity_evidence": "synthetic-only",
+    "oauth_secret_stored": false
+  },
+  "qualification": {
+    "identity_verified": false,
+    "read_verified": false,
+    "write_authorized": false,
+    "revocation_tested": false,
+    "status": "blocked_identity",
+    "next_action": "要求确认正确连接，不读取公司B资源。"
+  }
+}

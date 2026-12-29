@@ -1,0 +1,2 @@
+record_id,budget_item_id,currency,actual_amount,open_commitment,source_ref
+B24_DEMO_001,BUDGET_DEMO_001,CNY,1800.00,500.00,demo/预算执行.xlsx#明细!2

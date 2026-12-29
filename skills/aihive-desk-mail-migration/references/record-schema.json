@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "邮箱搬家与邮件迁移核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "source_folder",
+    "target_folder",
+    "status"
+  ]
+}

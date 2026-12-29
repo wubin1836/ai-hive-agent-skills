@@ -1,0 +1,22 @@
+{
+  "slug": "aih-literature-map-seed-papers",
+  "title": "种子论文筛选",
+  "input": "研究问题与候选摘要",
+  "critical_rule": "主题相关不代表方法适合",
+  "fields": [
+    "论文ID",
+    "相关性",
+    "方法",
+    "决定"
+  ],
+  "family": "literature-map",
+  "dependency": "真实论文标识和可访问元数据/全文",
+  "substitution": "文献整理与检索路线，不含完整论文数据库",
+  "products": [
+    "UB-D2091",
+    "UB-D2219",
+    "UB-D1960"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

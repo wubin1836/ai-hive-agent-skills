@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dropbox · AI-HIVE 版"
+  short_description: "云盘文件版本｜同名不同版本不合并。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-dropbox-files 请用「Dropbox」做云盘文件版本，重点检查：同名不同版本不合并。"

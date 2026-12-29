@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-research-claim-verification",
+  "title": "营销断言逐条事实核验｜AI-HIVE",
+  "short_title": "营销断言逐条事实核验",
+  "group": "research",
+  "category": "搜索研究与证据",
+  "type": "TEXT",
+  "description": "在需要营销断言逐条事实核验时使用。抽取数字排名因果与绝对表达，形成可审核产物与证据。输入包括待发布文案、证据链接、产品范围、截止日期；不自动发布或执行第三方写入。",
+  "outcome": "完成营销断言逐条事实核验的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "待发布文案、证据链接、产品范围、截止日期",
+  "dependencies": "宿主实际可用的浏览器/搜索；引用可访问原始来源；AI-HIVE文字模型不等于搜索引擎",
+  "steps": [
+    "抽取数字排名因果与绝对表达",
+    "为每条寻找直接证据或反证",
+    "输出保留收窄删除与待核建议"
+  ],
+  "fields": [
+    "claim",
+    "evidence",
+    "verdict",
+    "rewrite",
+    "uncertainty"
+  ],
+  "field_schema": {
+    "claim": "原句",
+    "evidence": "证据",
+    "verdict": "判定",
+    "rewrite": "替代表述",
+    "uncertainty": "缺口"
+  },
+  "checks": [
+    "无法查证不等于虚假",
+    "不能只匹配相似关键词"
+  ],
+  "negative": "用别的型号测试支持当前型号→判证据不适配",
+  "example": "示例：市场第一无市场和时间定义→要求口径或改为已核实销售事实",
+  "source_line": 73,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

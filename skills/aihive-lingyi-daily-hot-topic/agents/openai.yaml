@@ -1,0 +1,4 @@
+interface:
+  display_name: "每日热点选题 · AI-HIVE 版"
+  short_description: "今日热点角度｜判断素材是否已经过期。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-lingyi-daily-hot-topic 请用「每日热点选题」做今日热点角度，重点检查：判断素材是否已经过期。"

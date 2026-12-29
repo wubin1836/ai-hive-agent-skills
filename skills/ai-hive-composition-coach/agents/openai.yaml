@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI作文助手"
+  short_description: "提供作文题目、年级或写作水平、篇幅要求、自己的经历素材及已有草稿，帮助你得到审题要点、立意和提纲、示例段落、作文修改稿与修"
+  default_prompt: "请使用 $ai-hive-composition-coach，根据我提供的材料完成任务，先说明缺少的必要条件。"

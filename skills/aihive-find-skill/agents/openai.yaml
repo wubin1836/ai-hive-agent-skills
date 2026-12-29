@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find Skill · AI-HIVE 版｜查找可替代技能"
+  short_description: "查找可替代技能｜候选限定可用宿主。交付：候选选择表、淘汰原因与一条可操作的验收题"
+  default_prompt: "$aihive-find-skill 请用「Find Skill」做查找可替代技能，重点检查：候选限定可用宿主。"

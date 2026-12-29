@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 计算资源调档预案"
+  short_description: "计算资源调档预案：区分持续负载和瞬时波峰，提出观察窗口和撤回阈值，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-prisma-compute 制作计算资源调档预案。先检查资源曲线、流量和成本限制是否齐全。"

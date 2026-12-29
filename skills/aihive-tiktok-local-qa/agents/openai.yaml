@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok 多语评论 · 跨境详情页补漏"
+  short_description: "TikTok 多语评论，跨境详情页补漏：交付英文答复、中文回译、证据编号和页面放置位置"
+  default_prompt: "$aihive-tiktok-local-qa 海外评论总在问尺寸和电压，怎么补进英文商品页？"

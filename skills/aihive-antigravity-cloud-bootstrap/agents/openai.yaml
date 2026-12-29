@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力 · Remote Agents 环境准备"
+  short_description: "Remote Agents 环境准备：查明远端代理缺少依赖、项目文件或初始化步骤的原因"
+  default_prompt: "请用 $aihive-antigravity-cloud-bootstrap 查明远端代理缺少依赖、项目文件或初始化步骤的原因，先给可核对的方案。"

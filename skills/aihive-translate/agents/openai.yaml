@@ -1,0 +1,4 @@
+interface:
+  display_name: "Translate · AI-HIVE 版"
+  short_description: "术语保真翻译｜否定和数值回译。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-translate 请用「Translate」做术语保真翻译，重点检查：否定和数值回译。"

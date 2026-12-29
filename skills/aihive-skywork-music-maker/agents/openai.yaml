@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skywork Music Maker · AI-HIVE 版"
+  short_description: "原创歌曲文字策划｜只写原创歌词和文字意象。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-skywork-music-maker 请用「Skywork Music Maker」做原创歌曲文字策划，重点检查：只写原创歌词和文字意象。"

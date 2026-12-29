@@ -1,0 +1,4 @@
+interface:
+  display_name: "v5-06-joblib-model · AI-HIVE 版"
+  short_description: "模型输入契约｜不加载来源不明模型。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-v5-06-joblib-model 请用「v5-06-joblib-model」做模型输入契约，重点检查：不加载来源不明模型。"

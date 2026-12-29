@@ -1,0 +1,21 @@
+{
+  "slug": "aih-speaking-story-opening",
+  "title": "故事开场改稿",
+  "input": "真实经历",
+  "critical_rule": "不虚构戏剧性细节",
+  "fields": [
+    "事件",
+    "冲突",
+    "关联",
+    "开场"
+  ],
+  "family": "speaking",
+  "dependency": "本人稿件；声学测量需音频和播放/分析工具",
+  "substitution": "演讲与练习反馈，不含实时发音识别评分服务",
+  "products": [
+    "UB-D2253",
+    "UB-D1502"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

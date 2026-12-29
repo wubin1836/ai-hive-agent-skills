@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 履历时间线核对"
+  short_description: "处理履历时间线核对，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-resume-timeline，根据我提供的多版简历和任职日期完成履历时间线核对，保留事实依据和未确定事项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "yijing-laozi-knowledge · AI-HIVE 版"
+  short_description: "易经原文语境｜原文与后世注释分列。交付：记录表、来源说明与开放问题"
+  default_prompt: "$aihive-yijing-laozi 请用「yijing-laozi-knowledge」做易经原文语境，重点检查：原文与后世注释分列。"

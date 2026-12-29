@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skills of A-share kline data released by ft.tech. · AI-HIVE 版"
+  short_description: "蜡烛图复权检查｜除权日特殊标记。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-ftshare-kline-data 请用「Skills of A-share kline data released by ft.tech.」做蜡烛图复权检查，重点检查：除权日特殊标记。"

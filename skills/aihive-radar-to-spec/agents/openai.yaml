@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 产品规格书"
+  short_description: "产品规格书：把需求改写成前提、动作、可观察结果，另列失败分支，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-to-spec 制作产品规格书。先检查口头需求和非目标是否齐全。"

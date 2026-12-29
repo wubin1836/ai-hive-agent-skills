@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "同一客厅仅替换软装色彩，门窗位置不变，标概念效果",
+      "expected": [
+        "现状卡",
+        "设计变化",
+        "保护结构",
+        "标注方案",
+        "不是工程测量或交付实拍；不得伪造在售现状"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把承重墙移除当可施工方案→禁止并交专业设计审核",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

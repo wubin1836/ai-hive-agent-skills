@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-crossborder-keyword-map",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：适用于冷饮不适用于高温的杯不覆盖热咖啡保温需求",
+      "expect": [
+        "无搜索量就不编数",
+        "不堆砌无关高流量词"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "普通杯加热门品牌名引流",
+      "expect": [
+        "剔除无授权或误导词"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

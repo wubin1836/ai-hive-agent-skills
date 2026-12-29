@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find Skills · 三选一同题实测"
+  short_description: "Find Skills，三选一同题实测：给出证据列：声明、实测、未测、失败原因和选择"
+  default_prompt: "$aihive-skill-bakeoff 同名 PPT Skill 太多，帮我选一个能保留可编辑表格的。"

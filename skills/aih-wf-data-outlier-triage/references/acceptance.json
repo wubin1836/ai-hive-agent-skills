@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-data-outlier-triage",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：重量1000可能为克误入千克，需要来源核对而非自动缩放",
+      "expect": [
+        "离群不等于错误",
+        "不为美化趋势删点"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "大客户订单金额高就删除",
+      "expect": [
+        "确认真实业务后保留"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

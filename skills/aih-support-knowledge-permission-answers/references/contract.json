@@ -1,0 +1,21 @@
+{
+  "slug": "aih-support-knowledge-permission-answers",
+  "title": "分层权限答案",
+  "input": "内部与外部文档",
+  "critical_rule": "对外回答不能泄漏内部材料",
+  "fields": [
+    "问题",
+    "可见资料",
+    "答案范围"
+  ],
+  "family": "support-knowledge",
+  "dependency": "真实版本化文档、问题及权限",
+  "substitution": "知识整理与评测，不内置托管客服机器人",
+  "products": [
+    "UB-D1313",
+    "UB-D3326",
+    "UB-D3945"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星财富AI - 港美股专业投研分析 · AI-HIVE 版"
+  short_description: "港美股指标｜交易市场与币种对齐。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-fintrust-deep-research 请用「星财富AI - 港美股专业投研分析」做港美股指标，重点检查：交易市场与币种对齐。"

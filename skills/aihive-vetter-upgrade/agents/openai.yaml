@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Vetter · 升级新增权限对照"
+  short_description: "Skill Vetter，升级新增权限对照：交付新增权限、受影响数据、作者待答问题和建议保留的版本"
+  default_prompt: "$aihive-vetter-upgrade 原来只离线处理的技能更新了，帮我确认这次多要了什么权限。"

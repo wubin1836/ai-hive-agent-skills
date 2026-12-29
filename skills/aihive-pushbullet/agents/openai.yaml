@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pushbullet · AI-HIVE 版"
+  short_description: "设备通知预览｜接收设备不可混选。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-pushbullet 请用「Pushbullet」做设备通知预览，重点检查：接收设备不可混选。"

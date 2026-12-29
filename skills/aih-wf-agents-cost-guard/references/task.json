@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-agents-cost-guard",
+  "title": "模型任务费用预检与边界｜AI-HIVE",
+  "short_title": "模型任务费用预检与边界",
+  "group": "agents",
+  "category": "API与智能体编排",
+  "type": "TEXT",
+  "description": "在需要模型任务费用预检与边界时使用。按所选路由取匹配价格项，形成可审核产物与证据。输入包括真实模型详情、路由、价格快照、批次数量、预算；不自动发布或执行第三方写入。",
+  "outcome": "完成模型任务费用预检与边界的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "真实模型详情、路由、价格快照、批次数量、预算",
+  "dependencies": "宿主实际工具清单与安全HTTP能力；AI-HIVE API和远程MCP凭据独立，工具写操作另需授权",
+  "steps": [
+    "按所选路由取匹配价格项",
+    "区分估算报价和最终账单",
+    "授权范围不足或价格变化则停止提交"
+  ],
+  "fields": [
+    "model",
+    "route",
+    "estimate",
+    "authorized",
+    "receipt"
+  ],
+  "field_schema": {
+    "model": "模型",
+    "route": "路由",
+    "estimate": "估算",
+    "authorized": "授权",
+    "receipt": "回执"
+  },
+  "checks": [
+    "不编固定模型价",
+    "文本无已核实dryRun不假装免费"
+  ],
+  "negative": "把整组pricingSnapshot数组当单价→先选匹配项",
+  "example": "示例：图片先预检报价；文字按实际用量说明不确定性，不能保证绝不超估算",
+  "source_line": 130,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "MoltGuard - Security & Antivirus & Guardrails · AI-HIVE 版"
+  short_description: "代理运行权限盘点｜依赖权限逐项复核。交付：证据位置、必要性、风险分级及复核动作"
+  default_prompt: "$aihive-moltguard 请用「MoltGuard - Security & Antivirus & Guardrails」做代理运行权限盘点，重点检查：依赖权限逐项复核。"

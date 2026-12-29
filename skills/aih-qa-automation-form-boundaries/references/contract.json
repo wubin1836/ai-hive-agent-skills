@@ -1,0 +1,20 @@
+{
+  "slug": "aih-qa-automation-form-boundaries",
+  "title": "表单边界测试",
+  "input": "字段规则",
+  "critical_rule": "同时包含空值极值和错误类型",
+  "fields": [
+    "字段",
+    "输入",
+    "预期"
+  ],
+  "family": "qa-automation",
+  "dependency": "被授权测试环境、角色与数据",
+  "substitution": "测试方案和可用环境内执行，不含跨浏览器云测试基础设施",
+  "products": [
+    "UB-D4053",
+    "UB-D2281"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

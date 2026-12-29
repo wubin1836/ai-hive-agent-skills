@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 长期记忆清理建议"
+  short_description: "长期记忆清理建议：标记重复、过期和互斥记录，按来源与时效建议保留项，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-elite-longterm-memory 制作长期记忆清理建议。先检查经同意的匿名偏好条目与日期是否齐全。"

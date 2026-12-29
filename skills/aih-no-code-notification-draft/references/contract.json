@@ -1,0 +1,21 @@
+{
+  "slug": "aih-no-code-notification-draft",
+  "title": "业务通知草稿",
+  "input": "状态变更与收件人",
+  "critical_rule": "不能通过通知泄漏他人记录",
+  "fields": [
+    "事件",
+    "收件范围",
+    "模板"
+  ],
+  "family": "no-code",
+  "dependency": "业务数据和角色；实际构建需选定运行环境",
+  "substitution": "应用设计与可用环境内实现，不提供平台运行时",
+  "products": [
+    "UB-D2105",
+    "UB-D1676",
+    "UB-D1668"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

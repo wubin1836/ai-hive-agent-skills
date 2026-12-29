@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code Integration · AI-HIVE 版"
+  short_description: "编码助手项目交接｜隔离工作区已有修改。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-claude-code 请用「Claude Code Integration」做编码助手项目交接，重点检查：隔离工作区已有修改。"

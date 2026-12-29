@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "演示三种几何体转动的区别，尺寸与名称由后期准确标注",
+      "expected": [
+        "目标",
+        "演示分镜",
+        "说明稿",
+        "知识核对",
+        "模型的推理展示不是可靠教学求解器"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "让模型填数独并默认答案正确→先独立验证或用静态正确图",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

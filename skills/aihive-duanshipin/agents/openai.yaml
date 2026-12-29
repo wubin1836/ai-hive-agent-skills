@@ -1,0 +1,4 @@
+interface:
+  display_name: "薛辉短视频运营技巧 · AI-HIVE 版"
+  short_description: "短视频运营方法｜曝光与停留分别判断。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-duanshipin 请用「薛辉短视频运营技巧」做短视频运营方法，重点检查：曝光与停留分别判断。"

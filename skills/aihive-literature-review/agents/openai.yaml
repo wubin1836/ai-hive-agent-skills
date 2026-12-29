@@ -1,0 +1,4 @@
+interface:
+  display_name: "Literature Review · AI-HIVE 版"
+  short_description: "文献综述｜同一研究多版本合并。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-literature-review 请用「Literature Review」做文献综述，重点检查：同一研究多版本合并。"

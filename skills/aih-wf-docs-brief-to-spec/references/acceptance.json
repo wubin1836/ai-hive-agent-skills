@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-docs-brief-to-spec",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：导出报表要求保留筛选条件，验收用筛选后的具体行数",
+      "expect": [
+        "不偷偷扩大范围",
+        "每需求可验证"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "一句做得高级自动扩展支付系统",
+      "expect": [
+        "只列可选项等决策"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

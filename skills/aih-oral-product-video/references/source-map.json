@@ -1,0 +1,16 @@
+{
+  "adaptation": "Original AI-HIVE workflow; general task naming and product structure were studied. No competitor runtime, brand identity, API or billing claims reused.",
+  "sources": [
+    {
+      "canonical": "@beatra-ai/oral-seeding-video-maker",
+      "title": "口播种草视频制作",
+      "version": "0.3.3",
+      "url": "https://skillhub.cn/skills/beatra-ai/oral-seeding-video-maker",
+      "source_sha256": "bc2a3145b5effe82682805d3d3f11fb398b2ef6a96e420c83f7da07f7d0fbc8b",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "Redistribution license not confirmed",
+      "source_body_or_code_copied": false
+    }
+  ],
+  "boundary": "AI-HIVE TEXT/IMAGE/VIDEO；实际旁白可由用户录制或经授权的TTS生成，字幕/合成依赖宿主工具。"
+}

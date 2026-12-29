@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chinese Novelist Skill · AI-HIVE 版"
+  short_description: "中文叙事结构｜控制叙述视角跳换。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-chinese-novelist-skill 请用「Chinese Novelist Skill」做中文叙事结构，重点检查：控制叙述视角跳换。"

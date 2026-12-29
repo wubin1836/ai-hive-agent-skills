@@ -1,0 +1,4 @@
+interface:
+  display_name: "Obsidian Ontology Sync · AI-HIVE 版"
+  short_description: "本地知识图谱同步｜保留双向链接。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-obsidian-ontology-sync 请用「Obsidian Ontology Sync」做本地知识图谱同步，重点检查：保留双向链接。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "File Manager · AI-HIVE 版"
+  short_description: "目录归档建议｜重命名不破坏引用。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-file-manager 请用「File Manager」做目录归档建议，重点检查：重命名不破坏引用。"

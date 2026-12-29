@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gemini CLI 新项目的信任提示审查"
+  short_description: "AI-HIVE · 交付信任影响表与撤销检查；把是否信任留给项目持有人。智能体与自动化"
+  default_prompt: "$aihive-gemini-trust-review 刚下载的项目让 Gemini CLI 信任整个目录才能加载 MCP，怎么判断？"

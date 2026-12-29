@@ -1,0 +1,4 @@
+interface:
+  display_name: "全栈开发伴侣 · AI-HIVE 版"
+  short_description: "前后端联调｜前后端字段空值一致。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-fullstack-companion 请用「全栈开发伴侣」做前后端联调，重点检查：前后端字段空值一致。"

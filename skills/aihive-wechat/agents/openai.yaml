@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信数据助手 · AI-HIVE 版"
+  short_description: "微信内容指标｜阅读与播放不混计。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-wechat 请用「微信数据助手」做微信内容指标，重点检查：阅读与播放不混计。"

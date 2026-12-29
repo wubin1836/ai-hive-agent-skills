@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE 多模型盲测选型"
+  short_description: "AI-HIVE 多模型盲测选型：明确输入、操作、证据与交付范围"
+  default_prompt: "使用 $aihive-gap-model-blind-benchmark，根据我的资料完成本次任务，并区分证据、建议和未验证部分。"

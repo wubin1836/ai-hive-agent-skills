@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-knowledge-kb-release",
+  "title": "知识库版本发布",
+  "decision": "冻结来源清单与评测结果；版本更新可回退，不能无记录替换全库。",
+  "group": "knowledge",
+  "category": "知识库与检索增强",
+  "inputs": "获准文档、更新时间、访问范围和查询样例",
+  "workflow": "盘点来源与版本；划分可检索单元；测试引用和拒答；保留更新机制",
+  "mode": "TEXT",
+  "dependencies": "文档解析、检索索引与存储；AI-HIVE不自带企业知识权限",
+  "outputs": "来源版本清单；知识处理或检索方案；带来源评测样例；权限和更新限制",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：冻结来源清单与评测结果；版本更新可回退，不能无记录替换全库。",
+    "negative": "若无法证明“冻结来源清单与评测结果；版本更新可回退，不能无记录替换全库。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

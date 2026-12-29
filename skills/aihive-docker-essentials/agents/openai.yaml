@@ -1,0 +1,4 @@
+interface:
+  display_name: "Docker Essentials · AI-HIVE 版"
+  short_description: "容器启停检查｜区分镜像和实例。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-docker-essentials 请用「Docker Essentials」做容器启停检查，重点检查：区分镜像和实例。"

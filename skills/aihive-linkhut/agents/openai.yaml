@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkHut · AI-HIVE 版"
+  short_description: "书签标签归档｜私有书签不改公开。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-linkhut 请用「LinkHut」做书签标签归档，重点检查：私有书签不改公开。"

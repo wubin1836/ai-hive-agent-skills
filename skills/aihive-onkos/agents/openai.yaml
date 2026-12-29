@@ -1,0 +1,4 @@
+interface:
+  display_name: "onkos-AI长篇小说创作伙伴 · AI-HIVE 版"
+  short_description: "长篇设定延续｜逐章追加人物变化。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-onkos 请用「onkos-AI长篇小说创作伙伴」做长篇设定延续，重点检查：逐章追加人物变化。"

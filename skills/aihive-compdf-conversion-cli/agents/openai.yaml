@@ -1,0 +1,4 @@
+interface:
+  display_name: "ComPDF Conversion CLI · AI-HIVE 版"
+  short_description: "多格式转换验收｜嵌入字体缺失提示。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-compdf-conversion-cli 请用「ComPDF Conversion CLI」做多格式转换验收，重点检查：嵌入字体缺失提示。"

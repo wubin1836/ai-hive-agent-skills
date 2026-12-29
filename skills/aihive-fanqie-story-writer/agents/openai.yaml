@@ -1,0 +1,4 @@
+interface:
+  display_name: "番茄小说热门短篇创作助手 · AI-HIVE 版"
+  short_description: "短篇反转｜短篇伏笔在结尾回收。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-fanqie-story-writer 请用「番茄小说热门短篇创作助手」做短篇反转，重点检查：短篇伏笔在结尾回收。"

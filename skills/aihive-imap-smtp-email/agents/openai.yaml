@@ -1,0 +1,4 @@
+interface:
+  display_name: "imap-smtp-email · AI-HIVE 版"
+  short_description: "邮件收发草案｜草稿和已发分开。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-imap-smtp-email 请用「imap-smtp-email」做邮件收发草案，重点检查：草稿和已发分开。"

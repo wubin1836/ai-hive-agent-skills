@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE 创业想法压力测试"
+  short_description: "AI-HIVE 创业想法压力测试：明确输入、操作、证据与交付范围"
+  default_prompt: "使用 $aihive-gap-idea-risk-interview，根据我的资料完成本次任务，并区分证据、建议和未验证部分。"

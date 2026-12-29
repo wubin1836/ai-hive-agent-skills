@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-support-multilingual",
+  "title": "多语客服意图与事实保真｜AI-HIVE",
+  "short_title": "多语客服意图与事实保真",
+  "group": "support",
+  "category": "客户服务与售后",
+  "type": "TEXT",
+  "description": "在需要多语客服意图与事实保真时使用。先识别诉求和不确定词，形成可审核产物与证据。输入包括客户语言、原工单、批准答复、品牌术语；不自动发布或执行第三方写入。",
+  "outcome": "完成多语客服意图与事实保真的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "客户语言、原工单、批准答复、品牌术语",
+  "dependencies": "批准知识库、去标识工单和真实服务权限；无自动退款、发信或订单修改能力",
+  "steps": [
+    "先识别诉求和不确定词",
+    "翻译事实与金额条件不变",
+    "回译核对否定期限和权限承诺"
+  ],
+  "fields": [
+    "intent",
+    "source_reply",
+    "translation",
+    "critical",
+    "review"
+  ],
+  "field_schema": {
+    "intent": "诉求",
+    "source_reply": "原稿",
+    "translation": "译文",
+    "critical": "关键条件",
+    "review": "回译"
+  },
+  "checks": [
+    "不将礼貌表达翻成批准",
+    "地区习惯不凌驾真实政策"
+  ],
+  "negative": "may refund译成必定退款→改可能提交审核",
+  "example": "示例：七个工作日不能译成七天，币种符号不能丢",
+  "source_line": 151,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

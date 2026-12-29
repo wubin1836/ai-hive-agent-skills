@@ -1,0 +1,4 @@
+interface:
+  display_name: "Openclaw Agent Optimize · AI-HIVE 版"
+  short_description: "智能体资源预算｜区分常驻与按次。交付：每任务用量、估算依据、切换门槛及回退方案"
+  default_prompt: "$aihive-openclaw-agent-optimize 请用「Openclaw Agent Optimize」做智能体资源预算，重点检查：区分常驻与按次。"

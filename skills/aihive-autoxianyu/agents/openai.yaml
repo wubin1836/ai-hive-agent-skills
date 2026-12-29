@@ -1,0 +1,4 @@
+interface:
+  display_name: "闲鱼自动发布系统 · 预览 · AI-HIVE 版"
+  short_description: "闲置商品上架预览｜二手瑕疵必须显式列出。交付：待审发布包、差异和人工确认项"
+  default_prompt: "$aihive-autoxianyu 请用「闲鱼自动发布系统 · 预览」做闲置商品上架预览，重点检查：二手瑕疵必须显式列出。"

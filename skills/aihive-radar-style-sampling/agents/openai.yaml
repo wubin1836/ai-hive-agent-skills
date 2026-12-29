@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 动态风格采样表"
+  short_description: "动态风格采样表：提取速度、停顿、色彩和构图规律，区分偶发特效，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-style-sampling 制作动态风格采样表。先检查多段授权参考是否齐全。"

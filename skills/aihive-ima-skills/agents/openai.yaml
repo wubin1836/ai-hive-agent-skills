@@ -1,0 +1,4 @@
+interface:
+  display_name: "ima-skills · AI-HIVE 版"
+  short_description: "笔记与知识库交叉问答｜用笔记标题加段落回引。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-ima-skills 请用「ima-skills」做笔记与知识库交叉问答，重点检查：用笔记标题加段落回引。"

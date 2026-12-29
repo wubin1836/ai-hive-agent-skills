@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stock Market Pro · AI-HIVE 版"
+  short_description: "行情指标与异常成交摘要｜指标预热窗口不计入展示期。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-stock-market-pro 请用「Stock Market Pro」做行情指标与异常成交摘要，重点检查：指标预热窗口不计入展示期。"

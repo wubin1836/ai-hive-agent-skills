@@ -1,0 +1,4 @@
+interface:
+  display_name: "商业模式研究报告 · AI-HIVE 版"
+  short_description: "商业模式研究｜付费方与使用者分开。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-business-model-analyzer 请用「商业模式研究报告」做商业模式研究，重点检查：付费方与使用者分开。"

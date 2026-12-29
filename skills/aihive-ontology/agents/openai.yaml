@@ -1,0 +1,4 @@
+interface:
+  display_name: "ontology · AI-HIVE 版"
+  short_description: "实体关系与类型校验｜给每条关系指定方向和有效期。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-ontology 请用「ontology」做实体关系与类型校验，重点检查：给每条关系指定方向和有效期。"

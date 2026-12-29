@@ -1,0 +1,4 @@
+interface:
+  display_name: "活动库存核对"
+  short_description: "活动库存核对：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-campaign-stock-check 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

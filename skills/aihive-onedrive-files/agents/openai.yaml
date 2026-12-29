@@ -1,0 +1,4 @@
+interface:
+  display_name: "OneDrive Files · AI-HIVE 版"
+  short_description: "云盘共享清单｜外部共享到期提醒。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-onedrive-files 请用「OneDrive Files」做云盘共享清单，重点检查：外部共享到期提醒。"

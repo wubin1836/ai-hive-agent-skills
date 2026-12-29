@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-learn-flashcards",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：问留存率分母是什么需带具体口径，不能给跨定义通用答案",
+      "expect": [
+        "不能用记忆卡替代复杂技能训练",
+        "答案不臆造"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "卡片问介绍全部营销理论",
+      "expect": [
+        "拆为明确问题"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

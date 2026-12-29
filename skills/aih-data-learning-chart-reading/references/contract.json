@@ -1,0 +1,22 @@
+{
+  "slug": "aih-data-learning-chart-reading",
+  "title": "统计图阅读练习",
+  "input": "实际图表",
+  "critical_rule": "相关关系不推出因果",
+  "fields": [
+    "问题",
+    "证据",
+    "答案",
+    "误区"
+  ],
+  "family": "data-learning",
+  "dependency": "小样本数据、学习目标；执行代码需本地解释器",
+  "substitution": "练习和讲解，不含课程订阅或认证",
+  "products": [
+    "UB-D1965",
+    "UB-D5451",
+    "UB-D2184"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

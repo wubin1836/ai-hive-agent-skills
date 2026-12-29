@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-design-usability-session",
+  "status": "draft",
+  "records": [
+    {
+      "task": null,
+      "success": null,
+      "observation": null,
+      "interpretation": null,
+      "followup": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "酒局小游戏转盘助手"
+  short_description: "当用户想做可在手机或大屏使用的成人聚会转盘、随机小游戏网页时使用。将参加者自愿认可的任务池转换为可检查的抽取数据，设置等"
+  default_prompt: "请使用 $ai-hive-build-party-task-wheel。做一个10个成年朋友用的离线聚会转盘，20个轻松任务、不重复，人人可以跳过。"

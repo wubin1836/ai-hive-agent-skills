@@ -1,0 +1,4 @@
+interface:
+  display_name: "Playwright CLI Automation · AI-HIVE 版"
+  short_description: "测试流程复现｜断言使用页面可见条件。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-playwright-cli-openclaw 请用「Playwright CLI Automation」做测试流程复现，重点检查：断言使用页面可见条件。"

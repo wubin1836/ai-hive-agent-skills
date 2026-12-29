@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wechat Publisher · AI-HIVE 版"
+  short_description: "公众号发布前检查｜草稿编号先核对。交付：待审发布包、差异和人工确认项"
+  default_prompt: "$aihive-wechat-publisher 请用「Wechat Publisher」做公众号发布前检查，重点检查：草稿编号先核对。"

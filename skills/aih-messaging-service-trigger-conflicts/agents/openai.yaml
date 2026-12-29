@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 消息触发冲突"
+  short_description: "处理消息触发冲突，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-messaging-service-trigger-conflicts，根据我提供的多个自动回复规则完成消息触发冲突，保留事实依据和未确定事项。"

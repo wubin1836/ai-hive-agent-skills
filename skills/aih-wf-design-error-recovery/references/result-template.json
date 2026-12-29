@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-design-error-recovery",
+  "status": "draft",
+  "records": [
+    {
+      "error": null,
+      "location": null,
+      "message": null,
+      "recovery": null,
+      "state": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

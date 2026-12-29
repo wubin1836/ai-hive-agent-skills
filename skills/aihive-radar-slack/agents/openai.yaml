@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Slack 频道决议周报"
+  short_description: "Slack 频道决议周报：按话题合并跨线程决定，保留决策人和异议位置，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-slack 制作Slack 频道决议周报。先检查脱敏讨论串和指定周期是否齐全。"

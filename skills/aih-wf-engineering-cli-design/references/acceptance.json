@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-engineering-cli-design",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：--out指向已有文件应默认拒绝，覆盖需要显式选择",
+      "expect": [
+        "错误写stderr或明确JSON",
+        "密钥不作普通CLI参数"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "失败仍返回0让流水线误成功",
+      "expect": [
+        "设置非零退出"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

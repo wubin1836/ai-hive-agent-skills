@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thinking Partner · AI-HIVE 版"
+  short_description: "思路反证｜给一个相反解释。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-thinking-partner 请用「Thinking Partner」做思路反证，重点检查：给一个相反解释。"

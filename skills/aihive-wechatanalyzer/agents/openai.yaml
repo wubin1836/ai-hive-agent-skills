@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信聊天分析及预测工具 · AI-HIVE 版"
+  short_description: "对话分歧梳理｜不揣测对方心理。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-wechatanalyzer 请用「微信聊天分析及预测工具」做对话分歧梳理，重点检查：不揣测对方心理。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-testing-resilience",
+  "title": "网络失败与服务降级测试｜AI-HIVE",
+  "short_title": "网络失败与服务降级测试",
+  "group": "testing",
+  "category": "软件测试与质量",
+  "type": "TEXT",
+  "description": "在需要网络失败与服务降级测试时使用。注入可控超时断连和错误响应，形成可审核产物与证据。输入包括依赖图、超时策略、隔离测试环境、资源限额；不自动发布或执行第三方写入。",
+  "outcome": "完成网络失败与服务降级测试的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "依赖图、超时策略、隔离测试环境、资源限额",
+  "dependencies": "测试环境、真实断言和运行器；外部接口默认mock，生产测试与负载测试另行授权",
+  "steps": [
+    "注入可控超时断连和错误响应",
+    "检查降级是否保护数据一致性",
+    "验证恢复时无请求风暴或重复写入"
+  ],
+  "fields": [
+    "dependency",
+    "fault",
+    "fallback",
+    "invariant",
+    "recovery"
+  ],
+  "field_schema": {
+    "dependency": "依赖",
+    "fault": "故障",
+    "fallback": "降级",
+    "invariant": "不变量",
+    "recovery": "恢复"
+  },
+  "checks": [
+    "仅隔离环境注入故障",
+    "不擅自压生产"
+  ],
+  "negative": "下游失败自动无限重试→增加上限并区分幂等",
+  "example": "示例：推荐服务超时可显示默认列表，不能让结账失败",
+  "source_line": 120,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

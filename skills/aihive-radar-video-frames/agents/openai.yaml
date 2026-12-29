@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 视频关键帧选点卡"
+  short_description: "视频关键帧选点卡：按动作开始、结果和转场挑帧，标时间码与淘汰原因，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-video-frames 制作视频关键帧选点卡。先检查可查看的时间线缩略图与用途是否齐全。"

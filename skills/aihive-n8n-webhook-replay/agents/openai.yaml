@@ -1,0 +1,4 @@
+interface:
+  display_name: "n8n 重复 Webhook 防止重复扣费"
+  short_description: "AI-HIVE · 交付节点顺序、状态表、重放结果与人工解锁条件。智能体与自动化"
+  default_prompt: "$aihive-n8n-webhook-replay 同一订单回调三次，帮我设计 n8n 只创建一次蜂巢生成任务。"

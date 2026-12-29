@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 动画元素插槽表"
+  short_description: "动画元素插槽表：列出可替换文字、颜色、时长及父级遮罩，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-remotion-elements 制作动画元素插槽表。先检查动效需求与现有元素是否齐全。"

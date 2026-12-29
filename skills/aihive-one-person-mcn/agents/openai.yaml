@@ -1,0 +1,4 @@
+interface:
+  display_name: "一人MCN---1个Skill撑起一家自媒体公司 · AI-HIVE 版"
+  short_description: "单人账号矩阵排班｜一稿多发注明新增点。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-one-person-mcn 请用「一人MCN---1个Skill撑起一家自媒体公司」做单人账号矩阵排班，重点检查：一稿多发注明新增点。"

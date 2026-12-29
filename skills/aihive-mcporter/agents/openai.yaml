@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mcporter · AI-HIVE 版"
+  short_description: "列工具并核对调用参数｜工具列举和实际调用分别验证。交付：参数映射、最低权限、最小验证和错误分流"
+  default_prompt: "$aihive-mcporter 请用「Mcporter」做列工具并核对调用参数，重点检查：工具列举和实际调用分别验证。"

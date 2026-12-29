@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 可执行开发计划"
+  short_description: "可执行开发计划：按依赖拆成可独立验收的步骤，标出阻塞和预计返工点，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-writing-plans 制作可执行开发计划。先检查目标、约束与交付时间是否齐全。"

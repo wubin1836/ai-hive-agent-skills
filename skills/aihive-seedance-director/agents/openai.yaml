@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 短视频导演 · AI-HIVE 版"
+  short_description: "镜头节奏编排｜动作方向不跳轴。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-seedance-director 请用「AI 短视频导演」做镜头节奏编排，重点检查：动作方向不跳轴。"

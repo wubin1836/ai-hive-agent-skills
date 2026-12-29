@@ -1,0 +1,4 @@
+interface:
+  display_name: "Personas · AI-HIVE 版"
+  short_description: "对话角色约束｜角色语气区别真实身份。交付：可复用指令、触发边界、三个样例的预期行为"
+  default_prompt: "$aihive-personas 请用「Personas」做对话角色约束，重点检查：角色语气区别真实身份。"

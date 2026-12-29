@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feishu Messaging · AI-HIVE 版"
+  short_description: "飞书消息草案｜核实名单和群聊权限。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-feishu-messaging 请用「Feishu Messaging」做飞书消息草案，重点检查：核实名单和群聊权限。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Chat · AI-HIVE 版"
+  short_description: "工作群讨论｜话题内引用保留父项。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-google-chat-messaging 请用「Google Chat」做工作群讨论，重点检查：话题内引用保留父项。"

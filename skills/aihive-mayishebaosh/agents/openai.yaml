@@ -1,0 +1,4 @@
+interface:
+  display_name: "蚂蚁社保上海公积金计算器 · AI-HIVE 版"
+  short_description: "上海公积金基数｜月缴存基数封顶核对。交付：参数出处、个人和单位分项试算、待核差额"
+  default_prompt: "$aihive-mayishebaosh 请用「蚂蚁社保上海公积金计算器」做上海公积金基数，重点检查：月缴存基数封顶核对。"

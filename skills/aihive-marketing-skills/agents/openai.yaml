@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Skills · AI-HIVE 版"
+  short_description: "按用户旅程选营销策略｜说明本轮只启用哪个营销模块。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-marketing-skills 请用「Marketing Skills」做按用户旅程选营销策略，重点检查：说明本轮只启用哪个营销模块。"

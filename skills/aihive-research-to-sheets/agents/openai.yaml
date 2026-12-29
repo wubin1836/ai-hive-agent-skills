@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research to Sheets · AI-HIVE 版"
+  short_description: "研究结论入表｜每个单元格可追来源。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-research-to-sheets 请用「Research to Sheets」做研究结论入表，重点检查：每个单元格可追来源。"

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-compute-jobs-memory-estimate",
+  "title": "GPU内存需求估计",
+  "input": "模型大小与运行设置",
+  "critical_rule": "估计与实测峰值分开",
+  "fields": [
+    "参数",
+    "估计",
+    "实测",
+    "余量"
+  ],
+  "family": "compute-jobs",
+  "dependency": "实际脚本、镜像、日志；执行需用户已有算力",
+  "substitution": "作业设计和日志分析，不含GPU租赁/模型权重",
+  "products": [
+    "UB-D2156",
+    "UB-D1382",
+    "UB-D2125"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

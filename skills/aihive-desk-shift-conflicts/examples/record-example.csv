@@ -1,0 +1,2 @@
+record_id,employee_id,shift_start,shift_end,conflict_code,source_ref
+B03_DEMO_001,EMP_DEMO_001,2026-08-03T09:00:00+08:00,2026-08-03T18:00:00+08:00,LEAVE_OVERLAP,demo/排班表.xlsx#排班!2

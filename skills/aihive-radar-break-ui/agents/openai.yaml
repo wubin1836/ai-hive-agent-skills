@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 极端内容布局测试卡"
+  short_description: "极端内容布局测试卡：构造超长文本、空值、窄屏及慢加载样例，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-break-ui 制作极端内容布局测试卡。先检查列表、表单和组件截图是否齐全。"

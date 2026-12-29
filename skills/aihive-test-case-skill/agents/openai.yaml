@@ -1,0 +1,4 @@
+interface:
+  display_name: "测试用例大师.Skill · AI-HIVE"
+  short_description: "需求变测试 · 专抓临界值。交付测试表、需求覆盖关系和待确认规则"
+  default_prompt: "$aihive-test-case-skill 把需求拆成可以执行的正常、边界和异常测试。"

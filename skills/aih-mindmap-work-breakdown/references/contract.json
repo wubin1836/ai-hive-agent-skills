@@ -1,0 +1,19 @@
+{
+  "slug": "aih-mindmap-work-breakdown",
+  "title": "项目WBS导图",
+  "input": "项目交付范围",
+  "critical_rule": "拆到可验收工件而非空动作",
+  "fields": [
+    "工件",
+    "子项",
+    "验收"
+  ],
+  "family": "mindmap",
+  "dependency": "文本笔记/提纲；图形导出可用本地渲染工具",
+  "substitution": "知识结构与图稿，不提供云端多人编辑服务",
+  "products": [
+    "UB-D1116"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-docs-handoff-package",
+  "title": "跨团队项目交接包｜AI-HIVE",
+  "short_title": "跨团队项目交接包",
+  "group": "docs",
+  "category": "文档与知识管理",
+  "type": "TEXT",
+  "description": "在需要跨团队项目交接包时使用。先给可运行入口与状态，形成可审核产物与证据。输入包括当前成果、未完任务、访问权限、已知风险、接手角色；不自动发布或执行第三方写入。",
+  "outcome": "完成跨团队项目交接包的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "当前成果、未完任务、访问权限、已知风险、接手角色",
+  "dependencies": "用户授权文档读取/导出；DOCX、PDF或知识库操作依赖实际可用工具，凭据独立",
+  "steps": [
+    "先给可运行入口与状态",
+    "把已完成待验证受阻分别列",
+    "核对接手者能访问必要文件但不传播密钥"
+  ],
+  "fields": [
+    "artifact",
+    "status",
+    "owner",
+    "access",
+    "next"
+  ],
+  "field_schema": {
+    "artifact": "成果",
+    "status": "状态",
+    "owner": "负责人",
+    "access": "访问条件",
+    "next": "下一步"
+  },
+  "checks": [
+    "交接包不包含Token",
+    "未测试不标可生产用"
+  ],
+  "negative": "发一堆文件无版本说明→补唯一版本与启动验证",
+  "example": "示例：有代码无数据库迁移证据→标部署未验并列迁移依赖",
+  "source_line": 89,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

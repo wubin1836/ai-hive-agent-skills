@@ -1,0 +1,4 @@
+interface:
+  display_name: "启睿金融数据管家 · AI-HIVE 版"
+  short_description: "市场历史资料｜资产类别分栏。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-deepquant-data 请用「启睿金融数据管家」做市场历史资料，重点检查：资产类别分栏。"

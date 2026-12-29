@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "客服问答导入：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "knowledge_id",
+    "question",
+    "review_status"
+  ]
+}

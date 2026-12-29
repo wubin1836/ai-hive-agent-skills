@@ -1,0 +1,9 @@
+{
+  "request": "示例：机油规格按车型厂家资料核对，不能只看排量猜",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

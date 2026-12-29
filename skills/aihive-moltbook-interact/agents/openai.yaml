@@ -1,0 +1,4 @@
+interface:
+  display_name: "moltbook-interact · AI-HIVE 版"
+  short_description: "社区讨论草案｜公开发言先给预览。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-moltbook-interact 请用「moltbook-interact」做社区讨论草案，重点检查：公开发言先给预览。"

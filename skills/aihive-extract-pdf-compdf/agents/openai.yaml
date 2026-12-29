@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Extract · AI-HIVE 版｜PDF表格抽取"
+  short_description: "PDF表格抽取｜续表不重计标题。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-extract-pdf-compdf 请用「PDF Extract」做PDF表格抽取，重点检查：续表不重计标题。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信账单与支付宝账单合并核对"
+  short_description: "微信账单与支付宝账单合并核对：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-payment-bill-merge 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

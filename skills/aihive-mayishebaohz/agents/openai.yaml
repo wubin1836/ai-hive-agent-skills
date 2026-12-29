@@ -1,0 +1,4 @@
+interface:
+  display_name: "蚂蚁社保杭州公积金计算器 · AI-HIVE 版"
+  short_description: "杭州公积金月缴｜比例与月额分开。交付：参数出处、个人和单位分项试算、待核差额"
+  default_prompt: "$aihive-mayishebaohz 请用「蚂蚁社保杭州公积金计算器」做杭州公积金月缴，重点检查：比例与月额分开。"

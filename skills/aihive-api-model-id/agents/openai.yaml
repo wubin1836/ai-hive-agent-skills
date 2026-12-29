@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE 模型列表有名字却提示不存在"
+  short_description: "AI-HIVE · 交付调用路径、ID 来源、匹配证据和下一条只读核对。接口与增长"
+  default_prompt: "$aihive-api-model-id 目录看得到模型，但 API 提示 model not found，帮我核对 ID。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "直播带货脚本工作台 · AI-HIVE 版"
+  short_description: "直播带货台本｜口播与上手动作对齐。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-live-commerce-script-studio 请用「直播带货脚本工作台」做直播带货台本，重点检查：口播与上手动作对齐。"

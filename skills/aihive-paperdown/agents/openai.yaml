@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文学术润色 · AI-HIVE 版"
+  short_description: "论文措辞与引证｜学术引语保持不变。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-paperdown 请用「论文学术润色」做论文措辞与引证，重点检查：学术引语保持不变。"

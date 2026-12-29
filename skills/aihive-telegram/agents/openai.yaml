@@ -1,0 +1,4 @@
+interface:
+  display_name: "Telegram · AI-HIVE 版｜频道消息草拟"
+  short_description: "频道消息草拟｜群聊转发前确认范围。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-telegram 请用「Telegram」做频道消息草拟，重点检查：群聊转发前确认范围。"

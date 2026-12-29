@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 带货利益披露"
+  short_description: "处理带货利益披露，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-creator-business-affiliate-disclosure，根据我提供的合作关系与内容完成带货利益披露，保留事实依据和未确定事项。"

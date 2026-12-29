@@ -1,0 +1,4 @@
+interface:
+  display_name: "ElevenLabs · AI-HIVE 版"
+  short_description: "授权语音旁白｜禁止未授权仿声。交付：带段号的文字稿、读音或时间标记及存疑处"
+  default_prompt: "$aihive-elevenlabs-audio 请用「ElevenLabs」做授权语音旁白，重点检查：禁止未授权仿声。"

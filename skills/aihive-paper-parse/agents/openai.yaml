@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paper Parse · AI-HIVE 版"
+  short_description: "论文解析｜论文图表回指正文。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-paper-parse 请用「Paper Parse」做论文解析，重点检查：论文图表回指正文。"

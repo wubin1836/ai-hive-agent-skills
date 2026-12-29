@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 高速跟拍主体不丢失"
+  short_description: "高速跟拍主体不丢失：为运动商品镜头规定连续方向、参照物和减速区间"
+  default_prompt: "请用 $aihive-kling45-tracking 为运动商品镜头规定连续方向、参照物和减速区间，先给可核对的方案。"

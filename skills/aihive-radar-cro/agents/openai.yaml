@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 转化漏斗诊断"
+  short_description: "转化漏斗诊断：按同一批用户计算相邻步骤流失，选一处设计实验，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-cro 制作转化漏斗诊断。先检查事件计数与页面路径是否齐全。"

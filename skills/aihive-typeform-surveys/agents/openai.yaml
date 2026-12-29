@@ -1,0 +1,4 @@
+interface:
+  display_name: "Typeform · AI-HIVE 版"
+  short_description: "问卷分支校验｜跳题未答不算弃答。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-typeform-surveys 请用「Typeform」做问卷分支校验，重点检查：跳题未答不算弃答。"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-process-guides-role-guides",
+  "title": "角色化使用指南",
+  "input": "不同角色权限",
+  "critical_rule": "不能指导无权限用户执行写入",
+  "fields": [
+    "角色",
+    "可做",
+    "步骤",
+    "限制"
+  ],
+  "family": "process-guides",
+  "dependency": "真实界面、权限和可试走环境",
+  "substitution": "SOP与操作文档，不含自动截图/云录制平台",
+  "products": [
+    "UB-D2370",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-knowledge",
+  "modes": {
+    "ingest": {
+      "title": "来源与入库",
+      "outputs": {
+        "artifact-1": "来源权限清单",
+        "artifact-2": "切块及入库状态"
+      },
+      "checks": {
+        "check-1": "未读内容不算已入库",
+        "check-2": "权限标签不假装服务端已执行"
+      }
+    },
+    "retrieve": {
+      "title": "检索与引用问答",
+      "outputs": {
+        "artifact-1": "检索配置或实验",
+        "artifact-2": "带来源答案样本"
+      },
+      "checks": {
+        "check-1": "答案主张受引用支持",
+        "check-2": "越权内容不进入上下文"
+      }
+    },
+    "evaluate": {
+      "title": "可答拒答与泄漏测试",
+      "outputs": {
+        "artifact-1": "评测集与实际结果",
+        "artifact-2": "失败修复清单"
+      },
+      "checks": {
+        "check-1": "未运行用例标待测",
+        "check-2": "关键权限测试独立判定"
+      }
+    },
+    "maintain": {
+      "title": "增量更新与撤回",
+      "outputs": {
+        "artifact-1": "增量变更及依赖",
+        "artifact-2": "回归与版本记录"
+      },
+      "checks": {
+        "check-1": "旧索引和缓存有处置证据",
+        "check-2": "没有虚构远端删除"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "深知公文写作 · AI-HIVE 版"
+  short_description: "请示通知起草｜文种随审批状态变化。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-dknowc-official-doc-writer-skillhub 请用「深知公文写作」做请示通知起草，重点检查：文种随审批状态变化。"

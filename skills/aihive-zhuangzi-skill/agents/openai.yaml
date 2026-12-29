@@ -1,0 +1,4 @@
+interface:
+  display_name: "庄子.Skill · AI-HIVE"
+  short_description: "比喻工坊 · 把抽象概念讲明白。交付类比段、关系映射与不能类推的地方"
+  default_prompt: "$aihive-zhuangzi-skill 用生活中的比喻解释这个难懂的概念，并告诉我哪里不能类推。"

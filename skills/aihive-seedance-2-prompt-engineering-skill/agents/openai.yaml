@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seedance 2.0 prompt-engineering skill · AI-HIVE 版"
+  short_description: "运动提示词｜镜头转场写明动机。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-seedance-2-prompt-engineering-skill 请用「Seedance 2.0 prompt-engineering skill」做运动提示词，重点检查：镜头转场写明动机。"

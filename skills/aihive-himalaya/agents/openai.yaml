@@ -1,0 +1,4 @@
+interface:
+  display_name: "Himalaya · AI-HIVE 版"
+  short_description: "命令行邮件整理｜邮箱目录和标签分开。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-himalaya 请用「Himalaya」做命令行邮件整理，重点检查：邮箱目录和标签分开。"

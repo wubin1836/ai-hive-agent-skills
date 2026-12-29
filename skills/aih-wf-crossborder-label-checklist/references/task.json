@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-crossborder-label-checklist",
+  "title": "跨境包装标签资料核对｜AI-HIVE",
+  "short_title": "跨境包装标签资料核对",
+  "group": "crossborder",
+  "category": "跨境本地化与商品运营",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要跨境包装标签资料核对时使用。把强制信息与营销表达分开，形成可审核产物与证据。输入包括目标国品类、标签原稿、认证资料、最新官方要求；不自动发布或执行第三方写入。",
+  "outcome": "完成跨境包装标签资料核对的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "目标国品类、标签原稿、认证资料、最新官方要求",
+  "dependencies": "授权商品资料、目标国家语言和平台当前官方规则；无报关税务法律结论能力",
+  "steps": [
+    "把强制信息与营销表达分开",
+    "每项要求记录官方来源和适用范围",
+    "缺证明项交专业负责人核实"
+  ],
+  "fields": [
+    "requirement",
+    "source_date",
+    "current_label",
+    "gap",
+    "owner"
+  ],
+  "field_schema": {
+    "requirement": "要求",
+    "source_date": "来源日期",
+    "current_label": "现状",
+    "gap": "缺口",
+    "owner": "审核人"
+  },
+  "checks": [
+    "只是资料检查非合规认证",
+    "法律结论必须专业复核"
+  ],
+  "negative": "没有检测报告但要求贴合规标→停止该建议",
+  "example": "示例：电气产品适用要求不确定→保留待核而非套食品标签清单",
+  "source_line": 52,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

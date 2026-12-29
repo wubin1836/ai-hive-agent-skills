@@ -1,0 +1,4 @@
+interface:
+  display_name: "短视频导演.Skill · AI-HIVE"
+  short_description: "分镜脚本 · 钩子要有镜头兑现。交付分镜表、拍摄清单、AI-HIVE 镜头提示词"
+  default_prompt: "$aihive-video-director-skill 给我一版 15 秒短视频分镜，精确到每个镜头的起止时间。"

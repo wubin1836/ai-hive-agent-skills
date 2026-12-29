@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Browser · AI-HIVE 版｜页面控件定位"
+  short_description: "页面控件定位｜点击前核对当前页面。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-ws-agent-browser 请用「Agent Browser」做页面控件定位，重点检查：点击前核对当前页面。"

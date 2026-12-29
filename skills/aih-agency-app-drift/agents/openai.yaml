@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agency Agents App 安装漂移与更新审查"
+  short_description: "审查 Agency Agents App 角色安装位置、版本变化和用户本地修改，制定无覆盖更新方案。用于安装账本、更新冲"
+  default_prompt: "使用 $aih-agency-app-drift，根据我提供的材料完成Agency Agents App 安装漂移与更新审查，区分实际结果、假设和未验证项。"

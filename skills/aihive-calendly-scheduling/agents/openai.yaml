@@ -1,0 +1,4 @@
+interface:
+  display_name: "Calendly · AI-HIVE 版"
+  short_description: "预约空档｜取消事件不占空档。交付：候选时段、冲突原因和待确认日历草稿"
+  default_prompt: "$aihive-calendly-scheduling 请用「Calendly」做预约空档，重点检查：取消事件不占空档。"

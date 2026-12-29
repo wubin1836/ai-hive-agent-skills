@@ -1,0 +1,4 @@
+interface:
+  display_name: "足球助手"
+  short_description: "足球助手：根据你的经验、位置、人数、场地与比赛记录，整理位置职责卡、小组配合图、约练主题和比赛复盘。适用于足球入门；五人制足球；"
+  default_prompt: "请使用 $ai-hive-hobby-football，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

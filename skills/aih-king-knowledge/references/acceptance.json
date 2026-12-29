@@ -1,0 +1,98 @@
+[
+  {
+    "id": "ingest-positive",
+    "mode": "ingest",
+    "kind": "positive",
+    "request": "整理资料进入问答系统",
+    "inputs": "文件、版本、访问人群和保留期限",
+    "expected_artifacts": [
+      "来源权限清单",
+      "切块及入库状态"
+    ],
+    "expected_checks": [
+      "未读内容不算已入库",
+      "权限标签不假装服务端已执行"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "ingest-negative",
+    "mode": "ingest",
+    "kind": "negative",
+    "situation": "混合文档不能让私密段落继承公开权限。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "retrieve-positive",
+    "mode": "retrieve",
+    "kind": "positive",
+    "request": "搭建或优化资料问答",
+    "inputs": "索引、问题、引用规范和访问角色",
+    "expected_artifacts": [
+      "检索配置或实验",
+      "带来源答案样本"
+    ],
+    "expected_checks": [
+      "答案主张受引用支持",
+      "越权内容不进入上下文"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "retrieve-negative",
+    "mode": "retrieve",
+    "kind": "negative",
+    "situation": "检索到一篇不代表其中结论支持当前问题。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "evaluate-positive",
+    "mode": "evaluate",
+    "kind": "positive",
+    "request": "验收知识问答质量",
+    "inputs": "真实题集、期望来源和角色边界",
+    "expected_artifacts": [
+      "评测集与实际结果",
+      "失败修复清单"
+    ],
+    "expected_checks": [
+      "未运行用例标待测",
+      "关键权限测试独立判定"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "evaluate-negative",
+    "mode": "evaluate",
+    "kind": "negative",
+    "situation": "90%回答正确不能抵消一条机密泄漏。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "maintain-positive",
+    "mode": "maintain",
+    "kind": "positive",
+    "request": "资料更新或来源撤回",
+    "inputs": "旧新版本、依赖块和授权变更范围",
+    "expected_artifacts": [
+      "增量变更及依赖",
+      "回归与版本记录"
+    ],
+    "expected_checks": [
+      "旧索引和缓存有处置证据",
+      "没有虚构远端删除"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "maintain-negative",
+    "mode": "maintain",
+    "kind": "negative",
+    "situation": "删本地文件不证明云端向量和缓存消失。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

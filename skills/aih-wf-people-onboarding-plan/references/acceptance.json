@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-people-onboarding-plan",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：先在沙箱完成一次工单，再申请受限生产查看",
+      "expect": [
+        "不默认开全部管理员权限",
+        "不自动建账号"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "为了方便给新人生产全权",
+      "expect": [
+        "按任务申请最小权限"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

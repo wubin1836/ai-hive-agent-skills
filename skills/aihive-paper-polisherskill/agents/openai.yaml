@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文写作 · AI-HIVE 版"
+  short_description: "论文结构｜实验依据可追踪。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-paper-polisherskill 请用「论文写作」做论文结构，重点检查：实验依据可追踪。"

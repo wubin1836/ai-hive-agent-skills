@@ -1,0 +1,21 @@
+{
+  "slug": "aih-process-guides-error-branches",
+  "title": "异常分支指南",
+  "input": "真实错误与恢复方法",
+  "critical_rule": "未知错误不可编造修复",
+  "fields": [
+    "错误",
+    "条件",
+    "恢复",
+    "升级"
+  ],
+  "family": "process-guides",
+  "dependency": "真实界面、权限和可试走环境",
+  "substitution": "SOP与操作文档，不含自动截图/云录制平台",
+  "products": [
+    "UB-D2370",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

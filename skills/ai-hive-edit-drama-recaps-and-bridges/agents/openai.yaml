@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧前情提要与续集拼接助手"
+  short_description: "用于从自有已播剧集制作下一集所需的前情提要与衔接片。读取下一集原创剧本，倒推观众必须知道的事件，选择有明确来源时间码的旧"
+  default_prompt: "请使用 $ai-hive-edit-drama-recaps-and-bridges。用我前四集的素材剪一段十五秒前情提要，接入第五集，但不要泄露第五集后半段的身份反转。"

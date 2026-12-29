@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-ops-change-request",
+  "title": "需求变更影响与审批单｜AI-HIVE",
+  "short_title": "需求变更影响与审批单",
+  "group": "operations",
+  "category": "项目与流程管理",
+  "type": "TEXT",
+  "description": "在需要需求变更影响与审批单时使用。明确变了什么而非重述全部需求，形成可审核产物与证据。输入包括原基线、新需求、期限、成本、可逆性；不自动发布或执行第三方写入。",
+  "outcome": "完成需求变更影响与审批单的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "原基线、新需求、期限、成本、可逆性",
+  "dependencies": "项目真实计划、负责人确认和协作工具实际权限；本包不自动分派、发信或修改日程",
+  "steps": [
+    "明确变了什么而非重述全部需求",
+    "计算受影响产物依赖与验收",
+    "给接受延后替代方案待授权"
+  ],
+  "fields": [
+    "change",
+    "baseline",
+    "impact",
+    "options",
+    "approval"
+  ],
+  "field_schema": {
+    "change": "变化",
+    "baseline": "基线",
+    "impact": "影响",
+    "options": "选项",
+    "approval": "审批"
+  },
+  "checks": [
+    "不把提出需求当批准变更",
+    "估计有不确定性"
+  ],
+  "negative": "客户提新增支付即立刻开工→先评估范围和授权",
+  "example": "示例：新增语言影响文案测试客服，不只是多翻译一份页面",
+  "source_line": 172,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

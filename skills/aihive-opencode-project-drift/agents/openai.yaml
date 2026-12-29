@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenCode 换项目后模型变了"
+  short_description: "AI-HIVE · 交付字段来源图，指出哪一层控制了模型、哪一层控制请求地址；需改动时只提最小范围补丁。客户端接入"
+  default_prompt: "$aihive-opencode-project-drift 为什么 OpenCode 进了另一个项目就切回旧模型？"

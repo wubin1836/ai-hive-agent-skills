@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-people-knowledge-transfer",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：月结脚本由接任者在测试副本运行一次并记录缺失依赖",
+      "expect": [
+        "不复制私人文件或密码",
+        "交接必须可验证"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把原员工密码写交接文档",
+      "expect": [
+        "改正式权限迁移"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

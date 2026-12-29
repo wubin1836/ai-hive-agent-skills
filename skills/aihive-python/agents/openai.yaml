@@ -1,0 +1,4 @@
+interface:
+  display_name: "Python Coding Guidelines · AI-HIVE 版"
+  short_description: "Python代码质量｜改动对照项目约定。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-python 请用「Python Coding Guidelines」做Python代码质量，重点检查：改动对照项目约定。"

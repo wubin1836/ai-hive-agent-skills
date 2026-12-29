@@ -1,0 +1,16 @@
+{
+  "adaptation": "Original AI-HIVE workflow; general task naming and product structure were studied. No competitor runtime, brand identity, API or billing claims reused.",
+  "sources": [
+    {
+      "canonical": "@org-28ib33ph/lingyi-content-quality-check",
+      "title": "爆款内容预检（付费版）【零一数科·出品】",
+      "version": "0.3.0",
+      "url": "https://skillhub.cn/skills/org-28ib33ph/lingyi-content-quality-check",
+      "source_sha256": "21da94ec379b4d1633e23ec43b10032cc0da694e21694563a527f5b8cd031340",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "Redistribution license not confirmed",
+      "source_body_or_code_copied": false
+    }
+  ],
+  "boundary": "AI-HIVE TEXT；涉及当期平台规定或法律要求时需官方现行来源。没有可用检索时只做语言/证据检查，将规则项标未验证。"
+}

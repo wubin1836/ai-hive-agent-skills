@@ -1,0 +1,4 @@
+interface:
+  display_name: "企业微信套件 · AI-HIVE 版"
+  short_description: "群聊事项分派｜只引用授权群消息。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-wecom-unified 请用「企业微信套件」做群聊事项分派，重点检查：只引用授权群消息。"

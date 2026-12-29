@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE 大模型调用费用对比"
+  short_description: "AI-HIVE · 交付假设、单位、价格时间、分项和预算区间。接口与增长"
+  default_prompt: "$aihive-token-quote 同一批客服问答，用两个文字模型各要多少预算？"

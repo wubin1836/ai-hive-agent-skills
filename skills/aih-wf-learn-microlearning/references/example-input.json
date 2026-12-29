@@ -1,0 +1,9 @@
+{
+  "request": "示例：表格课程分导入检查和异常处理，两节对应不同操作产物",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

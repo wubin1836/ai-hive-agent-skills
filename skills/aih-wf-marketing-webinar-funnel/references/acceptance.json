@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-marketing-webinar-funnel",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：已参会并提出集成问题者收到对应文档，不推无关产品",
+      "expect": [
+        "不自动建名单发消息",
+        "回放需讲者同意"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "未勾营销许可就拉进促销群",
+      "expect": [
+        "仅发送必要活动通知"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

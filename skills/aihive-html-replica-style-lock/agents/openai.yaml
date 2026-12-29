@@ -1,0 +1,4 @@
+interface:
+  display_name: "图片网页设计复刻规范生成器 · AI-HIVE 版"
+  short_description: "截图转界面规范｜不复制第三方标志。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-html-replica-style-lock 请用「图片网页设计复刻规范生成器」做截图转界面规范，重点检查：不复制第三方标志。"

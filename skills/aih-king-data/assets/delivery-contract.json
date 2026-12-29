@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-data",
+  "modes": {
+    "quality": {
+      "title": "数据接手与清洗",
+      "outputs": {
+        "artifact-1": "清洗结果与脚本",
+        "artifact-2": "质量及差异报告"
+      },
+      "checks": {
+        "check-1": "合并没有无意扩增金额",
+        "check-2": "每类异常有处置依据"
+      }
+    },
+    "metrics": {
+      "title": "指标与经营分析",
+      "outputs": {
+        "artifact-1": "指标计算与结果",
+        "artifact-2": "口径和局限"
+      },
+      "checks": {
+        "check-1": "分子分母与来源一致",
+        "check-2": "零和未知分开"
+      }
+    },
+    "visual": {
+      "title": "可核算图表",
+      "outputs": {
+        "artifact-1": "图表或看板",
+        "artifact-2": "数值与显示核对"
+      },
+      "checks": {
+        "check-1": "图值可回算原始记录",
+        "check-2": "切片之间分母变化可见"
+      }
+    },
+    "forecast": {
+      "title": "预测与决策试验",
+      "outputs": {
+        "artifact-1": "可复现分析",
+        "artifact-2": "基线及留出结果"
+      },
+      "checks": {
+        "check-1": "无时间泄漏",
+        "check-2": "优于基线的证据真实存在"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

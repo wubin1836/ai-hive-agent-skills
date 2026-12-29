@@ -1,0 +1,4 @@
+interface:
+  display_name: "通达信股票专业数据源 · AI-HIVE 版"
+  short_description: "个股行情字段｜核验交易日范围。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-tdx-pro 请用「通达信股票专业数据源」做个股行情字段，重点检查：核验交易日范围。"

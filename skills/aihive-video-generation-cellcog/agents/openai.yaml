@@ -1,0 +1,4 @@
+interface:
+  display_name: "Video Generation Cellcog · AI-HIVE 版"
+  short_description: "文案转镜头｜先给低成本样镜方案。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-video-generation-cellcog 请用「Video Generation Cellcog」做文案转镜头，重点检查：先给低成本样镜方案。"

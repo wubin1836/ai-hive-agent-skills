@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-sales",
+  "modes": {
+    "discovery": {
+      "title": "客户需求发现",
+      "outputs": {
+        "artifact-1": "客户事实与问题卡",
+        "artifact-2": "访谈提纲"
+      },
+      "checks": {
+        "check-1": "没有编造预算/购买意愿",
+        "check-2": "问题能验证关键假设"
+      }
+    },
+    "proposal": {
+      "title": "方案与PoC",
+      "outputs": {
+        "artifact-1": "响应矩阵与方案",
+        "artifact-2": "PoC验收与报价待批项"
+      },
+      "checks": {
+        "check-1": "技术承诺有依据",
+        "check-2": "报价单位、币种、税费和时效明确"
+      }
+    },
+    "coach": {
+      "title": "异议与销售陪练",
+      "outputs": {
+        "artifact-1": "模拟或真实对话分析",
+        "artifact-2": "改进话术与证据"
+      },
+      "checks": {
+        "check-1": "不冒充真实客户反馈",
+        "check-2": "未知能力不随口承诺"
+      }
+    },
+    "followup": {
+      "title": "商机跟进与交接",
+      "outputs": {
+        "artifact-1": "跟进草稿",
+        "artifact-2": "阶段证据与交接"
+      },
+      "checks": {
+        "check-1": "承诺来自实际共识",
+        "check-2": "草稿未伪装成已发邮件"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

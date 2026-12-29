@@ -1,0 +1,4 @@
+interface:
+  display_name: "今日头条数据助手 · AI-HIVE 版"
+  short_description: "头条内容传播｜标题点击与阅读完成分开。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-toutiao 请用「今日头条数据助手」做头条内容传播，重点检查：标题点击与阅读完成分开。"

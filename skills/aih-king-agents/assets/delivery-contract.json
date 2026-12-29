@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-agents",
+  "modes": {
+    "contract": {
+      "title": "Agent任务与能力合同",
+      "outputs": {
+        "artifact-1": "任务与工具合同",
+        "artifact-2": "能力证据及未知"
+      },
+      "checks": {
+        "check-1": "每个步骤有真实执行主体",
+        "check-2": "计划不冒充已连接工具"
+      }
+    },
+    "handoff": {
+      "title": "云桌面工件协同",
+      "outputs": {
+        "artifact-1": "交接包与路径合同",
+        "artifact-2": "哈希及回核记录"
+      },
+      "checks": {
+        "check-1": "输入变化会阻断错误接续",
+        "check-2": "没有跨越本地路径权限"
+      }
+    },
+    "evaluate": {
+      "title": "场景与工具轨迹验收",
+      "outputs": {
+        "artifact-1": "场景轨迹与工件",
+        "artifact-2": "故障归因和验收"
+      },
+      "checks": {
+        "check-1": "回放不会重复扣费或发送",
+        "check-2": "已提交与已核验分别计数"
+      }
+    },
+    "resume": {
+      "title": "长任务接续与人工接管",
+      "outputs": {
+        "artifact-1": "接续状态与检查点",
+        "artifact-2": "回核及人工交接"
+      },
+      "checks": {
+        "check-1": "不会清除拒绝/冲突保护",
+        "check-2": "未创建调度不承诺后台运行"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

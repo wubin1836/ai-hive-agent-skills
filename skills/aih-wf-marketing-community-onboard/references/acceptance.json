@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-marketing-community-onboard",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：新成员可选择先看教程或提问，不要求公开手机号和公司收入",
+      "expect": [
+        "不强制索取敏感画像",
+        "不群发骚扰"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "要求私加所有成员推销",
+      "expect": [
+        "改为自愿订阅入口"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

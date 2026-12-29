@@ -1,0 +1,4 @@
+interface:
+  display_name: "Summarize · AI-HIVE 版"
+  short_description: "长文提要与原句定位｜结论附对应段号或页码。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-summarize 请用「Summarize」做长文提要与原句定位，重点检查：结论附对应段号或页码。"

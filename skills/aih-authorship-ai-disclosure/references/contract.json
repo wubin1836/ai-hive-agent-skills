@@ -1,0 +1,21 @@
+{
+  "slug": "aih-authorship-ai-disclosure",
+  "title": "AI使用披露草稿",
+  "input": "实际使用过程与规则",
+  "critical_rule": "不能隐瞒被要求披露的协助",
+  "fields": [
+    "工具用途",
+    "范围",
+    "审阅"
+  ],
+  "family": "authorship",
+  "dependency": "真实草稿版本、引用与用户提供检测报告",
+  "substitution": "过程与引用审查；明确不提供GPTZero等专有AI检测器或绕过服务",
+  "products": [
+    "UB-D1291",
+    "UB-D1990",
+    "UB-D2119"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

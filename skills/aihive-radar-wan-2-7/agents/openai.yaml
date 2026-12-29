@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Wan 2.7 连续运动分镜"
+  short_description: "Wan 2.7 连续运动分镜：用起步、加速、停止三段描述重心和遮挡，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-wan-2-7 制作Wan 2.7 连续运动分镜。先检查产品移动轨迹与参考帧是否齐全。"

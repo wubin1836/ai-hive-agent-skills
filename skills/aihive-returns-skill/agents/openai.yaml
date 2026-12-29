@@ -1,0 +1,4 @@
+interface:
+  display_name: "退货分析师.Skill · AI-HIVE"
+  short_description: "售后原因 · 区分错购与做工问题。交付原因表、样本原话、分工和验证指标"
+  default_prompt: "$aihive-returns-skill 把这批退货记录整理成改页面、改产品和改履约三份行动清单。"

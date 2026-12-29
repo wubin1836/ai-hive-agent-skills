@@ -1,0 +1,7 @@
+{
+  "request": "把这份腾讯文档的会议讨论整理为待办表，先给预览，不改权限。",
+  "facts": {},
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

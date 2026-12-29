@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Converter · AI-HIVE 版"
+  short_description: "版面保真转换｜输出样本页对照。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-pdf-convert-compdf 请用「PDF Converter」做版面保真转换，重点检查：输出样本页对照。"

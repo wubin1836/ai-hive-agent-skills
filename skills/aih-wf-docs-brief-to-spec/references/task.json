@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-docs-brief-to-spec",
+  "title": "需求简报转可验收规格｜AI-HIVE",
+  "short_title": "需求简报转可验收规格",
+  "group": "docs",
+  "category": "文档与知识管理",
+  "type": "TEXT",
+  "description": "在需要需求简报转可验收规格时使用。先定义可观察用户结果，形成可审核产物与证据。输入包括用户目标、场景、现有约束、非目标、成功标准；不自动发布或执行第三方写入。",
+  "outcome": "完成需求简报转可验收规格的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "用户目标、场景、现有约束、非目标、成功标准",
+  "dependencies": "用户授权文档读取/导出；DOCX、PDF或知识库操作依赖实际可用工具，凭据独立",
+  "steps": [
+    "先定义可观察用户结果",
+    "拆正常异常权限边界",
+    "将待定选项保持开放并对应验收例"
+  ],
+  "fields": [
+    "requirement",
+    "scenario",
+    "criterion",
+    "non_goal",
+    "open"
+  ],
+  "field_schema": {
+    "requirement": "需求",
+    "scenario": "场景",
+    "criterion": "验收",
+    "non_goal": "非目标",
+    "open": "待定"
+  },
+  "checks": [
+    "不偷偷扩大范围",
+    "每需求可验证"
+  ],
+  "negative": "一句做得高级自动扩展支付系统→只列可选项等决策",
+  "example": "示例：导出报表要求保留筛选条件，验收用筛选后的具体行数",
+  "source_line": 84,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

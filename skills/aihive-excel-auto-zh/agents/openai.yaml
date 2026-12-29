@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel/WPS 表格自动化工具 · AI-HIVE 版"
+  short_description: "工作簿重复操作整理｜隐藏行是否参与。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-excel-auto-zh 请用「Excel/WPS 表格自动化工具」做工作簿重复操作整理，重点检查：隐藏行是否参与。"

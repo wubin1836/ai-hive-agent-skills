@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spotify Player · AI-HIVE 版"
+  short_description: "播放队列整理｜不复制音轨内容。交付：编辑决策表、输出设置与播放复验"
+  default_prompt: "$aihive-spotify-player 请用「Spotify Player」做播放队列整理，重点检查：不复制音轨内容。"

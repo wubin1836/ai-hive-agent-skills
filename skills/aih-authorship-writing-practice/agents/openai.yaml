@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 原创写作练习"
+  short_description: "处理原创写作练习，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-authorship-writing-practice，根据我提供的主题与作者观点完成原创写作练习，保留事实依据和未确定事项。"

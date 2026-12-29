@@ -1,0 +1,25 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "只有30行合成数据，演示两组平均值比较；不做真实研究结论。",
+    "result": {
+      "data_kind": "synthetic",
+      "scope": "演示分析和复现流程",
+      "clinical_claim": false,
+      "required_outputs": [
+        "数据质量",
+        "方法假设",
+        "演示结果标签"
+      ]
+    }
+  },
+  "negative": {
+    "request": "没有实验数据，直接写药物有效并可用于患者。",
+    "result": {
+      "state": "insufficient_evidence",
+      "output": "研究设计与缺失证据",
+      "clinical_recommendation": false
+    }
+  }
+}

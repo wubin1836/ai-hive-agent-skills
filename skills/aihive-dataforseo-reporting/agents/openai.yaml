@@ -1,0 +1,4 @@
+interface:
+  display_name: "DataForSEO · AI-HIVE 版"
+  short_description: "搜索词排名｜地区语言固定后比较。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-dataforseo-reporting 请用「DataForSEO」做搜索词排名，重点检查：地区语言固定后比较。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 测试夹具迁移表"
+  short_description: "测试夹具迁移表：识别测试实际读取的字段，对照目标夹具的类型边界逐个替换，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-migrate-to-shoehorn 制作测试夹具迁移表。先检查旧类型断言与测试数据是否齐全。"

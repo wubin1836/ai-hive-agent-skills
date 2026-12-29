@@ -1,0 +1,4 @@
+interface:
+  display_name: "图标与AI Logo设计·品牌标识 · AI-HIVE 版"
+  short_description: "品牌图标设计｜检查黑白与小尺寸识别。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-ai-logo-maker 请用「图标与AI Logo设计·品牌标识」做品牌图标设计，重点检查：检查黑白与小尺寸识别。"

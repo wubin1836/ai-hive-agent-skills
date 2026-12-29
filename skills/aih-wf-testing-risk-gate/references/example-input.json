@@ -1,0 +1,9 @@
+{
+  "request": "示例：非关键文案缺陷可记录延期，数据丢失风险不能用总通过率掩盖",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

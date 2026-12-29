@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 批量照片质量分组"
+  short_description: "处理批量照片质量分组，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-image-restoration-batch-grouping，根据我提供的授权照片集完成批量照片质量分组，保留事实依据和未确定事项。"

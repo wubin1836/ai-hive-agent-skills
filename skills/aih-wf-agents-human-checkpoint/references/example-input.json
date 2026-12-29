@@ -1,0 +1,9 @@
+{
+  "request": "示例：审批草稿后收件人改变，必须重核目标而不是沿用旧批准",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-docs-redaction-plan",
+  "title": "文档对外分享脱敏检查｜AI-HIVE",
+  "short_title": "文档对外分享脱敏检查",
+  "group": "docs",
+  "category": "文档与知识管理",
+  "type": "TEXT",
+  "description": "在需要文档对外分享脱敏检查时使用。检查正文表格批注与隐藏元数据，形成可审核产物与证据。输入包括待分享文件、接收方、允许公开范围、敏感字段定义；不自动发布或执行第三方写入。",
+  "outcome": "完成文档对外分享脱敏检查的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "待分享文件、接收方、允许公开范围、敏感字段定义",
+  "dependencies": "用户授权文档读取/导出；DOCX、PDF或知识库操作依赖实际可用工具，凭据独立",
+  "steps": [
+    "检查正文表格批注与隐藏元数据",
+    "按必要性删除或泛化而非随意替换",
+    "复查可逆脱敏和上下文重识别"
+  ],
+  "fields": [
+    "location",
+    "type",
+    "action",
+    "reason",
+    "residual"
+  ],
+  "field_schema": {
+    "location": "位置",
+    "type": "敏感类型",
+    "action": "脱敏",
+    "reason": "必要性",
+    "residual": "剩余风险"
+  },
+  "checks": [
+    "原件不覆盖",
+    "黑框遮盖不等于删除底层文字"
+  ],
+  "negative": "PDF盖黑框但可复制原文→要求真正移除后测试",
+  "example": "示例：客户名改编号仍有唯一地址→地址也需按目的最小化",
+  "source_line": 86,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

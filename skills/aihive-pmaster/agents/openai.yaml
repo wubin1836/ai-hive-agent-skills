@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品经理综合技能（PM Master） · AI-HIVE 版"
+  short_description: "从需求澄清到PRD｜把每个用户故事接到失败场景。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-pmaster 请用「产品经理综合技能（PM Master）」做从需求澄清到PRD，重点检查：把每个用户故事接到失败场景。"

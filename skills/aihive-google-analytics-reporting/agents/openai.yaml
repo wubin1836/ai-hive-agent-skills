@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Analytics · AI-HIVE 版｜网站流量渠道"
+  short_description: "网站流量渠道｜会话与用户分开。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-google-analytics-reporting 请用「Google Analytics」做网站流量渠道，重点检查：会话与用户分开。"

@@ -1,0 +1,72 @@
+{
+  "relationship": "同类热门能力的细分任务；不是原技能全文复制，也不声称新技能已有这些下载量。",
+  "observed_on": "2026-11-20",
+  "sources": [
+    {
+      "platform": "skills.sh",
+      "key": "/anthropics/skills/frontend-design",
+      "name": "frontend-design",
+      "metric": "installs_all_time_display",
+      "value": "1.1M",
+      "url": "https://skills.sh/anthropics/skills/frontend-design",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/anthropics/skills/frontend-design",
+      "name": "frontend-design",
+      "metric": "trending_display",
+      "value": "4.5K",
+      "url": "https://skills.sh/anthropics/skills/frontend-design",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/vercel-labs/agent-skills/web-design-guidelines",
+      "name": "web-design-guidelines",
+      "metric": "installs_all_time_display",
+      "value": "883.8K",
+      "url": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/vercel-labs/agent-skills/web-design-guidelines",
+      "name": "web-design-guidelines",
+      "metric": "trending_display",
+      "value": "4.1K",
+      "url": "https://skills.sh/vercel-labs/agent-skills/web-design-guidelines",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/vercel-labs/agent-skills/vercel-react-best-practices",
+      "name": "vercel-react-best-practices",
+      "metric": "installs_all_time_display",
+      "value": "916.3K",
+      "url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/vercel-labs/agent-skills/vercel-react-best-practices",
+      "name": "vercel-react-best-practices",
+      "metric": "trending_display",
+      "value": "3.3K",
+      "url": "https://skills.sh/vercel-labs/agent-skills/vercel-react-best-practices",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    }
+  ]
+}

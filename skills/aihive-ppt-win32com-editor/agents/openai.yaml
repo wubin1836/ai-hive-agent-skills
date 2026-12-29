@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT全局美化 · AI-HIVE 版"
+  short_description: "全稿视觉统一｜同级页面网格对齐。交付：逐页可制作文案、视觉安排、演讲提示及页序"
+  default_prompt: "$aihive-ppt-win32com-editor 请用「PPT全局美化」做全稿视觉统一，重点检查：同级页面网格对齐。"

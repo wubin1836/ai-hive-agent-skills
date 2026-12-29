@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 求职跟进节奏"
+  short_description: "处理求职跟进节奏，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-job-search-followup-cadence，根据我提供的已授权联系和最后互动完成求职跟进节奏，保留事实依据和未确定事项。"

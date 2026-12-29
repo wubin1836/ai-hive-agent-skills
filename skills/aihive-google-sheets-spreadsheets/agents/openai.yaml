@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Sheets · AI-HIVE 版"
+  short_description: "在线表格协同｜保护原有验证规则。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-google-sheets-spreadsheets 请用「Google Sheets」做在线表格协同，重点检查：保护原有验证规则。"

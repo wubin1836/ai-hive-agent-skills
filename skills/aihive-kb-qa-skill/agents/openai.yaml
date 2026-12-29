@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识库问答专家.Skill · AI-HIVE"
+  short_description: "资料问答 · 答案可定位到原段。交付一句话答复、出处卡与无法回答清单"
+  default_prompt: "$aihive-kb-qa-skill 从这些文件里找能直接回答同事问题的内容，找不到就说明。"

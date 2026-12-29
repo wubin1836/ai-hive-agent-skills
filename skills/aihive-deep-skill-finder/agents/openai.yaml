@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deep skill finder · AI-HIVE 版"
+  short_description: "候选能力深筛｜同题比较授权范围。交付：候选选择表、淘汰原因与一条可操作的验收题"
+  default_prompt: "$aihive-deep-skill-finder 请用「Deep skill finder」做候选能力深筛，重点检查：同题比较授权范围。"

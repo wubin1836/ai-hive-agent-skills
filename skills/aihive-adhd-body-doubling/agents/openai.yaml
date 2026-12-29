@@ -1,0 +1,4 @@
+interface:
+  display_name: "ADHD Body Doubling · AI-HIVE 版"
+  short_description: "陪伴式专注｜按用户选择结束专注。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-adhd-body-doubling 请用「ADHD Body Doubling」做陪伴式专注，重点检查：按用户选择结束专注。"

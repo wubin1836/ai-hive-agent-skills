@@ -1,0 +1,4 @@
+interface:
+  display_name: "Answer Overflow · AI-HIVE 版"
+  short_description: "技术社区已解决问题检索｜社区答案要查适用的软件版本。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-answeroverflow 请用「Answer Overflow」做技术社区已解决问题检索，重点检查：社区答案要查适用的软件版本。"

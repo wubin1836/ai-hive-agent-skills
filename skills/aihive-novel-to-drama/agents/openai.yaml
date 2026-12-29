@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说转剧本 · AI-HIVE 版"
+  short_description: "小说改编场景｜内心戏改可见表演。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-novel-to-drama 请用「小说转剧本」做小说改编场景，重点检查：内心戏改可见表演。"

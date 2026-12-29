@@ -1,0 +1,4 @@
+interface:
+  display_name: "WorkBuddy 连接 AI-HIVE 首次验收"
+  short_description: "AI-HIVE · 返回三步状态与下一步；保留模型名称与回执类型，不公开余额、账号或授权链接。办公与电商"
+  default_prompt: "$aihive-workbuddy-connect 我在 WorkBuddy 添加了蜂巢连接器，怎么确认真的连上了？"

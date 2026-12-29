@@ -1,0 +1,9 @@
+{
+  "request": "示例：可售30日销5交期10天→6天覆盖存在缺货风险，建议待确认",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

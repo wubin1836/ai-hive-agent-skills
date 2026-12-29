@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Drive · AI-HIVE 版｜共享文件夹梳理"
+  short_description: "共享文件夹梳理｜核对所有者与分享者。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-google-drive-files 请用「Google Drive」做共享文件夹梳理，重点检查：核对所有者与分享者。"

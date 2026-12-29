@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-learn-quiz-distractors",
+  "title": "测验题与干扰项设计｜AI-HIVE",
+  "short_title": "测验题与干扰项设计",
+  "group": "education",
+  "category": "教育课程与学习资源",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要测验题与干扰项设计时使用。每题只测明确目标，形成可审核产物与证据。输入包括目标知识、正确依据、难度、题型限制；不自动发布或执行第三方写入。",
+  "outcome": "完成测验题与干扰项设计的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "目标知识、正确依据、难度、题型限制",
+  "dependencies": "可靠教材、学习者水平、授权内容；视频音频需实际媒体工具，不替代教师或资质认证",
+  "steps": [
+    "每题只测明确目标",
+    "干扰项来自真实误解而非语病陷阱",
+    "解释每个选项为什么对错"
+  ],
+  "fields": [
+    "question",
+    "answer",
+    "rationale",
+    "distractor",
+    "objective"
+  ],
+  "field_schema": {
+    "question": "题干",
+    "answer": "答案",
+    "rationale": "理由",
+    "distractor": "误区",
+    "objective": "目标"
+  },
+  "checks": [
+    "答案可由材料推出",
+    "多解题不得强标单选"
+  ],
+  "negative": "题干条件不足仍唯一答案→补条件或允许多解",
+  "example": "示例：考平均数与中位数时用偏态数据，干扰项对应混淆而非随机数",
+  "source_line": 192,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

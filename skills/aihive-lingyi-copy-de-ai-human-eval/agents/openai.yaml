@@ -1,0 +1,4 @@
+interface:
+  display_name: "文案去AI味+真人点评 · AI-HIVE 版"
+  short_description: "口语化点评｜点评意见附原句。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-lingyi-copy-de-ai-human-eval 请用「文案去AI味+真人点评」做口语化点评，重点检查：点评意见附原句。"

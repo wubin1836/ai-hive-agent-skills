@@ -1,0 +1,2 @@
+record_id,waybill_code,logistics_state,internal_pickup_state,billing_amount,source_ref
+B16_DEMO_001,WAYBILL_DEMO_001,物流已签收,未见领件记录,12.00,demo/快递登记.xlsx#收件!2

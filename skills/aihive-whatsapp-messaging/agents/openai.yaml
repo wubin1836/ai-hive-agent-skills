@@ -1,0 +1,4 @@
+interface:
+  display_name: "WhatsApp · AI-HIVE 版"
+  short_description: "消息回复预览｜未获准不向群聊转发。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-whatsapp-messaging 请用「WhatsApp」做消息回复预览，重点检查：未获准不向群聊转发。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 方案探索对照页"
+  short_description: "方案探索对照页：比较不做、微调和重做三条路径，找最低代价试验，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-brainstorming 制作方案探索对照页。先检查问题、现有办法和约束是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image Editing · AI-HIVE 版"
+  short_description: "原图局部修改｜明确可改与锁定区。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-image-edit 请用「Image Editing」做原图局部修改，重点检查：明确可改与锁定区。"

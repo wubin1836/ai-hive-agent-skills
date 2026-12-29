@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 客户研究时效检查"
+  short_description: "处理客户研究时效检查，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-account-research-freshness-check，根据我提供的旧研究与新公开材料完成客户研究时效检查，保留事实依据和未确定事项。"

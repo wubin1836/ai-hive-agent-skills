@@ -1,0 +1,4 @@
+interface:
+  display_name: "一人公司全能运营助手（OPC） · AI-HIVE 版"
+  short_description: "一人公司本周经营排程｜先保交付再排获客实验。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-one-person-company-plus 请用「一人公司全能运营助手（OPC）」做一人公司本周经营排程，重点检查：先保交付再排获客实验。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-docs-template-contract",
+  "title": "业务文档模板字段设计｜AI-HIVE",
+  "short_title": "业务文档模板字段设计",
+  "group": "docs",
+  "category": "文档与知识管理",
+  "type": "TEXT",
+  "description": "在需要业务文档模板字段设计时使用。区分固定条款可编辑字段与计算字段，形成可审核产物与证据。输入包括重复文档样本、必填信息、审核流程、异常案例；不自动发布或执行第三方写入。",
+  "outcome": "完成业务文档模板字段设计的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "重复文档样本、必填信息、审核流程、异常案例",
+  "dependencies": "用户授权文档读取/导出；DOCX、PDF或知识库操作依赖实际可用工具，凭据独立",
+  "steps": [
+    "区分固定条款可编辑字段与计算字段",
+    "定义字段类型来源和缺失处理",
+    "用一例正常一例异常填充验证"
+  ],
+  "fields": [
+    "field",
+    "type",
+    "source",
+    "required",
+    "validation"
+  ],
+  "field_schema": {
+    "field": "字段",
+    "type": "类型",
+    "source": "来源",
+    "required": "必填",
+    "validation": "校验"
+  },
+  "checks": [
+    "模板不能预填虚构客户数据",
+    "不生成未批准合同条款"
+  ],
+  "negative": "默认勾选客户已同意→改为待确认签署状态",
+  "example": "示例：报价币种必须显式填写，不因模板常用人民币自动猜",
+  "source_line": 87,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

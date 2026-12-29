@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端设计 · AI-HIVE 版"
+  short_description: "前端信息层次｜触控和键盘均可达。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-frontend-design-v2 请用「前端设计」做前端信息层次，重点检查：触控和键盘均可达。"

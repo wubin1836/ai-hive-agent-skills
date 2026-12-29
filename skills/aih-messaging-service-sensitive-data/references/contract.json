@@ -1,0 +1,20 @@
+{
+  "slug": "aih-messaging-service-sensitive-data",
+  "title": "敏感资料分流",
+  "input": "用户上传内容",
+  "critical_rule": "不要在普通消息索要完整秘密",
+  "fields": [
+    "数据类",
+    "风险",
+    "安全渠道"
+  ],
+  "family": "messaging-service",
+  "dependency": "授权会话、真实政策；发送另需明确许可",
+  "substitution": "会话设计与草稿，不含跨平台消息收发运行时",
+  "products": [
+    "UB-D1274",
+    "UB-D1978"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

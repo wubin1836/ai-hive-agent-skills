@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-ops-vendor-evaluation",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：报价含不含实施费必须拉齐，否则低价排序失真",
+      "expect": [
+        "权重由需求决定",
+        "不替用户签约或付款"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "资料少就判供应商不具备能力",
+      "expect": [
+        "标未证明需询证"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

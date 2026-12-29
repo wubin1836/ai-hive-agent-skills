@@ -1,0 +1,2 @@
+record_id,source_ref,booking_id,local_start,status
+P36-DEMO-001,synthetic://personal/P36/source-001,DEMO-B001,2026-10-20T10:00:00+08:00,pending_review

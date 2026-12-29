@@ -1,0 +1,4 @@
+interface:
+  display_name: "客服回复润色 · 去套话不加承诺"
+  short_description: "客服回复润色，去套话不加承诺：给出即时回复、跟进版及需人工确认的承诺词表"
+  default_prompt: "$aihive-service-replies 客户催发货，把客服模板改成听得懂的回复，别承诺到货日期。"

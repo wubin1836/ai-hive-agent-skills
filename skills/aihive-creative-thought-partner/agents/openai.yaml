@@ -1,0 +1,4 @@
+interface:
+  display_name: "Creative Thought Partner · AI-HIVE 版"
+  short_description: "创意扩展｜提一个可证伪方案。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-creative-thought-partner 请用「Creative Thought Partner」做创意扩展，重点检查：提一个可证伪方案。"

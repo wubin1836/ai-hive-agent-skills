@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-sales-objection-evidence",
+  "title": "销售异议证据化回应｜AI-HIVE",
+  "short_title": "销售异议证据化回应",
+  "group": "sales",
+  "category": "销售与CRM",
+  "type": "TEXT",
+  "description": "在需要销售异议证据化回应时使用。先识别担忧是风险价格还是适配，形成可审核产物与证据。输入包括客户异议原话、真实产品证据、可谈条件、竞品事实；不自动发布或执行第三方写入。",
+  "outcome": "完成销售异议证据化回应的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "客户异议原话、真实产品证据、可谈条件、竞品事实",
+  "dependencies": "经许可的线索和公开企业资料、已批准产品与报价；不自动外联，不推断敏感个人属性",
+  "steps": [
+    "先识别担忧是风险价格还是适配",
+    "给证据和可验证试点而非反驳客户",
+    "保留确实不适合时的退出建议"
+  ],
+  "fields": [
+    "objection",
+    "underlying",
+    "evidence",
+    "response",
+    "test"
+  ],
+  "field_schema": {
+    "objection": "异议",
+    "underlying": "担忧",
+    "evidence": "证据",
+    "response": "答复",
+    "test": "验证"
+  },
+  "checks": [
+    "不诋毁竞品或伪造客户名单",
+    "无证据可承认未知"
+  ],
+  "negative": "客户要合规证书却用口头保证替代→提供真实证书或说明没有",
+  "example": "示例：担心迁移成本可做小样迁移，不能口头承诺零成本",
+  "source_line": 161,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

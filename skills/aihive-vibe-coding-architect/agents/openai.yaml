@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vibe Coding 架构师 · AI-HIVE 版"
+  short_description: "快速开发架构｜先跑通最小用户路径。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-vibe-coding-architect 请用「Vibe Coding 架构师」做快速开发架构，重点检查：先跑通最小用户路径。"

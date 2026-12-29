@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品经理AI-PRD助手 · AI-HIVE 版"
+  short_description: "需求文档验收｜每条需求有可判定结果。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-quick4prd 请用「产品经理AI-PRD助手」做需求文档验收，重点检查：每条需求有可判定结果。"

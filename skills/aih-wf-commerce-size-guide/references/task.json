@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-size-guide",
+  "title": "商品尺码选择与误差说明｜AI-HIVE",
+  "short_title": "商品尺码选择与误差说明",
+  "group": "commerce-assets",
+  "category": "电商商品与素材",
+  "type": "TEXT；可选 IMAGE/VIDEO",
+  "description": "在需要商品尺码选择与误差说明时使用。统一单位但保留原精度，形成可审核产物与证据。输入包括实测尺码表、单位、版型说明、测量图、目标人群；不自动发布或执行第三方写入。",
+  "outcome": "完成商品尺码选择与误差说明的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "实测尺码表、单位、版型说明、测量图、目标人群",
+  "dependencies": "商品实物资料和授权图片；平台规范查当前官方页；无库存订单或上架内置连接",
+  "steps": [
+    "统一单位但保留原精度",
+    "区分身体围度与成衣尺寸",
+    "解释测量误差与选码条件不做绝对合身承诺"
+  ],
+  "fields": [
+    "size",
+    "measurement",
+    "unit",
+    "tolerance",
+    "advice"
+  ],
+  "field_schema": {
+    "size": "尺码",
+    "measurement": "测量项",
+    "unit": "单位",
+    "tolerance": "误差",
+    "advice": "条件建议"
+  },
+  "checks": [
+    "尺寸换算可复算",
+    "缺尺寸不得补猜"
+  ],
+  "negative": "只有身高就保证合身→询问围度版型偏好或给不确定区间",
+  "example": "示例：胸围为平铺宽50cm→明确需乘二且不要误称身体胸围",
+  "source_line": 29,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

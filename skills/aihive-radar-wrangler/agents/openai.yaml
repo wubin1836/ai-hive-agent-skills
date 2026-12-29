@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Wrangler 环境差异卡"
+  short_description: "Wrangler 环境差异卡：对比本地、预览与线上绑定名称及运行日期，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-wrangler 制作Wrangler 环境差异卡。先检查脱敏项目配置和目标环境名是否齐全。"

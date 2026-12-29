@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "included": [
+    "1"
+  ],
+  "duplicates": [
+    "2"
+  ],
+  "held": [
+    "3"
+  ],
+  "note": "demo_author及帖子是合成数据，不指向实际作者内容。"
+}

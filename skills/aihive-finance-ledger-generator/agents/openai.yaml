@@ -1,0 +1,4 @@
+interface:
+  display_name: "财务会计凭证AI制证 · AI-HIVE 版"
+  short_description: "凭证草拟｜借贷差额逐项复核。交付：逐笔勾稽、未匹配项和差额说明"
+  default_prompt: "$aihive-finance-ledger-generator 请用「财务会计凭证AI制证」做凭证草拟，重点检查：借贷差额逐项复核。"

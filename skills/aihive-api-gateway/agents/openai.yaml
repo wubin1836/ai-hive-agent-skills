@@ -1,0 +1,4 @@
+interface:
+  display_name: "API Gateway · AI-HIVE 版"
+  short_description: "第三方接口路由映射｜核对每个下游账户的授权范围。交付：参数映射、最低权限、最小验证和错误分流"
+  default_prompt: "$aihive-api-gateway 请用「API Gateway」做第三方接口路由映射，重点检查：核对每个下游账户的授权范围。"

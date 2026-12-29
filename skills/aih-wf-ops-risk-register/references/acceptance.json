@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-ops-risk-register",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：供应商未按时交样已发生，应安排补救而非仅提高风险评分",
+      "expect": [
+        "概率无法量化不编百分比",
+        "风险记录不等于已解决"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "问题已发生仍列未来风险",
+      "expect": [
+        "转入问题处理队列"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "B站（bilibili）视频深度分析专家 · AI-HIVE 版"
+  short_description: "长视频论点解析｜区分弹幕和讲者主张。交付：分段观察表、可复用结构和新脚本"
+  default_prompt: "$aihive-bilibili-video-extractor 请用「B站（bilibili）视频深度分析专家」做长视频论点解析，重点检查：区分弹幕和讲者主张。"

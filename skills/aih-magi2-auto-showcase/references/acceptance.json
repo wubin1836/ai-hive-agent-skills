@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "静止车辆从车身细节到内饰特写，屏幕内容按真实资料后期替换",
+      "expected": [
+        "车型卡",
+        "展示路线",
+        "配置镜头",
+        "几何QA",
+        "不展示危险驾驶，不捏造自动驾驶能力"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "普通车型生成不存在的自动驾驶功能→删除",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

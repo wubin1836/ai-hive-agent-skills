@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 广告卖点变体包"
+  short_description: "广告卖点变体包：固定商品与受众，按问题、演示、对比拆开场，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-ad-creative 制作广告卖点变体包。先检查已确认卖点和目标动作是否齐全。"

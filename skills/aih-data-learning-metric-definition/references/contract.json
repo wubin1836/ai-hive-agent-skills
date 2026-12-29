@@ -1,0 +1,22 @@
+{
+  "slug": "aih-data-learning-metric-definition",
+  "title": "指标口径练习",
+  "input": "业务问题与数据",
+  "critical_rule": "不同分母需得到不同解释",
+  "fields": [
+    "指标",
+    "分子",
+    "分母",
+    "结果"
+  ],
+  "family": "data-learning",
+  "dependency": "小样本数据、学习目标；执行代码需本地解释器",
+  "substitution": "练习和讲解，不含课程订阅或认证",
+  "products": [
+    "UB-D1965",
+    "UB-D5451",
+    "UB-D2184"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

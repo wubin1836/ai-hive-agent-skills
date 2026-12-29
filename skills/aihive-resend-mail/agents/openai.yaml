@@ -1,0 +1,4 @@
+interface:
+  display_name: "Resend Email · AI-HIVE 版"
+  short_description: "事务邮件送达｜消息编号关联退回。交付：状态统计、排除原因、样件和观察指标"
+  default_prompt: "$aihive-resend-mail 请用「Resend Email」做事务邮件送达，重点检查：消息编号关联退回。"

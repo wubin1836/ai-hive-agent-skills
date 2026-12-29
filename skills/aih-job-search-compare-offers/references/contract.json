@@ -1,0 +1,21 @@
+{
+  "slug": "aih-job-search-compare-offers",
+  "title": "录用条件比较",
+  "input": "多份offer文本",
+  "critical_rule": "税前税后和未确定权益分开",
+  "fields": [
+    "现金",
+    "权益",
+    "条件",
+    "待问项"
+  ],
+  "family": "job-search",
+  "dependency": "用户岗位材料；实时在招核验需公开网页读取",
+  "substitution": "求职分析与草稿，不含自动海投、职位库或代面试",
+  "products": [
+    "UB-D1646",
+    "UB-D1400"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

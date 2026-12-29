@@ -1,0 +1,4 @@
+interface:
+  display_name: "Eigent 多 Agent 工件协作"
+  short_description: "为 Eigent 多 Agent 任务设计依赖、工件所有权、工具权限和合并验收。用于真实团队执行规划；并行启动仍需用户授"
+  default_prompt: "使用 $aih-eigent-workforce-plan，根据我提供的材料完成Eigent 多 Agent 工件协作，区分实际结果、假设和未验证项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 降噪强度试验"
+  short_description: "处理降噪强度试验，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-audio-clean-strength-comparison，根据我提供的同一片段多档处理完成降噪强度试验，保留事实依据和未确定事项。"

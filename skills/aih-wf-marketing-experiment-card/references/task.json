@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-marketing-experiment-card",
+  "title": "营销单变量实验设计｜AI-HIVE",
+  "short_title": "营销单变量实验设计",
+  "group": "marketing",
+  "category": "营销实验与增长",
+  "type": "TEXT",
+  "description": "在需要营销单变量实验设计时使用。将想法写成可证伪假设，形成可审核产物与证据。输入包括业务目标、流量规模、历史基线、可改变变量；不自动发布或执行第三方写入。",
+  "outcome": "完成营销单变量实验设计的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "业务目标、流量规模、历史基线、可改变变量",
+  "dependencies": "经授权的投放汇总、活动方案和真实落地页；不附广告平台自动投放连接",
+  "steps": [
+    "将想法写成可证伪假设",
+    "固定主指标护栏与分流单位",
+    "提前定义观察窗口和停止规则避免看结果改口径"
+  ],
+  "fields": [
+    "hypothesis",
+    "unit",
+    "variant",
+    "primary",
+    "guardrail"
+  ],
+  "field_schema": {
+    "hypothesis": "假设",
+    "unit": "分流单位",
+    "variant": "变量",
+    "primary": "主指标",
+    "guardrail": "护栏"
+  },
+  "checks": [
+    "样本不足标探索",
+    "不把无显著差异写成一样有效"
+  ],
+  "negative": "同时改价格受众文案却归因标题→拆实验或承认混杂",
+  "example": "示例：只改首屏行动按钮文本，守住退款率并按用户而非会话分组",
+  "source_line": 58,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

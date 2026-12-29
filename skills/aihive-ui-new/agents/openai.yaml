@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI设计Skill · AI-HIVE 版"
+  short_description: "现有界面可用性整改｜前后对比固定相同视口。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-ui-new 请用「UI设计Skill」做现有界面可用性整改，重点检查：前后对比固定相同视口。"

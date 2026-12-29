@@ -1,0 +1,4 @@
+interface:
+  display_name: "WPS Office 全家桶 · AI-HIVE 版"
+  short_description: "文表演示间同步数据｜金额在文档表格演示三处统一。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-wps-office-suite 请用「WPS Office 全家桶」做文表演示间同步数据，重点检查：金额在文档表格演示三处统一。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "纸质表单电子化系统生成器 · AI-HIVE 版"
+  short_description: "纸质字段转电子表｜保留签字区为人工步骤。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-paperless-business-system-from-files 请用「纸质表单电子化系统生成器」做纸质字段转电子表，重点检查：保留签字区为人工步骤。"

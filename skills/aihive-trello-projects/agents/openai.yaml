@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trello Projects · AI-HIVE 版"
+  short_description: "项目卡片管理｜卡片移列保留历史。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-trello-projects 请用「Trello Projects」做项目卡片管理，重点检查：卡片移列保留历史。"

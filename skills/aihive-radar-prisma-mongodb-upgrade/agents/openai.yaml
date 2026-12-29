@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · MongoDB 升级抽样表"
+  short_description: "MongoDB 升级抽样表：按缺字段、嵌套数组、复合索引选样，做兼容性对照，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-prisma-mongodb-upgrade 制作MongoDB 升级抽样表。先检查旧版记录样式和目标版本是否齐全。"

@@ -1,0 +1,20 @@
+{
+  "slug": "aih-job-search-application-ledger",
+  "title": "投递事项台账",
+  "input": "投递回执与截止时间",
+  "critical_rule": "无回执保持未确认而非已投",
+  "fields": [
+    "岗位",
+    "提交证据",
+    "下一步"
+  ],
+  "family": "job-search",
+  "dependency": "用户岗位材料；实时在招核验需公开网页读取",
+  "substitution": "求职分析与草稿，不含自动海投、职位库或代面试",
+  "products": [
+    "UB-D1646",
+    "UB-D1400"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

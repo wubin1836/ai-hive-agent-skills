@@ -1,0 +1,4 @@
+interface:
+  display_name: "OneNote Notes · AI-HIVE 版"
+  short_description: "分区笔记索引｜同名分区附路径。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-onenote 请用「OneNote Notes」做分区笔记索引，重点检查：同名分区附路径。"

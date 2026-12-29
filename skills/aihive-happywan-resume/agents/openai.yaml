@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 异步任务断线恢复｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-resume，提交后网页超时但可能已扣费，帮助找回原任务并检查真实状态。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cline 能聊天但无法调用工具"
+  short_description: "AI-HIVE · 交付对照实验表和一个待验证假设；不擅自切模型或允许自动执行终端命令。智能体与自动化"
+  default_prompt: "$aihive-cline-tool-check Cline 接入兼容接口后只输出一段代码，不执行工具，先查哪里？"

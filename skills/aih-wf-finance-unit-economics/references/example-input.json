@@ -1,0 +1,9 @@
+{
+  "request": "示例：首次订单亏损需真实复购贡献证明回本，不能假设人人复购",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

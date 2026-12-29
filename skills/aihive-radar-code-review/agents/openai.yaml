@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 合并前风险审查"
+  short_description: "合并前风险审查：沿调用链找可触发的回归，逐条给出位置、影响和复现输入，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-code-review 制作合并前风险审查。先检查变更差异与预期行为是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 手机应用交互蓝图"
+  short_description: "手机应用交互蓝图：按单手操作划导航与提交区，补系统键盘展开状态，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-design-mobile-apps 制作手机应用交互蓝图。先检查核心任务和机型是否齐全。"

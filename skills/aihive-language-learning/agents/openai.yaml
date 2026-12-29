@@ -1,0 +1,4 @@
+interface:
+  display_name: "Language Learning Tutor · AI-HIVE 版"
+  short_description: "语言对话训练｜每轮只纠正一个问题。交付：分层提示、练习、判断依据和下次复习点"
+  default_prompt: "$aihive-language-learning 请用「Language Learning Tutor」做语言对话训练，重点检查：每轮只纠正一个问题。"

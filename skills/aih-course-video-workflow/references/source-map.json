@@ -1,0 +1,16 @@
+{
+  "adaptation": "Original AI-HIVE workflow; general task naming and product structure were studied. No competitor runtime, brand identity, API or billing claims reused.",
+  "sources": [
+    {
+      "canonical": "@beatra-ai/course-video-studio",
+      "title": "课程视频·数字人讲师",
+      "version": "0.3.1",
+      "url": "https://skillhub.cn/skills/beatra-ai/course-video-studio",
+      "source_sha256": "4fc233dc68a63ebb853d770f3eba6763001f219cbc3ca26b01c73c5c363cdf2e",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "Redistribution license not confirmed",
+      "source_body_or_code_copied": false
+    }
+  ],
+  "boundary": "AI-HIVE TEXT及实际支持的视觉模型；课件读取、录屏、TTS、数字人驱动、字幕对齐与视频合成各需真实工具。可选择真实讲师录音，不强制数字人。"
+}

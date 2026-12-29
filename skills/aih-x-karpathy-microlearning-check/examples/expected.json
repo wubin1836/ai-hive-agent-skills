@@ -1,0 +1,7 @@
+{
+  "synthetic": true,
+  "forward": 49,
+  "derivative": 28,
+  "reason": "dy/dx=2*(2*x+1)*2；漏掉内层2会误算14。",
+  "transfer_question": "将2改为3、x改为1，先自行求值与导数。"
+}

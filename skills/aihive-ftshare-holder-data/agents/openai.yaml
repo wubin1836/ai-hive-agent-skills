@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skills of A-share holder data released by ft.tech. · AI-HIVE 版"
+  short_description: "股东结构变动｜区分持股比例和股数。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-ftshare-holder-data 请用「Skills of A-share holder data released by ft.tech.」做股东结构变动，重点检查：区分持股比例和股数。"

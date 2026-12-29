@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商产品图·AI商品图 · AI-HIVE 版"
+  short_description: "商品主图｜主体色与包装不改。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-product-photo-studio 请用「电商产品图·AI商品图」做商品主图，重点检查：主体色与包装不改。"

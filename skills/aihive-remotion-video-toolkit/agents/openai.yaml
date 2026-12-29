@@ -1,0 +1,4 @@
+interface:
+  display_name: "Remotion Video Toolkit · AI-HIVE 版"
+  short_description: "组件视频时间线｜时长按帧率复算。交付：编辑决策表、输出设置与播放复验"
+  default_prompt: "$aihive-remotion-video-toolkit 请用「Remotion Video Toolkit」做组件视频时间线，重点检查：时长按帧率复算。"

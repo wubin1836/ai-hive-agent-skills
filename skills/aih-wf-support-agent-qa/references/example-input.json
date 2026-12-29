@@ -1,0 +1,9 @@
+{
+  "request": "示例：有问尺寸和物流，答复只讲物流，需补尺寸而非增加客套",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

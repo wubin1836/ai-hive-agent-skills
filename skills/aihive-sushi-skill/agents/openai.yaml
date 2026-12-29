@@ -1,0 +1,4 @@
+interface:
+  display_name: "苏轼.Skill · AI-HIVE"
+  short_description: "生活随笔 · 写吃喝与小日子。交付一篇短随笔和两个可替换的收尾"
+  default_prompt: "$aihive-sushi-skill 把这几条生活碎片写成克制有趣的朋友圈，别强行升华。"

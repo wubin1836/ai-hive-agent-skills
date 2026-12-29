@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nuwa 女娲 · AI-HIVE 版"
+  short_description: "视角角色建模｜视角框架不冒充本人。交付：可复用指令、触发边界、三个样例的预期行为"
+  default_prompt: "$aihive-nuwa-skill 请用「Nuwa 女娲」做视角角色建模，重点检查：视角框架不冒充本人。"

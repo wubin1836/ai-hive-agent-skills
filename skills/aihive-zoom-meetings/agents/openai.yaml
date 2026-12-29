@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zoom · AI-HIVE 版"
+  short_description: "会议行动项｜决议与建议分栏。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-zoom-meetings 请用「Zoom」做会议行动项，重点检查：决议与建议分栏。"

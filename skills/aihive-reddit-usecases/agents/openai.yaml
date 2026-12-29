@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit 用户场景 · 从长帖找产品缺口"
+  short_description: "Reddit 用户场景，从长帖找产品缺口：交付问题簇、证据强弱、适用版本和一条可复现的验收条件"
+  default_prompt: "$aihive-reddit-usecases 把 Reddit 讨论里的真实使用场景整理成产品需求证据。"

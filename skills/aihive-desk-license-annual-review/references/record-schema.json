@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "证照年审清单与办理材料跟踪：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "review_item_id",
+    "entity_code",
+    "deadline_date",
+    "process_state",
+    "source_ref"
+  ]
+}

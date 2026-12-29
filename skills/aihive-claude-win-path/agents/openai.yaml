@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code Windows 安装后找不到命令"
+  short_description: "AI-HIVE · 给出「环境 → 命中位置 → 失败层 → 下一步」和一个可撤销操作。客户端接入"
+  default_prompt: "$aihive-claude-win-path Windows 装完 Claude Code，PowerShell 却找不到 claude，怎么判断卡在哪？"

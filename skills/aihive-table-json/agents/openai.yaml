@@ -1,0 +1,4 @@
+interface:
+  display_name: "文件转换 · CSV 离线转 JSON"
+  short_description: "文件转换，CSV 离线转 JSON：交付 JSON 数组、行数、抽查首尾两行"
+  default_prompt: "$aihive-table-json 请把供应商发来的 CSV 转成 JSON，型号 001 不能变成 1。"

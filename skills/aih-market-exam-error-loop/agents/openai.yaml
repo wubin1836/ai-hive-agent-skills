@@ -1,0 +1,4 @@
+interface:
+  display_name: "备考复习：错因诊断与容量排程"
+  short_description: "围绕备考复习：错因诊断与容量排程，交付明确流程、真实依据和可检查产物"
+  default_prompt: "请用 $aih-market-exam-error-loop 完成我给出的任务，说明事实依据、实际验证和未完成项。"

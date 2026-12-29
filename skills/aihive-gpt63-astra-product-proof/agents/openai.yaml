@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 电商长详情一致性审查"
+  short_description: "电商长详情一致性审查：校对多变体商品页正文、图中文字和客服回答"
+  default_prompt: "请用 $aihive-gpt63-astra-product-proof 校对多变体商品页正文、图中文字和客服回答，先给可核对的方案。"

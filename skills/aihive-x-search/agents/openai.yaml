@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Search · AI-HIVE 版"
+  short_description: "按时间和主题核对公开帖｜截图中的转引需找到首发。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-x-search 请用「X Search」做按时间和主题核对公开帖，重点检查：截图中的转引需找到首发。"

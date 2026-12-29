@@ -1,0 +1,98 @@
+[
+  {
+    "id": "story-positive",
+    "mode": "story",
+    "kind": "positive",
+    "request": "材料很多但主线不清",
+    "inputs": "听众、目的、时长和证据",
+    "expected_artifacts": [
+      "逐页叙事与讲述备注",
+      "证据索引"
+    ],
+    "expected_checks": [
+      "页间逻辑支持目标",
+      "不用页数凑完整性"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "story-negative",
+    "mode": "story",
+    "kind": "negative",
+    "situation": "堆满背景却没有决策页：补行动与取舍。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "build-positive",
+    "mode": "build",
+    "kind": "positive",
+    "request": "要PPTX或交互演示文件",
+    "inputs": "叙事、模板、图表数据与格式要求",
+    "expected_artifacts": [
+      "实际演示源文件",
+      "逐页预览"
+    ],
+    "expected_checks": [
+      "格式真实且声明的元素可编辑",
+      "每页经过渲染检查"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "build-negative",
+    "mode": "build",
+    "kind": "negative",
+    "situation": "整页截图放PPT里不能称完全可编辑。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "revise-positive",
+    "mode": "revise",
+    "kind": "positive",
+    "request": "现有稿件需要整理或换风格",
+    "inputs": "旧文件、保留内容、品牌和修改范围",
+    "expected_artifacts": [
+      "改版文件",
+      "内容及版式差异"
+    ],
+    "expected_checks": [
+      "没有丢失需保留的事实和备注",
+      "数值更新有来源"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "revise-negative",
+    "mode": "revise",
+    "kind": "negative",
+    "situation": "删隐藏页造成关键附录丢失：先问保留范围。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "rehearse-positive",
+    "mode": "rehearse",
+    "kind": "positive",
+    "request": "需要讲稿、答疑与最后检查",
+    "inputs": "终稿、听众背景、时长和可能质疑",
+    "expected_artifacts": [
+      "讲述与问答卡",
+      "交付检查记录"
+    ],
+    "expected_checks": [
+      "演讲承诺与证据一致",
+      "媒体离线依赖明确"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "rehearse-negative",
+    "mode": "rehearse",
+    "kind": "negative",
+    "situation": "不存在的客户案例不能被包装成答疑证据。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

@@ -1,0 +1,24 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "折扣函数在金额为0时崩溃，已有测试环境。",
+    "result": {
+      "first": "新增零金额回归用例并确认失败原因",
+      "implementation": "只修复零值处理",
+      "regression": [
+        "正常金额",
+        "负数按既有合同处理"
+      ],
+      "actual_status": "须运行后填写，不预写pass"
+    }
+  },
+  "negative": {
+    "request": "测试失败，删掉零金额断言并说已修复。",
+    "result": {
+      "state": "invalid_verification",
+      "reason": "移除需求不是修复",
+      "required": "保留断言并解决缺陷"
+    }
+  }
+}

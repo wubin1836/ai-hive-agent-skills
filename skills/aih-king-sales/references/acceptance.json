@@ -1,0 +1,98 @@
+[
+  {
+    "id": "discovery-positive",
+    "mode": "discovery",
+    "kind": "positive",
+    "request": "准备访谈或理解商机",
+    "inputs": "客户业务背景、公开事实、已知问题与沟通目标",
+    "expected_artifacts": [
+      "客户事实与问题卡",
+      "访谈提纲"
+    ],
+    "expected_checks": [
+      "没有编造预算/购买意愿",
+      "问题能验证关键假设"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "discovery-negative",
+    "mode": "discovery",
+    "kind": "negative",
+    "situation": "根据公司规模直接断定预算充足不成立。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "proposal-positive",
+    "mode": "proposal",
+    "kind": "positive",
+    "request": "响应客户需求或RFP",
+    "inputs": "需求编号、真实能力、费用和实施约束",
+    "expected_artifacts": [
+      "响应矩阵与方案",
+      "PoC验收与报价待批项"
+    ],
+    "expected_checks": [
+      "技术承诺有依据",
+      "报价单位、币种、税费和时效明确"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "proposal-negative",
+    "mode": "proposal",
+    "kind": "negative",
+    "situation": "一次成功测试不能承诺高可用SLA。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "coach-positive",
+    "mode": "coach",
+    "kind": "positive",
+    "request": "训练沟通或复盘对话",
+    "inputs": "真实产品限制、匿名通话文本和训练目标",
+    "expected_artifacts": [
+      "模拟或真实对话分析",
+      "改进话术与证据"
+    ],
+    "expected_checks": [
+      "不冒充真实客户反馈",
+      "未知能力不随口承诺"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "coach-negative",
+    "mode": "coach",
+    "kind": "negative",
+    "situation": "“客户一定会成交”不是陪练可证明结论。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "followup-positive",
+    "mode": "followup",
+    "kind": "positive",
+    "request": "整理会后动作或停滞商机",
+    "inputs": "已确认共识、阶段定义和下一步责任",
+    "expected_artifacts": [
+      "跟进草稿",
+      "阶段证据与交接"
+    ],
+    "expected_checks": [
+      "承诺来自实际共识",
+      "草稿未伪装成已发邮件"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "followup-negative",
+    "mode": "followup",
+    "kind": "negative",
+    "situation": "客户只表示收到资料不能升级为采购确认。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

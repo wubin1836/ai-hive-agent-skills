@@ -1,0 +1,20 @@
+{
+  "slug": "aih-mindmap-decision-reachability",
+  "title": "决策树可达检查",
+  "input": "分支条件",
+  "critical_rule": "每个叶子都应可到达",
+  "fields": [
+    "条件",
+    "分支",
+    "叶子",
+    "死路"
+  ],
+  "family": "mindmap",
+  "dependency": "文本笔记/提纲；图形导出可用本地渲染工具",
+  "substitution": "知识结构与图稿，不提供云端多人编辑服务",
+  "products": [
+    "UB-D1116"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

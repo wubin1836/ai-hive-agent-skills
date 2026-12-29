@@ -1,0 +1,20 @@
+{
+  "slug": "aih-sourcing-sample-acceptance",
+  "title": "样品验收方案",
+  "input": "样品与产品用途",
+  "critical_rule": "未检测性能不写通过",
+  "fields": [
+    "项目",
+    "方法",
+    "阈值",
+    "记录"
+  ],
+  "family": "sourcing",
+  "dependency": "真实规格、报价与供应商材料",
+  "substitution": "采购文件与报价比较，不提供供应商库存或采购代执行",
+  "products": [
+    "UB-D1133"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

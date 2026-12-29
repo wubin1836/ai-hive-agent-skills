@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity Image Generator · AI-HIVE 版"
+  short_description: "图像需求参数｜先确认目标工具可用。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-antigravity-image-gen 请用「Antigravity Image Generator」做图像需求参数，重点检查：先确认目标工具可用。"

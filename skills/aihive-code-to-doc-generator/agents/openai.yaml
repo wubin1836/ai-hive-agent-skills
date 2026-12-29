@@ -1,0 +1,4 @@
+interface:
+  display_name: "从代码和 UI 逆向提取业务逻辑文档 · AI-HIVE 版"
+  short_description: "自有系统业务文档｜区分可见行为和代码推断。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-code-to-doc-generator 请用「从代码和 UI 逆向提取业务逻辑文档」做自有系统业务文档，重点检查：区分可见行为和代码推断。"

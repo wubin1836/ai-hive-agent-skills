@@ -1,0 +1,4 @@
+interface:
+  display_name: "Jotform · AI-HIVE 版"
+  short_description: "表单提交汇总｜多选结果拆分计数。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-jotform-forms 请用「Jotform」做表单提交汇总，重点检查：多选结果拆分计数。"

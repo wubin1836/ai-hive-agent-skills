@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-research-survey-design",
+  "title": "问卷问题与偏差审查｜AI-HIVE",
+  "short_title": "问卷问题与偏差审查",
+  "group": "research",
+  "category": "搜索研究与证据",
+  "type": "TEXT",
+  "description": "在需要问卷问题与偏差审查时使用。将研究问题转成中性单一问题，形成可审核产物与证据。输入包括研究目标、目标群体、招募方式、问卷草稿；不自动发布或执行第三方写入。",
+  "outcome": "完成问卷问题与偏差审查的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "研究目标、目标群体、招募方式、问卷草稿",
+  "dependencies": "宿主实际可用的浏览器/搜索；引用可访问原始来源；AI-HIVE文字模型不等于搜索引擎",
+  "steps": [
+    "将研究问题转成中性单一问题",
+    "检查选项互斥穷尽和跳题",
+    "用不同背景受试情景发现歧义"
+  ],
+  "fields": [
+    "question",
+    "purpose",
+    "bias",
+    "revision",
+    "route"
+  ],
+  "field_schema": {
+    "question": "题目",
+    "purpose": "用途",
+    "bias": "偏差",
+    "revision": "修订",
+    "route": "跳转"
+  },
+  "checks": [
+    "不收无必要敏感资料",
+    "样本招募限制需披露"
+  ],
+  "negative": "你是否也认为产品非常好→改中性满意度与未使用选项",
+  "example": "示例：未用过用户跳过使用效果问题，不强迫给星级",
+  "source_line": 75,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

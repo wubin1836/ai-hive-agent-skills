@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mailchimp · AI-HIVE 版"
+  short_description: "群发活动分析｜退订率分母写明。交付：状态统计、排除原因、样件和观察指标"
+  default_prompt: "$aihive-mailchimp-marketing 请用「Mailchimp」做群发活动分析，重点检查：退订率分母写明。"

@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-engineering-bug-repro",
+  "status": "draft",
+  "records": [
+    {
+      "repro": null,
+      "expected": null,
+      "actual": null,
+      "hypothesis": null,
+      "control": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

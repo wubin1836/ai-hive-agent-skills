@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · YouTube封面测试稿"
+  short_description: "YouTube封面测试稿：设计结果特写与过程悬念两版，缩至手机尺寸比对，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-higgsfield-youtube-thumbnail 制作YouTube封面测试稿。先检查视频核心冲突和真实帧是否齐全。"

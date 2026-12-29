@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cherry Studio 知识助手工作区"
+  short_description: "配置 Cherry Studio 的岗位助手与知识资料，并分别验收聊天、检索和 Agent 能力。用于 Cherry 工"
+  default_prompt: "使用 $aih-cherry-workspace，根据我提供的材料完成Cherry Studio 知识助手工作区，区分实际结果、假设和未验证项。"

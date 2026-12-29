@@ -1,0 +1,4 @@
+interface:
+  display_name: "白板动画 · AI-HIVE 版"
+  short_description: "白板逐步讲解｜画笔逐步对应讲解。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-whiteboard-animation-maker 请用「白板动画」做白板逐步讲解，重点检查：画笔逐步对应讲解。"

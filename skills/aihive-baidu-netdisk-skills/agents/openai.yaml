@@ -1,0 +1,4 @@
+interface:
+  display_name: "百度网盘 · AI-HIVE 版"
+  short_description: "网盘目录清点｜共享链接不当永久路径。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-baidu-netdisk-skills 请用「百度网盘」做网盘目录清点，重点检查：共享链接不当永久路径。"

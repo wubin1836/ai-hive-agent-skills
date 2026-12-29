@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · HappyHorse 视听节拍卡"
+  short_description: "HappyHorse 视听节拍卡：把对白与可见动作对齐，为环境声留间隙，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-happyhorse-1-0 制作HappyHorse 视听节拍卡。先检查台词、环境和镜头长度是否齐全。"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-account-research-freshness-check",
+  "title": "客户研究时效检查",
+  "input": "旧研究与新公开材料",
+  "critical_rule": "无新证据不默认为已更新",
+  "fields": [
+    "主张",
+    "旧时间",
+    "新证据"
+  ],
+  "family": "account-research",
+  "dependency": "授权CRM导出及公开公司资料",
+  "substitution": "基于可获得证据的研究，不含私有联系人/购买意向数据库",
+  "products": [
+    "UB-D1692",
+    "UB-D1340",
+    "UB-D1238"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

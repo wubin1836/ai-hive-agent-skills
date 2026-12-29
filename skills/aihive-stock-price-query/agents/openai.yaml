@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票查询 / Stock Price Query · AI-HIVE 版"
+  short_description: "单只证券价格｜盘前盘后标明。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-stock-price-query 请用「股票查询 / Stock Price Query」做单只证券价格，重点检查：盘前盘后标明。"

@@ -1,0 +1,2 @@
+record_id,source_ref,service_alias,observed_amount,next_renewal,status
+P30-DEMO-001,synthetic://personal/P30/source-001,示例订阅A,18.00,待确认,pending_review

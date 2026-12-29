@@ -1,0 +1,4 @@
+interface:
+  display_name: "文档表格：提取结果与原页双向核对"
+  short_description: "针对文档表格：提取结果与原页双向核对，提供专用流程、产物与边界验收"
+  default_prompt: "请用 $aih-market-document-table-proof 处理我提供的资料，交付结果并明确未验证项。"

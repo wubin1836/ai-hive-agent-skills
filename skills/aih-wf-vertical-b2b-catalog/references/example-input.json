@@ -1,0 +1,9 @@
+{
+  "request": "示例：提供商品内容制作需客户给真实规格与授权图，不承诺代造认证或销量",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

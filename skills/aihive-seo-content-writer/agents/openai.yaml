@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seo Content Writer · AI-HIVE 版"
+  short_description: "搜索意图长文｜网络搜词必须对应真实内容。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-seo-content-writer 请用「Seo Content Writer」做搜索意图长文，重点检查：网络搜词必须对应真实内容。"

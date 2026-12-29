@@ -1,0 +1,9 @@
+{
+  "request": "示例：企业新增多地区服务可产生协作假设，需访谈确认真实痛点",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

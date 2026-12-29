@@ -1,0 +1,21 @@
+{
+  "slug": "aih-speaking-explain-concepts",
+  "title": "讲解复杂概念",
+  "input": "概念与听众基础",
+  "critical_rule": "类比必须注明失效边界",
+  "fields": [
+    "概念",
+    "类比",
+    "边界",
+    "例子"
+  ],
+  "family": "speaking",
+  "dependency": "本人稿件；声学测量需音频和播放/分析工具",
+  "substitution": "演讲与练习反馈，不含实时发音识别评分服务",
+  "products": [
+    "UB-D2253",
+    "UB-D1502"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

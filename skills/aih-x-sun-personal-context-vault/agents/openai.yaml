@@ -1,0 +1,4 @@
+interface:
+  display_name: "孙宇晨话题延伸｜个人 AI 资料可迁移包"
+  short_description: "把用户自己的事实、偏好和已撤回信息整理成可迁移的上下文包，保留出典、时效和逐字段出云；保留来源与待核项。"
+  default_prompt: "请使用 $aih-x-sun-personal-context-vault，读取我有权使用的材料，按专属流程生成实际产物，注明来源、未核实信息与未执行动作，不仿冒本人或自动发布。"

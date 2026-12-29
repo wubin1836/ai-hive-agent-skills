@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书爆文大师.Skill · AI-HIVE"
+  short_description: "笔记写作 · 把卖点换成具体场景。交付三个标题、封面短句、正文和一条互动问题"
+  default_prompt: "$aihive-rednote-skill 把这份资料写成一篇有用的小红书笔记，给三个不夸大的标题。"

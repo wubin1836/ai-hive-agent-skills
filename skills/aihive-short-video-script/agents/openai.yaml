@@ -1,0 +1,4 @@
+interface:
+  display_name: "短视频脚本创作 · AI-HIVE 版"
+  short_description: "短片脚本节拍｜每镜一个核心动作。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-short-video-script 请用「短视频脚本创作」做短片脚本节拍，重点检查：每镜一个核心动作。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self-Evolution 自我进化 · AI-HIVE 版"
+  short_description: "改进建议复验｜失效规则可以停用。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-self-evolution-v2 请用「Self-Evolution 自我进化」做改进建议复验，重点检查：失效规则可以停用。"

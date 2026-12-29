@@ -1,0 +1,19 @@
+{
+  "slug": "aih-mindmap-compress-map",
+  "title": "复杂导图压缩",
+  "input": "过密知识图",
+  "critical_rule": "折叠细节不删除关键反例",
+  "fields": [
+    "核心",
+    "折叠组",
+    "展开入口"
+  ],
+  "family": "mindmap",
+  "dependency": "文本笔记/提纲；图形导出可用本地渲染工具",
+  "substitution": "知识结构与图稿，不提供云端多人编辑服务",
+  "products": [
+    "UB-D1116"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

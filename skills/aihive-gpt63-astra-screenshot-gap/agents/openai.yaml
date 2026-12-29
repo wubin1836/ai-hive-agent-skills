@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 设计稿与实装视觉差异"
+  short_description: "设计稿与实装视觉差异：定位同一页面设计与实际实现之间的视觉偏差"
+  default_prompt: "请用 $aihive-gpt63-astra-screenshot-gap 定位同一页面设计与实际实现之间的视觉偏差，先给可核对的方案。"

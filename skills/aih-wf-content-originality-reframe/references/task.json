@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-content-originality-reframe",
+  "title": "选题重构与原创大纲｜AI-HIVE",
+  "short_title": "选题重构与原创大纲",
+  "group": "content",
+  "category": "图文内容与编辑",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要选题重构与原创大纲时使用。提取公共问题而非原文句式，形成可审核产物与证据。输入包括参考资料、目标受众、本人经验或数据、授权范围；不自动发布或执行第三方写入。",
+  "outcome": "完成选题重构与原创大纲的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "参考资料、目标受众、本人经验或数据、授权范围",
+  "dependencies": "授权原稿与事实来源；配图生成另需可用 IMAGE 模型，发布需平台独立授权",
+  "steps": [
+    "提取公共问题而非原文句式",
+    "用新证据和不同问题顺序重建结构",
+    "检查独特表达和署名要求避免洗稿"
+  ],
+  "fields": [
+    "problem",
+    "new_angle",
+    "own_evidence",
+    "outline",
+    "attribution"
+  ],
+  "field_schema": {
+    "problem": "公共问题",
+    "new_angle": "新角度",
+    "own_evidence": "自有证据",
+    "outline": "大纲",
+    "attribution": "必要归属"
+  },
+  "checks": [
+    "不去除许可要求",
+    "没有自有证据就不冒充实测"
+  ],
+  "negative": "要求逐段同义替换隐藏来源→改为独立写作并保留必要引用",
+  "example": "示例：参考文章讲十个工具，改做自己实际比较的三种任务流程",
+  "source_line": 22,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

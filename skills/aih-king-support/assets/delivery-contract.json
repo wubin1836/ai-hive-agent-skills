@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-support",
+  "modes": {
+    "triage": {
+      "title": "工单分诊",
+      "outputs": {
+        "artifact-1": "事实与分诊卡",
+        "artifact-2": "回复草稿及升级单"
+      },
+      "checks": {
+        "check-1": "未泄漏其他用户数据",
+        "check-2": "紧急问题有明确升级路径"
+      }
+    },
+    "resolve": {
+      "title": "证据驱动排障",
+      "outputs": {
+        "artifact-1": "排障路径与结果",
+        "artifact-2": "后续处理"
+      },
+      "checks": {
+        "check-1": "步骤与观察对应",
+        "check-2": "未知结果没有被称已解决"
+      }
+    },
+    "policy": {
+      "title": "售后政策与承诺",
+      "outputs": {
+        "artifact-1": "政策依据及对客稿",
+        "artifact-2": "审批项或真实操作回执"
+      },
+      "checks": {
+        "check-1": "每个承诺有有效依据",
+        "check-2": "草稿与已发送/已退款状态分开"
+      }
+    },
+    "quality": {
+      "title": "客服质量与回流",
+      "outputs": {
+        "artifact-1": "质量问题及修订",
+        "artifact-2": "回归用例与结果"
+      },
+      "checks": {
+        "check-1": "评分可回原回答证据",
+        "check-2": "重要风险不被平均分掩盖"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

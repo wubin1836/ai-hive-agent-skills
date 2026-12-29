@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI选课顾问"
+  short_description: "提供候选课程官方大纲、价格与安排、个人基础、学习目标、时间及预算，帮助你得到课程范围与先修条件对比、重复内容和缺口、适配理"
+  default_prompt: "请使用 $ai-hive-course-comparison，根据我提供的材料完成任务，先说明缺少的必要条件。"

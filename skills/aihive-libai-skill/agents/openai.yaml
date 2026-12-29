@@ -1,0 +1,4 @@
+interface:
+  display_name: "李白.Skill · AI-HIVE"
+  short_description: "中文润色专家 · 去 AI 味，留本人语气。交付可直接使用的成稿、关键改动及仍需作者确认的事实"
+  default_prompt: "$aihive-libai-skill 帮我把这篇稿子改得像我说的话，保留原意和口头习惯，标三处改动。"

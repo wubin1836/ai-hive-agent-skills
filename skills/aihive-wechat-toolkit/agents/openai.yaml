@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号工具包 · AI-HIVE 版"
+  short_description: "公众号素材管理｜区分素材库与发布稿。交付：待审发布包、差异和人工确认项"
+  default_prompt: "$aihive-wechat-toolkit 请用「微信公众号工具包」做公众号素材管理，重点检查：区分素材库与发布稿。"

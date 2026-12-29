@@ -1,0 +1,22 @@
+{
+  "slug": "aih-literature-map-methods-matrix",
+  "title": "研究方法矩阵",
+  "input": "论文方法章节",
+  "critical_rule": "没读到的方法记未知",
+  "fields": [
+    "论文",
+    "设计",
+    "样本",
+    "方法"
+  ],
+  "family": "literature-map",
+  "dependency": "真实论文标识和可访问元数据/全文",
+  "substitution": "文献整理与检索路线，不含完整论文数据库",
+  "products": [
+    "UB-D2091",
+    "UB-D2219",
+    "UB-D1960"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

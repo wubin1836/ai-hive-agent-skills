@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 方言短片自然度校对"
+  short_description: "方言短片自然度校对：把地方门店短片的台词改成自然口语且不误导"
+  default_prompt: "请用 $aihive-kling45-dialect 把地方门店短片的台词改成自然口语且不误导，先给可核对的方案。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Box · AI-HIVE 版"
+  short_description: "云文件权限｜文件锁定先暂停修改。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-box-files 请用「Box」做云文件权限，重点检查：文件锁定先暂停修改。"

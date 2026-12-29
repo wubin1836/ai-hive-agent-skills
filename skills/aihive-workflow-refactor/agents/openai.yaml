@@ -1,0 +1,4 @@
+interface:
+  display_name: "Workflow Refactor · AI-HIVE 版"
+  short_description: "工作流重构｜用旧事件验证新流程。交付：流程节点表、交接示例、失败恢复和人工确认点"
+  default_prompt: "$aihive-workflow-refactor 请用「Workflow Refactor」做工作流重构，重点检查：用旧事件验证新流程。"

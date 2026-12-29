@@ -1,0 +1,20 @@
+{
+  "slug": "aih-reading-life-spoilerfree-recommendation",
+  "title": "无剧透推荐",
+  "input": "用户偏好和简介",
+  "critical_rule": "不泄露结局关键反转",
+  "fields": [
+    "书目",
+    "吸引点",
+    "限制"
+  ],
+  "family": "reading-life",
+  "dependency": "真实书目、用户笔记和明确偏好",
+  "substitution": "阅读规划与笔记，不含商业书摘版权库",
+  "products": [
+    "UB-D2003",
+    "UB-D4576"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

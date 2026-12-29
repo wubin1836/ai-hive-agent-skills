@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-vertical-property-listing",
+  "title": "房源信息与看房问题清单｜AI-HIVE",
+  "short_title": "房源信息与看房问题清单",
+  "group": "vertical",
+  "category": "本地商家与行业任务",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要房源信息与看房问题清单时使用。区分建筑与使用面积，形成可审核产物与证据。输入包括授权房源事实、照片、面积口径、费用、经纪披露要求；不自动发布或执行第三方写入。",
+  "outcome": "完成房源信息与看房问题清单的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "授权房源事实、照片、面积口径、费用、经纪披露要求",
+  "dependencies": "商家真实产品服务资料与授权素材；平台规则核当前官方说明，不附商家后台自动操作",
+  "steps": [
+    "区分建筑与使用面积",
+    "核对图片房间及拍摄时间",
+    "标出交易条件待专业确认不保证收益"
+  ],
+  "fields": [
+    "property",
+    "facts",
+    "area_basis",
+    "fees",
+    "questions"
+  ],
+  "field_schema": {
+    "property": "房源",
+    "facts": "事实",
+    "area_basis": "面积口径",
+    "fees": "费用",
+    "questions": "看房问题"
+  },
+  "checks": [
+    "不虚构学位地铁距离",
+    "不是法律或投资建议"
+  ],
+  "negative": "照片是样板间却称实拍交付→明确性质或更换",
+  "example": "示例：步行10分钟需实际路线依据，直线距离不能当步行时间",
+  "source_line": 218,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

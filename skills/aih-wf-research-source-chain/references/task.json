@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-research-source-chain",
+  "title": "新闻与数据原始来源追溯｜AI-HIVE",
+  "short_title": "新闻与数据原始来源追溯",
+  "group": "research",
+  "category": "搜索研究与证据",
+  "type": "TEXT",
+  "description": "在需要新闻与数据原始来源追溯时使用。沿引用链找到最早可核实发布，形成可审核产物与证据。输入包括待核断言、转载链接、时间窗口、可访问来源；不自动发布或执行第三方写入。",
+  "outcome": "完成新闻与数据原始来源追溯的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "待核断言、转载链接、时间窗口、可访问来源",
+  "dependencies": "宿主实际可用的浏览器/搜索；引用可访问原始来源；AI-HIVE文字模型不等于搜索引擎",
+  "steps": [
+    "沿引用链找到最早可核实发布",
+    "区分原始数据与媒体解释",
+    "同源转载只算一条独立证据"
+  ],
+  "fields": [
+    "claim",
+    "chain",
+    "primary",
+    "independence",
+    "confidence"
+  ],
+  "field_schema": {
+    "claim": "断言",
+    "chain": "引用链",
+    "primary": "主来源",
+    "independence": "独立性",
+    "confidence": "置信边界"
+  },
+  "checks": [
+    "每个引用直接支持断言",
+    "访问失败不补写全文"
+  ],
+  "negative": "五个网站转载同一稿称五方证实→合并同源",
+  "example": "示例：媒体称调查结果，需找到调查方法与样本而非仅引媒体标题",
+  "source_line": 69,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

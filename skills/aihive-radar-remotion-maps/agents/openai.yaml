@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 地图动画路径稿"
+  short_description: "地图动画路径稿：按地理顺序设计缩放和折线，标资料来源，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-remotion-maps 制作地图动画路径稿。先检查地点坐标与镜头目标是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 交互细节改进稿"
+  short_description: "交互细节改进稿：标注响应延迟、视觉反馈和中断行为，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-emil-design-eng 制作交互细节改进稿。先检查可复现操作流程是否齐全。"

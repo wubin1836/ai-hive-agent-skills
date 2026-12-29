@@ -1,0 +1,22 @@
+{
+  "slug": "aih-logo-system-application-specs",
+  "title": "应用场景清单",
+  "input": "名片网页包装需求",
+  "critical_rule": "每场景对应真实输出规格",
+  "fields": [
+    "场景",
+    "尺寸",
+    "格式",
+    "验收"
+  ],
+  "family": "logo-system",
+  "dependency": "授权视觉资产；制作需图形工具",
+  "substitution": "视觉规范和工具内制作，不含一键专有Logo引擎",
+  "products": [
+    "UB-D1995",
+    "UB-D2020",
+    "UB-D2109"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "商品参数核对与规格错漏检查"
+  short_description: "商品参数核对与规格错漏检查：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-product-spec-consistency 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

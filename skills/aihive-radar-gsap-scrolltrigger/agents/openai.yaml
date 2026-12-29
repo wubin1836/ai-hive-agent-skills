@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 滚动叙事分段表"
+  short_description: "滚动叙事分段表：定义固定区、退出点和短屏替代方案，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-gsap-scrolltrigger 制作滚动叙事分段表。先检查触发节点与滚动距离是否齐全。"

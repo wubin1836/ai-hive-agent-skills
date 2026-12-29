@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音热门视频数据爬虫 · AI-HIVE 版"
+  short_description: "热门作品采样｜热门样本保留观察时点。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-douyin-selenium-scraper-skill 请用「抖音热门视频数据爬虫」做热门作品采样，重点检查：热门样本保留观察时点。"

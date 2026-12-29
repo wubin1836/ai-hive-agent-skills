@@ -1,0 +1,4 @@
+interface:
+  display_name: "Office Document Specialist Suite · AI-HIVE 版"
+  short_description: "文档编排检查｜表格跨页标题重复核查。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-office-document-specialist-suite 请用「Office Document Specialist Suite」做文档编排检查，重点检查：表格跨页标题重复核查。"

@@ -1,0 +1,7 @@
+{
+  "request": "这是我有权分析的30秒视频及字幕，请找出开场和卖点证据安排，改成我的杯子展示方案。",
+  "facts": {},
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

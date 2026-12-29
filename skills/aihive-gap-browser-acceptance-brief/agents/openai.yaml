@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE 网页智能体任务验收"
+  short_description: "AI-HIVE 网页智能体任务验收：明确输入、操作、证据与交付范围"
+  default_prompt: "使用 $aihive-gap-browser-acceptance-brief，根据我的资料完成本次任务，并区分证据、建议和未验证部分。"

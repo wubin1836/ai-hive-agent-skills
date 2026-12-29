@@ -1,0 +1,9 @@
+{
+  "request": "示例：大码退货多集中偏小描述→核对尺码表，不直接归因物流",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

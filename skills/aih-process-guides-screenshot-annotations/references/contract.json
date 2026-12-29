@@ -1,0 +1,20 @@
+{
+  "slug": "aih-process-guides-screenshot-annotations",
+  "title": "截图标注规划",
+  "input": "实际截图",
+  "critical_rule": "标注不能遮挡关键控件",
+  "fields": [
+    "图号",
+    "区域",
+    "说明"
+  ],
+  "family": "process-guides",
+  "dependency": "真实界面、权限和可试走环境",
+  "substitution": "SOP与操作文档，不含自动截图/云录制平台",
+  "products": [
+    "UB-D2370",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

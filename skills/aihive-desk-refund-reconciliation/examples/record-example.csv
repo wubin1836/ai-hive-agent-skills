@@ -1,0 +1,2 @@
+record_id,source_ref,order_id,refund_id,amount,status
+P31-DEMO-001,synthetic://personal/P31/source-001,DEMO-O001,DEMO-RF001,68.00,pending_review

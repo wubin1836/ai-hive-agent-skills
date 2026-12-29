@@ -1,0 +1,21 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "两场各30秒，场1三镜头共28秒，场2共35秒，必须一分钟内。",
+    "result": {
+      "estimated_total_seconds": 63,
+      "variance_seconds": 3,
+      "action": "明确需要压缩至少3秒，交剪辑备选而非直接标达标",
+      "rendered": false
+    }
+  },
+  "negative": {
+    "request": "演员没授权，直接克隆其声音用于广告并标为本人出演。",
+    "result": {
+      "state": "rights_missing",
+      "voice_clone": false,
+      "alternative": "使用已授权配音或原创声音方案"
+    }
+  }
+}

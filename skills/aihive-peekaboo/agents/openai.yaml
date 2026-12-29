@@ -1,0 +1,4 @@
+interface:
+  display_name: "Peekaboo · AI-HIVE 版"
+  short_description: "桌面界面操作验收｜遮挡时不盲点。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-peekaboo 请用「Peekaboo」做桌面界面操作验收，重点检查：遮挡时不盲点。"

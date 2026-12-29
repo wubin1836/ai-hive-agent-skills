@@ -1,0 +1,4 @@
+interface:
+  display_name: "Shopify · AI-HIVE 版"
+  short_description: "商品库存与订单｜订单按变体扣减。交付：商品或订单对照表、异常原因与下一步验证"
+  default_prompt: "$aihive-shopify-commerce 请用「Shopify」做商品库存与订单，重点检查：订单按变体扣减。"

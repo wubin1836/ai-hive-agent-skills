@@ -1,0 +1,4 @@
+interface:
+  display_name: "Native Google Analytics · AI-HIVE 版"
+  short_description: "原生访问指标｜首次来源与会话来源分开。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-native-google-analytics 请用「Native Google Analytics」做原生访问指标，重点检查：首次来源与会话来源分开。"

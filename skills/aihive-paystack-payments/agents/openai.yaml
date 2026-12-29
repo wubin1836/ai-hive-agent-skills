@@ -1,0 +1,4 @@
+interface:
+  display_name: "Paystack Payments · AI-HIVE 版"
+  short_description: "支付流水对账｜清算日区别支付日。交付：逐笔勾稽、未匹配项和差额说明"
+  default_prompt: "$aihive-paystack-payments 请用「Paystack Payments」做支付流水对账，重点检查：清算日区别支付日。"

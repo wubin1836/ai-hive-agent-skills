@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 付费墙价值说明"
+  short_description: "付费墙价值说明：用当前任务说明权益差距，提供继续免费路径，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-paywalls 制作付费墙价值说明。先检查免费权益、套餐差异与使用场景是否齐全。"

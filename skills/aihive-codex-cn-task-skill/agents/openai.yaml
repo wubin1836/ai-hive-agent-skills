@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex中国实战.Skill · AI-HIVE"
+  short_description: "接手陌生项目 · 第一次改代码。交付中文任务卡、文件边界、验收命令与回报格式"
+  default_prompt: "$aihive-codex-cn-task-skill 给我一个能交给 Codex 的中文任务，让它在这个项目里安全完成第一处改动。"

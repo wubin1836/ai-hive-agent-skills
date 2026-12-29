@@ -1,0 +1,20 @@
+{
+  "slug": "aih-geo-evidence-entity-consistency",
+  "title": "品牌实体一致性",
+  "input": "官网与公开档案",
+  "critical_rule": "同名主体分开核对",
+  "fields": [
+    "实体",
+    "名称",
+    "域名",
+    "差异"
+  ],
+  "family": "geo-evidence",
+  "dependency": "真实模型回答快照、查询与采集条件",
+  "substitution": "可见度证据采样与内容审校，不是跨模型全量监测引擎",
+  "products": [
+    "UB-D5407"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

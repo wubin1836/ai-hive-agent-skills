@@ -1,0 +1,4 @@
+interface:
+  display_name: "A股择时分析 · AI-HIVE 版"
+  short_description: "历史择时表现｜复核信号生效时刻。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-stock-timing-analysis 请用「A股择时分析」做历史择时表现，重点检查：复核信号生效时刻。"

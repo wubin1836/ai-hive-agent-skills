@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号文章爬虫 · AI-HIVE 版"
+  short_description: "公开文章归档｜去掉页脚推荐文。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-wechat-article-spider 请用「微信公众号文章爬虫」做公开文章归档，重点检查：去掉页脚推荐文。"

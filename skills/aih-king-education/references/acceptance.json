@@ -1,0 +1,98 @@
+[
+  {
+    "id": "lesson-positive",
+    "mode": "lesson",
+    "kind": "positive",
+    "request": "准备课程或教案",
+    "inputs": "学段、教材、先备知识和时长",
+    "expected_artifacts": [
+      "教案及对齐矩阵",
+      "材料和评价"
+    ],
+    "expected_checks": [
+      "目标活动评价互相对应",
+      "总时间可执行"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "lesson-negative",
+    "mode": "lesson",
+    "kind": "negative",
+    "situation": "四十分钟塞六十分钟活动需取舍。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "practice-positive",
+    "mode": "practice",
+    "kind": "positive",
+    "request": "设计题目或学习检查",
+    "inputs": "目标难度、题型、知识点和使用场景",
+    "expected_artifacts": [
+      "题目与解释",
+      "答案及量规"
+    ],
+    "expected_checks": [
+      "题目无歧义且答案可核验",
+      "反馈解释错误原因"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "practice-negative",
+    "mode": "practice",
+    "kind": "negative",
+    "situation": "题干缺条件却只有一个标准答案不能通过。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "feedback-positive",
+    "mode": "feedback",
+    "kind": "positive",
+    "request": "分析错误并帮助修订",
+    "inputs": "匿名作业、量规和学习目标",
+    "expected_artifacts": [
+      "证据反馈",
+      "补救练习及复测计划"
+    ],
+    "expected_checks": [
+      "评价基于具体作答",
+      "不虚构教学效果"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "feedback-negative",
+    "mode": "feedback",
+    "kind": "negative",
+    "situation": "一次错误不能断言学生没有能力。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "review-positive",
+    "mode": "review",
+    "kind": "positive",
+    "request": "考试前或长期学习排程",
+    "inputs": "范围、错题、到期任务和可用时间",
+    "expected_artifacts": [
+      "复习计划",
+      "掌握证据与调整"
+    ],
+    "expected_checks": [
+      "每天负荷可执行",
+      "成绩改善没有被保证"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "review-negative",
+    "mode": "review",
+    "kind": "negative",
+    "situation": "没有测试记录不能宣称掌握率提升。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

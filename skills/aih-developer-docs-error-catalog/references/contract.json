@@ -1,0 +1,21 @@
+{
+  "slug": "aih-developer-docs-error-catalog",
+  "title": "错误码指南",
+  "input": "真实错误响应",
+  "critical_rule": "不得编造平台错误码",
+  "fields": [
+    "码",
+    "触发",
+    "恢复",
+    "重试"
+  ],
+  "family": "developer-docs",
+  "dependency": "实际接口定义、版本和可运行示例",
+  "substitution": "文档与示例审查，不含文档托管/在线搜索服务",
+  "products": [
+    "UB-D2581",
+    "UB-D1399"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

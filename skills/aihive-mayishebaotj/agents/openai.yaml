@@ -1,0 +1,4 @@
+interface:
+  display_name: "蚂蚁社保天津社保计算器 · AI-HIVE 版"
+  short_description: "天津社保口径｜月内变化标生效日。交付：参数出处、个人和单位分项试算、待核差额"
+  default_prompt: "$aihive-mayishebaotj 请用「蚂蚁社保天津社保计算器」做天津社保口径，重点检查：月内变化标生效日。"

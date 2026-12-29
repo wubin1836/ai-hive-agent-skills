@@ -1,0 +1,98 @@
+[
+  {
+    "id": "weekly-positive",
+    "mode": "weekly",
+    "kind": "positive",
+    "request": "定期梳理业务状态",
+    "inputs": "同周期数据、成本、退款及上期行动",
+    "expected_artifacts": [
+      "经营复盘",
+      "责任行动单"
+    ],
+    "expected_checks": [
+      "不混收入与利润",
+      "行动由证据导出"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "weekly-negative",
+    "mode": "weekly",
+    "kind": "negative",
+    "situation": "缺成本时不能给准确利润率。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "capacity-positive",
+    "mode": "capacity",
+    "kind": "positive",
+    "request": "任务过载或多人协作",
+    "inputs": "截止、依赖、工时范围与人员可用性",
+    "expected_artifacts": [
+      "任务依赖与排程",
+      "冲突及交接"
+    ],
+    "expected_checks": [
+      "总负荷不超过可用容量",
+      "不能凭计划虚构他人已接受"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "capacity-negative",
+    "mode": "capacity",
+    "kind": "negative",
+    "situation": "一天安排三天工作需要缩范围或改日期。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "sop-positive",
+    "mode": "sop",
+    "kind": "positive",
+    "request": "把重复运营任务标准化",
+    "inputs": "当前步骤、例外、权限和失败记录",
+    "expected_artifacts": [
+      "可操作SOP",
+      "异常与验收案例"
+    ],
+    "expected_checks": [
+      "新人能识别何时停止",
+      "凭据只用安全引用"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "sop-negative",
+    "mode": "sop",
+    "kind": "negative",
+    "situation": "遇身份冲突还继续操作的SOP不通过。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "improve-positive",
+    "mode": "improve",
+    "kind": "positive",
+    "request": "重复返工或服务质量下降",
+    "inputs": "事件时间线、影响、责任边界和变更",
+    "expected_artifacts": [
+      "问题复盘",
+      "改进试点与验证"
+    ],
+    "expected_checks": [
+      "措施对应可证实原因",
+      "责任分配不冒充批准"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "improve-negative",
+    "mode": "improve",
+    "kind": "negative",
+    "situation": "仅按结果责怪某人而无过程证据，需补调查。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-forms-export-dictionary",
+  "title": "表单导出字典",
+  "input": "导出表与题目版本",
+  "critical_rule": "多选值编码需有解释",
+  "fields": [
+    "字段",
+    "类型",
+    "选项",
+    "版本"
+  ],
+  "family": "forms",
+  "dependency": "真实研究问题/字段约束；上线需表单系统",
+  "substitution": "问卷与表单逻辑设计，不包含在线收集后台",
+  "products": [
+    "UB-D2106",
+    "UB-D2215"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

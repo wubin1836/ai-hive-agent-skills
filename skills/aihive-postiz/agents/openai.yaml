@@ -1,0 +1,4 @@
+interface:
+  display_name: "Postiz · AI-HIVE 版"
+  short_description: "跨平台排期｜同一渠道重复排程警告。交付：待审发布包、差异和人工确认项"
+  default_prompt: "$aihive-postiz 请用「Postiz」做跨平台排期，重点检查：同一渠道重复排程警告。"

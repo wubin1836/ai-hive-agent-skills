@@ -1,0 +1,4 @@
+interface:
+  display_name: "技能发现·Find Skills · AI-HIVE 版"
+  short_description: "按任务找可安装技能｜同名包按作者与依赖消歧。交付：候选选择表、淘汰原因与一条可操作的验收题"
+  default_prompt: "$aihive-find-skills 请用「技能发现·Find Skills」做按任务找可安装技能，重点检查：同名包按作者与依赖消歧。"

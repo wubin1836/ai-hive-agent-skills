@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-website",
+  "modes": {
+    "landing": {
+      "title": "业务落地页",
+      "outputs": {
+        "artifact-1": "网站源码与预览",
+        "artifact-2": "关键旅程检查"
+      },
+      "checks": {
+        "check-1": "主行动到真实结果或明确模拟状态",
+        "check-2": "窄屏无横向溢出且键盘可操作"
+      }
+    },
+    "portal": {
+      "title": "业务应用与门户",
+      "outputs": {
+        "artifact-1": "可运行应用",
+        "artifact-2": "权限及状态验收"
+      },
+      "checks": {
+        "check-1": "服务端阻止越权读取或修改",
+        "check-2": "数据在约定存储中可回读"
+      }
+    },
+    "migration": {
+      "title": "建站项目迁出",
+      "outputs": {
+        "artifact-1": "迁移项目与依赖图",
+        "artifact-2": "隔离运行及回退记录"
+      },
+      "checks": {
+        "check-1": "不是只有首页而缺后端",
+        "check-2": "导出和原始数据有数量或哈希对照"
+      }
+    },
+    "launch": {
+      "title": "发布准备与交接",
+      "outputs": {
+        "artifact-1": "部署包或真实部署回执",
+        "artifact-2": "运维交接"
+      },
+      "checks": {
+        "check-1": "本地预览与公网可用不混淆",
+        "check-2": "无密钥或未授权数据泄露"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

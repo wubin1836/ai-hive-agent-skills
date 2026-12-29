@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI答辩陪练助手"
+  short_description: "提供本人论文、研究方法与结果、答辩规则、薄弱处和讲稿，帮助你得到有论文出处的问题、逐轮追问与回答反馈、答非所问和证据缺口、"
+  default_prompt: "请使用 $ai-hive-thesis-defense-practice，根据我提供的材料完成任务，先说明缺少的必要条件。"

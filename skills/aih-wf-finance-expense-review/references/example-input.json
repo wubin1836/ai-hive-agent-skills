@@ -1,0 +1,9 @@
+{
+  "request": "示例：同一天两次同额交通费可能真实发生，需票据标识与行程说明",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Analysis CN | 市场分析服务 · AI-HIVE 版"
+  short_description: "市场分层分析｜明确市场规模分母。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-market-analysis-cn 请用「Market Analysis CN | 市场分析服务」做市场分层分析，重点检查：明确市场规模分母。"

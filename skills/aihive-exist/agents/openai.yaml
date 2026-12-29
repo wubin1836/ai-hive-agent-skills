@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exist · AI-HIVE 版"
+  short_description: "日常记录关联｜相关性不作健康诊断。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-exist 请用「Exist」做日常记录关联，重点检查：相关性不作健康诊断。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书审批材料预检"
+  short_description: "飞书审批材料预检：逐字段比对必填、金额单位、附件和条件分支，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-approval 制作飞书审批材料预检。先检查模板要求与脱敏申请是否齐全。"

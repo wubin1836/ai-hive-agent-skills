@@ -1,0 +1,9 @@
+{
+  "request": "示例：步行10分钟需实际路线依据，直线距离不能当步行时间",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

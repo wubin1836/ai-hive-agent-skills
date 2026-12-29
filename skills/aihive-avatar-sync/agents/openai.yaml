@@ -1,0 +1,4 @@
+interface:
+  display_name: "数字人口播 · 指物动作对齐商品特写"
+  short_description: "数字人口播，指物动作对齐商品特写：交付口播时间轴、插镜入出点和需补拍动作，区分已知时间与预估时间"
+  default_prompt: "$aihive-avatar-sync 主播说到第二个按钮，镜头却还在拍第一个，怎么修？"

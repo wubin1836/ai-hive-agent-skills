@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 积分结果验证"
+  short_description: "处理积分结果验证，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-math-reasoning-integral-check，根据我提供的被积函数与候选原函数完成积分结果验证，保留事实依据和未确定事项。"

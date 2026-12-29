@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-design-permission-dialog",
+  "status": "draft",
+  "records": [
+    {
+      "permission": null,
+      "reason": null,
+      "timing": null,
+      "deny_path": null,
+      "scope": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

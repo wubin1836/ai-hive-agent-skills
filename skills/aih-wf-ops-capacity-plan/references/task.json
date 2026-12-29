@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-ops-capacity-plan",
+  "title": "团队产能与排期情景｜AI-HIVE",
+  "short_title": "团队产能与排期情景",
+  "group": "operations",
+  "category": "项目与流程管理",
+  "type": "TEXT",
+  "description": "在需要团队产能与排期情景时使用。先扣不可用与固定支持时间，形成可审核产物与证据。输入包括人员可用时间、技能、任务估计、休假与维护负担；不自动发布或执行第三方写入。",
+  "outcome": "完成团队产能与排期情景的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "人员可用时间、技能、任务估计、休假与维护负担",
+  "dependencies": "项目真实计划、负责人确认和协作工具实际权限；本包不自动分派、发信或修改日程",
+  "steps": [
+    "先扣不可用与固定支持时间",
+    "按瓶颈技能而非总人头排期",
+    "给范围时间资源三种情景"
+  ],
+  "fields": [
+    "person_role",
+    "available",
+    "load",
+    "bottleneck",
+    "scenario"
+  ],
+  "field_schema": {
+    "person_role": "角色",
+    "available": "可用量",
+    "load": "负荷",
+    "bottleneck": "瓶颈",
+    "scenario": "情景"
+  },
+  "checks": [
+    "不把100%排满当稳健",
+    "不擅改个人日程"
+  ],
+  "negative": "10人总工时够却只有1人会关键系统→以关键技能排约束",
+  "example": "示例：开发空闲不能自动替代必须由财务审核的工作",
+  "source_line": 171,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

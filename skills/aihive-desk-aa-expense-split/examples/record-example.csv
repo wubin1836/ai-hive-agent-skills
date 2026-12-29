@@ -1,0 +1,2 @@
+record_id,source_ref,expense_id,payer_alias,amount,status
+P29-DEMO-001,synthetic://personal/P29/source-001,DEMO-EX001,示例成员A,120.00,pending_review

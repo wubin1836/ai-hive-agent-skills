@@ -1,0 +1,4 @@
+interface:
+  display_name: "novel-generator · AI-HIVE 版"
+  short_description: "爽文长篇伏笔｜主线支线分别结算。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-novel-generator 请用「novel-generator」做爽文长篇伏笔，重点检查：主线支线分别结算。"

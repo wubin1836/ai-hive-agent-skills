@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 标准版 Prime 与成本选择｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-cost-tier，先用低规格确认 8 秒镜头，再估算 45 秒最终稿与 Prime 的成本差异。"

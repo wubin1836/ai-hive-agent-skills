@@ -1,0 +1,22 @@
+{
+  "slug": "aih-literature-map-conflicting-findings",
+  "title": "相反结论对照",
+  "input": "同问题多论文",
+  "critical_rule": "先查对象指标与条件差异",
+  "fields": [
+    "结论",
+    "条件",
+    "差异",
+    "解释"
+  ],
+  "family": "literature-map",
+  "dependency": "真实论文标识和可访问元数据/全文",
+  "substitution": "文献整理与检索路线，不含完整论文数据库",
+  "products": [
+    "UB-D2091",
+    "UB-D2219",
+    "UB-D1960"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

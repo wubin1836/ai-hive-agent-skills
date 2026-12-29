@@ -1,0 +1,4 @@
+interface:
+  display_name: "蚂蚁社保南京社保计算器 · AI-HIVE 版"
+  short_description: "南京社保计算｜本地适用险种核实。交付：参数出处、个人和单位分项试算、待核差额"
+  default_prompt: "$aihive-mayishebaonj 请用「蚂蚁社保南京社保计算器」做南京社保计算，重点检查：本地适用险种核实。"

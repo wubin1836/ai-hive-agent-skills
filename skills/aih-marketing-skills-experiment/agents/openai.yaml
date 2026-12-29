@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Skills 增长实验交付"
+  short_description: "围绕 Marketing Skills 的营销能力制作一次可衡量的获客或激活实验，产出文案和指标设计。用于增长实验落地，"
+  default_prompt: "使用 $aih-marketing-skills-experiment，根据我提供的材料完成Marketing Skills 增长实验交付，区分实际结果、假设和未验证项。"

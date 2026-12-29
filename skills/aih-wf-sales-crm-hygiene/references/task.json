@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-sales-crm-hygiene",
+  "title": "CRM阶段与数据完整性整理｜AI-HIVE",
+  "short_title": "CRM阶段与数据完整性整理",
+  "group": "sales",
+  "category": "销售与CRM",
+  "type": "TEXT",
+  "description": "在需要CRM阶段与数据完整性整理时使用。检查阶段是否有对应客户行为证据，形成可审核产物与证据。输入包括授权CRM导出、阶段定义、活动日志、字段规则；不自动发布或执行第三方写入。",
+  "outcome": "完成CRM阶段与数据完整性整理的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "授权CRM导出、阶段定义、活动日志、字段规则",
+  "dependencies": "经许可的线索和公开企业资料、已批准产品与报价；不自动外联，不推断敏感个人属性",
+  "steps": [
+    "检查阶段是否有对应客户行为证据",
+    "区分缺失过期与矛盾字段",
+    "输出待确认更新而不批量改生产"
+  ],
+  "fields": [
+    "record",
+    "stage",
+    "evidence",
+    "gap",
+    "suggestion"
+  ],
+  "field_schema": {
+    "record": "记录",
+    "stage": "阶段",
+    "evidence": "证据",
+    "gap": "缺口",
+    "suggestion": "建议"
+  },
+  "checks": [
+    "不凭销售主观乐观自动升级",
+    "保护联系人信息"
+  ],
+  "negative": "三个月无回复还标谈判中→建议复核而非删客户",
+  "example": "示例：已发报价但未确认需求，阶段取决正式定义而非邮件动作本身",
+  "source_line": 162,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT 答辩 · 追问卡与备用页"
+  short_description: "PPT 答辩，追问卡与备用页：交付分钟表、追问卡、跳转索引和一句承认不足的答法"
+  default_prompt: "$aihive-ppt-defence 我只有 8 分钟汇报，哪几页应该移入备查，评委可能问什么？"

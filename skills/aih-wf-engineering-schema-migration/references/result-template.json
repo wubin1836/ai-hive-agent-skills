@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-engineering-schema-migration",
+  "status": "draft",
+  "records": [
+    {
+      "phase": null,
+      "compatibility": null,
+      "migration": null,
+      "verification": null,
+      "rollback": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

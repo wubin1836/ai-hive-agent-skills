@@ -1,0 +1,9 @@
+{
+  "request": "示例：访问100加购20支付5→同口径下20%与25%，不推断商品差",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

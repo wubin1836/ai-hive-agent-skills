@@ -1,0 +1,4 @@
+interface:
+  display_name: "Eventbrite · AI-HIVE 版"
+  short_description: "活动场次与报名｜票种容量分别核对。交付：候选时段、冲突原因和待确认日历草稿"
+  default_prompt: "$aihive-eventbrite-events 请用「Eventbrite」做活动场次与报名，重点检查：票种容量分别核对。"

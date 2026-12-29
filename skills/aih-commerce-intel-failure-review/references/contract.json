@@ -1,0 +1,22 @@
+{
+  "slug": "aih-commerce-intel-failure-review",
+  "title": "选品失败复盘",
+  "input": "真实试销数据",
+  "critical_rule": "库存成本与获客成本分列",
+  "fields": [
+    "销量",
+    "成本",
+    "退货",
+    "结论"
+  ],
+  "family": "commerce-intel",
+  "dependency": "授权商品/广告/订单数据与公开资料",
+  "substitution": "选品研究与证据分析，不含付费销量数据库",
+  "products": [
+    "UB-D047",
+    "UB-D1287",
+    "UB-D1391"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

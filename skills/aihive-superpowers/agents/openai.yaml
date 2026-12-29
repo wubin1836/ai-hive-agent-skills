@@ -1,0 +1,4 @@
+interface:
+  display_name: "Superpowers Dev Workflow · AI-HIVE 版"
+  short_description: "测试驱动迭代｜先交一个纵向切片。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-superpowers 请用「Superpowers Dev Workflow」做测试驱动迭代，重点检查：先交一个纵向切片。"

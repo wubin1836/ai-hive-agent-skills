@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI 设计 · 空白页与异常态补齐"
+  short_description: "UI 设计，空白页与异常态补齐：交付状态到文案、按钮、可访问提示、恢复校验的映射和极端样例"
+  default_prompt: "$aihive-ui-empty 数据看板表格空了，怎样让人知道该清筛选还是申请权限？"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-recruiting-work-sample",
+  "title": "面试作业设计",
+  "input": "岗位真实任务",
+  "critical_rule": "限时且不免费索取生产交付",
+  "fields": [
+    "任务",
+    "时间",
+    "量规",
+    "样例"
+  ],
+  "family": "recruiting",
+  "dependency": "去标识履历、岗位量规；排期执行另需授权日历",
+  "substitution": "招聘流程材料，不含自动聘用决定、人脸或人格推断",
+  "products": [
+    "UB-D5322",
+    "UB-D2459"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

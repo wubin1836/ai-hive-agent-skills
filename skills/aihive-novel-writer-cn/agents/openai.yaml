@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说创作框架 · AI-HIVE 版"
+  short_description: "小说世界框架｜结局与人物动机相符。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-novel-writer-cn 请用「小说创作框架」做小说世界框架，重点检查：结局与人物动机相符。"

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-research-trend-watchlist",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：连续三期需求增长且退货不升才触发人工评估，阈值标为业务选择",
+      "expect": [
+        "趋势非预测保证",
+        "不自行创建定时任务"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "单天搜索量上涨即宣告长期风口",
+      "expect": [
+        "先核事件与持续性"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

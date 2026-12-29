@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mcp Skill · AI-HIVE 版"
+  short_description: "协议工具能力｜参数必填项查工具说明。交付：参数映射、最低权限、最小验证和错误分流"
+  default_prompt: "$aihive-mcp-skill 请用「Mcp Skill」做协议工具能力，重点检查：参数必填项查工具说明。"

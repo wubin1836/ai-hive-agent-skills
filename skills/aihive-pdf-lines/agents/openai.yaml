@@ -1,0 +1,4 @@
+interface:
+  display_name: "扫描 PDF · 跨页表格还原"
+  short_description: "扫描 PDF，跨页表格还原：交付含原页定位的明细、差额和待人眼检查的截图位置"
+  default_prompt: "$aihive-pdf-lines 送货单的扫描表跨了三页，帮我合并明细并找出漏行。"

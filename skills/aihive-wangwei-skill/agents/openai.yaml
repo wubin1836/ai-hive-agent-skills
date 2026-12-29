@@ -1,0 +1,4 @@
+interface:
+  display_name: "王维.Skill · AI-HIVE"
+  short_description: "图像配文 · 只写镜头里有的。交付短句、长句、客观图像说明"
+  default_prompt: "$aihive-wangwei-skill 按照片里真实可见的东西，写一长一短两句留白文案。"

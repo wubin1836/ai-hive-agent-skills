@@ -1,0 +1,4 @@
+interface:
+  display_name: "产业链潜力股挖掘 · AI-HIVE 版"
+  short_description: "产业链公司映射｜产业关系需公告支持。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-cue-supply-chain-mining 请用「产业链潜力股挖掘」做产业链公司映射，重点检查：产业关系需公告支持。"

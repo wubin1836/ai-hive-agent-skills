@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-docs-meeting-decision-log",
+  "title": "会议决策与行动账本｜AI-HIVE",
+  "short_title": "会议决策与行动账本",
+  "group": "docs",
+  "category": "文档与知识管理",
+  "type": "TEXT",
+  "description": "在需要会议决策与行动账本时使用。区分讨论建议与已达成决定，形成可审核产物与证据。输入包括会议纪要或授权转录、参与者角色、已有任务；不自动发布或执行第三方写入。",
+  "outcome": "完成会议决策与行动账本的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "会议纪要或授权转录、参与者角色、已有任务",
+  "dependencies": "用户授权文档读取/导出；DOCX、PDF或知识库操作依赖实际可用工具，凭据独立",
+  "steps": [
+    "区分讨论建议与已达成决定",
+    "记录异议前提和决策者",
+    "行动项需负责人期限或明确缺失"
+  ],
+  "fields": [
+    "decision",
+    "authority",
+    "condition",
+    "action",
+    "due"
+  ],
+  "field_schema": {
+    "decision": "决定",
+    "authority": "确认人",
+    "condition": "前提",
+    "action": "行动",
+    "due": "期限"
+  },
+  "checks": [
+    "不得把沉默当同意",
+    "无负责人不擅指派"
+  ],
+  "negative": "有人说可以考虑上线就标已批准→保留为建议",
+  "example": "示例：下周评估并非下周上线，任务写评估而不是发布",
+  "source_line": 83,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

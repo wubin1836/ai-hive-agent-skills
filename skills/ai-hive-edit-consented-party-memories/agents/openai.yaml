@@ -1,0 +1,4 @@
+interface:
+  display_name: "聚会回忆短片助手"
+  short_description: "当用户想把朋友聚餐或成人聚会的授权照片视频整理成回忆短片时使用。先按人物同意范围、清晰度与事件顺序挑选素材，再围绕相聚、"
+  default_prompt: "请使用 $ai-hive-edit-consented-party-memories。用这些大家同意分享的聚餐素材剪一条45秒回忆片，去掉醉态和私聊，保留生日祝福。"

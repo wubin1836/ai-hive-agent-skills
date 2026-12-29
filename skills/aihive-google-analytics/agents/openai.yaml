@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Analytics · AI-HIVE 版｜网站事件归因"
+  short_description: "网站事件归因｜事件与用户不可混计。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-google-analytics 请用「Google Analytics」做网站事件归因，重点检查：事件与用户不可混计。"

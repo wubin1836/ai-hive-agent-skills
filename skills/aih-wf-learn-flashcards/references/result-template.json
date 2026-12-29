@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-learn-flashcards",
+  "status": "draft",
+  "records": [
+    {
+      "front": null,
+      "back": null,
+      "source": null,
+      "contrast": null,
+      "tag": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "本人数字分身视频助手"
+  short_description: "当用户明确希望用本人授权肖像制作数字分身口播、课程介绍或说明视频时使用。先核对用途与参考素材质量，区分形象、动作、声音各"
+  default_prompt: "请使用 $ai-hive-produce-consented-self-avatar。用我本人的授权照片和声音做一条中文课程欢迎视频，先给我10秒小样确认形象和发音。"

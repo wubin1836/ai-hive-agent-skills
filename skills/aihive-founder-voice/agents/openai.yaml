@@ -1,0 +1,4 @@
+interface:
+  display_name: "创始人朋友圈 · 语音变短帖"
+  short_description: "创始人朋友圈，语音变短帖：给出可直接审阅的短帖与三条原文锚点，写清哪些是转述，不代发"
+  default_prompt: "$aihive-founder-voice 把创始人的三段口述整理成一条有本人语气的朋友圈。"

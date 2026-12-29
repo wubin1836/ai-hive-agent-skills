@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Trello 卡片阻塞分析"
+  short_description: "Trello 卡片阻塞分析：找跨列滞留、依赖环和缺负责人卡片，列解阻顺序，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-trello 制作Trello 卡片阻塞分析。先检查看板快照、列定义与截止日期是否齐全。"

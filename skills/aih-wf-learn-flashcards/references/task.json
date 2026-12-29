@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-learn-flashcards",
+  "title": "材料转高质量记忆卡｜AI-HIVE",
+  "short_title": "材料转高质量记忆卡",
+  "group": "education",
+  "category": "教育课程与学习资源",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要材料转高质量记忆卡时使用。一张卡聚焦一个可回答问题，形成可审核产物与证据。输入包括可靠资料、考查范围、术语定义、复习目标；不自动发布或执行第三方写入。",
+  "outcome": "完成材料转高质量记忆卡的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "可靠资料、考查范围、术语定义、复习目标",
+  "dependencies": "可靠教材、学习者水平、授权内容；视频音频需实际媒体工具，不替代教师或资质认证",
+  "steps": [
+    "一张卡聚焦一个可回答问题",
+    "避免问题含糊或答案过长",
+    "为易混概念做对比卡并留出处"
+  ],
+  "fields": [
+    "front",
+    "back",
+    "source",
+    "contrast",
+    "tag"
+  ],
+  "field_schema": {
+    "front": "问题",
+    "back": "答案",
+    "source": "出处",
+    "contrast": "易混",
+    "tag": "主题"
+  },
+  "checks": [
+    "不能用记忆卡替代复杂技能训练",
+    "答案不臆造"
+  ],
+  "negative": "卡片问介绍全部营销理论→拆为明确问题",
+  "example": "示例：问留存率分母是什么需带具体口径，不能给跨定义通用答案",
+  "source_line": 198,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Pdf Extract · AI-HIVE 版｜文档结构提取"
+  short_description: "文档结构提取｜重复页眉不入正文。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-pdf-extract 请用「Pdf Extract」做文档结构提取，重点检查：重复页眉不入正文。"

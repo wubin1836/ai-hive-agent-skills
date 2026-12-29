@@ -1,0 +1,4 @@
+interface:
+  display_name: "行业研报：口径对齐与竞争证据"
+  short_description: "对齐市场定义、统计时间与竞争证据，交付带来源的行业研究与验证计划"
+  default_prompt: "请用 $aih-market-industry-evidence 研究指定行业，区分事实、估算和待验证机会。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 邮件往来回复包"
+  short_description: "邮件往来回复包：按最后一封未答问题组织答复，单列需内审数字和附件，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-imap-smtp-email 制作邮件往来回复包。先检查去标识邮件链与可承诺事项是否齐全。"

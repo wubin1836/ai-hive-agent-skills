@@ -1,0 +1,9 @@
+{
+  "request": "示例：配置键改名需给旧新映射和兼容期，不能只写体验优化",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

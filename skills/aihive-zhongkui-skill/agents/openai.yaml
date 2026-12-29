@@ -1,0 +1,4 @@
+interface:
+  display_name: "钟馗.skill · AI-HIVE 版"
+  short_description: "技能来源与权限｜检查来源与修改版本。交付：证据位置、必要性、风险分级及复核动作"
+  default_prompt: "$aihive-zhongkui-skill 请用「钟馗.skill」做技能来源与权限，重点检查：检查来源与修改版本。"

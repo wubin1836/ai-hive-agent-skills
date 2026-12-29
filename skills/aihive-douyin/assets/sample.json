@@ -1,0 +1,27 @@
+{
+  "window": 24,
+  "platforms": [
+    {
+      "name": "甲平台",
+      "hours": 24,
+      "organic": true,
+      "baseline": [
+        100,
+        200,
+        300
+      ],
+      "target": 400
+    },
+    {
+      "name": "乙平台",
+      "hours": 24,
+      "organic": true,
+      "baseline": [
+        20,
+        40,
+        60
+      ],
+      "target": 120
+    }
+  ]
+}

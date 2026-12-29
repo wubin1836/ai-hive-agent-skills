@@ -1,0 +1,4 @@
+interface:
+  display_name: "23策略股票分析技能 · AI-HIVE 版"
+  short_description: "多策略历史对照｜策略基准保持一致。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-stock-analysis-23 请用「23策略股票分析技能」做多策略历史对照，重点检查：策略基准保持一致。"

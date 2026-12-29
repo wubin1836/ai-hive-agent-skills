@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信QQ自动发消息 · AI-HIVE 版"
+  short_description: "多端消息预览｜群发前逐一确认。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-wechat-qq-sender 请用「微信QQ自动发消息」做多端消息预览，重点检查：群发前逐一确认。"

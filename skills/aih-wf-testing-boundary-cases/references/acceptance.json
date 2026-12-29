@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-testing-boundary-cases",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：允许1至10，需测0、1、10、11且预期明确",
+      "expect": [
+        "断言来自契约不是当前错误实现",
+        "未执行标未运行"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只有正数例子却称输入全部覆盖",
+      "expect": [
+        "补空负数类型错与上限"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

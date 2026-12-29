@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 空值分支回归"
+  short_description: "处理空值分支回归，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-code-review-null-branches，根据我提供的改动函数与调用者完成空值分支回归，保留事实依据和未确定事项。"

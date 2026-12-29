@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票价值投资分析助手 · AI-HIVE 版"
+  short_description: "盈利质量比较｜区分经常与非经常损益。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-stock-value-invest 请用「股票价值投资分析助手」做盈利质量比较，重点检查：区分经常与非经常损益。"

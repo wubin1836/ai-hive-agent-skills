@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mcp Integration · AI-HIVE 版"
+  short_description: "工具接入验证｜能列工具不等于能写入。交付：参数映射、最低权限、最小验证和错误分流"
+  default_prompt: "$aihive-openclaw-mcp-plugin 请用「Mcp Integration」做工具接入验证，重点检查：能列工具不等于能写入。"

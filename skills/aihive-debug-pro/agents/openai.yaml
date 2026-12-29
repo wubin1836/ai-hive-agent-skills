@@ -1,0 +1,4 @@
+interface:
+  display_name: "Debug Pro · AI-HIVE 版"
+  short_description: "报错最小复现｜标记堆栈首个项目行。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-debug-pro 请用「Debug Pro」做报错最小复现，重点检查：标记堆栈首个项目行。"

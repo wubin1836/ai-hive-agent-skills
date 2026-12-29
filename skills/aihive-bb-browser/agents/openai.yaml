@@ -1,0 +1,4 @@
+interface:
+  display_name: "bb-browser · AI-HIVE 版"
+  short_description: "浏览器状态检查｜只用当前已许可会话。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-bb-browser 请用「bb-browser」做浏览器状态检查，重点检查：只用当前已许可会话。"

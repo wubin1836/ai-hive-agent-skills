@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-crossborder-label-checklist",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：电气产品适用要求不确定→保留待核而非套食品标签清单",
+      "expect": [
+        "只是资料检查非合规认证",
+        "法律结论必须专业复核"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "没有检测报告但要求贴合规标",
+      "expect": [
+        "停止该建议"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

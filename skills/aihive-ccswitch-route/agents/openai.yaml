@@ -1,0 +1,4 @@
+interface:
+  display_name: "CC Switch 切换成功但请求仍走旧线路"
+  short_description: "AI-HIVE · 返回声明线路、运行线路、证据强度和可恢复动作。客户端接入"
+  default_prompt: "$aihive-ccswitch-route CC Switch 显示已切换，客户端为什么还在用原供应商？"

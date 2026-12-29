@@ -1,0 +1,4 @@
+interface:
+  display_name: "Market Research Agent · AI-HIVE 版"
+  short_description: "行业调研框架｜区分需求人数和付费人群。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-market-research-agent 请用「Market Research Agent」做行业调研框架，重点检查：区分需求人数和付费人群。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Github · AI-HIVE 版｜核对仓库议题和拉取请求"
+  short_description: "核对仓库议题和拉取请求｜比较议题引用与实际合并提交。交付：差异摘要、阻断项和建议的验证顺序"
+  default_prompt: "$aihive-github 请用「Github」做核对仓库议题和拉取请求，重点检查：比较议题引用与实际合并提交。"

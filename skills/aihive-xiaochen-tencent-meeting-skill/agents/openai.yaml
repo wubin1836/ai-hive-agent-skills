@@ -1,0 +1,4 @@
+interface:
+  display_name: "会议纪要助手 · AI-HIVE 版"
+  short_description: "纪要责任归属｜行动项指向原发言。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-xiaochen-tencent-meeting-skill 请用「会议纪要助手」做纪要责任归属，重点检查：行动项指向原发言。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "高情商回复 · AI-HIVE 版"
+  short_description: "难答消息措辞｜不替对方判断动机。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-self-higheq 请用「高情商回复」做难答消息措辞，重点检查：不替对方判断动机。"

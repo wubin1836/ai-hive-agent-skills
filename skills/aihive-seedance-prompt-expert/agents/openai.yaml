@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seedance 2.0 提示词专家 · AI-HIVE 版"
+  short_description: "分镜到视频模型提示词｜镜头结束姿态接上下镜起点。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-seedance-prompt-expert 请用「Seedance 2.0 提示词专家」做分镜到视频模型提示词，重点检查：镜头结束姿态接上下镜起点。"

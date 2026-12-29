@@ -1,0 +1,22 @@
+{
+  "slug": "aih-support-knowledge-gap-queue",
+  "title": "客服知识缺口队列",
+  "input": "未解决问题记录",
+  "critical_rule": "先去重再按真实频次排序",
+  "fields": [
+    "问题",
+    "频次",
+    "证据",
+    "负责人"
+  ],
+  "family": "support-knowledge",
+  "dependency": "真实版本化文档、问题及权限",
+  "substitution": "知识整理与评测，不内置托管客服机器人",
+  "products": [
+    "UB-D1313",
+    "UB-D3326",
+    "UB-D3945"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

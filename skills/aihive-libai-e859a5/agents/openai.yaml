@@ -1,0 +1,4 @@
+interface:
+  display_name: "libai-skill · 李白逐句校对 · AI-HIVE 版"
+  short_description: "逐句对照改稿｜标出每句修改理由。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-libai-e859a5 请用「libai-skill · 李白逐句校对」做逐句对照改稿，重点检查：标出每句修改理由。"

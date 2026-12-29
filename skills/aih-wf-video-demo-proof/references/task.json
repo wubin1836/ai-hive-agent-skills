@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-video-demo-proof",
+  "title": "产品演示实拍证据脚本｜AI-HIVE",
+  "short_title": "产品演示实拍证据脚本",
+  "group": "video",
+  "category": "短视频与分镜",
+  "type": "TEXT；可选 VIDEO",
+  "description": "在需要产品演示实拍证据脚本时使用。把卖点转为可观察动作，形成可审核产物与证据。输入包括产品说明、可验证功能、测试条件、演示器材；不自动发布或执行第三方写入。",
+  "outcome": "完成产品演示实拍证据脚本的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "产品说明、可验证功能、测试条件、演示器材",
+  "dependencies": "本地播放器/时间码转录；成片另需实际剪辑器、合法音轨和媒体生成权限",
+  "steps": [
+    "把卖点转为可观察动作",
+    "设计前后或对照时保持其他条件一致",
+    "区分实拍记录、主观感受和待测项"
+  ],
+  "fields": [
+    "claim",
+    "setup",
+    "action",
+    "observable",
+    "limits"
+  ],
+  "field_schema": {
+    "claim": "功能主张",
+    "setup": "测试条件",
+    "action": "演示动作",
+    "observable": "可见结果",
+    "limits": "适用边界"
+  },
+  "checks": [
+    "结果不得超出实际试验条件",
+    "失败也保留记录"
+  ],
+  "negative": "没有测试就写比竞品快十倍→改为待测试假设",
+  "example": "示例：演示磁吸支架需注明手机重量与平面材质→脚本包含条件展示镜头",
+  "source_line": 8,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

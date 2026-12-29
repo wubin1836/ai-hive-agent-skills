@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nanonets OCR · AI-HIVE 版"
+  short_description: "票据文字提取｜数字分隔符按地区还原。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-docstrange 请用「Nanonets OCR」做票据文字提取，重点检查：数字分隔符按地区还原。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "通讯录搬家与重复联系人合并"
+  short_description: "通讯录搬家与重复联系人合并：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-contact-migration 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

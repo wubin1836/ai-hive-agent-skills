@@ -1,0 +1,22 @@
+{
+  "slug": "aih-fiction-craft-clue-payoff",
+  "title": "悬念线索布置",
+  "input": "故事真相与章节",
+  "critical_rule": "线索可回看解释而非临时补丁",
+  "fields": [
+    "线索",
+    "出现",
+    "误读",
+    "回收"
+  ],
+  "family": "fiction-craft",
+  "dependency": "原创/授权章节和设定",
+  "substitution": "原创叙事辅助，不复制第三方长篇文本",
+  "products": [
+    "UB-D2138",
+    "UB-D1971",
+    "UB-D2231"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

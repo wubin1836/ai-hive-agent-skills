@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-size-guide",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：胸围为平铺宽50cm→明确需乘二且不要误称身体胸围",
+      "expect": [
+        "尺寸换算可复算",
+        "缺尺寸不得补猜"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只有身高就保证合身",
+      "expect": [
+        "询问围度版型偏好或给不确定区间"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

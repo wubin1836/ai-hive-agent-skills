@@ -1,0 +1,9 @@
+{
+  "request": "示例：--out指向已有文件应默认拒绝，覆盖需要显式选择",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

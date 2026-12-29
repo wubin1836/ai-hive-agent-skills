@@ -1,0 +1,21 @@
+{
+  "slug": "aih-developer-docs-version-migration",
+  "title": "版本迁移说明",
+  "input": "旧新API差异",
+  "critical_rule": "删除项必须给调用者影响",
+  "fields": [
+    "变更",
+    "影响",
+    "迁移",
+    "回退"
+  ],
+  "family": "developer-docs",
+  "dependency": "实际接口定义、版本和可运行示例",
+  "substitution": "文档与示例审查，不含文档托管/在线搜索服务",
+  "products": [
+    "UB-D2581",
+    "UB-D1399"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

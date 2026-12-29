@@ -1,0 +1,4 @@
+interface:
+  display_name: "Firecrawl Search · AI-HIVE 版"
+  short_description: "网页正文提取｜过滤导航和侧栏。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-firecrawl-search 请用「Firecrawl Search」做网页正文提取，重点检查：过滤导航和侧栏。"

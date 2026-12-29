@@ -1,0 +1,4 @@
+interface:
+  display_name: "WorkBuddy 用可灵做商品图转视频"
+  short_description: "AI-HIVE · 给出可粘贴的动效提示、参数核对表和三帧验收卡；受理不等于出片。办公与电商"
+  default_prompt: "$aihive-workbuddy-video 在 WorkBuddy 里把一张首饰图做成可灵短视频，别把吊坠变形。"

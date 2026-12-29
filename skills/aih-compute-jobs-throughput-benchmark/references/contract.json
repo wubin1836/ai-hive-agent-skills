@@ -1,0 +1,22 @@
+{
+  "slug": "aih-compute-jobs-throughput-benchmark",
+  "title": "推理吞吐基准",
+  "input": "固定输入与版本",
+  "critical_rule": "比较时保持质量设置一致",
+  "fields": [
+    "配置",
+    "延迟",
+    "吞吐",
+    "环境"
+  ],
+  "family": "compute-jobs",
+  "dependency": "实际脚本、镜像、日志；执行需用户已有算力",
+  "substitution": "作业设计和日志分析，不含GPU租赁/模型权重",
+  "products": [
+    "UB-D2156",
+    "UB-D1382",
+    "UB-D2125"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

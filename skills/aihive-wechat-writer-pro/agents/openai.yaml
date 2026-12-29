@@ -1,0 +1,4 @@
+interface:
+  display_name: "公众号爆款写作台 · AI-HIVE 版"
+  short_description: "微信选题到草稿｜受众痛点接具体案例。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-wechat-writer-pro 请用「公众号爆款写作台」做微信选题到草稿，重点检查：受众痛点接具体案例。"

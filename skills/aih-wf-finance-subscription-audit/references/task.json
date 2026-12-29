@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-finance-subscription-audit",
+  "title": "软件订阅用量与续费盘点｜AI-HIVE",
+  "short_title": "软件订阅用量与续费盘点",
+  "group": "finance-ops",
+  "category": "财务与经营分析",
+  "type": "TEXT",
+  "description": "在需要软件订阅用量与续费盘点时使用。统一账户与重复订阅映射，形成可审核产物与证据。输入包括已授权账单、席位、实际使用、合同续费条款；不自动发布或执行第三方写入。",
+  "outcome": "完成软件订阅用量与续费盘点的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "已授权账单、席位、实际使用、合同续费条款",
+  "dependencies": "经授权的脱敏经营数据与精确计算工具；仅管理分析，不作投资、税务、审计或法律专业结论",
+  "steps": [
+    "统一账户与重复订阅映射",
+    "区分低使用和关键备用系统",
+    "按续费窗口给保留降配取消候选"
+  ],
+  "fields": [
+    "service",
+    "cost",
+    "usage",
+    "renewal",
+    "recommendation"
+  ],
+  "field_schema": {
+    "service": "服务",
+    "cost": "费用",
+    "usage": "用量",
+    "renewal": "续费",
+    "recommendation": "建议"
+  },
+  "checks": [
+    "不自动取消",
+    "低频不等于无价值"
+  ],
+  "negative": "灾备工具低使用就删订阅→先评估业务连续性",
+  "example": "示例：闲置席位可建议回收，但需核合同最低席位和实际负责人",
+  "source_line": 206,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

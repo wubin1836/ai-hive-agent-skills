@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI歌词创作助手"
+  short_description: "提供主题、情绪、语言、段落要求，可选获授权旋律或每句字数，帮助你得到原创主歌、副歌、桥段歌词，押韵与字数版本；有可靠旋律节"
+  default_prompt: "请使用 $ai-hive-lyrics-writing，根据我提供的材料完成任务，先说明缺少的必要条件。"

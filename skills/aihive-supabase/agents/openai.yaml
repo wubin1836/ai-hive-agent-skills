@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supabase · AI-HIVE 版"
+  short_description: "数据库服务配置｜只查脱敏配置。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-supabase 请用「Supabase」做数据库服务配置，重点检查：只查脱敏配置。"

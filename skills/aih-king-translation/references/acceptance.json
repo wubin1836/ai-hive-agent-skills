@@ -1,0 +1,98 @@
+[
+  {
+    "id": "text-positive",
+    "mode": "text",
+    "kind": "positive",
+    "request": "翻译文档、邮件或产品内容",
+    "inputs": "源版本、目标locale、术语优先级和语气",
+    "expected_artifacts": [
+      "译文与对照",
+      "术语及待确认项"
+    ],
+    "expected_checks": [
+      "事实和立场不漂移",
+      "语言地区明确"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "text-negative",
+    "mode": "text",
+    "kind": "negative",
+    "situation": "退款条件不能为了自然表达被改成无条件退款。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "software-positive",
+    "mode": "software",
+    "kind": "positive",
+    "request": "处理JSON/ICU等键值资源",
+    "inputs": "稳定键、截图、框架与长度约束",
+    "expected_artifacts": [
+      "本地化资源",
+      "解析及界面检查"
+    ],
+    "expected_checks": [
+      "占位符不丢失或改名",
+      "复杂语法由实际解析器验证"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "software-negative",
+    "mode": "software",
+    "kind": "negative",
+    "situation": "译文通顺但删除{name}会破坏产品行为。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "subtitles-positive",
+    "mode": "subtitles",
+    "kind": "positive",
+    "request": "翻译带时间轴的字幕",
+    "inputs": "原音/视频、字幕、目标语言与阅读限制",
+    "expected_artifacts": [
+      "实际字幕文件",
+      "时间与语义核验"
+    ],
+    "expected_checks": [
+      "字幕无负时长或意外重叠",
+      "对应最终视频版本"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "subtitles-negative",
+    "mode": "subtitles",
+    "kind": "negative",
+    "situation": "只翻译文本但不校准时间轴不算字幕交付完成。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "release-positive",
+    "mode": "release",
+    "kind": "positive",
+    "request": "交文档或管理增量翻译",
+    "inputs": "旧新源文、译文、目标格式与审核范围",
+    "expected_artifacts": [
+      "多语交付文件",
+      "版本与渲染报告"
+    ],
+    "expected_checks": [
+      "旧译文不会覆盖新源变化",
+      "未冒充认证或专业批准"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "release-negative",
+    "mode": "release",
+    "kind": "negative",
+    "situation": "PDF文字被裁切即使源稿完整也不能验收。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

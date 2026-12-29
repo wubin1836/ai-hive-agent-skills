@@ -1,0 +1,4 @@
+interface:
+  display_name: "NPC角色对白资产助手"
+  short_description: "当用户要为原创游戏角色准备NPC对白、状态触发台词或授权语音素材时使用。依据角色设定、玩家进度与状态机编写招呼、任务提示"
+  default_prompt: "请使用 $ai-hive-author-npc-dialogue-assets。为我的原创铁匠NPC写30句任务对白，按未接任务、进行中和完成三种状态触发，暂不配音。"

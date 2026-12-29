@@ -1,0 +1,4 @@
+interface:
+  display_name: "腾讯会议 · 同一场会三种简报"
+  short_description: "腾讯会议，同一场会三种简报：交付三段可复制简报与不外发事项"
+  default_prompt: "$aihive-brief-by-role 把这份腾讯会议导出稿分成老板、执行、客户三版。"

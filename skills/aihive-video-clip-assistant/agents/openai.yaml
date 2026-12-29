@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频自动剪辑助手 · AI-HIVE 版"
+  short_description: "自动切点复查｜音节中间不切割。交付：编辑决策表、输出设置与播放复验"
+  default_prompt: "$aihive-video-clip-assistant 请用「视频自动剪辑助手」做自动切点复查，重点检查：音节中间不切割。"

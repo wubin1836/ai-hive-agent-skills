@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-crossborder-shipping-copy",
+  "title": "国际物流说明",
+  "decision": "发货地、处理时长与运输预计分开；清关和税费责任须商家确认。",
+  "group": "crossborder",
+  "category": "跨境商品本地化",
+  "inputs": "目标市场、商品事实、语言、价格单位和现有素材",
+  "workflow": "建立术语与计量口径；本地化表达；核市场要求官方来源；交待审版本",
+  "mode": "TEXT",
+  "dependencies": "官方渠道规则、译文审核及店铺权限另行提供",
+  "outputs": "目标市场版本；术语/单位对照；规格一致性检查；官方规则来源与待核项",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：发货地、处理时长与运输预计分开；清关和税费责任须商家确认。",
+    "negative": "若无法证明“发货地、处理时长与运输预计分开；清关和税费责任须商家确认。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

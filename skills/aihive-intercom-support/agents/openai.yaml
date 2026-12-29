@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intercom · AI-HIVE 版"
+  short_description: "客户对话意图｜会话结束不代表满意。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-intercom-support 请用「Intercom」做客户对话意图，重点检查：会话结束不代表满意。"

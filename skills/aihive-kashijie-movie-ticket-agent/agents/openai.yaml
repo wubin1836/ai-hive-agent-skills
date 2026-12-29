@@ -1,0 +1,4 @@
+interface:
+  display_name: "卡世界电影票代理.skill · AI-HIVE 版"
+  short_description: "场次票档与代理结算核价｜区分票面价与取票服务费。交付：可比报价表、关键时间和待确认的附加费"
+  default_prompt: "$aihive-kashijie-movie-ticket-agent 请用「卡世界电影票代理.skill」做场次票档与代理结算核价，重点检查：区分票面价与取票服务费。"

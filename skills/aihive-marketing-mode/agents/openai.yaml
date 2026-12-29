@@ -1,0 +1,4 @@
+interface:
+  display_name: "Marketing Mode · AI-HIVE 版"
+  short_description: "定位转化流程薄弱环节｜写出渠道承诺在落地页的兑现位置。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-marketing-mode 请用「Marketing Mode」做定位转化流程薄弱环节，重点检查：写出渠道承诺在落地页的兑现位置。"

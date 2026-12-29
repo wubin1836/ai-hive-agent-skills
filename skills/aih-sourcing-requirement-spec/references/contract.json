@@ -1,0 +1,20 @@
+{
+  "slug": "aih-sourcing-requirement-spec",
+  "title": "采购规格澄清",
+  "input": "模糊采购描述",
+  "critical_rule": "把形容词改成可测条件",
+  "fields": [
+    "需求",
+    "指标",
+    "容差",
+    "未知"
+  ],
+  "family": "sourcing",
+  "dependency": "真实规格、报价与供应商材料",
+  "substitution": "采购文件与报价比较，不提供供应商库存或采购代执行",
+  "products": [
+    "UB-D1133"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

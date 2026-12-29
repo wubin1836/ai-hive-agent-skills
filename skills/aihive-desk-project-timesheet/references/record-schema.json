@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "工时归集与项目填报差异：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "employee_id",
+    "project_id",
+    "work_date",
+    "reported_hours",
+    "source_ref"
+  ]
+}

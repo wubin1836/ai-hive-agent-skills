@@ -1,0 +1,9 @@
+{
+  "request": "示例：节省两小时为客户估算→注明自述估算且保留测量方法缺口",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

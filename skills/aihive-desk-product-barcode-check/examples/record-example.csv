@@ -1,0 +1,2 @@
+record_id,source_ref,sku,barcode_text,check_status
+DEMO-S38-001,DEMO:用户授权材料示例/S38#第1条,DEMO-SKU-01,DEMO-NOT-A-REAL-BARCODE,示例未解码

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI虚拟偶像日更Vlog助手"
+  short_description: "用于持续制作自有虚拟偶像的日更生活视频，并管理人物与事件连续性。读取历史作品和角色资料，建立生活日历、服装道具状态及重复"
+  default_prompt: "请使用 $ai-hive-produce-virtual-idol-vlogs。根据我这十条虚拟偶像旧视频做未来七天日更包，避免重复逛咖啡店，并保持衣服和事件连续。"

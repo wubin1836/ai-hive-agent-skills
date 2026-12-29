@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-research-pricing-compare",
+  "status": "draft",
+  "records": [
+    {
+      "plan": null,
+      "included": null,
+      "scenario_cost": null,
+      "renewal": null,
+      "checked_at": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

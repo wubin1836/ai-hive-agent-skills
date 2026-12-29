@@ -1,0 +1,4 @@
+interface:
+  display_name: "蚂蚁社保北京公积金计算器 · AI-HIVE 版"
+  short_description: "北京公积金缴额｜区分双方合计与个人。交付：参数出处、个人和单位分项试算、待核差额"
+  default_prompt: "$aihive-mayishebaobjgjj 请用「蚂蚁社保北京公积金计算器」做北京公积金缴额，重点检查：区分双方合计与个人。"

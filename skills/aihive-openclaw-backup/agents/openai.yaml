@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw Backup · AI-HIVE 版"
+  short_description: "备份覆盖与恢复演练｜恢复演练用隔离副本。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-openclaw-backup 请用「OpenClaw Backup」做备份覆盖与恢复演练，重点检查：恢复演练用隔离副本。"

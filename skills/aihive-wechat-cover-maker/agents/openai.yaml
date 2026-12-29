@@ -1,0 +1,4 @@
+interface:
+  display_name: "公众号封面·爆款封面与首图生成器 · AI-HIVE 版"
+  short_description: "公众号首图安全区｜多比例检查标题安全区。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-wechat-cover-maker 请用「公众号封面·爆款封面与首图生成器」做公众号首图安全区，重点检查：多比例检查标题安全区。"

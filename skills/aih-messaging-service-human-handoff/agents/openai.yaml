@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 人工转接摘要"
+  short_description: "处理人工转接摘要，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-messaging-service-human-handoff，根据我提供的授权会话与问题完成人工转接摘要，保留事实依据和未确定事项。"

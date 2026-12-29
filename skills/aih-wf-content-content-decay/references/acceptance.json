@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-content-content-decay",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：2024版本按钮已改名→截图或官方文档核对后更新操作",
+      "expect": [
+        "不能只改发布日期冒充更新",
+        "无法核实则标待核"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "旧教程接口已不存在却只替换年份",
+      "expect": [
+        "重写对应步骤并标不可用段"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

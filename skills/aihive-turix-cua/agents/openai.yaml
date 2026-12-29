@@ -1,0 +1,4 @@
+interface:
+  display_name: "TuriX Computer Use · AI-HIVE 版"
+  short_description: "桌面控件回放｜窗口焦点变化时暂停。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-turix-cua 请用「TuriX Computer Use」做桌面控件回放，重点检查：窗口焦点变化时暂停。"

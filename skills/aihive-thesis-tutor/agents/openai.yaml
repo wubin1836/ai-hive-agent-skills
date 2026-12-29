@@ -1,0 +1,4 @@
+interface:
+  display_name: "Thesis Tutor — 论文写作全流程AI导师 · AI-HIVE 版"
+  short_description: "论文章节辅导｜引文落到具体论点。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-thesis-tutor 请用「Thesis Tutor — 论文写作全流程AI导师」做论文章节辅导，重点检查：引文落到具体论点。"

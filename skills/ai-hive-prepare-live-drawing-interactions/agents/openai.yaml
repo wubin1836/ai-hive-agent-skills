@@ -1,0 +1,4 @@
+interface:
+  display_name: "你画我猜直播互动助手"
+  short_description: "当主播要为你画我猜直播准备题库、画面叠加和揭晓环节时使用。根据直播节奏规划看题、作画、收集答案与公布结果，制作本地可预览"
+  default_prompt: "请使用 $ai-hive-prepare-live-drawing-interactions。给我的画画直播做10轮题目和透明倒计时叠加层，先手动读评论，不要帮我连接平台或开播。"

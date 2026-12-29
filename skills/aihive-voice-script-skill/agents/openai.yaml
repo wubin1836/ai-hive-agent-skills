@@ -1,0 +1,4 @@
+interface:
+  display_name: "口播文案大师.Skill · AI-HIVE"
+  short_description: "对镜头说话 · 开口就让人听懂。交付口播稿、试读计时表和删句顺序"
+  default_prompt: "$aihive-voice-script-skill 把这篇文章改成一分钟能讲清楚的口播稿，标出可剪的句子。"

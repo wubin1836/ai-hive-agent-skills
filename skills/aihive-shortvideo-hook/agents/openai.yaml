@@ -1,0 +1,4 @@
+interface:
+  display_name: "短视频黄金 3 秒钩子生成器 · AI-HIVE 版"
+  short_description: "三秒开场｜第三秒前必须出现承诺。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-shortvideo-hook 请用「短视频黄金 3 秒钩子生成器」做三秒开场，重点检查：第三秒前必须出现承诺。"

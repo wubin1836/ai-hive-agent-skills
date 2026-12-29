@@ -1,0 +1,22 @@
+{
+  "slug": "aih-lifecycle-incrementality",
+  "title": "生命周期增量试验",
+  "input": "随机留出组方案",
+  "critical_rule": "比较同期基线而非前后裸增长",
+  "fields": [
+    "组别",
+    "口径",
+    "窗口",
+    "限制"
+  ],
+  "family": "lifecycle",
+  "dependency": "脱敏订单/事件和许可记录；在线事件接入另配",
+  "substitution": "离线规则、草稿与分析，不含实际营销编排运行时",
+  "products": [
+    "UB-D1979",
+    "UB-D5431",
+    "UB-D1955"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

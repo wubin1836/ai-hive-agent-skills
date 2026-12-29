@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-recruiting",
+  "modes": {
+    "role": {
+      "title": "岗位与JD",
+      "outputs": {
+        "artifact-1": "岗位合同与JD",
+        "artifact-2": "能力量规"
+      },
+      "checks": {
+        "check-1": "要求与真实工作相关",
+        "check-2": "未批准福利不对外承诺"
+      }
+    },
+    "evidence": {
+      "title": "候选材料整理",
+      "outputs": {
+        "artifact-1": "岗位证据卡",
+        "artifact-2": "待核实问题"
+      },
+      "checks": {
+        "check-1": "每项评价有资料位置",
+        "check-2": "不以敏感属性或背景光环排名"
+      }
+    },
+    "interview": {
+      "title": "结构化面试",
+      "outputs": {
+        "artifact-1": "面试题与锚点",
+        "artifact-2": "回答证据及复核"
+      },
+      "checks": {
+        "check-1": "候选人比较遵循相同标准",
+        "check-2": "评价可以解释与纠正"
+      }
+    },
+    "process": {
+      "title": "招聘流程复盘",
+      "outputs": {
+        "artifact-1": "招聘漏斗复盘",
+        "artifact-2": "流程改进与草稿"
+      },
+      "checks": {
+        "check-1": "时间及分母一致",
+        "check-2": "外部通知仍在授权边界内"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

@@ -1,0 +1,100 @@
+[
+  {
+    "id": "feature-positive",
+    "mode": "feature",
+    "kind": "positive",
+    "request": "新增功能或从零实现明确的小应用",
+    "inputs": "用户目标；现有入口与技术栈；可改目录；目标环境；原有测试状态",
+    "expected_artifacts": [
+      "实现源码与差异",
+      "运行及回归记录"
+    ],
+    "expected_checks": [
+      "目标入口可实际完成业务并回读结果",
+      "原有失败与本次回归分别记录"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "feature-negative",
+    "mode": "feature",
+    "kind": "negative",
+    "situation": "页面能打开但数据刷新即丢失：不能把前端演示算完整功能。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "debug-positive",
+    "mode": "debug",
+    "kind": "positive",
+    "request": "有错误日志、异常行为或生产事故线索",
+    "inputs": "失败请求或用例；时间与版本；日志片段；允许修改范围",
+    "expected_artifacts": [
+      "根因与证据链",
+      "修复差异或诊断结论",
+      "复现及回归记录"
+    ],
+    "expected_checks": [
+      "原始触发条件的前后行为可比较",
+      "没有通过吞异常或删断言伪装修复"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "debug-negative",
+    "mode": "debug",
+    "kind": "negative",
+    "situation": "日志时区不一致导致关联错位：先校正时间，不凭同名错误断定根因。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "refactor-positive",
+    "mode": "refactor",
+    "kind": "positive",
+    "request": "要求降低复杂度、迁移模块或提速",
+    "inputs": "行为合同；调用者；性能基线；兼容范围和数据规模",
+    "expected_artifacts": [
+      "兼容矩阵与代码差异",
+      "同口径前后比较"
+    ],
+    "expected_checks": [
+      "旧调用者与边界数据仍满足行为合同",
+      "性能提升不是减少数据或校验所得"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "refactor-negative",
+    "mode": "refactor",
+    "kind": "negative",
+    "situation": "只对热缓存测新版、冷启动测旧版：拒绝作提速结论。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "release-positive",
+    "mode": "release",
+    "kind": "positive",
+    "request": "需要收尾、换人接手或上线前检查",
+    "inputs": "目标版本；构建产物；配置引用；部署目标与授权",
+    "expected_artifacts": [
+      "可接续交接包",
+      "构建及环境证据",
+      "发布与回退说明"
+    ],
+    "expected_checks": [
+      "接手者能凭记录重现启动过程",
+      "发布、测试通过、设备验收没有混写"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "release-negative",
+    "mode": "release",
+    "kind": "negative",
+    "situation": "没有 SDK 或设备：记录待验，不宣称 iOS/鸿蒙全平台通过。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

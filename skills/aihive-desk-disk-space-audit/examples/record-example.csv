@@ -1,0 +1,2 @@
+record_id,source_ref,candidate_path,allocated_bytes,status
+P41-DEMO-001,synthetic://personal/P41/source-001,示例下载目录/安装包.zip,104857600,pending_review

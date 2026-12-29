@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self Reflection · AI-HIVE 版"
+  short_description: "一次任务复盘｜列出当时可见信息。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-self-reflection 请用「Self Reflection」做一次任务复盘，重点检查：列出当时可见信息。"

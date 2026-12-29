@@ -1,0 +1,4 @@
+interface:
+  display_name: "商业分析 · AI-HIVE 版"
+  short_description: "经营问题拆解｜指标异常需复算。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-business-analyst 请用「商业分析」做经营问题拆解，重点检查：指标异常需复算。"

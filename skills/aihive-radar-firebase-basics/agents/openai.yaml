@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Firebase 项目初始化地图"
+  short_description: "Firebase 项目初始化地图：区分本地模拟、测试项目与真实项目，列所需服务，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-firebase-basics 制作Firebase 项目初始化地图。先检查应用类型和模块需求是否齐全。"

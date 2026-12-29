@@ -1,0 +1,4 @@
+interface:
+  display_name: "快手数据助手 · AI-HIVE 版"
+  short_description: "快手作品表现｜分开直播和录播数据。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-kuaishou 请用「快手数据助手」做快手作品表现，重点检查：分开直播和录播数据。"

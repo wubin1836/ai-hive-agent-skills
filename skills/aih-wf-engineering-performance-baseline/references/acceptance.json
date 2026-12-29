@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-engineering-performance-baseline",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：平均耗时降但P99升，报告两者而非只挑平均值",
+      "expect": [
+        "同环境比较",
+        "一次运行不证明稳定提升"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "减功能换快速度却称无损优化",
+      "expect": [
+        "说明行为变化并拒绝等价结论"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

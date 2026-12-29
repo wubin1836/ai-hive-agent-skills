@@ -1,0 +1,4 @@
+interface:
+  display_name: "专家技能跨宿主迁移"
+  short_description: "将一个已授权角色或技能迁移为目标宿主可发现的格式，保留能力差异和原文件。用于技能格式迁移，不把文本复制当作工具、hook"
+  default_prompt: "使用 $aih-agent-runtime-port，根据我提供的材料完成专家技能跨宿主迁移，区分实际结果、假设和未验证项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "进化引擎 · 让 AI 越用越聪明 · AI-HIVE 版"
+  short_description: "反馈转可撤回规则｜新规则设置失效条件。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-evolution-engine 请用「进化引擎 · 让 AI 越用越聪明」做反馈转可撤回规则，重点检查：新规则设置失效条件。"

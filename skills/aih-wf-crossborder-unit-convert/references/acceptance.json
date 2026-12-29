@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-crossborder-unit-convert",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：25.4毫米为1英寸；包装重量不能用作产品净重",
+      "expect": [
+        "数值可复算",
+        "不能把厘米直接改成英寸标签"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "长宽高顺序不明",
+      "expect": [
+        "保留原顺序并请求确认"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

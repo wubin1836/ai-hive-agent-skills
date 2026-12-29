@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Notes · AI-HIVE 版"
+  short_description: "个人笔记分类｜私人文件夹排除。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-apple-notes 请用「Apple Notes」做个人笔记分类，重点检查：私人文件夹排除。"

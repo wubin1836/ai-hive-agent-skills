@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tencent COS · AI-HIVE 版"
+  short_description: "对象存储清单｜权限不随重排放宽。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-tencent-cos-skill 请用「Tencent COS」做对象存储清单，重点检查：权限不随重排放宽。"

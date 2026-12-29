@@ -1,0 +1,4 @@
+interface:
+  display_name: "Threads 数据助手 · AI-HIVE 版"
+  short_description: "讨论串互动｜引用与直接回复分层。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-maxhub-threads-search 请用「Threads 数据助手」做讨论串互动，重点检查：引用与直接回复分层。"

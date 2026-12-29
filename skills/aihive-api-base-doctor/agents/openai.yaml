@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE Base URL 与双重 v1 离线检查"
+  short_description: "AI-HIVE · 交付预期地址、差异类型和一个验证动作；本地匹配只证明格式，不证明服务可用。接口与增长"
+  default_prompt: "$aihive-api-base-doctor 我的 Claude Code 请求地址末尾有两次 v1，是不是配错接口了？"

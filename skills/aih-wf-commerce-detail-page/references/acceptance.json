@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-detail-page",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：鞋类详情先解决尺码与脚型，再讲材质，注明测量方式",
+      "expect": [
+        "不将待拍素材写成已有",
+        "规格与SKU表一致"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "无依据添加全网第一",
+      "expect": [
+        "删除并用可核实规格说明"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

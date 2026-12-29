@@ -1,0 +1,4 @@
+interface:
+  display_name: "Amplitude · AI-HIVE 版"
+  short_description: "事件转化路径｜回流用户不算新增。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-amplitude-analytics 请用「Amplitude」做事件转化路径，重点检查：回流用户不算新增。"

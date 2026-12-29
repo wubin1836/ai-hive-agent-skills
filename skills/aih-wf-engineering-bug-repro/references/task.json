@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-engineering-bug-repro",
+  "title": "缺陷最小复现与定位｜AI-HIVE",
+  "short_title": "缺陷最小复现与定位",
+  "group": "engineering",
+  "category": "编程开发与迁移",
+  "type": "TEXT",
+  "description": "在需要缺陷最小复现与定位时使用。先复现并保存失败证据，形成可审核产物与证据。输入包括报错、预期行为、版本、最小输入、可访问代码；不自动发布或执行第三方写入。",
+  "outcome": "完成缺陷最小复现与定位的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "报错、预期行为、版本、最小输入、可访问代码",
+  "dependencies": "目标仓库、语言运行时、依赖锁和测试命令；只在用户授权范围内修改，部署另行确认",
+  "steps": [
+    "先复现并保存失败证据",
+    "逐步移除无关输入但保持失败",
+    "建立能反驳根因的对照实验"
+  ],
+  "fields": [
+    "repro",
+    "expected",
+    "actual",
+    "hypothesis",
+    "control"
+  ],
+  "field_schema": {
+    "repro": "复现",
+    "expected": "预期",
+    "actual": "实际",
+    "hypothesis": "根因假设",
+    "control": "对照"
+  },
+  "checks": [
+    "不能只看堆栈就宣布修复",
+    "用户仅诊断时不改代码"
+  ],
+  "negative": "无法复现却称已解决→报告环境差异和下一检查",
+  "example": "示例：仅空数组失败而非全部请求，增加空输入对照锁定分支",
+  "source_line": 102,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

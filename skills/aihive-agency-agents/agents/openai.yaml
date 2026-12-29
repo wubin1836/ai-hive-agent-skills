@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agency Agents · AI-HIVE 版"
+  short_description: "多岗位分工｜团队角色不同步写同件。交付：流程节点表、交接示例、失败恢复和人工确认点"
+  default_prompt: "$aihive-agency-agents 请用「Agency Agents」做多岗位分工，重点检查：团队角色不同步写同件。"

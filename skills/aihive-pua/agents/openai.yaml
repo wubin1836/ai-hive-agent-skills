@@ -1,0 +1,4 @@
+interface:
+  display_name: "PUA · 问题复盘 · AI-HIVE 版"
+  short_description: "失败后改进方案｜给最小验证不用羞辱。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-pua 请用「PUA · 问题复盘」做失败后改进方案，重点检查：给最小验证不用羞辱。"

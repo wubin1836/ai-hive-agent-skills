@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI拼音注音助手"
+  short_description: "提供用户提供的中文文本、上下文、姓名地名的已知读法、目标版式，帮助你得到带拼音的文本或可编辑注音文件、多音字待确认表、声调"
+  default_prompt: "请使用 $ai-hive-pinyin-annotation，根据我提供的材料完成任务，先说明缺少的必要条件。"

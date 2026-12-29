@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨境电商选品分析 · AI-HIVE 版"
+  short_description: "跨境类目机会｜目标市场退货成本单列。交付：商品或订单对照表、异常原因与下一步验证"
+  default_prompt: "$aihive-cross-border-ecommerce-product-analysis 请用「跨境电商选品分析」做跨境类目机会，重点检查：目标市场退货成本单列。"

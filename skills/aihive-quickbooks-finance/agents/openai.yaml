@@ -1,0 +1,4 @@
+interface:
+  display_name: "QuickBooks · AI-HIVE 版"
+  short_description: "发票收款匹配｜分币种核对应收。交付：逐笔勾稽、未匹配项和差额说明"
+  default_prompt: "$aihive-quickbooks-finance 请用「QuickBooks」做发票收款匹配，重点检查：分币种核对应收。"

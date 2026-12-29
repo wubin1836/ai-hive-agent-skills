@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-agents-tool-selection",
+  "title": "智能体任务到工具路由｜AI-HIVE",
+  "short_title": "智能体任务到工具路由",
+  "group": "agents",
+  "category": "API与智能体编排",
+  "type": "TEXT",
+  "description": "在需要智能体任务到工具路由时使用。拆出需外部事实和需执行的步骤，形成可审核产物与证据。输入包括用户任务、现有工具schema、权限、成本与时延；不自动发布或执行第三方写入。",
+  "outcome": "完成智能体任务到工具路由的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "用户任务、现有工具schema、权限、成本与时延",
+  "dependencies": "宿主实际工具清单与安全HTTP能力；AI-HIVE API和远程MCP凭据独立，工具写操作另需授权",
+  "steps": [
+    "拆出需外部事实和需执行的步骤",
+    "按真实工具能力匹配而非工具名猜测",
+    "缺工具返回人工接力而不伪造成功"
+  ],
+  "fields": [
+    "step",
+    "tool",
+    "reason",
+    "permission",
+    "fallback"
+  ],
+  "field_schema": {
+    "step": "步骤",
+    "tool": "真实工具",
+    "reason": "选择",
+    "permission": "权限",
+    "fallback": "回退"
+  },
+  "checks": [
+    "没有工具不编造调用",
+    "保留用户指定供应商"
+  ],
+  "negative": "只有文本模型却声称已查实时库存→标缺查询连接",
+  "example": "示例：文字可起草订单说明，库存事实必须来自有权限的实际接口",
+  "source_line": 124,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

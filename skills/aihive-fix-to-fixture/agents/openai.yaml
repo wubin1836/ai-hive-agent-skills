@@ -1,0 +1,4 @@
+interface:
+  display_name: "自我改进 Agent · 把纠正变成回归样例"
+  short_description: "自我改进 Agent，把纠正变成回归样例：交付可复跑的输入输出对、约束草案、反例及撤销方式"
+  default_prompt: "$aihive-fix-to-fixture 助手总把退款当成收入，怎么避免下次再错？"

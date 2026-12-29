@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenCode 添加 AI-HIVE 模型供应商"
+  short_description: "AI-HIVE · 给出可合并 JSON、存放范围和移除新增键的回滚说明。客户端接入"
+  default_prompt: "$aihive-opencode-provider 我想在 OpenCode 新版里添加蜂巢，先给我不含密钥的配置预览。"

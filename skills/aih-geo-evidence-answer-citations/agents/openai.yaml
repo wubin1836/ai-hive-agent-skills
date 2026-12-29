@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · AI回答引用清单"
+  short_description: "处理AI回答引用清单，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-geo-evidence-answer-citations，根据我提供的实际回答及链接完成AI回答引用清单，保留事实依据和未确定事项。"

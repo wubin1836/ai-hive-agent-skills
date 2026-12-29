@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-season-plan",
+  "title": "店铺季节活动排期与依赖｜AI-HIVE",
+  "short_title": "店铺季节活动排期与依赖",
+  "group": "commerce-ops",
+  "category": "电商经营与运营",
+  "type": "TEXT",
+  "description": "在需要店铺季节活动排期与依赖时使用。从上架日倒排审批打样拍摄节点，形成可审核产物与证据。输入包括历史活动、节日目标、生产交期、素材产能、库存；不自动发布或执行第三方写入。",
+  "outcome": "完成店铺季节活动排期与依赖的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "历史活动、节日目标、生产交期、素材产能、库存",
+  "dependencies": "经授权的订单库存及经营导出；可用表格或SQL执行器；不附平台后台凭据",
+  "steps": [
+    "从上架日倒排审批打样拍摄节点",
+    "将常规与峰值需求分开",
+    "为关键依赖设置缓冲和替代素材"
+  ],
+  "fields": [
+    "milestone",
+    "owner",
+    "dependency",
+    "buffer",
+    "fallback"
+  ],
+  "field_schema": {
+    "milestone": "节点",
+    "owner": "负责人",
+    "dependency": "前置",
+    "buffer": "缓冲",
+    "fallback": "备选"
+  },
+  "checks": [
+    "日历依据目标地区",
+    "不默认节假日和物流时效固定"
+  ],
+  "negative": "开售前一天才排打样→标不可行并调整范围",
+  "example": "示例：拍摄需最终样品，样品晚一周则先上线无实拍依赖的内容",
+  "source_line": 44,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

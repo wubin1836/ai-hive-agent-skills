@@ -1,0 +1,2 @@
+record_id,trip_id,traveler_code,segment_start,check_state,source_ref
+B17_DEMO_001,TRIP_DEMO_001,EMP_DEMO_001,2026-09-18T09:00:00+08:00,住宿日期待核对,demo/出差订单.xlsx#行程!2

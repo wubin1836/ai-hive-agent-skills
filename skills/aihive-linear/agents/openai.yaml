@@ -1,0 +1,4 @@
+interface:
+  display_name: "Linear · AI-HIVE 版｜项目议题"
+  short_description: "项目议题｜迭代负责人和截止时间。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-linear 请用「Linear」做项目议题，重点检查：迭代负责人和截止时间。"

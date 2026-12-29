@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn 数据助手 · AI-HIVE 版"
+  short_description: "企业岗位信号｜岗位信号标发布日期。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-linkedin-maxhub 请用「LinkedIn 数据助手」做企业岗位信号，重点检查：岗位信号标发布日期。"

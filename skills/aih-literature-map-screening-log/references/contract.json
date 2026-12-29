@@ -1,0 +1,22 @@
+{
+  "slug": "aih-literature-map-screening-log",
+  "title": "文献纳排日志",
+  "input": "筛选条件和候选",
+  "critical_rule": "事后改条件需留版本",
+  "fields": [
+    "论文",
+    "条件",
+    "决定",
+    "理由"
+  ],
+  "family": "literature-map",
+  "dependency": "真实论文标识和可访问元数据/全文",
+  "substitution": "文献整理与检索路线，不含完整论文数据库",
+  "products": [
+    "UB-D2091",
+    "UB-D2219",
+    "UB-D1960"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

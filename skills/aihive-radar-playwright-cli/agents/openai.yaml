@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 浏览器复测指令表"
+  short_description: "浏览器复测指令表：优先用可访问名称定位，逐步记录点击前状态与预期反馈，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-playwright-cli 制作浏览器复测指令表。先检查授权测试页面和目标动作是否齐全。"

@@ -1,0 +1,2 @@
+record_id,source_ref,source_path,target_path,status
+P47-DEMO-001,synthetic://personal/P47/source-001,示例旧电脑/文档/示例.docx,示例新电脑/文档/示例.docx,pending_review

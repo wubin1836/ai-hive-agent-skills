@@ -1,0 +1,25 @@
+{
+  "as_of": "2026-10-12",
+  "records": [
+    {
+      "id": "M1",
+      "statement": "我偏好中文任务清单",
+      "kind": "preference",
+      "source_id": "USER-1",
+      "sensitivity": "ordinary",
+      "consent": "approved",
+      "expires_at": "2026-12-31",
+      "revoked": false
+    },
+    {
+      "id": "M2",
+      "statement": "历史住址",
+      "kind": "fact",
+      "source_id": "USER-2",
+      "sensitivity": "private",
+      "consent": "local_only",
+      "expires_at": "2026-10-01",
+      "revoked": true
+    }
+  ]
+}

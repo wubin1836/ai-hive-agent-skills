@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Creator · AI-HIVE 版｜技能范围与触发"
+  short_description: "技能范围与触发｜负例不误触发。交付：可复用指令、触发边界、三个样例的预期行为"
+  default_prompt: "$aihive-skill-creator-2 请用「Skill Creator」做技能范围与触发，重点检查：负例不误触发。"

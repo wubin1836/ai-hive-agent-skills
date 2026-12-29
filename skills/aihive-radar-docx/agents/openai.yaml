@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Word修订对照稿"
+  short_description: "Word修订对照稿：按段落列原意、拟改和理由，保留编号与交叉引用，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-docx 制作Word修订对照稿。先检查原稿与修订要求是否齐全。"

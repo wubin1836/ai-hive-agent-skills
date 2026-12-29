@@ -1,0 +1,4 @@
+interface:
+  display_name: "金枪大叔帮你做品牌定位 · AI-HIVE 版"
+  short_description: "品牌定位｜不冒充品牌顾问本人。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-jinqiangdashubrand-positioning 请用「金枪大叔帮你做品牌定位」做品牌定位，重点检查：不冒充品牌顾问本人。"

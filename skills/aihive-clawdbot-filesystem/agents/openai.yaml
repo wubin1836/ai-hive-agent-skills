@@ -1,0 +1,4 @@
+interface:
+  display_name: "Filesystem Management · AI-HIVE 版"
+  short_description: "文件批量归类｜同名冲突暂停。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-clawdbot-filesystem 请用「Filesystem Management」做文件批量归类，重点检查：同名冲突暂停。"

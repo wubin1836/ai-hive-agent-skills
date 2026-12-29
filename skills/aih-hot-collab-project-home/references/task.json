@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-collab-project-home",
+  "title": "项目协作首页",
+  "decision": "目标、交付物、责任和风险有唯一入口；链接权限不足需显式提示。",
+  "group": "collab",
+  "category": "协作办公与流程",
+  "inputs": "获准工作区、字段结构、业务规则与目标成员",
+  "workflow": "核对象权限；先预览映射；小范围测试；回读结果并保留变更清单",
+  "mode": "TEXT",
+  "dependencies": "目标协作软件官方连接器及权限；不声称AI-HIVE内置连接",
+  "outputs": "对象/字段映射；草稿或获准变更；回读记录；权限、通知和下一步待办",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：目标、交付物、责任和风险有唯一入口；链接权限不足需显式提示。",
+    "negative": "若无法证明“目标、交付物、责任和风险有唯一入口；链接权限不足需显式提示。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

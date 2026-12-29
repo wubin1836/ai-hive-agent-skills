@@ -1,0 +1,25 @@
+{
+  "events": [
+    {
+      "shop": "D1",
+      "order": "O1",
+      "action": "photo",
+      "revision": "1",
+      "fingerprint": "a"
+    },
+    {
+      "shop": "D1",
+      "order": "O1",
+      "action": "photo",
+      "revision": "1",
+      "fingerprint": "a"
+    },
+    {
+      "shop": "D1",
+      "order": "O2",
+      "action": "photo",
+      "revision": "1",
+      "fingerprint": "b"
+    }
+  ]
+}

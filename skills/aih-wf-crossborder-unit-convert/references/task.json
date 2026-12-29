@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-crossborder-unit-convert",
+  "title": "跨境尺寸重量与单位换算｜AI-HIVE",
+  "short_title": "跨境尺寸重量与单位换算",
+  "group": "crossborder",
+  "category": "跨境本地化与商品运营",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要跨境尺寸重量与单位换算时使用。先识别净重毛重及长宽高方向，形成可审核产物与证据。输入包括带单位规格、有效位数、目标市场单位、包装与净重口径；不自动发布或执行第三方写入。",
+  "outcome": "完成跨境尺寸重量与单位换算的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "带单位规格、有效位数、目标市场单位、包装与净重口径",
+  "dependencies": "授权商品资料、目标国家语言和平台当前官方规则；无报关税务法律结论能力",
+  "steps": [
+    "先识别净重毛重及长宽高方向",
+    "使用固定换算并说明舍入",
+    "回算检查误差且原单位保留"
+  ],
+  "fields": [
+    "item",
+    "original",
+    "converted",
+    "precision",
+    "basis"
+  ],
+  "field_schema": {
+    "item": "规格项",
+    "original": "原值",
+    "converted": "换算值",
+    "precision": "精度",
+    "basis": "净毛口径"
+  },
+  "checks": [
+    "数值可复算",
+    "不能把厘米直接改成英寸标签"
+  ],
+  "negative": "长宽高顺序不明→保留原顺序并请求确认",
+  "example": "示例：25.4毫米为1英寸；包装重量不能用作产品净重",
+  "source_line": 49,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

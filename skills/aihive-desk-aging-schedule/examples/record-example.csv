@@ -1,0 +1,2 @@
+record_id,document_id,as_of_date,open_amount,aging_bucket,source_ref
+B26_DEMO_001,AR_DEMO_001,2026-09-30,850.00,31-60天,demo/未结明细.csv#row=2

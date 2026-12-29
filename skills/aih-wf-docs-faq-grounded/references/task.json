@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-docs-faq-grounded",
+  "title": "有出处的知识库FAQ｜AI-HIVE",
+  "short_title": "有出处的知识库FAQ",
+  "group": "docs",
+  "category": "文档与知识管理",
+  "type": "TEXT",
+  "description": "在需要有出处的知识库FAQ时使用。问题按用户表达合并，形成可审核产物与证据。输入包括批准文档、常见问题、文档版本、不可公开字段；不自动发布或执行第三方写入。",
+  "outcome": "完成有出处的知识库FAQ的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "批准文档、常见问题、文档版本、不可公开字段",
+  "dependencies": "用户授权文档读取/导出；DOCX、PDF或知识库操作依赖实际可用工具，凭据独立",
+  "steps": [
+    "问题按用户表达合并",
+    "答案仅引用适用版本的明确条款",
+    "无依据问题进入待补知识而非猜答"
+  ],
+  "fields": [
+    "question",
+    "answer",
+    "citation",
+    "version",
+    "unknown"
+  ],
+  "field_schema": {
+    "question": "问题",
+    "answer": "答案",
+    "citation": "章节",
+    "version": "版本",
+    "unknown": "缺口"
+  },
+  "checks": [
+    "每答案有定位",
+    "互相冲突条款需要负责人确认"
+  ],
+  "negative": "用过期政策回复最新用户→标冲突并停止确定答复",
+  "example": "示例：文档只写支持工作日，不能猜具体响应小时数",
+  "source_line": 82,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

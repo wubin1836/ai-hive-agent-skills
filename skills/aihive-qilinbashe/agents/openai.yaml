@@ -1,0 +1,4 @@
+interface:
+  display_name: "律师助手 · AI-HIVE 版"
+  short_description: "案情要素整理｜争议事实双方分列。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-qilinbashe 请用「律师助手」做案情要素整理，重点检查：争议事实双方分列。"

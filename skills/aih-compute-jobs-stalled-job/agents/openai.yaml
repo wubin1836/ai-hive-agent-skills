@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 长作业失效告警"
+  short_description: "处理长作业失效告警，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-compute-jobs-stalled-job，根据我提供的日志和心跳定义完成长作业失效告警，保留事实依据和未确定事项。"

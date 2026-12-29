@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 与其他模型任务选型｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-model-choice，我需要单次 40 秒且有声，比较 AI-HIVE 当前可用模型是否满足。"

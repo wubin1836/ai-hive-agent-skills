@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-education",
+  "modes": {
+    "lesson": {
+      "title": "目标到教学设计",
+      "outputs": {
+        "artifact-1": "教案及对齐矩阵",
+        "artifact-2": "材料和评价"
+      },
+      "checks": {
+        "check-1": "目标活动评价互相对应",
+        "check-2": "总时间可执行"
+      }
+    },
+    "practice": {
+      "title": "练习与量规",
+      "outputs": {
+        "artifact-1": "题目与解释",
+        "artifact-2": "答案及量规"
+      },
+      "checks": {
+        "check-1": "题目无歧义且答案可核验",
+        "check-2": "反馈解释错误原因"
+      }
+    },
+    "feedback": {
+      "title": "作业反馈与补救",
+      "outputs": {
+        "artifact-1": "证据反馈",
+        "artifact-2": "补救练习及复测计划"
+      },
+      "checks": {
+        "check-1": "评价基于具体作答",
+        "check-2": "不虚构教学效果"
+      }
+    },
+    "review": {
+      "title": "复习与容量",
+      "outputs": {
+        "artifact-1": "复习计划",
+        "artifact-2": "掌握证据与调整"
+      },
+      "checks": {
+        "check-1": "每天负荷可执行",
+        "check-2": "成绩改善没有被保证"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

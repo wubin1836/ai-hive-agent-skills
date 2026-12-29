@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 字幕格式转换"
+  short_description: "处理字幕格式转换，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-caption-delivery-format-conversion，根据我提供的输入与目标格式完成字幕格式转换，保留事实依据和未确定事项。"

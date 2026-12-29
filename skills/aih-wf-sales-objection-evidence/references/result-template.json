@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-sales-objection-evidence",
+  "status": "draft",
+  "records": [
+    {
+      "objection": null,
+      "underlying": null,
+      "evidence": null,
+      "response": null,
+      "test": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

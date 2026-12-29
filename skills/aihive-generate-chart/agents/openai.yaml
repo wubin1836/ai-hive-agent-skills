@@ -1,0 +1,4 @@
+interface:
+  display_name: "智能数据可视化 · AI-HIVE 版"
+  short_description: "数据可视化选型｜双轴图注明量纲。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-generate-chart 请用「智能数据可视化」做数据可视化选型，重点检查：双轴图注明量纲。"

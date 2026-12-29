@@ -1,0 +1,4 @@
+interface:
+  display_name: "前端开发规范 · AI-HIVE 版"
+  short_description: "前端代码规范复核｜区分规范和个人喜好。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-frontend-spec 请用「前端开发规范」做前端代码规范复核，重点检查：区分规范和个人喜好。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "字幕剪辑师.Skill · AI-HIVE"
+  short_description: "长视频切片 · 不截掉否定与前提。交付切片单、片头语和不可截断句"
+  default_prompt: "$aihive-subtitle-cut-skill 从带时间码的文字稿挑出三段能独立理解的短片。"

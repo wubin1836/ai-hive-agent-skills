@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows UI Automation · AI-HIVE 版"
+  short_description: "桌面窗口验收｜禁用控件不模拟点击。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-windows-ui-automation 请用「Windows UI Automation」做桌面窗口验收，重点检查：禁用控件不模拟点击。"

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-testing-visual-regression",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：价格标签被截断虽像素面积小，也应阻断交付",
+      "expect": [
+        "不能把整页遮罩以通过测试",
+        "截图相似不等于功能正确"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把按钮缺失算可忽略像素差",
+      "expect": [
+        "标功能性视觉缺陷"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

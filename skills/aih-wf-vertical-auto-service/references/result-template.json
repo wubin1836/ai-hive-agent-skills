@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-vertical-auto-service",
+  "status": "draft",
+  "records": [
+    {
+      "vehicle": null,
+      "item": null,
+      "basis": null,
+      "part_fit": null,
+      "approval": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

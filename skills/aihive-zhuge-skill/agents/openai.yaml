@@ -1,0 +1,4 @@
+interface:
+  display_name: "诸葛亮.Skill · AI-HIVE"
+  short_description: "决策军师 · 给选项也给撤退条件。交付决策单、剩余未知量和复盘触发条件"
+  default_prompt: "$aihive-zhuge-skill 把这几个方案做成一页决策书，说清什么时候应该改变主意。"

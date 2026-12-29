@@ -1,0 +1,4 @@
+interface:
+  display_name: "司马迁.Skill · AI-HIVE"
+  short_description: "人物专访 · 从履历里写出选择。交付人物小传、时间轴与三条追问"
+  default_prompt: "$aihive-simaqian-skill 把创始人访谈整理成人物特写，标出转折点和待核时间。"

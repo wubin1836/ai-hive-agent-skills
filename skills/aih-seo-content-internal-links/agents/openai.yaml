@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 内部链接机会"
+  short_description: "处理内部链接机会，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-seo-content-internal-links，根据我提供的站内URL与正文完成内部链接机会，保留事实依据和未确定事项。"

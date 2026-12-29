@@ -1,0 +1,4 @@
+interface:
+  display_name: "回款核销与跨表收款匹配"
+  short_description: "回款核销与跨表收款匹配：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-receipt-allocation 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

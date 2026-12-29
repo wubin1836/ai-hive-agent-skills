@@ -1,0 +1,21 @@
+{
+  "slug": "aih-classroom-remedial-activity",
+  "title": "课后补救活动",
+  "input": "真实错误类型",
+  "critical_rule": "按错因而非标签分组",
+  "fields": [
+    "错因",
+    "活动",
+    "检查",
+    "退出"
+  ],
+  "family": "classroom",
+  "dependency": "课程目标、阶段、教师确认观察",
+  "substitution": "教学材料与评价设计，不包含学校账号和成绩系统",
+  "products": [
+    "UB-D5317",
+    "UB-D1407"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

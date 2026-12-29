@@ -1,0 +1,4 @@
+interface:
+  display_name: "李白.Skill · AI-HIVE 版"
+  short_description: "中文原声润色｜先定只诊断或轻润色或深改。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-libai 请用「李白.Skill」做中文原声润色，重点检查：先定只诊断或轻润色或深改。"

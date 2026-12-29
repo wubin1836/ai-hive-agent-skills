@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说写作助手 · AI-HIVE 版"
+  short_description: "小说章节续写｜对白承接角色已知信息。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-lsp-novel-writer 请用「小说写作助手」做小说章节续写，重点检查：对白承接角色已知信息。"

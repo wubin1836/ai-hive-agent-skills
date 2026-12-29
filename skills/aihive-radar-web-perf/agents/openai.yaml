@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 网页速度改善计划"
+  short_description: "网页速度改善计划：拆首屏阻塞、图片尺寸和迟到布局变动，按证据排序，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-web-perf 制作网页速度改善计划。先检查真实加载记录与资源表是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 批量推理作业切分"
+  short_description: "处理批量推理作业切分，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-compute-jobs-inference-batches，根据我提供的输入样本与吞吐完成批量推理作业切分，保留事实依据和未确定事项。"

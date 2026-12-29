@@ -1,0 +1,27 @@
+{
+  "title": "MAGI-2 教学微课视觉演示｜AI-HIVE：合成结构练习",
+  "duration": 12,
+  "aspect_ratio": "9:16",
+  "mode": "text",
+  "prompt": "演示三种几何体转动的区别，尺寸与名称由后期准确标注",
+  "audio_on": true,
+  "refs": [],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 12,
+      "visual": "演示三种几何体转动的区别，尺寸与名称由后期准确标注",
+      "sound": "真实任务需要填写经确认的声音设计；此处仅演练字段结构"
+    }
+  ],
+  "invariants": [
+    "真实项目中按商品、人物、空间和授权范围填写；本例没有真实素材文件"
+  ],
+  "avoid": [
+    "让模型填数独并默认答案正确→先独立验证或用静态正确图"
+  ],
+  "example_only": true,
+  "rights_note": "所有素材均为合成占位说明，不构成真实素材授权证明",
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,2 @@
+record_id,supplier_id,document_id,currency,difference_amount,source_ref
+B20_DEMO_001,SUPPLIER_DEMO_001,AP_DEMO_001,CNY,200.00,demo/供应商对账单.xlsx#明细!2

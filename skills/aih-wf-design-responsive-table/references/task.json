@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-design-responsive-table",
+  "title": "复杂表格小屏阅读设计｜AI-HIVE",
+  "short_title": "复杂表格小屏阅读设计",
+  "group": "product-design",
+  "category": "产品与界面设计",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要复杂表格小屏阅读设计时使用。确认必须同时比较的列，形成可审核产物与证据。输入包括列定义、主要比较任务、数据量、可用视口；不自动发布或执行第三方写入。",
+  "outcome": "完成复杂表格小屏阅读设计的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "列定义、主要比较任务、数据量、可用视口",
+  "dependencies": "真实页面与设计约束；UI实现/浏览器/可编辑设计文件需宿主实际工具，生成图不等于可运行界面",
+  "steps": [
+    "确认必须同时比较的列",
+    "选择横向滚动折叠或卡片并说明取舍",
+    "保留表头排序状态与行标识"
+  ],
+  "fields": [
+    "column",
+    "priority",
+    "layout",
+    "interaction",
+    "check"
+  ],
+  "field_schema": {
+    "column": "列",
+    "priority": "优先级",
+    "layout": "布局",
+    "interaction": "交互",
+    "check": "测试"
+  },
+  "checks": [
+    "不能隐藏决定性数据",
+    "卡片化不丢单位"
+  ],
+  "negative": "把金额单位藏到不可见表头→在小屏重复显示必要单位",
+  "example": "示例：订单号与状态固定可见，次要备注可展开但金额仍可读",
+  "source_line": 142,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

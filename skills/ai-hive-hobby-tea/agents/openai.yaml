@@ -1,0 +1,4 @@
+interface:
+  display_name: "品茶助手"
+  short_description: "品茶助手：根据你的茶类、器具、授权包装信息、口味和冲泡记录，整理茶类概念、冲泡试验卡、感官记录、口味对比和采购核验问题。适用于茶"
+  default_prompt: "请使用 $ai-hive-hobby-tea，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

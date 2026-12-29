@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-engineering-config-drift",
+  "title": "环境配置差异与漂移排查｜AI-HIVE",
+  "short_title": "环境配置差异与漂移排查",
+  "group": "engineering",
+  "category": "编程开发与迁移",
+  "type": "TEXT",
+  "description": "在需要环境配置差异与漂移排查时使用。先比较配置来源优先级，形成可审核产物与证据。输入包括脱敏配置、环境清单、预期值来源、变更记录；不自动发布或执行第三方写入。",
+  "outcome": "完成环境配置差异与漂移排查的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "脱敏配置、环境清单、预期值来源、变更记录",
+  "dependencies": "目标仓库、语言运行时、依赖锁和测试命令；只在用户授权范围内修改，部署另行确认",
+  "steps": [
+    "先比较配置来源优先级",
+    "区分值差异和加载方式差异",
+    "提出最小修正并保留敏感值不输出"
+  ],
+  "fields": [
+    "key",
+    "source",
+    "difference",
+    "impact",
+    "fix"
+  ],
+  "field_schema": {
+    "key": "配置键",
+    "source": "来源",
+    "difference": "差异类型",
+    "impact": "影响",
+    "fix": "建议"
+  },
+  "checks": [
+    "不打印密钥",
+    "不修改全局配置替代项目配置"
+  ],
+  "negative": "为排错要求dump全部环境变量→仅核必要键存在与来源",
+  "example": "示例：本地.env被CI变量覆盖，应查优先级而非反复改文件",
+  "source_line": 107,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "邮件退信原因排查：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "recipient_alias",
+    "smtp_status",
+    "status"
+  ]
+}

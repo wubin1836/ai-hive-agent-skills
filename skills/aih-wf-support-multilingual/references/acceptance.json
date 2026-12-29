@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-support-multilingual",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：七个工作日不能译成七天，币种符号不能丢",
+      "expect": [
+        "不将礼貌表达翻成批准",
+        "地区习惯不凌驾真实政策"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "may refund译成必定退款",
+      "expect": [
+        "改可能提交审核"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

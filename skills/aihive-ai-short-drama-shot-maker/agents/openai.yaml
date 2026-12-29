@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧镜头生成·AI短剧 · AI-HIVE 版"
+  short_description: "短剧镜头设计｜镜头动作接人物视线。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-ai-short-drama-shot-maker 请用「短剧镜头生成·AI短剧」做短剧镜头设计，重点检查：镜头动作接人物视线。"

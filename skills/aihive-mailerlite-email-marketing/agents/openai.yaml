@@ -1,0 +1,4 @@
+interface:
+  display_name: "MailerLite · AI-HIVE 版"
+  short_description: "通讯订阅退订｜订阅同意有来源。交付：状态统计、排除原因、样件和观察指标"
+  default_prompt: "$aihive-mailerlite-email-marketing 请用「MailerLite」做通讯订阅退订，重点检查：订阅同意有来源。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-testing-accessibility",
+  "title": "键盘与辅助技术验收｜AI-HIVE",
+  "short_title": "键盘与辅助技术验收",
+  "group": "testing",
+  "category": "软件测试与质量",
+  "type": "TEXT",
+  "description": "在需要键盘与辅助技术验收时使用。沿真实任务用键盘走查，形成可审核产物与证据。输入包括实际页面、目标流程、语义结构、辅助工具；不自动发布或执行第三方写入。",
+  "outcome": "完成键盘与辅助技术验收的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "实际页面、目标流程、语义结构、辅助工具",
+  "dependencies": "测试环境、真实断言和运行器；外部接口默认mock，生产测试与负载测试另行授权",
+  "steps": [
+    "沿真实任务用键盘走查",
+    "检查名称角色状态及焦点恢复",
+    "记录可重现障碍与修复后复测"
+  ],
+  "fields": [
+    "element",
+    "action",
+    "barrier",
+    "expected",
+    "evidence"
+  ],
+  "field_schema": {
+    "element": "元素",
+    "action": "操作",
+    "barrier": "障碍",
+    "expected": "预期",
+    "evidence": "证据"
+  },
+  "checks": [
+    "自动扫描通过不代表完整无障碍",
+    "不作认证承诺"
+  ],
+  "negative": "弹窗关闭后焦点丢失却仅查颜色→补键盘路径",
+  "example": "示例：打开对话框后焦点进入，关闭后回触发按钮并核屏幕阅读名称",
+  "source_line": 117,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

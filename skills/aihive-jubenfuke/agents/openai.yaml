@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧本复刻工坊 · AI-HIVE 版"
+  short_description: "戏剧节奏重构｜只取结构另写情节。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-jubenfuke 请用「剧本复刻工坊」做戏剧节奏重构，重点检查：只取结构另写情节。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Design · AI-HIVE 版｜前端布局实现"
+  short_description: "前端布局实现｜窄屏按钮换行。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-frontend-design-3 请用「Frontend Design」做前端布局实现，重点检查：窄屏按钮换行。"

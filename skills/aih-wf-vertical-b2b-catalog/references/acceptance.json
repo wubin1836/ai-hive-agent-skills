@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-vertical-b2b-catalog",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：提供商品内容制作需客户给真实规格与授权图，不承诺代造认证或销量",
+      "expect": [
+        "不把案例当保证结果",
+        "不索取无必要个人资料"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "做所有行业任何问题都行",
+      "expect": [
+        "限定已证明能力与边界"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

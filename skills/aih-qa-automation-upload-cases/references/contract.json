@@ -1,0 +1,21 @@
+{
+  "slug": "aih-qa-automation-upload-cases",
+  "title": "文件上传测试",
+  "input": "文件约束",
+  "critical_rule": "禁止用真实敏感附件作样本",
+  "fields": [
+    "样本",
+    "类型",
+    "大小",
+    "预期"
+  ],
+  "family": "qa-automation",
+  "dependency": "被授权测试环境、角色与数据",
+  "substitution": "测试方案和可用环境内执行，不含跨浏览器云测试基础设施",
+  "products": [
+    "UB-D4053",
+    "UB-D2281"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

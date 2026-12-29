@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 竞争店铺样本"
+  short_description: "处理竞争店铺样本，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-commerce-intel-store-samples，根据我提供的授权观察记录完成竞争店铺样本，保留事实依据和未确定事项。"

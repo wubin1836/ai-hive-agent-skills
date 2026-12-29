@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Prisma 7 升级清单"
+  short_description: "Prisma 7 升级清单：按配置、生成路径、运行时依赖排迁移顺序，设置回退节点，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-prisma-upgrade-v7 制作Prisma 7 升级清单。先检查现有版本和项目配置摘要是否齐全。"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-process-guides-admin-handoff",
+  "title": "管理员交接手册",
+  "input": "真实管理范围",
+  "critical_rule": "危险动作需明确后果与授权",
+  "fields": [
+    "动作",
+    "权限",
+    "后果",
+    "恢复"
+  ],
+  "family": "process-guides",
+  "dependency": "真实界面、权限和可试走环境",
+  "substitution": "SOP与操作文档，不含自动截图/云录制平台",
+  "products": [
+    "UB-D2370",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

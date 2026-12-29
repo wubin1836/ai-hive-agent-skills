@@ -1,0 +1,4 @@
+interface:
+  display_name: "塔罗选牌互动视频助手"
+  short_description: "当用户要制作选牌互动短视频时，用授权牌面安排选择停顿、逐组揭晓、开放式反思和收尾，输出清晰的镜头表、字幕与实际制作状态。"
+  default_prompt: "请使用 $ai-hive-compose-pick-card-video。用我原创的三张卡做60秒选牌反思视频，留5秒选择，三个选项依次播放，不预测爱情或财运，交分镜字幕和制作状态。"

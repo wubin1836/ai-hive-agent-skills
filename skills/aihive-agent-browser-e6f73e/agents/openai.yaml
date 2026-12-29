@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Browser · AI-HIVE 版｜多页浏览验收"
+  short_description: "多页浏览验收｜不记录登录凭证。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-agent-browser-e6f73e 请用「Agent Browser」做多页浏览验收，重点检查：不记录登录凭证。"

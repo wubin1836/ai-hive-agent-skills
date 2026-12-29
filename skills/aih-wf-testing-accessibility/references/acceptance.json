@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-testing-accessibility",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：打开对话框后焦点进入，关闭后回触发按钮并核屏幕阅读名称",
+      "expect": [
+        "自动扫描通过不代表完整无障碍",
+        "不作认证承诺"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "弹窗关闭后焦点丢失却仅查颜色",
+      "expect": [
+        "补键盘路径"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

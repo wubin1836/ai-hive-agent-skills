@@ -1,0 +1,4 @@
+interface:
+  display_name: "Daily Ai News · AI-HIVE 版"
+  short_description: "每日人工智能简报｜发布和开放申请分开。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-daily-ai-news-skill 请用「Daily Ai News」做每日人工智能简报，重点检查：发布和开放申请分开。"

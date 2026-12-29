@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wechat Article Search · AI-HIVE 版"
+  short_description: "公众号文章源检索｜作者与转载号分开。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-wechat-article-search 请用「Wechat Article Search」做公众号文章源检索，重点检查：作者与转载号分开。"

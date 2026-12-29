@@ -1,0 +1,4 @@
+interface:
+  display_name: "龙头战法 · AI-HIVE 版"
+  short_description: "历史强势股回看｜回看历史不推荐买点。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-longtouxuangu 请用「龙头战法」做历史强势股回看，重点检查：回看历史不推荐买点。"

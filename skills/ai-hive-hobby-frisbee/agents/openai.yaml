@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞盘助手"
+  short_description: "飞盘助手：根据你的人数、场地、水平、休闲或比赛偏好，整理活动规则、传接学习卡、位置示意和组织分工。适用于飞盘怎么玩；飞盘规则；新"
+  default_prompt: "请使用 $ai-hive-hobby-frisbee，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

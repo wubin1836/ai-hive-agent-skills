@@ -1,0 +1,4 @@
+interface:
+  display_name: "Word排版大师.Skill · AI-HIVE"
+  short_description: "长文档 · 样式和目录一起修。交付样式映射、分节方案及导出复核点"
+  default_prompt: "$aihive-word-layout-skill 帮我整理标题层级、目录和页码，正文不要重写。"

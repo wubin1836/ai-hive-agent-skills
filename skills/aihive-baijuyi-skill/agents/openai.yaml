@@ -1,0 +1,4 @@
+interface:
+  display_name: "白居易.Skill · AI-HIVE"
+  short_description: "大白话翻译 · 把行话说给外行听。交付客户版说明、术语对照、反问测试"
+  default_prompt: "$aihive-baijuyi-skill 把这段技术说明改成客户看得懂的版本，再出一道理解题。"

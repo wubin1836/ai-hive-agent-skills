@@ -1,0 +1,4 @@
+interface:
+  display_name: "三款协同 · 跨境站点与视频同步本地化"
+  short_description: "跨境站点与视频同步本地化：让海外落地页、字幕和配音使用同一套商品承诺"
+  default_prompt: "请用 $aihive-trio-locale-kit 让海外落地页、字幕和配音使用同一套商品承诺，先给可核对的方案。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "微博热搜 · 追溯首发与转引"
+  short_description: "微博热搜，追溯首发与转引：交付来源链、可说事实、暂缓条件和不借热点也能用的替代选题"
+  default_prompt: "$aihive-weibo-origins 这个热搜适不适合品牌跟进，先查清原话从哪里来。"

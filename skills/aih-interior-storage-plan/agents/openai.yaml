@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 小空间收纳"
+  short_description: "处理小空间收纳，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-interior-storage-plan，根据我提供的现有物品和空间完成小空间收纳，保留事实依据和未确定事项。"

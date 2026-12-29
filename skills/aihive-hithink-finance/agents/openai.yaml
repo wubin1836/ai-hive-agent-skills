@@ -1,0 +1,4 @@
+interface:
+  display_name: "同花顺金融数据 · AI-HIVE 版"
+  short_description: "证券资料快照｜盘中数据注明截点。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-hithink-finance 请用「同花顺金融数据」做证券资料快照，重点检查：盘中数据注明截点。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "秘书材料星公文写作-妙笔skill · AI-HIVE 版"
+  short_description: "会议材料层次｜核对会议对象。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-gongwen-writting-2 请用「秘书材料星公文写作-妙笔skill」做会议材料层次，重点检查：核对会议对象。"

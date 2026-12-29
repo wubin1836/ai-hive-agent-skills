@@ -1,0 +1,2 @@
+record_id,employee_id,balance_date,leave_bucket,balance_days,source_ref
+B05_DEMO_001,EMP_DEMO_001,2026-09-30,当年额度,3.5,demo/年假流水.xlsx#流水!2

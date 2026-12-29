@@ -1,0 +1,4 @@
+interface:
+  display_name: "答复初稿撰写v3.0 · AI-HIVE 版"
+  short_description: "审查意见逐点回应｜答复指明意见编号。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-patent-drafting-cn 请用「答复初稿撰写v3.0」做审查意见逐点回应，重点检查：答复指明意见编号。"

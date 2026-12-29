@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-video",
+  "modes": {
+    "plan": {
+      "title": "脚本与镜头准备",
+      "outputs": {
+        "artifact-1": "脚本与分镜",
+        "artifact-2": "素材权利及缺件清单"
+      },
+      "checks": {
+        "check-1": "镜头、旁白与总时长能对齐",
+        "check-2": "脚本状态与已拍摄状态分开"
+      }
+    },
+    "edit": {
+      "title": "原片到剪辑时间线",
+      "outputs": {
+        "artifact-1": "剪辑工程及时间映射",
+        "artifact-2": "实际成片或明确待渲染工程"
+      },
+      "checks": {
+        "check-1": "剪辑前后语义一致且切口可听可看",
+        "check-2": "字幕及声音跟随最终时间线"
+      }
+    },
+    "generate": {
+      "title": "生成镜头与程序化合成",
+      "outputs": {
+        "artifact-1": "真实镜头与合成工程",
+        "artifact-2": "任务及预算记录"
+      },
+      "checks": {
+        "check-1": "媒体文件真实存在并可解码",
+        "check-2": "一致性失败有逐镜修订证据"
+      }
+    },
+    "qc": {
+      "title": "多端成片交付",
+      "outputs": {
+        "artifact-1": "可播放视频与字幕",
+        "artifact-2": "媒体检查与交付索引"
+      },
+      "checks": {
+        "check-1": "成片非空白、无丢媒体且可完整播放",
+        "check-2": "每个变体的规格和实际观察有记录"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

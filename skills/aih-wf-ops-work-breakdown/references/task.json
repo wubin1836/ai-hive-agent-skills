@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-ops-work-breakdown",
+  "title": "项目工作拆解与依赖｜AI-HIVE",
+  "short_title": "项目工作拆解与依赖",
+  "group": "operations",
+  "category": "项目与流程管理",
+  "type": "TEXT",
+  "description": "在需要项目工作拆解与依赖时使用。按可验收产物拆工作，形成可审核产物与证据。输入包括确认范围、交付物、团队能力、关键日期；不自动发布或执行第三方写入。",
+  "outcome": "完成项目工作拆解与依赖的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "确认范围、交付物、团队能力、关键日期",
+  "dependencies": "项目真实计划、负责人确认和协作工具实际权限；本包不自动分派、发信或修改日程",
+  "steps": [
+    "按可验收产物拆工作",
+    "标依赖与并行机会而非所有串行",
+    "找缺负责人和循环依赖"
+  ],
+  "fields": [
+    "task",
+    "deliverable",
+    "depends",
+    "owner",
+    "done"
+  ],
+  "field_schema": {
+    "task": "任务",
+    "deliverable": "产物",
+    "depends": "依赖",
+    "owner": "负责人",
+    "done": "完成条件"
+  },
+  "checks": [
+    "工时为估计并注明依据",
+    "任务不能只有讨论一下"
+  ],
+  "negative": "排上线早于安全验收→调整依赖关系",
+  "example": "示例：数据映射确认才能导入，界面文案可并行不必等导入完",
+  "source_line": 169,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 原创动画与角色短片｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-cartoon-world，让原创小纸盒角色整理桌面，把产品收纳功能融入轻松小故事。"

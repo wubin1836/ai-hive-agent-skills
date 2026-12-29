@@ -1,0 +1,21 @@
+{
+  "slug": "aih-retrieval-engineering-no-result-recovery",
+  "title": "零结果恢复策略",
+  "input": "真实无匹配查询",
+  "critical_rule": "不能用编造答案掩盖零结果",
+  "fields": [
+    "问题",
+    "原因",
+    "改查",
+    "拒答"
+  ],
+  "family": "retrieval-engineering",
+  "dependency": "授权语料、标注查询、实际检索结果",
+  "substitution": "检索配置与评测，不含向量数据库或嵌入服务",
+  "products": [
+    "UB-D2114",
+    "UB-D5303"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "腾讯自选股-股票行情服务 · AI-HIVE 版"
+  short_description: "多市场自选行情快照｜股票代码要附交易所。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-westock-data 请用「腾讯自选股-股票行情服务」做多市场自选行情快照，重点检查：股票代码要附交易所。"

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-brand-naming-descriptive-names",
+  "title": "描述型名称候选",
+  "input": "核心用途",
+  "critical_rule": "名称不能暗示未具备资质",
+  "fields": [
+    "候选",
+    "含义",
+    "适用",
+    "限制"
+  ],
+  "family": "brand-naming",
+  "dependency": "定位和候选；实时域名/商标需相应查询",
+  "substitution": "原创命名与检索准备，不是注册可用性或法律保证",
+  "products": [
+    "UB-D2046",
+    "UB-D2570",
+    "UB-D2135"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-ops-approval-flow",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：两个节点重复检查发票格式可合并提案，资金批准仍保留",
+      "expect": [
+        "不能绕过合规或权限要求",
+        "需负责人批准试行"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "为省时取消付款复核",
+      "expect": [
+        "先优化材料完整性和并行审核"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

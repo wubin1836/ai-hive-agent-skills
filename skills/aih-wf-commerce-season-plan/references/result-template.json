@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-commerce-season-plan",
+  "status": "draft",
+  "records": [
+    {
+      "milestone": null,
+      "owner": null,
+      "dependency": null,
+      "buffer": null,
+      "fallback": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

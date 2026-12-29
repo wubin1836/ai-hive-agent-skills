@@ -1,0 +1,4 @@
+interface:
+  display_name: "file-organizer · AI-HIVE 版"
+  short_description: "批量改名预览｜删除候选改为待核对。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-file-organizer 请用「file-organizer」做批量改名预览，重点检查：删除候选改为待核对。"

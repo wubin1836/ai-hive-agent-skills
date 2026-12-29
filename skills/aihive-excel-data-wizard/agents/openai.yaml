@@ -1,0 +1,4 @@
+interface:
+  display_name: "表格处理神器 · AI-HIVE 版"
+  short_description: "批量表格清理｜清理后保留原行号。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-excel-data-wizard 请用「表格处理神器」做批量表格清理，重点检查：清理后保留原行号。"

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-ops-change-request",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：新增语言影响文案测试客服，不只是多翻译一份页面",
+      "expect": [
+        "不把提出需求当批准变更",
+        "估计有不确定性"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "客户提新增支付即立刻开工",
+      "expect": [
+        "先评估范围和授权"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

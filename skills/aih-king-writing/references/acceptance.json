@@ -1,0 +1,98 @@
+[
+  {
+    "id": "outline-positive",
+    "mode": "outline",
+    "kind": "positive",
+    "request": "有主题但缺结构",
+    "inputs": "受众、目的、资料和篇幅",
+    "expected_artifacts": [
+      "论证提纲",
+      "资料与缺口表"
+    ],
+    "expected_checks": [
+      "每节服务核心问题",
+      "反例没有被刻意藏掉"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "outline-negative",
+    "mode": "outline",
+    "kind": "negative",
+    "situation": "只有标题没有论点和证据：不能称写作方案完成。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "draft-positive",
+    "mode": "draft",
+    "kind": "positive",
+    "request": "要直接可用文章或正文",
+    "inputs": "已确认方向、资料、语气与禁改事实",
+    "expected_artifacts": [
+      "完整稿件",
+      "引用与待确认项"
+    ],
+    "expected_checks": [
+      "核心主张有出处或明确分析属性",
+      "稿件覆盖题目承诺"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "draft-negative",
+    "mode": "draft",
+    "kind": "negative",
+    "situation": "将未知客户案例写成真实成功故事：必须更换为可证明材料。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "revise-positive",
+    "mode": "revise",
+    "kind": "positive",
+    "request": "润色、缩写或调整表达",
+    "inputs": "原稿、必留句、作者立场和目标读者",
+    "expected_artifacts": [
+      "修订稿",
+      "实质改动对照"
+    ],
+    "expected_checks": [
+      "事实与立场保持",
+      "缩写没有丢掉必要限制"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "revise-negative",
+    "mode": "revise",
+    "kind": "negative",
+    "situation": "删掉“在小样本中”变成普遍结论：需恢复范围。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "adapt-positive",
+    "mode": "adapt",
+    "kind": "positive",
+    "request": "长稿改短帖、邮件或演讲稿",
+    "inputs": "源稿、渠道规格和不同受众任务",
+    "expected_artifacts": [
+      "渠道稿组",
+      "版本与编辑说明"
+    ],
+    "expected_checks": [
+      "各稿可独立理解",
+      "改编没有新增未经支持承诺"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "adapt-negative",
+    "mode": "adapt",
+    "kind": "negative",
+    "situation": "把研究推测压缩成确定标题：需降级措辞。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

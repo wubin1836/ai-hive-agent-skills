@@ -1,0 +1,19 @@
+{
+  "slug": "aih-geo-evidence-answer-citations",
+  "title": "AI回答引用清单",
+  "input": "实际回答及链接",
+  "critical_rule": "必须保留完整回答时间",
+  "fields": [
+    "问题",
+    "回答片段",
+    "引用"
+  ],
+  "family": "geo-evidence",
+  "dependency": "真实模型回答快照、查询与采集条件",
+  "substitution": "可见度证据采样与内容审校，不是跨模型全量监测引擎",
+  "products": [
+    "UB-D5407"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

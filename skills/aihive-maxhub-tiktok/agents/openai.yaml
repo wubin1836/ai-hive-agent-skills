@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok 数据助手 · AI-HIVE 版"
+  short_description: "海外短视频样本｜区分达人和店铺。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-maxhub-tiktok 请用「TikTok 数据助手」做海外短视频样本，重点检查：区分达人和店铺。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 多语口播时长适配"
+  short_description: "多语口播时长适配：把同一条带货对白改成能说完的本地语言版本"
+  default_prompt: "请用 $aihive-kling45-dub-local 把同一条带货对白改成能说完的本地语言版本，先给可核对的方案。"

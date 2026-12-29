@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-content-newsletter-curation",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：两篇报道同一产品更新→合并为一条并给官方变更链接",
+      "expect": [
+        "旧闻重发注明原日期",
+        "不自动群发"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "转载日期新但事件已过半年",
+      "expect": [
+        "放背景栏而非本周新闻"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

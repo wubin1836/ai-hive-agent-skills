@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 模型用量分摊表"
+  short_description: "模型用量分摊表：按模型、任务和计费单位拆解，算每次合格交付成本，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-model-usage 制作模型用量分摊表。先检查已脱敏的计量账单与项目标签是否齐全。"

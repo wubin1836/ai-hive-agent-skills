@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 跟进分支设计"
+  short_description: "处理跟进分支设计，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-outreach-followup-branches，根据我提供的上次实际回复完成跟进分支设计，保留事实依据和未确定事项。"

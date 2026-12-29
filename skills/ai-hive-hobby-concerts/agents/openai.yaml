@@ -1,0 +1,4 @@
+interface:
+  display_name: "演出观演助手"
+  short_description: "演出观演助手：根据你的城市日期、演出偏好、票务官方资料和预算，整理演出候选表、官方购票节点、场馆规则与个人观演清单。适用于演唱会"
+  default_prompt: "请使用 $ai-hive-hobby-concerts，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

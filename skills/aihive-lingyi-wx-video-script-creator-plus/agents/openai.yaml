@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频号挂车爆单短视频脚本生成 · AI-HIVE 版"
+  short_description: "视频号商品挂车脚本｜演示型号与链接一致。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-lingyi-wx-video-script-creator-plus 请用「视频号挂车爆单短视频脚本生成」做视频号商品挂车脚本，重点检查：演示型号与链接一致。"

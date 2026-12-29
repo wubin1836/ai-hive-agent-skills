@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-usage-cards",
+  "title": "商品使用步骤图卡｜AI-HIVE",
+  "short_title": "商品使用步骤图卡",
+  "group": "commerce-assets",
+  "category": "电商商品与素材",
+  "type": "TEXT；可选 IMAGE/VIDEO",
+  "description": "在需要商品使用步骤图卡时使用。按实际操作依赖排序，形成可审核产物与证据。输入包括厂商说明书、风险提示、目标用户、可用操作图；不自动发布或执行第三方写入。",
+  "outcome": "完成商品使用步骤图卡的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "厂商说明书、风险提示、目标用户、可用操作图",
+  "dependencies": "商品实物资料和授权图片；平台规范查当前官方页；无库存订单或上架内置连接",
+  "steps": [
+    "按实际操作依赖排序",
+    "把不可逆或危险步骤放显著提示",
+    "区分首次设置和日常使用形成两条路径"
+  ],
+  "fields": [
+    "step",
+    "precondition",
+    "action",
+    "warning",
+    "done"
+  ],
+  "field_schema": {
+    "step": "步骤",
+    "precondition": "前置",
+    "action": "动作",
+    "warning": "风险",
+    "done": "完成判断"
+  },
+  "checks": [
+    "不能删去安全条件",
+    "无说明书不编造电气操作"
+  ],
+  "negative": "要求绕过安全锁演示→拒绝绕过并给正常使用流程",
+  "example": "示例：清洁前断电必须先于拆盖，不能为了画面简洁省略",
+  "source_line": 32,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

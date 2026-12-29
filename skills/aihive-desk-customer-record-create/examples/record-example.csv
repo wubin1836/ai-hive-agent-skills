@@ -1,0 +1,2 @@
+record_id,source_ref,customer_id,company_name,import_action
+DEMO-S13-001,DEMO:用户授权材料示例/S13#第1条,DEMO-CLIENT-01,示例商家甲（虚构）,新增草稿

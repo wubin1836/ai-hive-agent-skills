@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 服务端转化核对表"
+  short_description: "服务端转化核对表：按订单事件键检查重复上报、延迟与退款反转，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-server-side-conversion-tracking 制作服务端转化核对表。先检查脱敏前后端事件样例是否齐全。"

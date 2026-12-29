@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram Reels · 收藏动机与镜头承诺"
+  short_description: "Instagram Reels，收藏动机与镜头承诺：交付教程选题、缺镜清单和一条以收藏率为目标的测试"
+  default_prompt: "$aihive-reels-save 从 Reels 的公开评论和我的后台汇总，找值得做成教程的内容。"

@@ -1,0 +1,20 @@
+{
+  "slug": "aih-job-search-dedupe-jobs",
+  "title": "职位重复去重",
+  "input": "多网站职位记录",
+  "critical_rule": "同公司同名不同地点保留独立项",
+  "fields": [
+    "原记录",
+    "规范岗位",
+    "合并理由"
+  ],
+  "family": "job-search",
+  "dependency": "用户岗位材料；实时在招核验需公开网页读取",
+  "substitution": "求职分析与草稿，不含自动海投、职位库或代面试",
+  "products": [
+    "UB-D1646",
+    "UB-D1400"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

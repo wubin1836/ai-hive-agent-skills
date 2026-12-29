@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-music",
+  "modes": {
+    "lyrics": {
+      "title": "原创歌词与结构",
+      "outputs": {
+        "artifact-1": "原创歌词",
+        "artifact-2": "段落与演唱说明"
+      },
+      "checks": {
+        "check-1": "表达有连贯推进",
+        "check-2": "不虚构已作曲音频"
+      }
+    },
+    "produce": {
+      "title": "编曲与音频生成",
+      "outputs": {
+        "artifact-1": "实际音频或制作简报",
+        "artifact-2": "任务与版本记录"
+      },
+      "checks": {
+        "check-1": "音频可播放且内容对应需求",
+        "check-2": "未具备工具明确未生成"
+      }
+    },
+    "stems": {
+      "title": "分轨与音频处理",
+      "outputs": {
+        "artifact-1": "实际音轨",
+        "artifact-2": "对齐与试听记录"
+      },
+      "checks": {
+        "check-1": "分轨可同步重组",
+        "check-2": "残留与失真有明确说明"
+      }
+    },
+    "master": {
+      "title": "听感与授权交付",
+      "outputs": {
+        "artifact-1": "音频交付包",
+        "artifact-2": "试听与权利说明"
+      },
+      "checks": {
+        "check-1": "导出规格符合约定",
+        "check-2": "不承诺版权零风险"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

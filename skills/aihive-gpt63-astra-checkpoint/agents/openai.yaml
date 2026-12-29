@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 长任务断点恢复"
+  short_description: "长任务断点恢复：中断多步骤研究后找出能安全继续的第一步"
+  default_prompt: "请用 $aihive-gpt63-astra-checkpoint 中断多步骤研究后找出能安全继续的第一步，先给可核对的方案。"

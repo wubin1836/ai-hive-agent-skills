@@ -1,0 +1,20 @@
+{
+  "slug": "aih-landing-cro-user-interview",
+  "title": "低转化访谈提纲",
+  "input": "用户退出阶段",
+  "critical_rule": "避免引导用户赞同预设原因",
+  "fields": [
+    "阶段",
+    "开放问题",
+    "追问"
+  ],
+  "family": "landing-cro",
+  "dependency": "真实页面、活动事实及分析数据",
+  "substitution": "页面文案与实验设计，不含流量分配或转化率承诺",
+  "products": [
+    "UB-D2139",
+    "UB-D2164"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE 视频试片与成片预算上限"
+  short_description: "AI-HIVE · 输出试片费、正式费、剩余额度、可重做数或预算缺口；明确结果仅在单次报价不变时成立。接口与增长"
+  default_prompt: "$aihive-video-budget 我有固定预算，计划先打样再做 5 条正式片，能承担几次重做？"

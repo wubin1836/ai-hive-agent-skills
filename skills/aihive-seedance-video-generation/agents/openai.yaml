@@ -1,0 +1,4 @@
+interface:
+  display_name: "Seedance Video Generation · AI-HIVE 版"
+  short_description: "生成视频任务单｜模型版本与时长限制先核。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-seedance-video-generation 请用「Seedance Video Generation」做生成视频任务单，重点检查：模型版本与时长限制先核。"

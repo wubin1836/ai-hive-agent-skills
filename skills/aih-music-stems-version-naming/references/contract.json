@@ -1,0 +1,22 @@
+{
+  "slug": "aih-music-stems-version-naming",
+  "title": "练习素材命名",
+  "input": "多版本音频",
+  "critical_rule": "文件名体现速度和调号版本",
+  "fields": [
+    "原ID",
+    "版本",
+    "速度",
+    "路径"
+  ],
+  "family": "music-stems",
+  "dependency": "有权处理素材；分离需专用模型或服务",
+  "substitution": "练习编排与验收，不含分轨/调性识别模型",
+  "products": [
+    "UB-D1479",
+    "UB-D2085",
+    "UB-D1962"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

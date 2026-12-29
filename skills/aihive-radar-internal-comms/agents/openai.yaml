@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 团队变更通知"
+  short_description: "团队变更通知：将变化按角色写成需要做、无需做、到哪里提问，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-internal-comms 制作团队变更通知。先检查生效日和受影响角色是否齐全。"

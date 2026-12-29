@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-finance-unit-economics",
+  "status": "draft",
+  "records": [
+    {
+      "unit": null,
+      "revenue": null,
+      "cost": null,
+      "contribution": null,
+      "sensitivity": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

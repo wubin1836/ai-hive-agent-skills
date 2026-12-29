@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-product",
+  "modes": {
+    "discovery": {
+      "title": "问题与机会",
+      "outputs": {
+        "artifact-1": "问题证据与机会",
+        "artifact-2": "验证提案"
+      },
+      "checks": {
+        "check-1": "问题有真实来源",
+        "check-2": "保留不开发选项"
+      }
+    },
+    "scope": {
+      "title": "范围与优先级",
+      "outputs": {
+        "artifact-1": "版本范围与取舍",
+        "artifact-2": "依赖及探索清单"
+      },
+      "checks": {
+        "check-1": "核心价值能闭环",
+        "check-2": "评分不是虚构精确度"
+      }
+    },
+    "prd": {
+      "title": "需求到验收合同",
+      "outputs": {
+        "artifact-1": "PRD与状态模型",
+        "artifact-2": "可测试验收用例"
+      },
+      "checks": {
+        "check-1": "要求与测试一一可追踪",
+        "check-2": "权限边界可执行"
+      }
+    },
+    "learn": {
+      "title": "上线反馈与决策",
+      "outputs": {
+        "artifact-1": "产品结果复盘",
+        "artifact-2": "下一版决策"
+      },
+      "checks": {
+        "check-1": "使用与价值指标分开",
+        "check-2": "反馈来源和时间清楚"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

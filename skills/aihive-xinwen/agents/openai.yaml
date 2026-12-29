@@ -1,0 +1,4 @@
+interface:
+  display_name: "新闻情报雷达 · AI-HIVE 版"
+  short_description: "新闻情报预警｜首次观察时间留档。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-xinwen 请用「新闻情报雷达」做新闻情报预警，重点检查：首次观察时间留档。"

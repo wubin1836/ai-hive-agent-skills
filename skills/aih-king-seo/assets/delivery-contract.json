@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-seo",
+  "modes": {
+    "intent": {
+      "title": "搜索需求与缺口",
+      "outputs": {
+        "artifact-1": "意图地图",
+        "artifact-2": "页面或技能缺口清单"
+      },
+      "checks": {
+        "check-1": "同义需求被归并",
+        "check-2": "热度来源与口径明确"
+      }
+    },
+    "content": {
+      "title": "可引用的内容页",
+      "outputs": {
+        "artifact-1": "可发布内容稿",
+        "artifact-2": "主张与链接检查"
+      },
+      "checks": {
+        "check-1": "标题承诺在正文得到解决",
+        "check-2": "没有虚构免费、兼容或官方身份"
+      }
+    },
+    "technical": {
+      "title": "技术可发现性",
+      "outputs": {
+        "artifact-1": "技术问题与修复差异",
+        "artifact-2": "回读检查"
+      },
+      "checks": {
+        "check-1": "每项问题有具体URL和观察",
+        "check-2": "已提交与已索引分开"
+      }
+    },
+    "measurement": {
+      "title": "搜索与GEO复盘",
+      "outputs": {
+        "artifact-1": "搜索效果报告",
+        "artifact-2": "引用样本与下一轮实验"
+      },
+      "checks": {
+        "check-1": "引用观察可回到原答案与时间",
+        "check-2": "本地可搜索不等于引擎已收录"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

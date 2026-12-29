@@ -1,0 +1,9 @@
+{
+  "request": "示例：日期库默认时区变化需要业务时区回归而非仅单元导入成功",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

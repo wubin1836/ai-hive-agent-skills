@@ -1,0 +1,22 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "两人同时研究不同竞品，第三步汇总一份比较表，用户允许并行。",
+    "result": {
+      "parallel": [
+        "竞品A研究→worker-a目录",
+        "竞品B研究→worker-b目录"
+      ],
+      "sequential": "合并者等两份证据后写最终表",
+      "shared_writers": 0
+    }
+  },
+  "negative": {
+    "request": "三个 Agent 同时修改最终报价表，谁最后写入算谁的。",
+    "result": {
+      "state": "write_conflict",
+      "alternative": "独立工件加单一合并负责人"
+    }
+  }
+}

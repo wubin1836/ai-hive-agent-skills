@@ -1,0 +1,4 @@
+interface:
+  display_name: "token省流助手 · AI-HIVE 版"
+  short_description: "会话节流评测｜省量不等于同比降费。交付：每任务用量、估算依据、切换门槛及回退方案"
+  default_prompt: "$aihive-token-saver-qclaw 请用「token省流助手」做会话节流评测，重点检查：省量不等于同比降费。"

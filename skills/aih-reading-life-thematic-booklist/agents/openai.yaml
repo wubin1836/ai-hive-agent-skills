@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 主题阅读书单"
+  short_description: "处理主题阅读书单，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-reading-life-thematic-booklist，根据我提供的研究主题与真实书目完成主题阅读书单，保留事实依据和未确定事项。"

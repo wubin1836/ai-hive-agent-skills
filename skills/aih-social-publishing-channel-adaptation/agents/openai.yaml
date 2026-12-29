@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 跨渠道内容改编"
+  short_description: "处理跨渠道内容改编，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-social-publishing-channel-adaptation，根据我提供的长文与目标渠道完成跨渠道内容改编，保留事实依据和未确定事项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI视频生成·MiniMax H3 · AI-HIVE 版"
+  short_description: "视频多镜头连贯｜核对模型实际可用性。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-minimax-h3-ai-video 请用「AI视频生成·MiniMax H3」做视频多镜头连贯，重点检查：核对模型实际可用性。"

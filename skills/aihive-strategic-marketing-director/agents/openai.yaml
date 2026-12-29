@@ -1,0 +1,4 @@
+interface:
+  display_name: "strategic-marketing-director · AI-HIVE 版"
+  short_description: "品牌策略拆分｜目标人群只选一类。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-strategic-marketing-director 请用「strategic-marketing-director」做品牌策略拆分，重点检查：目标人群只选一类。"

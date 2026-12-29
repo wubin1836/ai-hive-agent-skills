@@ -1,0 +1,4 @@
+interface:
+  display_name: "ComfyUI 透明商品换背景保留边缘"
+  short_description: "AI-HIVE · 输出分层合成顺序、背景提示、边缘检查点和回退方案。图像工作流"
+  default_prompt: "$aihive-comfy-product-matte 用蜂巢做新背景，在 ComfyUI 合成透明玻璃瓶，怎样避免白边？"

@@ -1,0 +1,2 @@
+record_id,source_ref,event_a,event_b,overlap_minutes,status
+P09-DEMO-001,synthetic://personal/P09/source-001,DEMO-E001,DEMO-E002,30,pending_review

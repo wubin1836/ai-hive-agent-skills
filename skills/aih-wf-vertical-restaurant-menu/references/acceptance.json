@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-vertical-restaurant-menu",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：双人套餐需明确包含菜品与份量，不以图片大小暗示无限量",
+      "expect": [
+        "不虚构食材产地",
+        "过敏信息不凭外观猜"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "不知道是否含花生却写无过敏风险",
+      "expect": [
+        "标需店方确认"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

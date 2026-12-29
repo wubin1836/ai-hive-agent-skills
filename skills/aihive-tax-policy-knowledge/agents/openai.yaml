@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tax-Policy财税政策知识库与财务税务风险合规助手 · AI-HIVE 版"
+  short_description: "财税文件适用期｜适用主体与时间交叉。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-tax-policy-knowledge 请用「Tax-Policy财税政策知识库与财务税务风险合规助手」做财税文件适用期，重点检查：适用主体与时间交叉。"

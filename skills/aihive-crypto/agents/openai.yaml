@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crypto Market · AI-HIVE 版"
+  short_description: "加密资产行情｜交易对与时区标注。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-crypto 请用「Crypto Market」做加密资产行情，重点检查：交易对与时区标注。"

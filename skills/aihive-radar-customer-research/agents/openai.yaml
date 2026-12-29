@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 用户访谈编码表"
+  short_description: "用户访谈编码表：提取触发事件、旧办法和迁移成本，按人去重，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-customer-research 制作用户访谈编码表。先检查去标识访谈和受访者编号是否齐全。"

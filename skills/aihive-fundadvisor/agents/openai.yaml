@@ -1,0 +1,4 @@
+interface:
+  display_name: "基金投资组合配置+顾问 · AI-HIVE 版"
+  short_description: "基金持有重叠｜重叠持仓穿透到同一日期。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-fundadvisor 请用「基金投资组合配置+顾问」做基金持有重叠，重点检查：重叠持仓穿透到同一日期。"

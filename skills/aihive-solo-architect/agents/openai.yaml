@@ -1,0 +1,4 @@
+interface:
+  display_name: "一人公司的性能架构师 - 代码性能与架构优化助手 · AI-HIVE 版"
+  short_description: "性能瓶颈测量｜性能测试固定输入规模。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-solo-architect 请用「一人公司的性能架构师 - 代码性能与架构优化助手」做性能瓶颈测量，重点检查：性能测试固定输入规模。"

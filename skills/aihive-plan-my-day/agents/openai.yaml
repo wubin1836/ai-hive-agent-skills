@@ -1,0 +1,4 @@
+interface:
+  display_name: "Plan My Day · AI-HIVE 版"
+  short_description: "每日任务排程｜必要任务预留缓冲。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-plan-my-day 请用「Plan My Day」做每日任务排程，重点检查：必要任务预留缓冲。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "WakaTime · AI-HIVE 版"
+  short_description: "编程时间统计｜工时不得推算产出。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-wakatime 请用「WakaTime」做编程时间统计，重点检查：工时不得推算产出。"

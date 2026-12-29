@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-support-triage",
+  "status": "draft",
+  "records": [
+    {
+      "ticket": null,
+      "category": null,
+      "severity": null,
+      "evidence": null,
+      "route": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

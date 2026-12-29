@@ -1,0 +1,4 @@
+interface:
+  display_name: "词元跳动历史用量导出分析助手"
+  short_description: "用于分析用户主动导出的词元跳动历史用量与账单文件。先识别真实字段、计费单位、币种和时间范围，再去重任务记录、区分退款和失"
+  default_prompt: "请使用 $ai-hive-analyze-tokendance-usage-exports。分析我导出的词元跳动账单，按模型和日期看成本，找出疑似重复收费行，但别自动删记录或登录后台。"

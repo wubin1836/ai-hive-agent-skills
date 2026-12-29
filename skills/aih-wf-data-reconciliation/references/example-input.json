@@ -1,0 +1,9 @@
+{
+  "request": "示例：订单跨午夜入账可能是时间口径差，需保留两侧时间戳",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

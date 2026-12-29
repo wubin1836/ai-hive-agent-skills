@@ -1,0 +1,21 @@
+{
+  "slug": "aih-news-monitor-release-status",
+  "title": "技术发布跟踪",
+  "input": "官方发布材料",
+  "critical_rule": "预告与正式可用分开",
+  "fields": [
+    "产品",
+    "状态",
+    "证据",
+    "日期"
+  ],
+  "family": "news-monitor",
+  "dependency": "真实RSS或授权新闻材料；联网仅查公开来源",
+  "substitution": "单次简报与订阅设计，不含常驻抓取或实时告警平台",
+  "products": [
+    "UB-D1940",
+    "UB-D1441"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

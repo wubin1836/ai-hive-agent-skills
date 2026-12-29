@@ -1,0 +1,4 @@
+interface:
+  display_name: "🔥我的AI产品设计助手 · AI-HIVE 版"
+  short_description: "智能产品交互｜区分模型错误与产品错误。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-ori-ai-product-design 请用「🔥我的AI产品设计助手」做智能产品交互，重点检查：区分模型错误与产品错误。"

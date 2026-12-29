@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-sales-renewal-review",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：报告生成耗时从人工记录核实才算节省，否则仅列使用频次",
+      "expect": [
+        "不编ROI",
+        "不隐瞒服务故障"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只知道登录次数却算节省100万元",
+      "expect": [
+        "标无法估算价值"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

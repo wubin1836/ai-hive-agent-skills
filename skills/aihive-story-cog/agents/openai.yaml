@@ -1,0 +1,4 @@
+interface:
+  display_name: "Story Cog · AI-HIVE 版"
+  short_description: "故事视频脚本｜每镜推动一件事。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-story-cog 请用「Story Cog」做故事视频脚本，重点检查：每镜推动一件事。"

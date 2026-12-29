@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grafana · AI-HIVE 版"
+  short_description: "仪表盘指标核查｜面板单位与采样频率。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-grafana-monitoring 请用「Grafana」做仪表盘指标核查，重点检查：面板单位与采样频率。"

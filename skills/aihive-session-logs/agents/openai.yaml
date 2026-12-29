@@ -1,0 +1,4 @@
+interface:
+  display_name: "Session-logs · AI-HIVE 版"
+  short_description: "历史会话检索｜历史内容按需引用。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-session-logs 请用「Session-logs」做历史会话检索，重点检查：历史内容按需引用。"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-creator-business-product-faq",
+  "title": "数字商品售后FAQ",
+  "input": "真实退款和使用规则",
+  "critical_rule": "不能替商家添加未经批准条款",
+  "fields": [
+    "问题",
+    "依据",
+    "回答"
+  ],
+  "family": "creator-business",
+  "dependency": "真实可交付商品、受众数据、本人授权账号",
+  "substitution": "创作者资料与内容资产，不含支付、托管和商店账户",
+  "products": [
+    "UB-D1945",
+    "UB-D2090",
+    "UB-D2243"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

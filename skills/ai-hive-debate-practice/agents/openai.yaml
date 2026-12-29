@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI辩论陪练助手"
+  short_description: "让AI站在另一方提出有依据的质疑，帮助你练清楚论点、证据和反驳。 适用于AI辩论陪练、辩论赛怎么准备、模拟反方质询。 使用"
+  default_prompt: "请使用 $ai-hive-debate-practice，根据我提供的材料完成任务，先说明缺少的必要条件。"

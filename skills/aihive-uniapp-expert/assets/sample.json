@@ -1,0 +1,21 @@
+{
+  "pages": [
+    "pages/home",
+    "shop/detail"
+  ],
+  "tabs": [
+    "pages/home"
+  ],
+  "calls": [
+    {
+      "line": 12,
+      "method": "navigateTo",
+      "url": "/pages/home"
+    },
+    {
+      "line": 14,
+      "method": "navigateTo",
+      "url": "/shop/detail?id=3"
+    }
+  ]
+}

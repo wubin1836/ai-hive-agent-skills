@@ -1,0 +1,4 @@
+interface:
+  display_name: "网络搜索工具·上网助手 · AI-HIVE 版"
+  short_description: "在线答案核查｜搜索结果追到正文。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-adaptive-web-router-shangwangzhushou 请用「网络搜索工具·上网助手」做在线答案核查，重点检查：搜索结果追到正文。"

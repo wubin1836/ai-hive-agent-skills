@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信小程序AI开发模式生成Skills · AI-HIVE 版"
+  short_description: "梳理自有小程序页面模式｜根据自有页面注册校验跳转。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-wxa-skills-generate 请用「微信小程序AI开发模式生成Skills」做梳理自有小程序页面模式，重点检查：根据自有页面注册校验跳转。"

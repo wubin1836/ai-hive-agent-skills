@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cron Mastery · AI-HIVE 版"
+  short_description: "周期任务预演｜查跨日重复触发。交付：候选时段、冲突原因和待确认日历草稿"
+  default_prompt: "$aihive-cron-mastery 请用「Cron Mastery」做周期任务预演，重点检查：查跨日重复触发。"

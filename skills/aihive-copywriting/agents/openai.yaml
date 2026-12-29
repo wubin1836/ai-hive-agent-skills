@@ -1,0 +1,4 @@
+interface:
+  display_name: "Copywriting · AI-HIVE 版"
+  short_description: "商品转化文案｜避免无依据保证。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-copywriting 请用「Copywriting」做商品转化文案，重点检查：避免无依据保证。"

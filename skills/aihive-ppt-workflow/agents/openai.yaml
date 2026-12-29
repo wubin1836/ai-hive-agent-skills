@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT Workflow · AI-HIVE 版"
+  short_description: "演示稿制作流程｜备注和页面同步。交付：逐页可制作文案、视觉安排、演讲提示及页序"
+  default_prompt: "$aihive-ppt-workflow 请用「PPT Workflow」做演示稿制作流程，重点检查：备注和页面同步。"

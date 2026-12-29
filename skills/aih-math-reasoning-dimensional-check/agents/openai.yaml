@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 单位量纲核对"
+  short_description: "处理单位量纲核对，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-math-reasoning-dimensional-check，根据我提供的应用题与公式完成单位量纲核对，保留事实依据和未确定事项。"

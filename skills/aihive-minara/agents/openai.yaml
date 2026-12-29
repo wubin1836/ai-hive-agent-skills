@@ -1,0 +1,4 @@
+interface:
+  display_name: "Minara · AI-HIVE 版"
+  short_description: "数字资产流水复核｜区分转账和手续费。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-minara 请用「Minara」做数字资产流水复核，重点检查：区分转账和手续费。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI设计专家.Skill · AI-HIVE"
+  short_description: "首屏评审 · 主按钮和阅读顺序。交付问题定位、修改草图和验证步骤"
+  default_prompt: "$aihive-design-review-skill 看这张产品页截图，给我三个最值得改的界面问题。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub · AI-HIVE 版｜仓库版本动态"
+  short_description: "仓库版本动态｜区分标签和正式发布。交付：差异摘要、阻断项和建议的验证顺序"
+  default_prompt: "$aihive-github-api 请用「GitHub」做仓库版本动态，重点检查：区分标签和正式发布。"

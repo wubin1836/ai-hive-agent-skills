@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-content-title-fit",
+  "title": "文章标题承诺一致性审查｜AI-HIVE",
+  "short_title": "文章标题承诺一致性审查",
+  "group": "content",
+  "category": "图文内容与编辑",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要文章标题承诺一致性审查时使用。分解每个标题的数量时间效果承诺，形成可审核产物与证据。输入包括正文、候选标题、目标搜索意图、已知事实；不自动发布或执行第三方写入。",
+  "outcome": "完成文章标题承诺一致性审查的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "正文、候选标题、目标搜索意图、已知事实",
+  "dependencies": "授权原稿与事实来源；配图生成另需可用 IMAGE 模型，发布需平台独立授权",
+  "steps": [
+    "分解每个标题的数量时间效果承诺",
+    "在正文定位兑现内容",
+    "保留吸引力但移除无依据绝对表达"
+  ],
+  "fields": [
+    "title",
+    "promise",
+    "support",
+    "revision",
+    "intent"
+  ],
+  "field_schema": {
+    "title": "候选",
+    "promise": "承诺",
+    "support": "正文位置",
+    "revision": "改稿",
+    "intent": "读者意图"
+  },
+  "checks": [
+    "标题所称步骤数与正文一致",
+    "不保证点击增长"
+  ],
+  "negative": "正文无对照实验却标题称最强→改为明确场景的使用评估",
+  "example": "示例：标题写7招正文只有4招→改成4招而不是补3段空话",
+  "source_line": 16,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

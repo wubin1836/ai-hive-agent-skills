@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-finance-management-pack",
+  "title": "经营月报与管理追问｜AI-HIVE",
+  "short_title": "经营月报与管理追问",
+  "group": "finance-ops",
+  "category": "财务与经营分析",
+  "type": "TEXT",
+  "description": "在需要经营月报与管理追问时使用。统一收入利润现金三条视角，形成可审核产物与证据。输入包括已核账表、指标字典、预算、重要事件、负责人；不自动发布或执行第三方写入。",
+  "outcome": "完成经营月报与管理追问的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "已核账表、指标字典、预算、重要事件、负责人",
+  "dependencies": "经授权的脱敏经营数据与精确计算工具；仅管理分析，不作投资、税务、审计或法律专业结论",
+  "steps": [
+    "统一收入利润现金三条视角",
+    "突出异常及证据缺口",
+    "给可行动追问而非自动建议高风险决策"
+  ],
+  "fields": [
+    "metric",
+    "trend",
+    "driver",
+    "cash",
+    "question"
+  ],
+  "field_schema": {
+    "metric": "指标",
+    "trend": "变化",
+    "driver": "依据",
+    "cash": "现金影响",
+    "question": "追问"
+  },
+  "checks": [
+    "三类数字不可混用",
+    "不提供投资买卖建议"
+  ],
+  "negative": "利润高就说现金充裕→检查回款和资本支出",
+  "example": "示例：利润增长而现金下降，月报需解释应收增加或支出时点",
+  "source_line": 210,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-support-voice-of-customer",
+  "title": "客服声音到业务改进｜AI-HIVE",
+  "short_title": "客服声音到业务改进",
+  "group": "support",
+  "category": "客户服务与售后",
+  "type": "TEXT",
+  "description": "在需要客服声音到业务改进时使用。把症状与根因证据分开，形成可审核产物与证据。输入包括去标识工单、问题频次、涉及收入区间、解决记录；不自动发布或执行第三方写入。",
+  "outcome": "完成客服声音到业务改进的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "去标识工单、问题频次、涉及收入区间、解决记录",
+  "dependencies": "批准知识库、去标识工单和真实服务权限；无自动退款、发信或订单修改能力",
+  "steps": [
+    "把症状与根因证据分开",
+    "归纳可由产品说明物流或系统修复的问题",
+    "用影响和成本排序改进建议"
+  ],
+  "fields": [
+    "theme",
+    "volume",
+    "root_status",
+    "owner",
+    "impact"
+  ],
+  "field_schema": {
+    "theme": "主题",
+    "volume": "数量",
+    "root_status": "根因状态",
+    "owner": "改进方",
+    "impact": "影响"
+  },
+  "checks": [
+    "频率不等于严重性",
+    "不能公开用户身份"
+  ],
+  "negative": "一个严重安全问题因低频被忽略→独立升级",
+  "example": "示例：账单看不懂高频，可改账单说明并测同类咨询是否减少",
+  "source_line": 154,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-finance-cash-runway",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：本月确认收入下月收款，本月余额不能提前增加",
+      "expect": [
+        "不把应收当现金",
+        "不可保证融资到账"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "未签融资列为确定现金",
+      "expect": [
+        "移到独立情景"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

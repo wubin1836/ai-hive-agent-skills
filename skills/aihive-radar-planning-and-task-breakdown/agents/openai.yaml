@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 工期依赖图"
+  short_description: "工期依赖图：按输入输出画依赖，标不可并行项和不确定区间，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-planning-and-task-breakdown 制作工期依赖图。先检查任务表与人员约束是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "简历与面试三方评估优化师 · AI-HIVE 版"
+  short_description: "面试与简历互证｜面试追问核实本人贡献。交付：匹配差距、表述样例和面试追问"
+  default_prompt: "$aihive-resume-interview-3party-optimizer 请用「简历与面试三方评估优化师」做面试与简历互证，重点检查：面试追问核实本人贡献。"

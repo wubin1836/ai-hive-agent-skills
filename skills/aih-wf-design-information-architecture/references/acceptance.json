@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-design-information-architecture",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：用户找退款进度不必先理解公司财务部门结构",
+      "expect": [
+        "不凭个人偏好宣称用户验证",
+        "未测试写待测"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把所有功能塞更多菜单",
+      "expect": [
+        "按真实任务拆入口"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

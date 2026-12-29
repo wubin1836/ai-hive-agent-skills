@@ -1,0 +1,4 @@
+interface:
+  display_name: "数字人口播 · 停连与读音校准"
+  short_description: "数字人口播，停连与读音校准：交付每段时长、停连符、读音词典及两处试听验收点"
+  default_prompt: "$aihive-speech-breath 这段 30 秒口播里的英文型号和价格读错了，帮我改成可录稿。"

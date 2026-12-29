@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 智能体上下文配额表"
+  short_description: "智能体上下文配额表：按影响决策的程度分常驻、按需引用和可丢弃资料，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-context-engineering 制作智能体上下文配额表。先检查上下文上限和任务依赖是否齐全。"

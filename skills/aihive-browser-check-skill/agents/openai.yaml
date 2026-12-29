@@ -1,0 +1,4 @@
+interface:
+  display_name: "浏览器自动化专家.Skill · AI-HIVE"
+  short_description: "Agent Browser · 只读验收路线。交付验收用例、复现步骤和脱敏证据"
+  default_prompt: "$aihive-browser-check-skill 帮我检查这个网页的搜索和筛选是否按预期工作。"

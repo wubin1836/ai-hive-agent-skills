@@ -1,0 +1,4 @@
+interface:
+  display_name: "Caldav Calendar · AI-HIVE 版"
+  short_description: "日历同步冲突排查｜核对重复事件例外日期。交付：候选时段、冲突原因和待确认日历草稿"
+  default_prompt: "$aihive-caldav-calendar 请用「Caldav Calendar」做日历同步冲突排查，重点检查：核对重复事件例外日期。"

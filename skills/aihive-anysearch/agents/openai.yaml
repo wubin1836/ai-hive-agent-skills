@@ -1,0 +1,4 @@
+interface:
+  display_name: "AnySearch · AI-HIVE 版"
+  short_description: "多来源关键词检索｜合并重定向同源。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-anysearch 请用「AnySearch」做多来源关键词检索，重点检查：合并重定向同源。"

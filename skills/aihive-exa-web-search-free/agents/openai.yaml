@@ -1,0 +1,4 @@
+interface:
+  display_name: "Exa Web Search · AI-HIVE 版"
+  short_description: "语义网页检索｜免费额度需现查。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-exa-web-search-free 请用「Exa Web Search」做语义网页检索，重点检查：免费额度需现查。"

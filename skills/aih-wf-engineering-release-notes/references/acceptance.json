@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-engineering-release-notes",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：配置键改名需给旧新映射和兼容期，不能只写体验优化",
+      "expect": [
+        "未合并功能不列已发布",
+        "版本号以实际产物为准"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "计划功能写进稳定版发布说明",
+      "expect": [
+        "移到未来计划并标未发布"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

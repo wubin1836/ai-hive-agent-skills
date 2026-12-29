@@ -1,0 +1,9 @@
+{
+  "request": "示例：两次重复开箱感受可删一次，关键安装步骤不能删",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

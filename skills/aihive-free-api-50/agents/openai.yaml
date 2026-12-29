@@ -1,0 +1,4 @@
+interface:
+  display_name: "免费 API 目录核验 · AI-HIVE 版"
+  short_description: "接口可用性清单｜额度和地域条件核验。交付：参数映射、最低权限、最小验证和错误分流"
+  default_prompt: "$aihive-free-api-50 请用「免费 API 目录核验」做接口可用性清单，重点检查：额度和地域条件核验。"

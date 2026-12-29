@@ -1,0 +1,4 @@
+interface:
+  display_name: "Context Optimizer · AI-HIVE 版"
+  short_description: "上下文必要性｜压缩前保留决策原文。交付：每任务用量、估算依据、切换门槛及回退方案"
+  default_prompt: "$aihive-context-optimizer 请用「Context Optimizer」做上下文必要性，重点检查：压缩前保留决策原文。"

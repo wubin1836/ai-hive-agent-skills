@@ -1,0 +1,4 @@
+interface:
+  display_name: "市场调研报告生产器 · AI-HIVE 版"
+  short_description: "市场调研报告｜市场规模查统计边界。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-dazhiruoyu 请用「市场调研报告生产器」做市场调研报告，重点检查：市场规模查统计边界。"

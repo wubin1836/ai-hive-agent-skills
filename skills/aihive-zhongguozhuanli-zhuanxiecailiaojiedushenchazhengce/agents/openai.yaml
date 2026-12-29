@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国专利全周期助手 · AI-HIVE 版"
+  short_description: "专利申请记录｜申请版本与日期对应。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-zhongguozhuanli-zhuanxiecailiaojiedushenchazhengce 请用「中国专利全周期助手」做专利申请记录，重点检查：申请版本与日期对应。"

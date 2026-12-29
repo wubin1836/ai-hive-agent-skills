@@ -1,0 +1,4 @@
+interface:
+  display_name: "Emoji猜词小游戏助手"
+  short_description: "当用户要制作表情猜词、Emoji猜成语或图标组合小游戏时使用。按主题选择具有可解释关联的图标序列，分别标注字面、谐音或组"
+  default_prompt: "请使用 $ai-hive-build-emoji-word-puzzles。做20道表情猜成语小游戏，允许少量谐音，给每题两级提示，手机上离线玩。"

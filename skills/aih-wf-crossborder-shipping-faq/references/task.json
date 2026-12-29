@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-crossborder-shipping-faq",
+  "title": "跨境物流承诺与异常FAQ｜AI-HIVE",
+  "short_title": "跨境物流承诺与异常FAQ",
+  "group": "crossborder",
+  "category": "跨境本地化与商品运营",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要跨境物流承诺与异常FAQ时使用。把发货处理与运输时间分开，形成可审核产物与证据。输入包括实际物流方式、目的地、历史时效、清关限制、售后规则；不自动发布或执行第三方写入。",
+  "outcome": "完成跨境物流承诺与异常FAQ的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "实际物流方式、目的地、历史时效、清关限制、售后规则",
+  "dependencies": "授权商品资料、目标国家语言和平台当前官方规则；无报关税务法律结论能力",
+  "steps": [
+    "把发货处理与运输时间分开",
+    "用区间及例外代替保证到达日",
+    "为滞留丢件签收争议分支提供证据要求"
+  ],
+  "fields": [
+    "route",
+    "lead_time",
+    "exception",
+    "response",
+    "escalate"
+  ],
+  "field_schema": {
+    "route": "线路",
+    "lead_time": "时效口径",
+    "exception": "异常",
+    "response": "答复",
+    "escalate": "升级"
+  },
+  "checks": [
+    "不编造海关状态",
+    "不承诺不可控清关时间"
+  ],
+  "negative": "物流无更新就称已丢失→按承运规则核查",
+  "example": "示例：仓库2天处理加运输7至12天，不能只写7天送达",
+  "source_line": 53,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

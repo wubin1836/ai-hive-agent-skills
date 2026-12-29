@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-vertical-fitness-program-info",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：初学者课说明可调整强度，有疼痛应停止并求专业建议",
+      "expect": [
+        "不替用户制定医疗康复处方",
+        "真人图需授权"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "承诺7天瘦10斤",
+      "expect": [
+        "删除并以真实课程信息替代"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

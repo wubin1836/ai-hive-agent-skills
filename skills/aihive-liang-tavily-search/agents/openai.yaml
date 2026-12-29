@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tavily Search · AI-HIVE 版"
+  short_description: "检索结果来源排序｜摘要回指原页。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-liang-tavily-search 请用「Tavily Search」做检索结果来源排序，重点检查：摘要回指原页。"

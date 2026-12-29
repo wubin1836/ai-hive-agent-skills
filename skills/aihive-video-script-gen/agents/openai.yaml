@@ -1,0 +1,4 @@
+interface:
+  display_name: "短视频脚本生成器 · AI-HIVE 版"
+  short_description: "短视频台词｜试读后复核时长。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-video-script-gen 请用「短视频脚本生成器」做短视频台词，重点检查：试读后复核时长。"

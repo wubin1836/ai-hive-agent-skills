@@ -1,0 +1,20 @@
+{
+  "slug": "aih-code-review-review-triage",
+  "title": "审阅结论去噪",
+  "input": "候选审阅意见",
+  "critical_rule": "没有触发条件的降为问题待查",
+  "fields": [
+    "意见",
+    "证据",
+    "优先级"
+  ],
+  "family": "code-review",
+  "dependency": "完整差异、相关代码、依赖与测试环境",
+  "substitution": "代码审查，不默认连接仓库或提交改动",
+  "products": [
+    "UB-D1706",
+    "UB-D5013"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

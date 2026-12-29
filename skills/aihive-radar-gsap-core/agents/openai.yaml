@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · GSAP属性冲突报告"
+  short_description: "GSAP属性冲突报告：按属性找并行动画覆盖，再调整初始值与清理顺序，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-gsap-core 制作GSAP属性冲突报告。先检查时间线和目标节点是否齐全。"

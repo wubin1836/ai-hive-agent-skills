@@ -1,0 +1,9 @@
+{
+  "request": "示例：文字可起草订单说明，库存事实必须来自有权限的实际接口",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

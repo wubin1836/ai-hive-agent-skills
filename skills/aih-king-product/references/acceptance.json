@@ -1,0 +1,98 @@
+[
+  {
+    "id": "discovery-positive",
+    "mode": "discovery",
+    "kind": "positive",
+    "request": "需求混杂或缺少用户依据",
+    "inputs": "原话、观察、目标用户与替代做法",
+    "expected_artifacts": [
+      "问题证据与机会",
+      "验证提案"
+    ],
+    "expected_checks": [
+      "问题有真实来源",
+      "保留不开发选项"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "discovery-negative",
+    "mode": "discovery",
+    "kind": "negative",
+    "situation": "团队偏好不能写成用户明确需求。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "scope-positive",
+    "mode": "scope",
+    "kind": "positive",
+    "request": "多功能需要选版本",
+    "inputs": "收益假设、成本、风险和依赖",
+    "expected_artifacts": [
+      "版本范围与取舍",
+      "依赖及探索清单"
+    ],
+    "expected_checks": [
+      "核心价值能闭环",
+      "评分不是虚构精确度"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "scope-negative",
+    "mode": "scope",
+    "kind": "negative",
+    "situation": "未知接口能力不能作为已确定依赖承诺上线。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "prd-positive",
+    "mode": "prd",
+    "kind": "positive",
+    "request": "需要可交研发的PRD",
+    "inputs": "选定方案、用户流程、数据与权限",
+    "expected_artifacts": [
+      "PRD与状态模型",
+      "可测试验收用例"
+    ],
+    "expected_checks": [
+      "要求与测试一一可追踪",
+      "权限边界可执行"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "prd-negative",
+    "mode": "prd",
+    "kind": "negative",
+    "situation": "“体验流畅”没有观察标准，应转成可验收行为。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "learn-positive",
+    "mode": "learn",
+    "kind": "positive",
+    "request": "功能发布后评估价值",
+    "inputs": "实际版本、观测数据、反馈和基线",
+    "expected_artifacts": [
+      "产品结果复盘",
+      "下一版决策"
+    ],
+    "expected_checks": [
+      "使用与价值指标分开",
+      "反馈来源和时间清楚"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "learn-negative",
+    "mode": "learn",
+    "kind": "negative",
+    "situation": "点击按钮多不等于用户问题已解决。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel公式生成 · AI-HIVE 版"
+  short_description: "条件公式编写｜相对引用拖动复算。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-excel-formula-generator 请用「Excel公式生成」做条件公式编写，重点检查：相对引用拖动复算。"

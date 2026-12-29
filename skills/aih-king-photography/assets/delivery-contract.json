@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-photography",
+  "modes": {
+    "shoot": {
+      "title": "拍摄清单与布光",
+      "outputs": {
+        "artifact-1": "拍摄与布光方案",
+        "artifact-2": "试拍检查清单"
+      },
+      "checks": {
+        "check-1": "镜头用途不重复",
+        "check-2": "物理条件可执行"
+      }
+    },
+    "select": {
+      "title": "选片与质量检查",
+      "outputs": {
+        "artifact-1": "选片与问题记录",
+        "artifact-2": "重拍或后期建议"
+      },
+      "checks": {
+        "check-1": "关键细节可见",
+        "check-2": "原片保留且选择可追溯"
+      }
+    },
+    "retouch": {
+      "title": "保真后期",
+      "outputs": {
+        "artifact-1": "真实后期图片",
+        "artifact-2": "改动及保真核验"
+      },
+      "checks": {
+        "check-1": "不会变造商品规格",
+        "check-2": "透明件与边缘无明显破坏"
+      }
+    },
+    "archive": {
+      "title": "照片交付与归档",
+      "outputs": {
+        "artifact-1": "照片交付包",
+        "artifact-2": "版本权利与规格"
+      },
+      "checks": {
+        "check-1": "文件能关联回源片",
+        "check-2": "敏感元数据处理有记录"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

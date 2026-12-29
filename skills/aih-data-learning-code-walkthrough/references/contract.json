@@ -1,0 +1,21 @@
+{
+  "slug": "aih-data-learning-code-walkthrough",
+  "title": "代码逐行讲解",
+  "input": "用户代码",
+  "critical_rule": "不能解释未提供依赖的内部行为",
+  "fields": [
+    "行段",
+    "作用",
+    "输入输出"
+  ],
+  "family": "data-learning",
+  "dependency": "小样本数据、学习目标；执行代码需本地解释器",
+  "substitution": "练习和讲解，不含课程订阅或认证",
+  "products": [
+    "UB-D1965",
+    "UB-D5451",
+    "UB-D2184"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

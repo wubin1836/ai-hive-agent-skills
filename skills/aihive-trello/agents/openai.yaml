@@ -1,0 +1,4 @@
+interface:
+  display_name: "Trello · AI-HIVE 版"
+  short_description: "看板分列与任务卡更新｜明确卡片归属列和阻碍项。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-trello 请用「Trello」做看板分列与任务卡更新，重点检查：明确卡片归属列和阻碍项。"

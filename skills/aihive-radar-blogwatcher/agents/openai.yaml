@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 博客更新差异快报"
+  short_description: "博客更新差异快报：按永久链接和正文指纹区分新增、更正与重发，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-blogwatcher 制作博客更新差异快报。先检查同一订阅源的两次快照是否齐全。"

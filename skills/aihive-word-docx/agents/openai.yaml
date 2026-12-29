@@ -1,0 +1,4 @@
+interface:
+  display_name: "Word / DOCX · AI-HIVE 版"
+  short_description: "修订文档并保留原样式｜检查跨节页码与页眉继承。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-word-docx 请用「Word / DOCX」做修订文档并保留原样式，重点检查：检查跨节页码与页眉继承。"

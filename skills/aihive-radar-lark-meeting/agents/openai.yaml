@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书会议筹备包"
+  short_description: "飞书会议筹备包：逆推决策所需材料、讨论顺序与时间预算，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-meeting 制作飞书会议筹备包。先检查会议目标与候选议题是否齐全。"

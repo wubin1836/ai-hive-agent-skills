@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 姿势参考控制图说明"
+  short_description: "姿势参考控制图说明：仅提取关节朝向与重心，另定服装和视角，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-controlnet-pose 制作姿势参考控制图说明。先检查授权姿势图和人物设定是否齐全。"

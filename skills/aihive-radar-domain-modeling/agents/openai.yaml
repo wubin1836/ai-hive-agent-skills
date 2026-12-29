@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 领域术语关系图"
+  short_description: "领域术语关系图：拆实体、状态和事件，记录同一术语在不同流程的含义，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-domain-modeling 制作领域术语关系图。先检查业务样例与例外是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 桌面小宠物动作表"
+  short_description: "桌面小宠物动作表：定义待机、移动、提醒的统一锚点和轮廓，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-codex-pet 制作桌面小宠物动作表。先检查原创角色和目标网格是否齐全。"

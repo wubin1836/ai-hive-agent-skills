@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-engineering-code-review",
+  "title": "变更集风险驱动代码审查｜AI-HIVE",
+  "short_title": "变更集风险驱动代码审查",
+  "group": "engineering",
+  "category": "编程开发与迁移",
+  "type": "TEXT",
+  "description": "在需要变更集风险驱动代码审查时使用。优先找可复现的正确性安全兼容问题，形成可审核产物与证据。输入包括diff、上下文、测试结果、需求与支持环境；不自动发布或执行第三方写入。",
+  "outcome": "完成变更集风险驱动代码审查的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "diff、上下文、测试结果、需求与支持环境",
+  "dependencies": "目标仓库、语言运行时、依赖锁和测试命令；只在用户授权范围内修改，部署另行确认",
+  "steps": [
+    "优先找可复现的正确性安全兼容问题",
+    "每项给具体触发条件和位置",
+    "将不确定建议与阻断缺陷分开"
+  ],
+  "fields": [
+    "location",
+    "scenario",
+    "impact",
+    "proof",
+    "fix"
+  ],
+  "field_schema": {
+    "location": "位置",
+    "scenario": "触发",
+    "impact": "影响",
+    "proof": "证据",
+    "fix": "最小建议"
+  },
+  "checks": [
+    "不把风格偏好当高危",
+    "没运行就写静态观察"
+  ],
+  "negative": "仅凭函数名猜存在漏洞→追踪真实数据路径",
+  "example": "示例：新增缓存缺租户键且数据跨租户可达才提出隔离问题",
+  "source_line": 110,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

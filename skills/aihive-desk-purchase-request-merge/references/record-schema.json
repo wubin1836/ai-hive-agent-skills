@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "采购需求合单与规格差异检查：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "requisition_line_id",
+    "item_spec",
+    "unit",
+    "requested_qty",
+    "source_ref"
+  ]
+}

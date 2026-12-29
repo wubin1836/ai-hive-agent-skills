@@ -1,0 +1,22 @@
+{
+  "slug": "aih-image-restoration-color-reference",
+  "title": "颜色校准对照",
+  "input": "原片和参考色",
+  "critical_rule": "没有标准色卡不作绝对色准保证",
+  "fields": [
+    "区域",
+    "参考",
+    "偏差",
+    "局限"
+  ],
+  "family": "image-restoration",
+  "dependency": "授权原图；实际修复需图像工具",
+  "substitution": "图像任务与验收，不内置超分辨率/修复模型",
+  "products": [
+    "UB-D1980",
+    "UB-D2035",
+    "UB-D1484"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

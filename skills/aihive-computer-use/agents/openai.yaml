@@ -1,0 +1,4 @@
+interface:
+  display_name: "Computer Use · AI-HIVE 版"
+  short_description: "桌面操作复核｜检查焦点所在窗口。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-computer-use 请用「Computer Use」做桌面操作复核，重点检查：检查焦点所在窗口。"

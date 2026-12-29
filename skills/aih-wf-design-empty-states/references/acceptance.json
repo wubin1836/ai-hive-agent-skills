@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-design-empty-states",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：搜索无结果应允许清筛选，首次无项目则给新建引导",
+      "expect": [
+        "错误不能伪装无数据",
+        "按钮有真实去向"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "网络断开显示暂无订单",
+      "expect": [
+        "改错误重试状态"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

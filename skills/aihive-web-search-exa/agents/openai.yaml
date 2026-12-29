@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Search by Exa · AI-HIVE 版"
+  short_description: "相似来源追溯｜近义检索补漏。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-web-search-exa 请用「Web Search by Exa」做相似来源追溯，重点检查：近义检索补漏。"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-literature-map-paper-dedup",
+  "title": "论文同名去重",
+  "input": "题名作者DOI",
+  "critical_rule": "相似题目不能自动合并",
+  "fields": [
+    "记录",
+    "标识",
+    "重复理由"
+  ],
+  "family": "literature-map",
+  "dependency": "真实论文标识和可访问元数据/全文",
+  "substitution": "文献整理与检索路线，不含完整论文数据库",
+  "products": [
+    "UB-D2091",
+    "UB-D2219",
+    "UB-D1960"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

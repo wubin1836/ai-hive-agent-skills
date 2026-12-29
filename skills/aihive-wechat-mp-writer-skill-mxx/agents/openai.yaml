@@ -1,0 +1,4 @@
+interface:
+  display_name: "wechat-mp-writer-skill-mxx · AI-HIVE 版"
+  short_description: "公众号开头重写｜小屏前三行可独立读。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-wechat-mp-writer-skill-mxx 请用「wechat-mp-writer-skill-mxx」做公众号开头重写，重点检查：小屏前三行可独立读。"

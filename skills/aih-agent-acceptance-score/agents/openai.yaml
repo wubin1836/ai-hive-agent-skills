@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent 场景验收与关键失败门"
+  short_description: "为 Agent 真实任务制定评分合同，并离线汇总关键失败、未测试和质量分。用于多个工具或技能的任务对比，不把合成案例当端"
+  default_prompt: "使用 $aih-agent-acceptance-score，根据我提供的材料完成Agent 场景验收与关键失败门，区分实际结果、假设和未验证项。"

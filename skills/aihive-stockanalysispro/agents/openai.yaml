@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票量化分析PRO-双趋势共振量化选股系统GMMA+一目均衡图+ADX+流动性过滤 · AI-HIVE 版"
+  short_description: "双趋势历史信号复算｜指标使用同一窗口。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-stockanalysispro 请用「股票量化分析PRO-双趋势共振量化选股系统GMMA+一目均衡图+ADX+流动性过滤」做双趋势历史信号复算，重点检查：指标使用同一窗口。"

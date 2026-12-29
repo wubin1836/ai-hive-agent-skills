@@ -1,0 +1,14 @@
+{
+  "synthetic": true,
+  "fixed": [
+    "同一段用户文案",
+    "390px截图",
+    "同一套自有图标"
+  ],
+  "variable": "标题与正文的字号比",
+  "variants": {
+    "A": 1.4,
+    "B": 1.8
+  },
+  "execution_status": "not_run"
+}

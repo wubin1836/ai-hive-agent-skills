@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stock Info Explorer · AI-HIVE 版"
+  short_description: "公司行情快照｜区分历史与当前值。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-stock-info-explorer 请用「Stock Info Explorer」做公司行情快照，重点检查：区分历史与当前值。"

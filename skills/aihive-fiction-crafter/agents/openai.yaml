@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说工匠 Fiction Crafter · AI-HIVE 版"
+  short_description: "小说冲突编排｜追踪人物已知信息。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-fiction-crafter 请用「小说工匠 Fiction Crafter」做小说冲突编排，重点检查：追踪人物已知信息。"

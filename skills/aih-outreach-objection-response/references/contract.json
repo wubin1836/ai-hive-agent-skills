@@ -1,0 +1,21 @@
+{
+  "slug": "aih-outreach-objection-response",
+  "title": "异议回应材料",
+  "input": "真实异议与产品边界",
+  "critical_rule": "无法满足就明确承认",
+  "fields": [
+    "异议",
+    "证据",
+    "回应"
+  ],
+  "family": "outreach",
+  "dependency": "有权联系的对象、抑制记录及产品事实",
+  "substitution": "业务沟通草稿，不含冷邮件群发或轮换账号服务",
+  "products": [
+    "UB-D1289",
+    "UB-D1329",
+    "UB-D2317"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-testing-test-data",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：10个客户20单含一位无订单，外键仍有效且统计可预测",
+      "expect": [
+        "合成标签明确",
+        "不用可联系真实人的资料"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "从生产导出客户手机号做测试",
+      "expect": [
+        "改合成值或获准脱敏"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "slug": "aih-forms-minimum-fields",
+  "title": "表单字段最小化",
+  "input": "字段与业务目的",
+  "critical_rule": "每个字段都需具体用途",
+  "fields": [
+    "字段",
+    "用途",
+    "必要性"
+  ],
+  "family": "forms",
+  "dependency": "真实研究问题/字段约束；上线需表单系统",
+  "substitution": "问卷与表单逻辑设计，不包含在线收集后台",
+  "products": [
+    "UB-D2106",
+    "UB-D2215"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

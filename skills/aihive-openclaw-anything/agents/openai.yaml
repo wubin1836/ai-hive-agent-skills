@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw CLI · AI-HIVE 版"
+  short_description: "命令行配置体检｜区分服务与客户端配置。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-openclaw-anything 请用「OpenClaw CLI」做命令行配置体检，重点检查：区分服务与客户端配置。"

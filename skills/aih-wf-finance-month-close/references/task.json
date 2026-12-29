@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-finance-month-close",
+  "title": "月结对账与材料准备清单｜AI-HIVE",
+  "short_title": "月结对账与材料准备清单",
+  "group": "finance-ops",
+  "category": "财务与经营分析",
+  "type": "TEXT",
+  "description": "在需要月结对账与材料准备清单时使用。按收集核对调整审核顺序列任务，形成可审核产物与证据。输入包括关账日历、账户清单、对账表、未达项、责任人；不自动发布或执行第三方写入。",
+  "outcome": "完成月结对账与材料准备清单的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "关账日历、账户清单、对账表、未达项、责任人",
+  "dependencies": "经授权的脱敏经营数据与精确计算工具；仅管理分析，不作投资、税务、审计或法律专业结论",
+  "steps": [
+    "按收集核对调整审核顺序列任务",
+    "未达项保留解释与负责人",
+    "区分准备建议和会计分录批准"
+  ],
+  "fields": [
+    "account",
+    "check",
+    "difference",
+    "owner",
+    "evidence"
+  ],
+  "field_schema": {
+    "account": "账户",
+    "check": "核对",
+    "difference": "差异",
+    "owner": "责任",
+    "evidence": "材料"
+  },
+  "checks": [
+    "不代记账审计认证",
+    "差异不强行归零"
+  ],
+  "negative": "没有依据直接做调账平差→保留未达项待专业审核",
+  "example": "示例：银行在途款应记录时间与凭证，不用虚构费用冲掉",
+  "source_line": 208,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

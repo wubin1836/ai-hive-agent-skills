@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE接入专家.Skill · AI-HIVE"
+  short_description: "API Key 配置 · 从模型列表到首条回复。交付参数卡、分阶段验证回执和切回旧线路的步骤"
+  default_prompt: "$aihive-api-connect-skill 帮我把现有文字客户端接到 AI-HIVE，先确认模型 ID，再用一句话验证。"

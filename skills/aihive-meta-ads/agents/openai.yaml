@@ -1,0 +1,4 @@
+interface:
+  display_name: "Meta Ads · AI-HIVE 版"
+  short_description: "社交广告归因｜区分浏览和点击归因。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-meta-ads 请用「Meta Ads」做社交广告归因，重点检查：区分浏览和点击归因。"

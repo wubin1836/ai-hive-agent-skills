@@ -1,0 +1,4 @@
+interface:
+  display_name: "自媒体运营官.Skill · AI-HIVE"
+  short_description: "内容栏目 · 让读者追下一期。交付栏目卡、六期选题、停更条件与复盘问题"
+  default_prompt: "$aihive-media-calendar-skill 帮我把散落的选题做成三个连续栏目，并安排前两期。"

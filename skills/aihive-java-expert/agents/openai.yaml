@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java编程专家 · AI-HIVE 版"
+  short_description: "Java异常排查｜依赖与运行版本对齐。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-java-expert 请用「Java编程专家」做Java异常排查，重点检查：依赖与运行版本对齐。"

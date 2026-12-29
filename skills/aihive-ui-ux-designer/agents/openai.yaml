@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI/UX设计大师 · AI-HIVE 版"
+  short_description: "界面层级诊断｜说明不同宽度的折行。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-ui-ux-designer 请用「UI/UX设计大师」做界面层级诊断，重点检查：说明不同宽度的折行。"

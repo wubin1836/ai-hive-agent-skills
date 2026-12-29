@@ -1,0 +1,21 @@
+{
+  "slug": "aih-commerce-intel-seasonal-window",
+  "title": "季节商品窗口",
+  "input": "历史销售与节日",
+  "critical_rule": "节日日期及地区需核验",
+  "fields": [
+    "市场",
+    "窗口",
+    "备货假设"
+  ],
+  "family": "commerce-intel",
+  "dependency": "授权商品/广告/订单数据与公开资料",
+  "substitution": "选品研究与证据分析，不含付费销量数据库",
+  "products": [
+    "UB-D047",
+    "UB-D1287",
+    "UB-D1391"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

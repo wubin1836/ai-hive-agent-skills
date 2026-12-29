@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elite Longterm Memory · AI-HIVE 版"
+  short_description: "长期记忆分层与失效管理｜私人偏好设置复核周期。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-elite-longterm-memory 请用「Elite Longterm Memory」做长期记忆分层与失效管理，重点检查：私人偏好设置复核周期。"

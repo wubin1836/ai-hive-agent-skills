@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "考勤异常汇总与补卡核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "employee_id",
+    "shift_date",
+    "exception_type",
+    "review_state",
+    "source_ref"
+  ]
+}

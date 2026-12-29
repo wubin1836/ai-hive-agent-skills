@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 半环绕材质展示"
+  short_description: "半环绕材质展示：靠受控半环绕展示曲面材质与局部结构"
+  default_prompt: "请用 $aihive-kling45-orbit 靠受控半环绕展示曲面材质与局部结构，先给可核对的方案。"

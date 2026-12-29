@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 最小切入场景"
+  short_description: "最小切入场景：限定一种用户、一个触发条件和一项交付，写首轮验证，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-idea-refine 制作最小切入场景。先检查宽泛产品想法和现有替代品是否齐全。"

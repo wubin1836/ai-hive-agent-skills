@@ -1,0 +1,4 @@
+interface:
+  display_name: "旅游助手-CN · AI-HIVE 版"
+  short_description: "国内行程规划｜预留城际交通时间。交付：可比报价表、关键时间和待确认的附加费"
+  default_prompt: "$aihive-travelassistant 请用「旅游助手-CN」做国内行程规划，重点检查：预留城际交通时间。"

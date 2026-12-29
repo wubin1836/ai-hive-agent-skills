@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 一屏评审摘要"
+  short_description: "一屏评审摘要：按后果压缩为阻塞、可选、通过三行，保留证据定位，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-caveman-review 制作一屏评审摘要。先检查评审结论和变更上下文是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "uni-app 代码检查 · 找出失效页面跳转"
+  short_description: "uni-app 代码检查，找出失效页面跳转：输出行号、跳转方式、目标、原因与建议的回归路径"
+  default_prompt: "$aihive-uni-route 微信小程序能打开首页，点活动页却跳不动，先核对路由。"

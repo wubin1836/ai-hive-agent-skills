@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 训练数据挂载审查"
+  short_description: "处理训练数据挂载审查，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-compute-jobs-mount-review，根据我提供的路径和数据权限完成训练数据挂载审查，保留事实依据和未确定事项。"

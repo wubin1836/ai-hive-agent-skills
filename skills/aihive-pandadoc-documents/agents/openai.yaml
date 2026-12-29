@@ -1,0 +1,4 @@
+interface:
+  display_name: "PandaDoc Documents · AI-HIVE 版"
+  short_description: "签署文档状态｜签字位置与签字人配对。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-pandadoc-documents 请用「PandaDoc Documents」做签署文档状态，重点检查：签字位置与签字人配对。"

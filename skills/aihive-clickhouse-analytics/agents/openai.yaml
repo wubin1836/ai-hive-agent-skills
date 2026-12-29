@@ -1,0 +1,4 @@
+interface:
+  display_name: "ClickHouse · AI-HIVE 版"
+  short_description: "列式数据聚合｜按分区统一时间。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-clickhouse-analytics 请用「ClickHouse」做列式数据聚合，重点检查：按分区统一时间。"

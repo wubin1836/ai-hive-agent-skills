@@ -1,0 +1,4 @@
+interface:
+  display_name: "raccoon ppt skill · AI-HIVE 版"
+  short_description: "经营分析演示稿｜经营图表单位统一。交付：逐页可制作文案、视觉安排、演讲提示及页序"
+  default_prompt: "$aihive-raccoon-ppt-skill 请用「raccoon ppt skill」做经营分析演示稿，重点检查：经营图表单位统一。"

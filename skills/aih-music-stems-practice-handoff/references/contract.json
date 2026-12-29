@@ -1,0 +1,22 @@
+{
+  "slug": "aih-music-stems-practice-handoff",
+  "title": "音乐练习交接",
+  "input": "实际产物与授权范围",
+  "critical_rule": "未生成的轨道标缺失",
+  "fields": [
+    "素材",
+    "权利",
+    "工件",
+    "限制"
+  ],
+  "family": "music-stems",
+  "dependency": "有权处理素材；分离需专用模型或服务",
+  "substitution": "练习编排与验收，不含分轨/调性识别模型",
+  "products": [
+    "UB-D1479",
+    "UB-D2085",
+    "UB-D1962"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

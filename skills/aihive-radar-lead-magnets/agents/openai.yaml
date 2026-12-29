@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 获客工具样稿"
+  short_description: "获客工具样稿：将输入压至必要字段，设计即用结果及可选下一步，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lead-magnets 制作获客工具样稿。先检查客户最常反复计算的问题是否齐全。"

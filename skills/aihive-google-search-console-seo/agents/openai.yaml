@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Search Console · AI-HIVE 版｜搜索曝光故障"
+  short_description: "搜索曝光故障｜位置变化按设备分组。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-google-search-console-seo 请用「Google Search Console」做搜索曝光故障，重点检查：位置变化按设备分组。"

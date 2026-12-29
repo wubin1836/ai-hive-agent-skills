@@ -1,0 +1,4 @@
+interface:
+  display_name: "EcomSeer · AI-HIVE 版"
+  short_description: "短视频小店商品表现比较｜商品销量按站点和币种分组。交付：商品或订单对照表、异常原因与下一步验证"
+  default_prompt: "$aihive-ecomseer 请用「EcomSeer」做短视频小店商品表现比较，重点检查：商品销量按站点和币种分组。"

@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-sales-followup-draft",
+  "status": "draft",
+  "records": [
+    {
+      "context": null,
+      "value": null,
+      "draft": null,
+      "cta": null,
+      "stop": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

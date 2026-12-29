@@ -1,0 +1,4 @@
+interface:
+  display_name: "公众号自动化助手 · AI-HIVE 版"
+  short_description: "公众号工作流｜防止重复推送。交付：待审发布包、差异和人工确认项"
+  default_prompt: "$aihive-wechat-ai-publisher 请用「公众号自动化助手」做公众号工作流，重点检查：防止重复推送。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 无素材文生视频场景搭建"
+  short_description: "无素材文生视频场景搭建：只凭文字为新品牌预演空间氛围与镜头方向"
+  default_prompt: "请用 $aihive-kling45-text-world 只凭文字为新品牌预演空间氛围与镜头方向，先给可核对的方案。"

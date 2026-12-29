@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票舆情智能AI助手 · AI-HIVE 版"
+  short_description: "股票舆情事件摘要｜舆情按事件去重。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-topnews 请用「股票舆情智能AI助手」做股票舆情事件摘要，重点检查：舆情按事件去重。"

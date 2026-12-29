@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文去AI味｜报告方案润色 · AI-HIVE 版"
+  short_description: "报告语言去套话｜保留方案责任主体。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-moways00001 请用「中文去AI味｜报告方案润色」做报告语言去套话，重点检查：保留方案责任主体。"

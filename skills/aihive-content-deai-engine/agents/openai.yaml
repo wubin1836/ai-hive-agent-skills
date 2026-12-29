@@ -1,0 +1,4 @@
+interface:
+  display_name: "去 AI 味内容引擎 · AI-HIVE 版"
+  short_description: "多体裁自然表达｜按体裁保留原语气。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-content-deai-engine 请用「去 AI 味内容引擎」做多体裁自然表达，重点检查：按体裁保留原语气。"

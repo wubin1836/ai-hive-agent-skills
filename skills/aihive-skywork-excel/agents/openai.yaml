@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skywork Excel · AI-HIVE 版"
+  short_description: "工作表公式复查｜检查导出公式缓存。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-skywork-excel 请用「Skywork Excel」做工作表公式复查，重点检查：检查导出公式缓存。"

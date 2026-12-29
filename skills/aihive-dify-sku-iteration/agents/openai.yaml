@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dify 批量生成商品文案防串行错配"
+  short_description: "AI-HIVE · 交付输入输出样例、缺失队列和按原序重建的三行预览；不直接写入店铺。智能体与自动化"
+  default_prompt: "$aihive-dify-sku-iteration Dify 批处理有一条失败，后面的文案全对应错 SKU 了。"

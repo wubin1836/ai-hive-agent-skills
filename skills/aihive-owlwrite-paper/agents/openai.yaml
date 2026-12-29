@@ -1,0 +1,4 @@
+interface:
+  display_name: "夜猫子论文工作台 · AI-HIVE 版"
+  short_description: "论文证据整理｜未见原文不写直接引语。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-owlwrite-paper 请用「夜猫子论文工作台」做论文证据整理，重点检查：未见原文不写直接引语。"

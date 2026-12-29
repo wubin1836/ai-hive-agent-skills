@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 描述型名称候选"
+  short_description: "处理描述型名称候选，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-brand-naming-descriptive-names，根据我提供的核心用途完成描述型名称候选，保留事实依据和未确定事项。"

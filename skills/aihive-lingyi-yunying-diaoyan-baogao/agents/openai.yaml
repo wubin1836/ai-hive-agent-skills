@@ -1,0 +1,4 @@
+interface:
+  display_name: "社媒运营调研报告 · AI-HIVE 版"
+  short_description: "社媒调研比较｜对比同平台同周期。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-lingyi-yunying-diaoyan-baogao 请用「社媒运营调研报告」做社媒调研比较，重点检查：对比同平台同周期。"

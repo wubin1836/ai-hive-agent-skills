@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Claude协议迁移核对"
+  short_description: "Claude协议迁移核对：核对客户端追加路径、消息结构和工具能力，以实际目录为准，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-claude-api 制作Claude协议迁移核对。先检查客户端版本和脱敏请求是否齐全。"

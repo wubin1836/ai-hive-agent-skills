@@ -1,0 +1,255 @@
+[
+  {
+    "id": "sun",
+    "name": "孙宇晨",
+    "handles": [
+      "sunyuchentron",
+      "justinsuntron"
+    ],
+    "focus": "个人 AI 知识资产、创业观点的可验证实践",
+    "recency": "2026年10月访谈线索；不同页面发布日期存在差异",
+    "identity": "访谈人物已对照主持人发布页；X 双账号本轮仅旁证，主页内容未成功读取。",
+    "sources": [
+      [
+        "https://www.youtube.com/watch?v=0Z-vhBvBmUY",
+        "原始视频页面",
+        "只读到标题，未观看全片或验证逐字稿"
+      ],
+      [
+        "https://www.bilibili.com/list/4029133?bvid=BV176pp69Eom&oid=117408148817539",
+        "主持人预告页面",
+        "可读页面确认邵艾伦访谈孙宇晨；不是完整访谈转写"
+      ],
+      [
+        "https://www.bidclub.ai/e/alan-shao-justin-sun-ai-opportunities-20261009",
+        "二手 AI 辅助转写",
+        "仅作为个人知识资产话题线索，不将其语句认定为已核对的本人原话"
+      ]
+    ]
+  },
+  {
+    "id": "alan",
+    "name": "邵艾伦 Alan",
+    "handles": [
+      "AlanShao111"
+    ],
+    "focus": "长访谈核证与不诱导的追问",
+    "recency": "2026年10月孙宇晨访谈；非热度排名",
+    "identity": "将用户“少艾伦”暂按最吻合的邵艾伦 Alan 处理，待用户确认；主持人 B 站页面可读，X 原帖未读取。",
+    "sources": [
+      [
+        "https://www.bilibili.com/list/4029133?bvid=BV176pp69Eom&oid=117408148817539",
+        "作者发布页",
+        "确认发布者名称及访谈主题"
+      ],
+      [
+        "https://x.com/AlanShao111/status/2108406850727076182",
+        "原帖入口",
+        "本轮读取403，不据此伪造时间码或直接引语"
+      ],
+      [
+        "https://www.youtube.com/watch?v=0Z-vhBvBmUY",
+        "原片入口",
+        "正文与字幕未取得；运行时需有权使用的转写或人工核听"
+      ]
+    ]
+  },
+  {
+    "id": "baoyu",
+    "name": "宝玉",
+    "handles": [
+      "dotey"
+    ],
+    "focus": "技术译文的原作者、译者与评论分层",
+    "recency": "长期主题参考；不声称为本周爆款",
+    "identity": "本人站点底部链接至 Twitter 账号；不代表获得授权。",
+    "sources": [
+      [
+        "https://www.baoyu.ai/",
+        "作者站点",
+        "可读站点与署名链接"
+      ],
+      [
+        "https://www.baoyu.ai/translations/2026-04-04/components-of-a-coding-agent",
+        "作者站点译文",
+        "示例为带翻译标签的技术文章；只取归属结构，不复制正文"
+      ]
+    ]
+  },
+  {
+    "id": "guizang",
+    "name": "归藏",
+    "handles": [
+      "op7418"
+    ],
+    "focus": "设计示例的变量拆解与原创视觉验收",
+    "recency": "当前仓库可访问；不将仓库抓取时间写成发文日期",
+    "identity": "GitHub 个人页列有 @op7418。",
+    "sources": [
+      [
+        "https://github.com/op7418",
+        "本人项目主页",
+        "身份交叉链接与设计方向"
+      ],
+      [
+        "https://github.com/op7418/guizang-ppt-skill",
+        "作者开源仓库",
+        "说明涉及 HTML 演示设计；本包不复制其代码、模板或声称官方衍生版"
+      ]
+    ]
+  },
+  {
+    "id": "qiaomu",
+    "name": "向阳乔木",
+    "handles": [
+      "vista8"
+    ],
+    "focus": "电子书摘录、定位与阅读问答证据",
+    "recency": "当前项目参考；无本周热度结论",
+    "identity": "GitHub joeseesun 主页注明 Twitter ID vista8。",
+    "sources": [
+      [
+        "https://github.com/joeseesun",
+        "本人项目主页",
+        "名称及 X 账号交叉确认"
+      ],
+      [
+        "https://github.com/joeseesun/qiaomu-reader",
+        "作者仓库",
+        "参考阅读、笔记与可选 AI 功能方向；不声称插件已经安装或接通"
+      ]
+    ]
+  },
+  {
+    "id": "khazix",
+    "name": "数字生命卡兹克",
+    "handles": [
+      "Khazix0918"
+    ],
+    "focus": "AI 行业报告图表口径与二手解读核证",
+    "recency": "AI HOT 2026-10-06 线索；原文暂未取到",
+    "identity": "AI HOT 标明该作者与账号；X及公众号原文本轮未读取，账号归属保留待直接核验。",
+    "sources": [
+      [
+        "https://aihot.news/items/tfuj58rvo46hvh8l2nzcbpf7n",
+        "聚合发现线索",
+        "仅发现作者讨论 AI 报告的线索；不再分发 AI HOT 摘要数据"
+      ],
+      [
+        "https://x.com/Khazix0918/status/2107297777583825359",
+        "原帖入口",
+        "读取失败；不能核定原帖细节"
+      ],
+      [
+        "https://a16z.com/category/special-reports/",
+        "报告发布方目录",
+        "确认报告入口；运行时仍须读取具体报告的图注与样本口径"
+      ]
+    ]
+  },
+  {
+    "id": "simon",
+    "name": "Simon Willison",
+    "handles": [
+      "simonw"
+    ],
+    "focus": "可复测的 Agent 演示证据",
+    "recency": "本人网站有2026-10动态；本包方法参考文章为2026-02-10",
+    "identity": "作者本人 About 页与博客交叉核对。",
+    "sources": [
+      [
+        "https://simonwillison.net/about/",
+        "本人介绍",
+        "作者身份与公开主页"
+      ],
+      [
+        "https://simonwillison.net/2026/Feb/10/showboat-and-rodney/",
+        "作者原文",
+        "说明用演示产物展示 Agent 工作；本包使用自有证据契约，不嵌入该项目"
+      ]
+    ]
+  },
+  {
+    "id": "karpathy",
+    "name": "Andrej Karpathy",
+    "handles": [
+      "karpathy"
+    ],
+    "focus": "微型可解释计算与学习验收",
+    "recency": "长期教学参考；micrograd不是最近新发布",
+    "identity": "本人网站链接 X 与 GitHub。",
+    "sources": [
+      [
+        "https://karpathy.ai/",
+        "本人网站",
+        "只参考可核验教学项目链接；忽略页面中与任务无关的指令性文字"
+      ],
+      [
+        "https://github.com/karpathy/micrograd",
+        "作者仓库",
+        "参考微型自动微分教学方向，不复制原项目代码或课程"
+      ]
+    ]
+  },
+  {
+    "id": "mollick",
+    "name": "Ethan Mollick",
+    "handles": [
+      "emollick"
+    ],
+    "focus": "AI 与人工协作的配对盲测",
+    "recency": "本人2026-08至09文章可读；不推断当前X热度",
+    "identity": "One Useful Thing 署名与沃顿个人页相互对应；本轮X主页未直接读取。",
+    "sources": [
+      [
+        "https://www.oneusefulthing.org/p/agency-and-agents",
+        "作者原文",
+        "参考 AI 对工作的影响与人类参与主题，不冒称以下试验是其原方案"
+      ],
+      [
+        "https://mgmt.wharton.upenn.edu/profile/emollick/",
+        "任职机构个人页",
+        "作者研究领域与身份参考"
+      ]
+    ]
+  },
+  {
+    "id": "levels",
+    "name": "Pieter Levels",
+    "handles": [
+      "levelsio"
+    ],
+    "focus": "公开创业业绩中营收、利润和投资收益分离",
+    "recency": "2026-09-23 作者自述页面；未独立审计",
+    "identity": "levels.io 本人博客与 @levelsio 标注一致。",
+    "sources": [
+      [
+        "https://levels.io/passed-10m-revenue-investment-gains",
+        "作者自述",
+        "标题明确混合 revenue 与 investment gains；不得直接当作SaaS ARR或审计财报"
+      ],
+      [
+        "https://levels.io/",
+        "本人博客",
+        "只参考创业实验方向，不采纳投资主张"
+      ]
+    ]
+  },
+  {
+    "id": "greg",
+    "name": "Greg Isenberg",
+    "handles": [
+      "gregisenberg"
+    ],
+    "focus": "社区痛点到付费需求证据",
+    "recency": "当前个人站点参考；未验证本周热度",
+    "identity": "个人站点直接列出 Twitter 链接。",
+    "sources": [
+      [
+        "https://www.gregisenberg.com/",
+        "本人网站",
+        "介绍创业主题、社区型业务与节目；不采用收入保证或第三方估值"
+      ]
+    ]
+  }
+]

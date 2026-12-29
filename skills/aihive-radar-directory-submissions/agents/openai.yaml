@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 产品目录提交包"
+  short_description: "产品目录提交包：筛选允许的分类，分别准备短介、长介和证明链接，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-directory-submissions 制作产品目录提交包。先检查产品事实、目标目录规则是否齐全。"

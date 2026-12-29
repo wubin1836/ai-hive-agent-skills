@@ -1,0 +1,23 @@
+{
+  "id": "localized-speech",
+  "slug": "aih-magi2-localized-speech",
+  "title": "MAGI-2 多语言口播改版｜AI-HIVE",
+  "category": "音画同步与声音设计",
+  "mode": "reference",
+  "inputs": "批准译文、目标语言地区、品牌词、原角色设定",
+  "steps": [
+    "先独立核译文与读音",
+    "为不同语言重新分配口播时间",
+    "逐版检查漏词发音与事实一致"
+  ],
+  "outputs": [
+    "译文对照",
+    "发音表",
+    "分镜时长",
+    "逐版听检"
+  ],
+  "check": "跨语能力不当成专业翻译保证；不可改价格条件",
+  "negative": "中文20字照搬到长英文仍限2秒→缩稿或延长镜头",
+  "example": "将一句产品欢迎语转为英语，型号原样保留，允许更长停顿",
+  "uses_brief": true
+}

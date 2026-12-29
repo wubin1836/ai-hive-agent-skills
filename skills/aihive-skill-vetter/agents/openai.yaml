@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Vetter · AI-HIVE 版"
+  short_description: "安装前核对权限和外联｜查安装钩子有无额外下载。交付：证据位置、必要性、风险分级及复核动作"
+  default_prompt: "$aihive-skill-vetter 请用「Skill Vetter」做安装前核对权限和外联，重点检查：查安装钩子有无额外下载。"

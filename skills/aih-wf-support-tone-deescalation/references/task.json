@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-support-tone-deescalation",
+  "title": "售后情绪降级与边界答复｜AI-HIVE",
+  "short_title": "售后情绪降级与边界答复",
+  "group": "support",
+  "category": "客户服务与售后",
+  "type": "TEXT",
+  "description": "在需要售后情绪降级与边界答复时使用。先回应具体困扰不空泛道歉，形成可审核产物与证据。输入包括客户原话、已核事实、可提供方案、承诺权限；不自动发布或执行第三方写入。",
+  "outcome": "完成售后情绪降级与边界答复的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "客户原话、已核事实、可提供方案、承诺权限",
+  "dependencies": "批准知识库、去标识工单和真实服务权限；无自动退款、发信或订单修改能力",
+  "steps": [
+    "先回应具体困扰不空泛道歉",
+    "列真实可做选项与下一检查",
+    "对辱骂威胁按既定机制升级不对抗"
+  ],
+  "fields": [
+    "concern",
+    "ack",
+    "options",
+    "boundary",
+    "followup"
+  ],
+  "field_schema": {
+    "concern": "困扰",
+    "ack": "回应",
+    "options": "方案",
+    "boundary": "边界",
+    "followup": "下一步"
+  },
+  "checks": [
+    "不为安抚乱承诺赔偿",
+    "不羞辱客户"
+  ],
+  "negative": "没有审批权却保证十倍赔偿→说明可提交审核",
+  "example": "示例：承认等待不便，告知当前可核状态与可选择处理方式",
+  "source_line": 150,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

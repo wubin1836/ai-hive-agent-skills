@@ -1,0 +1,4 @@
+interface:
+  display_name: "Crypto Self-Learning · AI-HIVE 版"
+  short_description: "市场研判误差回顾｜用当时可见资料复盘。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-crypto-self-learning 请用「Crypto Self-Learning」做市场研判误差回顾，重点检查：用当时可见资料复盘。"

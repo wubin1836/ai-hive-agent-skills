@@ -1,0 +1,4 @@
+interface:
+  display_name: "卡世界酒店代理.skill · AI-HIVE 版"
+  short_description: "酒店分销房态与退改核价｜查房型早餐和免费取消时点。交付：可比报价表、关键时间和待确认的附加费"
+  default_prompt: "$aihive-kashijie-hotel-agent 请用「卡世界酒店代理.skill」做酒店分销房态与退改核价，重点检查：查房型早餐和免费取消时点。"

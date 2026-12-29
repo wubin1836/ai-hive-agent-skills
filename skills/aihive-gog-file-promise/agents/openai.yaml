@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gog 邮件附件与共享版本核验"
+  short_description: "Gog 邮件附件与共享版本核验：交付版本关系、待确认问题、引用正确文件的答复草稿"
+  default_prompt: "$aihive-gog-file-promise 客户问的到底是哪份报价单？邮件里有附件和两个 Drive 链接。"

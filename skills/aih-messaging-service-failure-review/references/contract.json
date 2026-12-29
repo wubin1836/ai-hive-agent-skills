@@ -1,0 +1,21 @@
+{
+  "slug": "aih-messaging-service-failure-review",
+  "title": "会话失败复盘",
+  "input": "真实失败对话",
+  "critical_rule": "区分知识缺失与工具失败",
+  "fields": [
+    "回合",
+    "失败层",
+    "证据",
+    "改进"
+  ],
+  "family": "messaging-service",
+  "dependency": "授权会话、真实政策；发送另需明确许可",
+  "substitution": "会话设计与草稿，不含跨平台消息收发运行时",
+  "products": [
+    "UB-D1274",
+    "UB-D1978"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

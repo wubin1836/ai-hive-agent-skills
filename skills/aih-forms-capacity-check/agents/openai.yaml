@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 报名容量检查"
+  short_description: "处理报名容量检查，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-forms-capacity-check，根据我提供的名额与报名规则完成报名容量检查，保留事实依据和未确定事项。"

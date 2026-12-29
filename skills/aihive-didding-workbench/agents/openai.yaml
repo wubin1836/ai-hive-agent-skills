@@ -1,0 +1,4 @@
+interface:
+  display_name: "投标宝 · AI-HIVE 版"
+  short_description: "投标文件检查｜逐页追强制条款。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-didding-workbench 请用「投标宝」做投标文件检查，重点检查：逐页追强制条款。"

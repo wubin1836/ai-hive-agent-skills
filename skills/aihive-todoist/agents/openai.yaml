@@ -1,0 +1,4 @@
+interface:
+  display_name: "Todoist · AI-HIVE 版"
+  short_description: "待办分组｜子任务不能提前完成。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-todoist 请用「Todoist」做待办分组，重点检查：子任务不能提前完成。"

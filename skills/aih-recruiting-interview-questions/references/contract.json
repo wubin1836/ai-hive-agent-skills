@@ -1,0 +1,20 @@
+{
+  "slug": "aih-recruiting-interview-questions",
+  "title": "结构化面试题库",
+  "input": "能力量规",
+  "critical_rule": "每题绑定可观察行为",
+  "fields": [
+    "能力",
+    "问题",
+    "评分锚点"
+  ],
+  "family": "recruiting",
+  "dependency": "去标识履历、岗位量规；排期执行另需授权日历",
+  "substitution": "招聘流程材料，不含自动聘用决定、人脸或人格推断",
+  "products": [
+    "UB-D5322",
+    "UB-D2459"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

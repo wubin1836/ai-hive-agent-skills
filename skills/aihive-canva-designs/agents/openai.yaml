@@ -1,0 +1,4 @@
+interface:
+  display_name: "Canva · AI-HIVE 版"
+  short_description: "模板海报排版｜换模板后查文字溢出。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-canva-designs 请用「Canva」做模板海报排版，重点检查：换模板后查文字溢出。"

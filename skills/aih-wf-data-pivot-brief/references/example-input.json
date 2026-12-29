@@ -1,0 +1,9 @@
+{
+  "request": "示例：两店10/100与1/10总体11/110，而非无条件平均店铺值",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

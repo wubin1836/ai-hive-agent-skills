@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-ops-approval-flow",
+  "status": "draft",
+  "records": [
+    {
+      "step": null,
+      "control": null,
+      "delay": null,
+      "proposal": null,
+      "monitor": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

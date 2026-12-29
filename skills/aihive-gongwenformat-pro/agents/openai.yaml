@@ -1,0 +1,4 @@
+interface:
+  display_name: "公文排版 · AI-HIVE 版"
+  short_description: "机关材料版式检查｜标准版本须由适用文件确认。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-gongwenformat-pro 请用「公文排版」做机关材料版式检查，重点检查：标准版本须由适用文件确认。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "水族造景助手"
+  short_description: "水族造景助手：根据你的缸体尺寸、现有设备、生物种类和目标风格，整理布局草图、材料清单、生物兼容性待核验项和维护记录。适用于鱼缸造"
+  default_prompt: "请使用 $ai-hive-hobby-aquascape，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

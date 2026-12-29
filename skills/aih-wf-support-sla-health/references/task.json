@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-support-sla-health",
+  "title": "客服响应时效与积压分析｜AI-HIVE",
+  "short_title": "客服响应时效与积压分析",
+  "group": "support",
+  "category": "客户服务与售后",
+  "type": "TEXT",
+  "description": "在需要客服响应时效与积压分析时使用。区分首次响应解决和等待客户时间，形成可审核产物与证据。输入包括工单时间、工作日历、暂停规则、优先级、解决状态；不自动发布或执行第三方写入。",
+  "outcome": "完成客服响应时效与积压分析的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "工单时间、工作日历、暂停规则、优先级、解决状态",
+  "dependencies": "批准知识库、去标识工单和真实服务权限；无自动退款、发信或订单修改能力",
+  "steps": [
+    "区分首次响应解决和等待客户时间",
+    "按真实营业日历计算",
+    "识别老化队列和容量问题而非甩锅个人"
+  ],
+  "fields": [
+    "metric",
+    "elapsed",
+    "paused",
+    "backlog",
+    "action"
+  ],
+  "field_schema": {
+    "metric": "口径",
+    "elapsed": "耗时",
+    "paused": "暂停",
+    "backlog": "积压",
+    "action": "容量建议"
+  },
+  "checks": [
+    "不能把自动回执当人工解决",
+    "时区一致"
+  ],
+  "negative": "夜间不计服务时间却算超时→按合同工作时段重算",
+  "example": "示例：周五下班后的工单在周一营业开始计时，是否适用需看批准SLA",
+  "source_line": 153,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

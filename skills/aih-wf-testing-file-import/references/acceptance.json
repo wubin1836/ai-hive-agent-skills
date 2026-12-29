@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-testing-file-import",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：第50行坏值需知道前49行是否提交，不能仅看界面红字",
+      "expect": [
+        "不在真实客户库试坏文件",
+        "不隐瞒部分成功"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "导入中断后全部重传造成重复",
+      "expect": [
+        "要求业务键或恢复位置"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

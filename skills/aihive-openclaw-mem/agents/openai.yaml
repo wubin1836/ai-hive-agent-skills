@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw Memory · AI-HIVE 版"
+  short_description: "代理记忆整理｜跨用户记忆默认隔离。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-openclaw-mem 请用「OpenClaw Memory」做代理记忆整理，重点检查：跨用户记忆默认隔离。"

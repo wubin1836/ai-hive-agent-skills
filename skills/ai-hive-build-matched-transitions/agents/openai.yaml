@@ -1,0 +1,4 @@
+interface:
+  display_name: "转场复刻制作助手"
+  short_description: "当用户想制作同款遮挡、动作匹配、形状呼应或场景变化转场时使用。先分析参考转场在何处隐藏剪切，再比较起止镜头的运动方向、明"
+  default_prompt: "请使用 $ai-hive-build-matched-transitions。把这两段自有咖啡镜头用杯子遮挡做一个转场，尽量用剪接解决，不想先花钱生成。"

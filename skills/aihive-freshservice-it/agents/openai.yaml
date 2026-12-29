@@ -1,0 +1,4 @@
+interface:
+  display_name: "Freshservice · AI-HIVE 版"
+  short_description: "服务台分单｜优先恢复还是解决分列。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-freshservice-it 请用「Freshservice」做服务台分单，重点检查：优先恢复还是解决分列。"

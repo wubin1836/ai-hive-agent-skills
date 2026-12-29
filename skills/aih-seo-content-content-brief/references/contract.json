@@ -1,0 +1,22 @@
+{
+  "slug": "aih-seo-content-content-brief",
+  "title": "内容简报生成",
+  "input": "搜索意图与可靠材料",
+  "critical_rule": "未验证事实只列取证任务",
+  "fields": [
+    "问题",
+    "结构",
+    "证据",
+    "验收"
+  ],
+  "family": "seo-content",
+  "dependency": "真实网页/搜索结果/关键词导出；联网仅查公开页",
+  "substitution": "内容研究与编辑，不含商业SEO数据库和排名承诺",
+  "products": [
+    "UB-D1998",
+    "UB-D2246",
+    "UB-D2133"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

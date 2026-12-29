@@ -1,0 +1,2 @@
+record_id,source_ref,logical_pages,sheet_side,status
+P48-DEMO-001,synthetic://personal/P48/source-001,1|20,示例第一张正面,pending_review

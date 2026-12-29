@@ -1,0 +1,4 @@
+interface:
+  display_name: "ETF投资助理 · AI-HIVE 版"
+  short_description: "基金历史费率｜总费率来源核实。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-etf-assistant 请用「ETF投资助理」做基金历史费率，重点检查：总费率来源核实。"

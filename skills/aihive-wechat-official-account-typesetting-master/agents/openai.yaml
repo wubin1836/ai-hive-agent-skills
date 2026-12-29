@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号排版大师 · AI-HIVE 版"
+  short_description: "推文排版｜图注随图不分页。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-wechat-official-account-typesetting-master 请用「微信公众号排版大师」做推文排版，重点检查：图注随图不分页。"

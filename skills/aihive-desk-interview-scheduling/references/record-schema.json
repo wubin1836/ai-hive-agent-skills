@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "面试排期核对与邀约清单：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "candidate_code",
+    "interview_start",
+    "interviewer_code",
+    "schedule_state",
+    "source_ref"
+  ]
+}

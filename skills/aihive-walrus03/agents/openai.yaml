@@ -1,0 +1,4 @@
+interface:
+  display_name: "海象短剧剧本创作 · AI-HIVE 版"
+  short_description: "竖屏短剧创作｜集尾悬念下集兑现。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-walrus03 请用「海象短剧剧本创作」做竖屏短剧创作，重点检查：集尾悬念下集兑现。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 产品访谈提纲"
+  short_description: "产品访谈提纲：从上一次具体经历问起，追问实际替代成本而非购买承诺，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-interview-me 制作产品访谈提纲。先检查目标受访者与未知事实是否齐全。"

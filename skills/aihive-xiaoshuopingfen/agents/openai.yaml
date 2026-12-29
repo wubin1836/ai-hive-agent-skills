@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说评分专家 · AI-HIVE 版"
+  short_description: "小说可读性评审｜分维度引用原文片段。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-xiaoshuopingfen 请用「小说评分专家」做小说可读性评审，重点检查：分维度引用原文片段。"

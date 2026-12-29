@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenCode 项目接入与限域执行"
+  short_description: "为 OpenCode 的指定代码项目设计供应商接入和最小执行验收，保留原配置与改动。用于 OpenCode 项目级设置和"
+  default_prompt: "使用 $aih-opencode-project-agent，根据我提供的材料完成OpenCode 项目接入与限域执行，区分实际结果、假设和未验证项。"

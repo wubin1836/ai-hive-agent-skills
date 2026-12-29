@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-web-reduced-motion",
+  "title": "低动态模式",
+  "decision": "尊重减少动态偏好；移除非必要运动但保留进度和状态变化信息。",
+  "group": "web",
+  "category": "前端体验与可访问性",
+  "inputs": "页面源码、目标设备、品牌约束、可用截图",
+  "workflow": "确定交互状态；实现最小组件；检查键盘与响应式；用真实渲染核对",
+  "mode": "TEXT",
+  "dependencies": "浏览器、前端构建工具；AI-HIVE不代替页面渲染器",
+  "outputs": "交互状态表；组件实现或可实施改动；键盘/响应式验收结果；实际截图或未渲染说明",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：尊重减少动态偏好；移除非必要运动但保留进度和状态变化信息。",
+    "negative": "若无法证明“尊重减少动态偏好；移除非必要运动但保留进度和状态变化信息。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

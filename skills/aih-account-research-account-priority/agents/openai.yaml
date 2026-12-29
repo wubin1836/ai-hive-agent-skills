@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 账户优先级"
+  short_description: "处理账户优先级，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-account-research-account-priority，根据我提供的客户条件与信号完成账户优先级，保留事实依据和未确定事项。"

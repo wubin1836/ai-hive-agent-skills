@@ -1,0 +1,9 @@
+{
+  "request": "示例：库存风险卡显示货号覆盖天数与采购联系人，而非仅红色警报",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

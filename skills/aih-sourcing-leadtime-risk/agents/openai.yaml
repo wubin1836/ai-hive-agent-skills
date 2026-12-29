@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 交期风险预案"
+  short_description: "处理交期风险预案，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-sourcing-leadtime-risk，根据我提供的生产和运输节点完成交期风险预案，保留事实依据和未确定事项。"

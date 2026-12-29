@@ -1,0 +1,4 @@
+interface:
+  display_name: "热点快讯 · 更正与旧稿追溯"
+  short_description: "热点快讯，更正与旧稿追溯：输出更正说明、位置清单与待复核项，保留原始链接和版本日期"
+  default_prompt: "$aihive-news-correction 一条热点连续改了几版，帮我写更正说明和旧稿修改点。"

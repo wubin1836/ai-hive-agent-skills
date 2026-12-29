@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI UX Pro Max · AI-HIVE 版｜界面交互规范"
+  short_description: "界面交互规范｜组件间距按共同基线。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-ui-ux-pro-max-plus 请用「UI UX Pro Max」做界面交互规范，重点检查：组件间距按共同基线。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Reminders · AI-HIVE 版"
+  short_description: "提醒时间冲突｜父日历提醒去重。交付：候选时段、冲突原因和待确认日历草稿"
+  default_prompt: "$aihive-apple-reminders 请用「Apple Reminders」做提醒时间冲突，重点检查：父日历提醒去重。"

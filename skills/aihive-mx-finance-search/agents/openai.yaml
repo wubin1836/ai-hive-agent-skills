@@ -1,0 +1,4 @@
+interface:
+  display_name: "Financial Search Engine · AI-HIVE 版"
+  short_description: "财经信源检索｜区分公告和点评。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-mx-finance-search 请用「Financial Search Engine」做财经信源检索，重点检查：区分公告和点评。"

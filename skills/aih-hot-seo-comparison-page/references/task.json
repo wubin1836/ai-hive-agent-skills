@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-seo-comparison-page",
+  "title": "产品比较内容",
+  "decision": "各方案用同标准说明适用边界；不复制竞品文案或编功能缺陷。",
+  "group": "seo",
+  "category": "搜索内容与网站发现",
+  "inputs": "可访问网站、目标查询、官方数据和时间范围",
+  "workflow": "先确认检索意图与现状；定位结构和内容问题；提出可验证修改；记录未测项",
+  "mode": "TEXT",
+  "dependencies": "搜索工具与站点分析权限；不能保证排名或AI引用",
+  "outputs": "当前页面与查询证据；具体修改方案；重复/错误/缺口清单；排名效果未验证声明",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：各方案用同标准说明适用边界；不复制竞品文案或编功能缺陷。",
+    "negative": "若无法证明“各方案用同标准说明适用边界；不复制竞品文案或编功能缺陷。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

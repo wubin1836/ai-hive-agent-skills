@@ -1,0 +1,4 @@
+interface:
+  display_name: "防骗大师.Skill · AI-HIVE"
+  short_description: "可疑信息核查 · 先停下再核实。交付风险提示、核实顺序与不泄露信息的回复"
+  default_prompt: "$aihive-antifraud-skill 帮我判断这条催付款消息里哪些内容需要独立核实，给一句回复。"

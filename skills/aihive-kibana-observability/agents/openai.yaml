@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kibana · AI-HIVE 版"
+  short_description: "日志异常分析｜统一日志时区。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-kibana-observability 请用「Kibana」做日志异常分析，重点检查：统一日志时区。"

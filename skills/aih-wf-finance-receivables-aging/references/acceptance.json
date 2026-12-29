@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-finance-receivables-aging",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：1000已收400，账龄表仅剩600并保留部分付款记录",
+      "expect": [
+        "不自动催债或发信",
+        "争议款不能当确认坏账"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "尚未到期就列严重逾期",
+      "expect": [
+        "按付款条款修正"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

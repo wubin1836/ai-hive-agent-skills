@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "模特轻转身展示外套侧面，保持口袋位置，不凭空增加腰带",
+      "expected": [
+        "服装保护项",
+        "动作",
+        "细节镜头",
+        "变形清单",
+        "不承诺尺码合身或布料性能；身体形态不羞辱"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把商品短袖生成长袖提升效果→退回重做",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

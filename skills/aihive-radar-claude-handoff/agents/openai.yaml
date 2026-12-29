@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Claude到本地任务移交"
+  short_description: "Claude到本地任务移交：保留文件哈希、未决选择和上一次测试结论，剥离私密对话，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-claude-handoff 制作Claude到本地任务移交。先检查用户选定上下文和文件索引是否齐全。"

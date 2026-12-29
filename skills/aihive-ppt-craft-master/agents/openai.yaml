@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT生成助手 · AI-HIVE 版"
+  short_description: "主题演示结构｜单页只留一个主结论。交付：逐页可制作文案、视觉安排、演讲提示及页序"
+  default_prompt: "$aihive-ppt-craft-master 请用「PPT生成助手」做主题演示结构，重点检查：单页只留一个主结论。"

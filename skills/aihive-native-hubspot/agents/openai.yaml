@@ -1,0 +1,4 @@
+interface:
+  display_name: "Native HubSpot · AI-HIVE 版"
+  short_description: "客户记录分层｜企业级去重。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-native-hubspot 请用「Native HubSpot」做客户记录分层，重点检查：企业级去重。"

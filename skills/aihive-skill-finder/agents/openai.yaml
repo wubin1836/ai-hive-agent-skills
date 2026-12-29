@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Finder (Find ClawHub skills + Search Skills.sh) · AI-HIVE 版"
+  short_description: "社区和本地能力匹配｜区分目录和代码仓库。交付：候选选择表、淘汰原因与一条可操作的验收题"
+  default_prompt: "$aihive-skill-finder 请用「Skill Finder (Find ClawHub skills + Search Skills.sh)」做社区和本地能力匹配，重点检查：区分目录和代码仓库。"

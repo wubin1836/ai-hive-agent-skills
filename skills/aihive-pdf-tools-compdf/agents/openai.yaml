@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Toolkit · AI-HIVE 版"
+  short_description: "分割合并与书签｜合并前保留页码映射。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-pdf-tools-compdf 请用「PDF Toolkit」做分割合并与书签，重点检查：合并前保留页码映射。"

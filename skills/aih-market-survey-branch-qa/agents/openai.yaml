@@ -1,0 +1,4 @@
+interface:
+  display_name: "问卷：中立题目与跳转逻辑校验"
+  short_description: "针对问卷：中立题目与跳转逻辑校验，提供专用流程、产物与边界验收"
+  default_prompt: "请用 $aih-market-survey-branch-qa 处理我提供的资料，交付结果并明确未验证项。"

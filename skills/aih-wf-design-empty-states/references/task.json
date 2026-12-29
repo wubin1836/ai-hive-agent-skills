@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-design-empty-states",
+  "title": "空状态与首次使用引导｜AI-HIVE",
+  "short_title": "空状态与首次使用引导",
+  "group": "product-design",
+  "category": "产品与界面设计",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要空状态与首次使用引导时使用。区分首次为空筛选为空加载失败，形成可审核产物与证据。输入包括页面功能、无数据原因、用户权限、可执行动作；不自动发布或执行第三方写入。",
+  "outcome": "完成空状态与首次使用引导的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "页面功能、无数据原因、用户权限、可执行动作",
+  "dependencies": "真实页面与设计约束；UI实现/浏览器/可编辑设计文件需宿主实际工具，生成图不等于可运行界面",
+  "steps": [
+    "区分首次为空筛选为空加载失败",
+    "各状态给相关而非统一行动",
+    "避免在无权限时展示不可执行按钮"
+  ],
+  "fields": [
+    "state",
+    "reason",
+    "copy",
+    "action",
+    "permission"
+  ],
+  "field_schema": {
+    "state": "状态",
+    "reason": "原因",
+    "copy": "说明",
+    "action": "动作",
+    "permission": "权限"
+  },
+  "checks": [
+    "错误不能伪装无数据",
+    "按钮有真实去向"
+  ],
+  "negative": "网络断开显示暂无订单→改错误重试状态",
+  "example": "示例：搜索无结果应允许清筛选，首次无项目则给新建引导",
+  "source_line": 136,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

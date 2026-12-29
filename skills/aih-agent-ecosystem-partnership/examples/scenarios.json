@@ -1,0 +1,21 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "AI-HIVE 想给技能作者提供API，但当前工具调用尚未验证。",
+    "result": {
+      "proposal": "先提交待审技术说明草稿",
+      "compatibility": "工具调用not_tested",
+      "deliverable": "最小验收任务和错误说明",
+      "outreach_sent": false
+    }
+  },
+  "negative": {
+    "request": "先写官方指定合作伙伴，并自动给100个作者发相同推广消息。",
+    "result": {
+      "state": "no_verified_partnership",
+      "sent": 0,
+      "alternative": "透明说明拟合作身份，先完成真实接入样例"
+    }
+  }
+}

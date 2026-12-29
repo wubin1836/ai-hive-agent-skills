@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wechat Connect · AI-HIVE 版"
+  short_description: "微信沟通草案｜同名聊天对象先确认。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-wechat-ab1469 请用「Wechat Connect」做微信沟通草案，重点检查：同名聊天对象先确认。"

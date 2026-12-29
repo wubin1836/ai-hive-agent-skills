@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书考勤异常复核单"
+  short_description: "飞书考勤异常复核单：按跨日、休假和缺记录分类，列需本人核对事项，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-attendance 制作飞书考勤异常复核单。先检查脱敏班次与打卡汇总是否齐全。"

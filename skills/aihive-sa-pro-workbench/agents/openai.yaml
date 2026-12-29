@@ -1,0 +1,4 @@
+interface:
+  display_name: "解决方案架构师/售前顾问超级工作台（Solution Architect & Presales Consultant Super Workbench） · AI-HIVE 版"
+  short_description: "售前方案与验收｜需求对应交付物。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-sa-pro-workbench 请用「解决方案架构师/售前顾问超级工作台（Solution Architect & Presales Consultant Super Workbench）」做售前方案与验收，重点检查：需求对应交付物。"

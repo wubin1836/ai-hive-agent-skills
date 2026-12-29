@@ -1,0 +1,4 @@
+interface:
+  display_name: "归藏设计延伸｜视觉变量对照实验"
+  short_description: "把有权使用的设计参考拆成可测试变量，形成原创方案的对照实验与验收卡。只做设计分析与试；保留来源与待核项。"
+  default_prompt: "请使用 $aih-x-guizang-design-ablation，读取我有权使用的材料，按专属流程生成实际产物，注明来源、未核实信息与未执行动作，不仿冒本人或自动发布。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频号爆款短视频拆解 · 本地视频 · AI-HIVE 版"
+  short_description: "本地短片节奏复盘｜看不清标具体帧。交付：分段观察表、可复用结构和新脚本"
+  default_prompt: "$aihive-lingyi-wx-video-decomposer-exp 请用「视频号爆款短视频拆解 · 本地视频」做本地短片节奏复盘，重点检查：看不清标具体帧。"

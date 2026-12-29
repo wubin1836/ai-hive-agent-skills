@@ -1,0 +1,26 @@
+{
+  "adaptation": "Original AI-HIVE workflow; general task naming and product structure were studied. No competitor runtime, brand identity, API or billing claims reused.",
+  "sources": [
+    {
+      "canonical": "@org-28ib33ph/lingyi-wx-video-decomposer-plus",
+      "title": "视频号爆款短视频拆解（付费版：全能）【零一数科·出品】",
+      "version": "0.6.0",
+      "url": "https://skillhub.cn/skills/org-28ib33ph/lingyi-wx-video-decomposer-plus",
+      "source_sha256": "96ea6bb7c576ff13d0a1057dd4fc9170417cc4fe427b17c36f784d427ca36253",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "Redistribution license not confirmed",
+      "source_body_or_code_copied": false
+    },
+    {
+      "canonical": "@beatra-ai/viral-video-teardown-remake",
+      "title": "爆款视频拆解·短视频复刻",
+      "version": "0.4.5",
+      "url": "https://skillhub.cn/skills/beatra-ai/viral-video-teardown-remake",
+      "source_sha256": "182da7e1846d2e8140419a7a3fa1424c45c1d5877c71bbb3b37e0984416e4750",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "Redistribution license not confirmed",
+      "source_body_or_code_copied": false
+    }
+  ],
+  "boundary": "宿主必须能合法读取视频画面或用户提供的截图；逐字对白需字幕/真实转录。AI-HIVE文本模型不能凭URL观看视频，未验证视觉输入能力时只发已获得的文字证据。"
+}

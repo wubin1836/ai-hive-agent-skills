@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Firestore 查询建模图"
+  short_description: "Firestore 查询建模图：按读路径拆集合和索引需求，比较冗余写与读取次数，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-firebase-firestore 制作Firestore 查询建模图。先检查页面列表与查询组合是否齐全。"

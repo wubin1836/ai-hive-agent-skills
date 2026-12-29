@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-sales-account-brief",
+  "status": "draft",
+  "records": [
+    {
+      "account": null,
+      "facts": null,
+      "hypothesis": null,
+      "fit": null,
+      "questions": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "去AI味 · 中文专用优化 · AI-HIVE 版"
+  short_description: "中文语气修整｜具体例子须来自原稿。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-jiangai 请用「去AI味 · 中文专用优化」做中文语气修整，重点检查：具体例子须来自原稿。"

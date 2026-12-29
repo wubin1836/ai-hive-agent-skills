@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Neon 分支演练手册"
+  short_description: "Neon 分支演练手册：划清临时分支基线、验证路径、到期与回收条件，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-neon-postgres 制作Neon 分支演练手册。先检查迁移草案与测试数据范围是否齐全。"

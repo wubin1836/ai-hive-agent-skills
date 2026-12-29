@@ -1,0 +1,4 @@
+interface:
+  display_name: "Browser Automation · AI-HIVE 版"
+  short_description: "页面状态变更核验｜区分弹窗和新标签。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-browser-automation 请用「Browser Automation」做页面状态变更核验，重点检查：区分弹窗和新标签。"

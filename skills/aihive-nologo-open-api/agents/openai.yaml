@@ -1,0 +1,4 @@
+interface:
+  display_name: "去水印 · 自有分层素材 · AI-HIVE 版"
+  short_description: "自有素材无字版导出｜仅从有权源文件重导。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-nologo-open-api 请用「去水印 · 自有分层素材」做自有素材无字版导出，重点检查：仅从有权源文件重导。"

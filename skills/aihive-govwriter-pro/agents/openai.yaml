@@ -1,0 +1,4 @@
+interface:
+  display_name: "体制内写作·灵析 · AI-HIVE 版"
+  short_description: "正式材料结构｜批示与建议分开。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-govwriter-pro 请用「体制内写作·灵析」做正式材料结构，重点检查：批示与建议分开。"

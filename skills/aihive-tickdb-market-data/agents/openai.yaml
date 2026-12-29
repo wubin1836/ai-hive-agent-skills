@@ -1,0 +1,4 @@
+interface:
+  display_name: "TickDB Real-time Market Data API · AI-HIVE 版"
+  short_description: "实时行情字段与延迟标注｜市场休市时标末次成交时间。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-tickdb-market-data 请用「TickDB Real-time Market Data API」做实时行情字段与延迟标注，重点检查：市场休市时标末次成交时间。"

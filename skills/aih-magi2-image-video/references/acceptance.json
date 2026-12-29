@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "一张台灯实拍只做缓慢推近和灯光变化，底座标识保持不变",
+      "expected": [
+        "图片角色表",
+        "运动指令",
+        "保护清单",
+        "对照帧",
+        "图生视频不是精确实物检测记录"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "单图只见正面却要求准确展示背面铭牌→补背面图或不展示",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

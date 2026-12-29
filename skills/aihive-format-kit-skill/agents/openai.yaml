@@ -1,0 +1,4 @@
+interface:
+  display_name: "文件格式转换全家桶.Skill · AI-HIVE"
+  short_description: "格式互转 · 先看会丢什么。交付转换副本或缺依赖清单、损失记录、逐文件验收表"
+  default_prompt: "$aihive-format-kit-skill 这批文件要给不同同事编辑和预览，请选合适格式并验证样本。"

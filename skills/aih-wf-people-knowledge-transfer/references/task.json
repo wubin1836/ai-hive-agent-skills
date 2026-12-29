@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-people-knowledge-transfer",
+  "title": "离岗知识转移与接任清单｜AI-HIVE",
+  "short_title": "离岗知识转移与接任清单",
+  "group": "people",
+  "category": "招聘与人才发展",
+  "type": "TEXT",
+  "description": "在需要离岗知识转移与接任清单时使用。优先覆盖业务中断风险，形成可审核产物与证据。输入包括职责范围、关键周期任务、文档、访问权限、未决事项；不自动发布或执行第三方写入。",
+  "outcome": "完成离岗知识转移与接任清单的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "职责范围、关键周期任务、文档、访问权限、未决事项",
+  "dependencies": "岗位相关标准、经同意的最小候选资料、组织批准政策；不自动做录用淘汰或敏感画像",
+  "steps": [
+    "优先覆盖业务中断风险",
+    "用接任者实际演练验证说明",
+    "转移账户权限走组织流程不共享密码"
+  ],
+  "fields": [
+    "responsibility",
+    "frequency",
+    "artifact",
+    "access",
+    "rehearsal"
+  ],
+  "field_schema": {
+    "responsibility": "职责",
+    "frequency": "频率",
+    "artifact": "资料",
+    "access": "权限流程",
+    "rehearsal": "演练"
+  },
+  "checks": [
+    "不复制私人文件或密码",
+    "交接必须可验证"
+  ],
+  "negative": "把原员工密码写交接文档→改正式权限迁移",
+  "example": "示例：月结脚本由接任者在测试副本运行一次并记录缺失依赖",
+  "source_line": 186,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

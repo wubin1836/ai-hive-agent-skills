@@ -1,0 +1,4 @@
+interface:
+  display_name: "持仓每周跟踪 · AI-HIVE 版"
+  short_description: "组合周度变化｜基准和持仓同一周期。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-tutu-portfolio-weekly-tracker 请用「持仓每周跟踪」做组合周度变化，重点检查：基准和持仓同一周期。"

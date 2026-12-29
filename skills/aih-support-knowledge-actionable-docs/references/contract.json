@@ -1,0 +1,22 @@
+{
+  "slug": "aih-support-knowledge-actionable-docs",
+  "title": "帮助文档可操作性",
+  "input": "现有文章",
+  "critical_rule": "每一步有可观察完成结果",
+  "fields": [
+    "步骤",
+    "前提",
+    "结果",
+    "缺口"
+  ],
+  "family": "support-knowledge",
+  "dependency": "真实版本化文档、问题及权限",
+  "substitution": "知识整理与评测，不内置托管客服机器人",
+  "products": [
+    "UB-D1313",
+    "UB-D3326",
+    "UB-D3945"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

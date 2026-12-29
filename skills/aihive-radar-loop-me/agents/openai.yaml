@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 有限迭代工作单"
+  short_description: "有限迭代工作单：定义每轮可观察变化、无进展阈值和预算耗尽动作，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-loop-me 制作有限迭代工作单。先检查目标与验收阈值是否齐全。"

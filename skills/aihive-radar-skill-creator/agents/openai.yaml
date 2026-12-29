@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 技能需求设计包"
+  short_description: "技能需求设计包：定义触发边界、操作依据和验证样例，区分指引与脚本，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-skill-creator 制作技能需求设计包。先检查典型请求与不适用请求是否齐全。"

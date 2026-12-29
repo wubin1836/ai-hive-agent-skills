@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proactive Agent · AI-HIVE 版"
+  short_description: "识别未完成的跟进项｜先问建议是否值得打断当前工作。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-proactive-agent 请用「Proactive Agent」做识别未完成的跟进项，重点检查：先问建议是否值得打断当前工作。"

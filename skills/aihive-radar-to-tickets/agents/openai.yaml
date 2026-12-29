@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 独立任务卡组"
+  short_description: "独立任务卡组：沿可交付用户路径纵切，标先决条件和验收人，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-to-tickets 制作独立任务卡组。先检查规格与可用团队是否齐全。"

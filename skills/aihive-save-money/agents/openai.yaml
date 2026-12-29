@@ -1,0 +1,4 @@
+interface:
+  display_name: "Save Money · AI-HIVE 版"
+  short_description: "按复杂度分配预算｜小模型失败重试计成本。交付：每任务用量、估算依据、切换门槛及回退方案"
+  default_prompt: "$aihive-save-money 请用「Save Money」做按复杂度分配预算，重点检查：小模型失败重试计成本。"

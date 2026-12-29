@@ -1,0 +1,4 @@
+interface:
+  display_name: "数据可视化：分母、聚合与图表验收"
+  short_description: "围绕数据可视化：分母、聚合与图表验收，交付明确流程、真实依据和可检查产物"
+  default_prompt: "请用 $aih-market-chart-data-contract 完成我给出的任务，说明事实依据、实际验证和未完成项。"

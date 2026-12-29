@@ -1,0 +1,4 @@
+interface:
+  display_name: "数字宾果互动卡生成助手"
+  short_description: "用于根据数字或原创破冰事件生成不重复的宾果卡、现场抽取页和获胜核对器。校验题池容量、棋盘大小、自由格及横纵斜线规则，记录"
+  default_prompt: "请使用 $ai-hive-generate-bingo-cards-and-checker。给二十人做5乘5破冰宾果卡，中心是自由格，横竖斜任意一条获胜，并给主持人抽取和核对页面。"

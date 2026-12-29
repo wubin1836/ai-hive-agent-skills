@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "面试通知整理与求职邀约核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "interview_id",
+    "starts_at",
+    "status"
+  ]
+}

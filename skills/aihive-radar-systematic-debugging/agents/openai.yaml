@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 故障链追溯报告"
+  short_description: "故障链追溯报告：从错误抛出点回溯到首个异常输入，设计一项能推翻假设的测试，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-systematic-debugging 制作故障链追溯报告。先检查错误栈、上下游和近期变更是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "DSH插件脚手架 · AI-HIVE 版"
+  short_description: "插件目录脚手架｜区分单包与依赖包。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-dsh-plugin-scaffold 请用「DSH插件脚手架」做插件目录脚手架，重点检查：区分单包与依赖包。"

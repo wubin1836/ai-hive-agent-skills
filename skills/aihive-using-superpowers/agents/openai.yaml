@@ -1,0 +1,4 @@
+interface:
+  display_name: "Using Superpowers · AI-HIVE 版"
+  short_description: "开发技能调用顺序｜仅加载当前步骤。交付：候选选择表、淘汰原因与一条可操作的验收题"
+  default_prompt: "$aihive-using-superpowers 请用「Using Superpowers」做开发技能调用顺序，重点检查：仅加载当前步骤。"

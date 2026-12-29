@@ -1,0 +1,4 @@
+interface:
+  display_name: "RunPod · AI-HIVE 版"
+  short_description: "算力实例预算｜闲置时长计入预算。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-runpod-compute 请用「RunPod」做算力实例预算，重点检查：闲置时长计入预算。"

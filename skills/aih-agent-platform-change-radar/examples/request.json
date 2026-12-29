@@ -1,0 +1,37 @@
+{
+  "example_only": true,
+  "as_of": "2026-10-12",
+  "max_age_days": 30,
+  "before": {
+    "product_id": "demo",
+    "trusted_hosts": [
+      "example.com"
+    ],
+    "source_url": "https://example.com/docs",
+    "source_kind": "official_documentation",
+    "observed_at": "2026-10-10",
+    "availability": "ga",
+    "capabilities": {
+      "execution": "local"
+    },
+    "affected_skills": [
+      "aih-pa-cloud-offline-plan"
+    ]
+  },
+  "after": {
+    "product_id": "demo",
+    "trusted_hosts": [
+      "example.com"
+    ],
+    "source_url": "https://example.com/docs",
+    "source_kind": "official_documentation",
+    "observed_at": "2026-10-12",
+    "availability": "waitlist",
+    "capabilities": {
+      "execution": "cloud"
+    },
+    "affected_skills": [
+      "aih-pa-cloud-offline-plan"
+    ]
+  }
+}

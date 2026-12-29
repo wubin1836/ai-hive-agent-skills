@@ -1,0 +1,4 @@
+interface:
+  display_name: "相册导出完整性与原片配对检查"
+  short_description: "相册导出完整性与原片配对检查：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-photo-export-audit 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

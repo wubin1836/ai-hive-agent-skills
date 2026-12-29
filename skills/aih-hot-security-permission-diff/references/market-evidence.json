@@ -1,0 +1,28 @@
+{
+  "relationship": "同类热门能力的细分任务；不是原技能全文复制，也不声称新技能已有这些下载量。",
+  "observed_on": "2026-11-20",
+  "sources": [
+    {
+      "platform": "SkillHub",
+      "key": "@clawhub_ambarion/skill-integrity-auditor",
+      "name": "Skill Auditor",
+      "metric": "downloads",
+      "value": 85460,
+      "url": "https://skillhub.cn/skills/clawhub_ambarion/skill-integrity-auditor",
+      "listing_url": "https://api.skillhub.cn/api/skills?page=5&pageSize=100&sortBy=downloads&order=desc",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "SkillHub",
+      "key": "@org-pqka8yp5/skill-vetter",
+      "name": "安全校验",
+      "metric": "downloads",
+      "value": 76326,
+      "url": "https://skillhub.cn/skills/org-pqka8yp5/skill-vetter",
+      "listing_url": "https://api.skillhub.cn/api/skills?page=5&pageSize=100&sortBy=downloads&order=desc",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    }
+  ]
+}

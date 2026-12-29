@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信小程序开发 · WeChat Mini Program Development · AI-HIVE 版"
+  short_description: "小程序路由｜页面栈与返回路径。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-miniprogram-development 请用「微信小程序开发 · WeChat Mini Program Development」做小程序路由，重点检查：页面栈与返回路径。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tally · AI-HIVE 版"
+  short_description: "调查表完整性｜表单重复提交要标出。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-tally-forms 请用「Tally」做调查表完整性，重点检查：表单重复提交要标出。"

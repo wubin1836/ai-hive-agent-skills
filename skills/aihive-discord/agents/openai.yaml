@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discord · AI-HIVE 版｜社区频道消息分流"
+  short_description: "社区频道消息分流｜频道角色限制复核。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-discord 请用「Discord」做社区频道消息分流，重点检查：频道角色限制复核。"

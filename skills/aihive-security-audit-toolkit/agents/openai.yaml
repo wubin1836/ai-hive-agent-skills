@@ -1,0 +1,4 @@
+interface:
+  display_name: "Security Audit Toolkit · AI-HIVE 版"
+  short_description: "权限与更新核查｜只列授权配置风险。交付：证据位置、必要性、风险分级及复核动作"
+  default_prompt: "$aihive-security-audit-toolkit 请用「Security Audit Toolkit」做权限与更新核查，重点检查：只列授权配置风险。"

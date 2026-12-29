@@ -1,0 +1,9 @@
+{
+  "request": "示例：已参会并提出集成问题者收到对应文档，不推无关产品",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

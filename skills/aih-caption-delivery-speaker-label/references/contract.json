@@ -1,0 +1,21 @@
+{
+  "slug": "aih-caption-delivery-speaker-label",
+  "title": "说话人字幕标记",
+  "input": "真实说话人信息",
+  "critical_rule": "身份未知只给匿名标签",
+  "fields": [
+    "时间",
+    "标签",
+    "依据"
+  ],
+  "family": "caption-delivery",
+  "dependency": "SRT/VTT、视频时长；逐字回听需播放工具",
+  "substitution": "字幕编辑与质检，不含自动转写、翻译API或视频托管",
+  "products": [
+    "UB-D1264",
+    "UB-D1335",
+    "UB-D1297"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

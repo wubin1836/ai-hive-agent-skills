@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 中国启动器与桌面端配对"
+  short_description: "AI-HIVE · 提供系统对应的下载入口、缺失组件和配对顺序。客户端接入"
+  default_prompt: "$aihive-codex-cn-launcher 我装好了 Codex 中国启动器，为什么还是找不到桌面端？"

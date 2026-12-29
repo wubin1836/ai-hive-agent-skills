@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · A/B实验预注册卡"
+  short_description: "A/B实验预注册卡：先锁定随机单元、主指标和观察窗口，再写决策规则，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-ab-testing 制作A/B实验预注册卡。先检查基线、指标与最小可接受变化是否齐全。"

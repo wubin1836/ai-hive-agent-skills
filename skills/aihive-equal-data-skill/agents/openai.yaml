@@ -1,0 +1,4 @@
+interface:
+  display_name: "equaldata: A股股票金融数据服务 · AI-HIVE 版"
+  short_description: "行情表字段｜货币与金额单位明确。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-equal-data-skill 请用「equaldata: A股股票金融数据服务」做行情表字段，重点检查：货币与金额单位明确。"

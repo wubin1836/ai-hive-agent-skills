@@ -1,0 +1,4 @@
+interface:
+  display_name: "浏览器自动化 · AI-HIVE 版"
+  short_description: "浏览器回归｜页面状态恢复原样。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-zy9305151 请用「浏览器自动化」做浏览器回归，重点检查：页面状态恢复原样。"

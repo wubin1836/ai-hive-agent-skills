@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 智能体脚手架说明书"
+  short_description: "智能体脚手架说明书：为入口、配置、工具和测试分配职责与最小样例，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-google-agents-cli-scaffold 制作智能体脚手架说明书。先检查预期功能和开发环境是否齐全。"

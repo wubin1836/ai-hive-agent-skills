@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 拟音和环境声分层"
+  short_description: "拟音和环境声分层：给无旁白产品短片安排清晰且有空间感的声音"
+  default_prompt: "请用 $aihive-kling45-sound-layers 给无旁白产品短片安排清晰且有空间感的声音，先给可核对的方案。"

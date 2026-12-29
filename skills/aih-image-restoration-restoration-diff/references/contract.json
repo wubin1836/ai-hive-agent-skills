@@ -1,0 +1,22 @@
+{
+  "slug": "aih-image-restoration-restoration-diff",
+  "title": "修复前后差异",
+  "input": "原图与实际修复图",
+  "critical_rule": "新增纹理需标生成",
+  "fields": [
+    "区域",
+    "变化",
+    "真实性",
+    "决定"
+  ],
+  "family": "image-restoration",
+  "dependency": "授权原图；实际修复需图像工具",
+  "substitution": "图像任务与验收，不内置超分辨率/修复模型",
+  "products": [
+    "UB-D1980",
+    "UB-D2035",
+    "UB-D1484"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

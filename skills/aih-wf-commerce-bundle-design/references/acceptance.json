@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-bundle-design",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：相机与错误卡口镜头共现也不能推荐为可直接使用套装",
+      "expect": [
+        "共购不是因果",
+        "不虚构配件适配"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "高频一起买但接口不兼容",
+      "expect": [
+        "剔除作为功能套装建议"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

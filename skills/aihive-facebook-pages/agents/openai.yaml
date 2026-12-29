@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facebook · AI-HIVE 版"
+  short_description: "主页帖子表现｜区分主页与帖子。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-facebook-pages 请用「Facebook」做主页帖子表现，重点检查：区分主页与帖子。"

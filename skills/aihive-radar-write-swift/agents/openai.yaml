@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Swift界面实现提纲"
+  short_description: "Swift界面实现提纲：拆状态所有权、异步加载和视图刷新边界，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-write-swift 制作Swift界面实现提纲。先检查目标界面及部署版本是否齐全。"

@@ -1,0 +1,2 @@
+record_id,source_ref,filename,detected_type,status
+P21-DEMO-001,synthetic://personal/P21/source-001,示例报名材料.pdf,application/pdf,pending_review

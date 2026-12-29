@@ -1,0 +1,4 @@
+interface:
+  display_name: "Report Generator · AI-HIVE 版"
+  short_description: "结构化报告｜结论链接原始记录。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-smart-weekly-report 请用「Report Generator」做结构化报告，重点检查：结论链接原始记录。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 标识误用示例"
+  short_description: "处理标识误用示例，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-logo-system-misuse-examples，根据我提供的已批准标识规范完成标识误用示例，保留事实依据和未确定事项。"

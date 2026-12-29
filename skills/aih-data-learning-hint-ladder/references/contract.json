@@ -1,0 +1,21 @@
+{
+  "slug": "aih-data-learning-hint-ladder",
+  "title": "练习反馈提示梯度",
+  "input": "学生答案",
+  "critical_rule": "先给提示再按需要揭示解法",
+  "fields": [
+    "错误点",
+    "提示1",
+    "提示2"
+  ],
+  "family": "data-learning",
+  "dependency": "小样本数据、学习目标；执行代码需本地解释器",
+  "substitution": "练习和讲解，不含课程订阅或认证",
+  "products": [
+    "UB-D1965",
+    "UB-D5451",
+    "UB-D2184"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

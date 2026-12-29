@@ -1,0 +1,4 @@
+interface:
+  display_name: "简历优化大师.Skill · AI-HIVE"
+  short_description: "岗位匹配 · 用经历回应要求。交付岗位对照表、改写段与待补证问题"
+  default_prompt: "$aihive-resume-bridge-skill 对照职位描述修改我的简历，没做过的地方标出来。"

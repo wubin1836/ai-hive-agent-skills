@@ -1,0 +1,4 @@
+interface:
+  display_name: "文档审核 · 合同标书质量检查 · AI-HIVE 版"
+  short_description: "合同标书一致性｜合同附件金额一致。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-document-review 请用「文档审核 · 合同标书质量检查」做合同标书一致性，重点检查：合同附件金额一致。"

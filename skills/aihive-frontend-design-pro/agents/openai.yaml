@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Design Pro — 专业前端设计规范 · AI-HIVE 版"
+  short_description: "前端组件布局｜组件状态覆盖不可用。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-frontend-design-pro 请用「Frontend Design Pro — 专业前端设计规范」做前端组件布局，重点检查：组件状态覆盖不可用。"

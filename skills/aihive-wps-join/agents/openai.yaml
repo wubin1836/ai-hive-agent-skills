@@ -1,0 +1,4 @@
+interface:
+  display_name: "WPS 双表对账 · 防一对多放大"
+  short_description: "WPS 双表对账，防一对多放大：交付一对多键、净额对照、暂挂记录和 WPS 回填列说明"
+  default_prompt: "$aihive-wps-join 订单总额 100 元，连了退款明细后变 200 元，帮我查原因。"

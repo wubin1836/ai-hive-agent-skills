@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 登录态体验检查表"
+  short_description: "登录态体验检查表：走查未登录、正常登录、退出和会话过期的界面变化，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-firebase-auth-basics 制作登录态体验检查表。先检查获准的模拟用户和界面流程是否齐全。"

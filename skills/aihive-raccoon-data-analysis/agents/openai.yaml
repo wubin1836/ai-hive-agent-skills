@@ -1,0 +1,4 @@
+interface:
+  display_name: "Raccoon Data Analysis · AI-HIVE 版"
+  short_description: "经营数据归因｜先做分组加总。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-raccoon-data-analysis 请用「Raccoon Data Analysis」做经营数据归因，重点检查：先做分组加总。"

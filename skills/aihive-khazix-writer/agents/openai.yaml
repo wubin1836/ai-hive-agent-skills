@@ -1,0 +1,4 @@
+interface:
+  display_name: "Khazix Writer 卡兹克写作 · AI-HIVE 版"
+  short_description: "科技长文节奏重写｜借结构不假冒作者。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-khazix-writer 请用「Khazix Writer 卡兹克写作」做科技长文节奏重写，重点检查：借结构不假冒作者。"

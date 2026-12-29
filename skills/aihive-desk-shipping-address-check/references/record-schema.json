@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "收货地址核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "order_id",
+    "address_issue",
+    "review_status"
+  ]
+}

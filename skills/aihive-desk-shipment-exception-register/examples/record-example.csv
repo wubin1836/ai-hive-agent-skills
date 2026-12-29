@@ -1,0 +1,2 @@
+record_id,source_ref,tracking_number,order_id,exception_status
+DEMO-S39-001,DEMO:用户授权材料示例/S39#第1条,DEMO-NOT-A-REAL-WAYBILL,DEMO-ORDER-01,轨迹待核实

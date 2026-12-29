@@ -1,0 +1,4 @@
+interface:
+  display_name: "WooCommerce · AI-HIVE 版"
+  short_description: "店铺订单复查｜多变体库存独立核算。交付：商品或订单对照表、异常原因与下一步验证"
+  default_prompt: "$aihive-woocommerce 请用「WooCommerce」做店铺订单复查，重点检查：多变体库存独立核算。"

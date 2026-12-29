@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apollo · AI-HIVE 版"
+  short_description: "企业客户匹配｜仅用公开公司级资料。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-apollo-sales 请用「Apollo」做企业客户匹配，重点检查：仅用公开公司级资料。"

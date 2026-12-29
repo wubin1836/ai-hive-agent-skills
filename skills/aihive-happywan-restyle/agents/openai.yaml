@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 视频风格转换｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-restyle，把玩具小车演示转成纸雕质感，仍保持车轮与坡道位置准确。"

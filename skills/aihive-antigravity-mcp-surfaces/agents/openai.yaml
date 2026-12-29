@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力：App 有工具，CLI 没有"
+  short_description: "AI-HIVE · 交付端别矩阵和缺失那一端的操作清单；不声称改变 Antigravity 内置主模型。客户端接入"
+  default_prompt: "$aihive-antigravity-mcp-surfaces 我在反重力 App 配过蜂巢，为什么 CLI 看不见同一组工具？"

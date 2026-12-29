@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube · AI-HIVE 版"
+  short_description: "频道作品和播放清单盘点｜区分不公开影片和已删除影片。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-youtube-api-skill 请用「YouTube」做频道作品和播放清单盘点，重点检查：区分不公开影片和已删除影片。"

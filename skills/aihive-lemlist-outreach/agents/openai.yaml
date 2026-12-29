@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lemlist · AI-HIVE 版"
+  short_description: "邮件序列复盘｜回复后停止序列。交付：状态统计、排除原因、样件和观察指标"
+  default_prompt: "$aihive-lemlist-outreach 请用「Lemlist」做邮件序列复盘，重点检查：回复后停止序列。"

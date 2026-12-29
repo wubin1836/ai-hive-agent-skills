@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Workspace (No Cloud Console) · AI-HIVE 版"
+  short_description: "在线办公协作｜核对共享文件归属。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-google-workspace-mcp 请用「Google Workspace (No Cloud Console)」做在线办公协作，重点检查：核对共享文件归属。"

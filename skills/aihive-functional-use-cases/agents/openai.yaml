@@ -1,0 +1,4 @@
+interface:
+  display_name: "功能用例编写 · AI-HIVE 版"
+  short_description: "功能用例设计｜测试含越界输入。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-functional-use-cases 请用「功能用例编写」做功能用例设计，重点检查：测试含越界输入。"

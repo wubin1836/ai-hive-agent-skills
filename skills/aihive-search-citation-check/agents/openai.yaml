@@ -1,0 +1,4 @@
+interface:
+  display_name: "参考文献真假检查与出处核对"
+  short_description: "参考文献真假检查与出处核对：处理真实材料，交付可核验文件与执行记录"
+  default_prompt: "请使用 $aihive-search-citation-check 处理我的实际材料，按要求交付成品并列出尚未完成的环节。"

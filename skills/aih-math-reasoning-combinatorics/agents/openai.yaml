@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 组合计数推导"
+  short_description: "处理组合计数推导，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-math-reasoning-combinatorics，根据我提供的排列选择条件完成组合计数推导，保留事实依据和未确定事项。"

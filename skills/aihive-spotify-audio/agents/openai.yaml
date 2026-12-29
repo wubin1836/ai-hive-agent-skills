@@ -1,0 +1,4 @@
+interface:
+  display_name: "Spotify · AI-HIVE 版"
+  short_description: "播放列表盘点｜不输出受保护音乐。交付：编辑决策表、输出设置与播放复验"
+  default_prompt: "$aihive-spotify-audio 请用「Spotify」做播放列表盘点，重点检查：不输出受保护音乐。"

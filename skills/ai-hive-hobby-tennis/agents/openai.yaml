@@ -1,0 +1,4 @@
+interface:
+  display_name: "网球助手"
+  short_description: "网球助手：根据你的经验、场地、课程安排、具体卡点，整理规则速查、课程路线、装备比较、课后练习记录。适用于网球入门；网球规则；网球"
+  default_prompt: "请使用 $ai-hive-hobby-tennis，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

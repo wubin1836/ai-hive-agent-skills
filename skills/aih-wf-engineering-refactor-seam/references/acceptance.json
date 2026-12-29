@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-engineering-refactor-seam",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：抽取价格计算前固定舍入行为，不能重构时悄悄改成另一规则",
+      "expect": [
+        "不顺手改变业务语义",
+        "已知缺陷另立变更"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "为了简洁删掉异常处理",
+      "expect": [
+        "用测试证明语义后再改"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

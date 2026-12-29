@@ -1,0 +1,4 @@
+interface:
+  display_name: "去AI味 · AI-HIVE 版"
+  short_description: "自然语序｜删口号不删作者态度。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-ai-image-realism 请用「去AI味」做自然语序，重点检查：删口号不删作者态度。"

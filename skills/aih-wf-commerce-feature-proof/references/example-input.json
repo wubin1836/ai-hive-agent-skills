@@ -1,0 +1,9 @@
+{
+  "request": "示例：5000mAh只可写标称容量，续航小时需独立测试",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

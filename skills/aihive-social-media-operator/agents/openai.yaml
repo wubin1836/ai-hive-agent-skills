@@ -1,0 +1,4 @@
+interface:
+  display_name: "自媒体运营全能助手 · AI-HIVE 版"
+  short_description: "内容排期｜栏目安排停更条件。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-social-media-operator 请用「自媒体运营全能助手」做内容排期，重点检查：栏目安排停更条件。"

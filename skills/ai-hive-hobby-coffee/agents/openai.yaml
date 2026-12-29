@@ -1,0 +1,4 @@
+interface:
+  display_name: "咖啡冲煮助手"
+  short_description: "咖啡冲煮助手：根据你的豆子、器具、研磨与粉水记录、口味目标，整理冲煮记录表、单变量对照方案、参数变化解释和口味复盘。适用于手冲咖"
+  default_prompt: "请使用 $ai-hive-hobby-coffee，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

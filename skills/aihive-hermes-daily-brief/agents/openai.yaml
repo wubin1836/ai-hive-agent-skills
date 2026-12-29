@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hermes Agent 定时情报漏发与重复发送"
+  short_description: "AI-HIVE · 交付事件时间线、守护条件、手动补发前检查项与暂停方案。智能体与自动化"
+  default_prompt: "$aihive-hermes-daily-brief Hermes 昨天把同一份日报发了两次，今天却没发，帮我做排查方案。"

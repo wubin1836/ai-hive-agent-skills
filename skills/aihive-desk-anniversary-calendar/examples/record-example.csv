@@ -1,0 +1,2 @@
+record_id,source_ref,person_alias,calendar_type,original_date,status
+P12-DEMO-001,synthetic://personal/P12/source-001,示例家人A,lunar,八月十五,pending_review

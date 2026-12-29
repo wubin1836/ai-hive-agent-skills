@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Desktop 本地 MCP 启动排查"
+  short_description: "AI-HIVE · 返回失败阶段、一个最小修改片段及撤销办法。客户端接入"
+  default_prompt: "$aihive-claude-desktop-stdio 终端能跑，Claude Desktop 里蜂巢服务一打开就断开。"

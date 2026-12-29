@@ -1,0 +1,4 @@
+interface:
+  display_name: "humanizer-zh · AI-HIVE 版"
+  short_description: "中文表达自然化｜主语不明不硬补。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-humanizer-zh 请用「humanizer-zh」做中文表达自然化，重点检查：主语不明不硬补。"

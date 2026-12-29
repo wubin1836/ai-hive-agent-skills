@@ -1,0 +1,4 @@
+interface:
+  display_name: "腾讯会议MCP · AI-HIVE 版"
+  short_description: "会议纪要追踪｜缺席人不算已确认。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-tencent-meeting-mcp 请用「腾讯会议MCP」做会议纪要追踪，重点检查：缺席人不算已确认。"

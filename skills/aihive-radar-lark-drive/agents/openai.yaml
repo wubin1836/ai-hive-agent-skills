@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书云盘归档方案"
+  short_description: "飞书云盘归档方案：按项目与生命周期拟定目标路径，发现同名冲突，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-drive 制作飞书云盘归档方案。先检查授权目录树和保留规则是否齐全。"

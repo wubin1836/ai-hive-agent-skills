@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音实时热点榜 · AI-HIVE 版"
+  short_description: "短视频热点变化｜位置变化须有前值。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-dy-hot-trend 请用「抖音实时热点榜」做短视频热点变化，重点检查：位置变化须有前值。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "启睿MCP服务 · AI-HIVE 版"
+  short_description: "金融工具字段｜服务范围先列举。交付：参数映射、最低权限、最小验证和错误分流"
+  default_prompt: "$aihive-deepquant-mcp 请用「启睿MCP服务」做金融工具字段，重点检查：服务范围先列举。"

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-learn-worked-example",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：先演示单位统一再算，练习故意混单位检查是否理解",
+      "expect": [
+        "不只给最终答案",
+        "不把示范例原样当能力证明"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "练习与示范仅换名字",
+      "expect": [
+        "增加影响方法选择的条件差异"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

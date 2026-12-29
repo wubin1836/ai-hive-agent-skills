@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书富文本转换稿"
+  short_description: "飞书富文本转换稿：映射标题、代码、表格和引用，无法保真处列降级，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-markdown 制作飞书富文本转换稿。先检查Markdown源稿和目标块类型是否齐全。"

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-sales-account-brief",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：企业新增多地区服务可产生协作假设，需访谈确认真实痛点",
+      "expect": [
+        "不挖私人敏感资料",
+        "公开增长不等于采购预算"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "凭员工社交隐私推测决策偏好",
+      "expect": [
+        "移除"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

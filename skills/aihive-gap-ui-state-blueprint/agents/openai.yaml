@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE 一句话应用交互状态蓝图"
+  short_description: "AI-HIVE 一句话应用交互状态蓝图：明确输入、操作、证据与交付范围"
+  default_prompt: "使用 $aihive-gap-ui-state-blueprint，根据我的资料完成本次任务，并区分证据、建议和未验证部分。"

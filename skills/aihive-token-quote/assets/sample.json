@@ -1,0 +1,21 @@
+{
+  "unit": "演示点数",
+  "quotes": [
+    {
+      "name": "A",
+      "input": 5000,
+      "output": 1000,
+      "in_per_million": "2",
+      "out_per_million": "10",
+      "requests": 100
+    },
+    {
+      "name": "B",
+      "input": 5000,
+      "output": 1000,
+      "in_per_million": "1",
+      "out_per_million": "20",
+      "requests": 100
+    }
+  ]
+}

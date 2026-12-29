@@ -1,0 +1,4 @@
+interface:
+  display_name: "定制歌曲·AI定制歌曲与生日歌 · AI-HIVE 版"
+  short_description: "原创定制歌词｜只创作原创文字。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-personalized-song-maker 请用「定制歌曲·AI定制歌曲与生日歌」做原创定制歌词，重点检查：只创作原创文字。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频生成 · AI-HIVE 版"
+  short_description: "文生视频镜头｜定首帧及结束动作。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-openclaw-v3 请用「视频生成」做文生视频镜头，重点检查：定首帧及结束动作。"

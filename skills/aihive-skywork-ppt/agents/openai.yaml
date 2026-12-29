@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skywork PPT · AI-HIVE 版"
+  short_description: "资料长文转幻灯｜原始材料对应页号。交付：逐页可制作文案、视觉安排、演讲提示及页序"
+  default_prompt: "$aihive-skywork-ppt 请用「Skywork PPT」做资料长文转幻灯，重点检查：原始材料对应页号。"

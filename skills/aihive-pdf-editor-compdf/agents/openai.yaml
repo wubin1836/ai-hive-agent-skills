@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF Editor · AI-HIVE 版"
+  short_description: "PDF页序与批注｜批注原文可回溯。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-pdf-editor-compdf 请用「PDF Editor」做PDF页序与批注，重点检查：批注原文可回溯。"

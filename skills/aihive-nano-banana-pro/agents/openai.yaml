@@ -1,0 +1,4 @@
+interface:
+  display_name: "Nano Banana Pro · AI-HIVE 版｜参考图局部改绘"
+  short_description: "参考图局部改绘｜列出参考图中不能变化的轮廓。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-nano-banana-pro 请用「Nano Banana Pro」做参考图局部改绘，重点检查：列出参考图中不能变化的轮廓。"

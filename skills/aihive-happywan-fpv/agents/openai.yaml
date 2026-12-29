@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan FPV 穿越运镜｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-fpv，在虚构展厅中穿过拱门绕到展台前，保持展品不被镜头穿过。"

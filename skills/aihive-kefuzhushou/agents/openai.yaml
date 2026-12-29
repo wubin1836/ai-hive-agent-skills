@@ -1,0 +1,4 @@
+interface:
+  display_name: "全平台电商客服助手 · AI-HIVE 版"
+  short_description: "多渠道客服答复｜退款口径按渠道区分。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-kefuzhushou 请用「全平台电商客服助手」做多渠道客服答复，重点检查：退款口径按渠道区分。"

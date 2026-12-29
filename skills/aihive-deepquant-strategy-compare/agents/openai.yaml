@@ -1,0 +1,4 @@
+interface:
+  display_name: "启睿策略分析助手 · AI-HIVE 版"
+  short_description: "历史策略归因｜基准与策略同一窗口。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-deepquant-strategy-compare 请用「启睿策略分析助手」做历史策略归因，重点检查：基准与策略同一窗口。"

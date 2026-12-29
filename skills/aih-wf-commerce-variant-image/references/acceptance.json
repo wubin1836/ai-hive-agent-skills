@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-variant-image",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：同款三颜色用同机位但各自参考图，不能给无实拍的蓝色伪造准确色值",
+      "expect": [
+        "不能凭颜色名臆造实物颜色",
+        "缺参考标待补"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把米白和纯白当成同一SKU自动合并",
+      "expect": [
+        "保留差异待确认"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

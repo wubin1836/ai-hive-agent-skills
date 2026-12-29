@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-marketing-landing-message",
+  "status": "draft",
+  "records": [
+    {
+      "promise": null,
+      "location": null,
+      "gap": null,
+      "revision": null,
+      "proof": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

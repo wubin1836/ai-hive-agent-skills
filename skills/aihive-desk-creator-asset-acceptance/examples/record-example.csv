@@ -1,0 +1,2 @@
+record_id,source_ref,asset_id,asset_version,acceptance_status
+DEMO-S27-001,DEMO:用户授权材料示例/S27#第1条,DEMO-ASSET-01,DEMO-V2,待验收

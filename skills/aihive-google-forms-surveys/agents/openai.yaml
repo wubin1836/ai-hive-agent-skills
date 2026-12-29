@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Forms · AI-HIVE 版"
+  short_description: "表单回收核查｜必填与跳题区分。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-google-forms-surveys 请用「Google Forms」做表单回收核查，重点检查：必填与跳题区分。"

@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "contact_id": "sample-A",
+      "state": "subscribed",
+      "consent_ref": "form-1"
+    },
+    {
+      "contact_id": "sample-A",
+      "state": "unsubscribed"
+    },
+    {
+      "contact_id": "sample-B",
+      "state": "subscribed",
+      "consent_ref": "form-2"
+    },
+    {
+      "contact_id": "sample-C",
+      "state": "unknown"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 首尾帧过渡｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-first-last，让关闭的礼盒平稳打开，盒型和花纹不变，最后停留展示内部。"

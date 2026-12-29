@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-support-tone-deescalation",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：承认等待不便，告知当前可核状态与可选择处理方式",
+      "expect": [
+        "不为安抚乱承诺赔偿",
+        "不羞辱客户"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "没有审批权却保证十倍赔偿",
+      "expect": [
+        "说明可提交审核"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

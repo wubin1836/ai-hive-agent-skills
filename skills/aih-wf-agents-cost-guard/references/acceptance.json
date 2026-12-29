@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-agents-cost-guard",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：图片先预检报价；文字按实际用量说明不确定性，不能保证绝不超估算",
+      "expect": [
+        "不编固定模型价",
+        "文本无已核实dryRun不假装免费"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把整组pricingSnapshot数组当单价",
+      "expect": [
+        "先选匹配项"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

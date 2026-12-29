@@ -1,0 +1,4 @@
+interface:
+  display_name: "News Summary · AI-HIVE 版"
+  short_description: "每日新闻去重简报｜把更正稿关联到原事件。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-news-summary 请用「News Summary」做每日新闻去重简报，重点检查：把更正稿关联到原事件。"

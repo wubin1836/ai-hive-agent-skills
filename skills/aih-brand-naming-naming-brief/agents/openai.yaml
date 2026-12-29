@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 品牌命名简报"
+  short_description: "处理品牌命名简报，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-brand-naming-naming-brief，根据我提供的业务与受众完成品牌命名简报，保留事实依据和未确定事项。"

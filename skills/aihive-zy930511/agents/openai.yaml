@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent专用浏览器池 · AI-HIVE 版"
+  short_description: "多会话测试隔离｜会话间不共享状态。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-zy930511 请用「Agent专用浏览器池」做多会话测试隔离，重点检查：会话间不共享状态。"

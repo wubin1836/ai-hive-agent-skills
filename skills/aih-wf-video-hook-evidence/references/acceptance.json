@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-video-hook-evidence",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：开头称马上演示却到第18秒才开始→测试提前展示第一步，不声称留存必涨",
+      "expect": [
+        "钩子必须在后文兑现",
+        "留存数据缺失就只做结构诊断"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只有播放量就声称前三秒流失严重",
+      "expect": [
+        "标记缺少留存证据"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

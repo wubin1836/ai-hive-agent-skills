@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-learn-objectives",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：会清洗CSV需交可复现清洗结果及异常说明，而非解释CSV定义",
+      "expect": [
+        "目标难度与时间匹配",
+        "不以选择题证明实际操作熟练"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "学会编程只用术语背诵测试",
+      "expect": [
+        "加入运行和修改任务"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

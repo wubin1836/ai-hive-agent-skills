@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-research-pricing-compare",
+  "title": "软件价格与额度口径比较｜AI-HIVE",
+  "short_title": "软件价格与额度口径比较",
+  "group": "research",
+  "category": "搜索研究与证据",
+  "type": "TEXT",
+  "description": "在需要软件价格与额度口径比较时使用。区分订阅席位和消耗额度，形成可审核产物与证据。输入包括当前官方价页、币种税费、计费周期、需求量；不自动发布或执行第三方写入。",
+  "outcome": "完成软件价格与额度口径比较的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "当前官方价页、币种税费、计费周期、需求量",
+  "dependencies": "宿主实际可用的浏览器/搜索；引用可访问原始来源；AI-HIVE文字模型不等于搜索引擎",
+  "steps": [
+    "区分订阅席位和消耗额度",
+    "按同一用量情景估算",
+    "标促销续费与超额条件不承诺长期价"
+  ],
+  "fields": [
+    "plan",
+    "included",
+    "scenario_cost",
+    "renewal",
+    "checked_at"
+  ],
+  "field_schema": {
+    "plan": "计划",
+    "included": "包含量",
+    "scenario_cost": "情景价",
+    "renewal": "续费",
+    "checked_at": "核查时间"
+  },
+  "checks": [
+    "价格有日期和官方来源",
+    "缺超额规则不算无限"
+  ],
+  "negative": "月付与年付折月价直接混比→并列周期现金支出",
+  "example": "示例：年付1200不能写月付100随时取消，需说明年度承诺",
+  "source_line": 72,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

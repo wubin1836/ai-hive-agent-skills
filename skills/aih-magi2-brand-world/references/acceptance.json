@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "以纸张折叠形成秩序表达协作，使用自有标识并把文字放后期",
+      "expected": [
+        "品牌规则",
+        "视觉隐喻",
+        "场景脚本",
+        "品牌一致性",
+        "不移植别家独特品牌资产，不虚构品牌历史"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把竞品标志替换就称原创世界观→重新设计视觉逻辑",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

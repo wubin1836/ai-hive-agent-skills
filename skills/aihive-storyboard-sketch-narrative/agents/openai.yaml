@@ -1,0 +1,4 @@
+interface:
+  display_name: "分镜故事板创作助手 · AI-HIVE 版"
+  short_description: "镜头故事板｜镜头编号可回查剧本。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-storyboard-sketch-narrative 请用「分镜故事板创作助手」做镜头故事板，重点检查：镜头编号可回查剧本。"

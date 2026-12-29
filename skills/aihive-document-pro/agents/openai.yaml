@@ -1,0 +1,4 @@
+interface:
+  display_name: "Document Pro · AI-HIVE 版"
+  short_description: "版式与引用｜变更后目录页码回核。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-document-pro 请用「Document Pro」做版式与引用，重点检查：变更后目录页码回核。"

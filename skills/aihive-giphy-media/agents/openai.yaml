@@ -1,0 +1,4 @@
+interface:
+  display_name: "GIPHY · AI-HIVE 版"
+  short_description: "动图素材选用｜记录素材允许范围。交付：编辑决策表、输出设置与播放复验"
+  default_prompt: "$aihive-giphy-media 请用「GIPHY」做动图素材选用，重点检查：记录素材允许范围。"

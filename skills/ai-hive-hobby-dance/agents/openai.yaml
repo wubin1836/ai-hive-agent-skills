@@ -1,0 +1,4 @@
+interface:
+  display_name: "舞蹈练习助手"
+  short_description: "舞蹈练习助手：根据你的舞种、基础、授权舞蹈片段、课堂口令，整理八拍分段笔记、动作顺序卡、镜像左右说明、复练清单。适用于零基础学舞"
+  default_prompt: "请使用 $ai-hive-hobby-dance，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

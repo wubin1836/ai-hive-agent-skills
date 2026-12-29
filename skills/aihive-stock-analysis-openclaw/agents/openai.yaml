@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票分析小龙虾 · AI-HIVE 版"
+  short_description: "证券基础数据｜代码同名看上市地。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-stock-analysis-openclaw 请用「股票分析小龙虾」做证券基础数据，重点检查：代码同名看上市地。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-packaging-copy",
+  "title": "包装六面信息与文案校核｜AI-HIVE",
+  "short_title": "包装六面信息与文案校核",
+  "group": "commerce-assets",
+  "category": "电商商品与素材",
+  "type": "TEXT；可选 IMAGE/VIDEO",
+  "description": "在需要包装六面信息与文案校核时使用。将法定标签原文与营销文案分区，形成可审核产物与证据。输入包括刀模标注、已批准标签、产品规格、销售地区；不自动发布或执行第三方写入。",
+  "outcome": "完成包装六面信息与文案校核的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "刀模标注、已批准标签、产品规格、销售地区",
+  "dependencies": "商品实物资料和授权图片；平台规范查当前官方页；无库存订单或上架内置连接",
+  "steps": [
+    "将法定标签原文与营销文案分区",
+    "按可印刷区域安排层级",
+    "输出溢出和缺失清单交专业审核"
+  ],
+  "fields": [
+    "panel",
+    "zone",
+    "copy",
+    "source",
+    "pending"
+  ],
+  "field_schema": {
+    "panel": "包装面",
+    "zone": "区域",
+    "copy": "文案",
+    "source": "依据",
+    "pending": "审核项"
+  },
+  "checks": [
+    "本技能不签发合规认证",
+    "印刷前需尺寸与当地要求复核"
+  ],
+  "negative": "无资质擅自加认证标→标为禁止使用并要求证明",
+  "example": "示例：净含量用批准数据，营销口号不能占用必要标识区域",
+  "source_line": 33,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

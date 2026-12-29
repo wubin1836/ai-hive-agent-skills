@@ -1,0 +1,4 @@
+interface:
+  display_name: "Telegram · AI-HIVE 版｜群聊公告审核"
+  short_description: "群聊公告审核｜标明公告可见群组。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-telegram-messaging 请用「Telegram」做群聊公告审核，重点检查：标明公告可见群组。"

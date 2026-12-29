@@ -1,0 +1,21 @@
+{
+  "slug": "aih-dictation-bilingual-format",
+  "title": "中英混说排版",
+  "input": "双语口述",
+  "critical_rule": "代码和名称不能自动翻译",
+  "fields": [
+    "片段",
+    "语言",
+    "格式"
+  ],
+  "family": "dictation",
+  "dependency": "原转写；从音频转写需ASR工具",
+  "substitution": "口述编辑与质检，不内置语音识别或系统输入法",
+  "products": [
+    "UB-D4191",
+    "UB-D1697",
+    "UB-D2611"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "智能法律助手 · AI-HIVE 版"
+  short_description: "法律材料梳理｜适用地区明确。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-legal-hybrid-skill 请用「智能法律助手」做法律材料梳理，重点检查：适用地区明确。"

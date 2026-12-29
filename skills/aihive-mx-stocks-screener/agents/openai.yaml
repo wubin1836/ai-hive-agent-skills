@@ -1,0 +1,4 @@
+interface:
+  display_name: "Intelligent Stocks Screener · AI-HIVE 版"
+  short_description: "多条件历史筛查｜同时通过条件才纳入。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-mx-stocks-screener 请用「Intelligent Stocks Screener」做多条件历史筛查，重点检查：同时通过条件才纳入。"

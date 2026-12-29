@@ -1,0 +1,4 @@
+interface:
+  display_name: "ima 知识库 · 过期答复替换"
+  short_description: "ima 知识库，过期答复替换：返回新答、历史答入口、引用段落和变更摘要"
+  default_prompt: "$aihive-digest-citations 知识库里同一问题有新老两个答案，给出替换稿。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "照片拍摄时间校正与时区修复"
+  short_description: "照片拍摄时间校正与时区修复：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-photo-time-repair 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

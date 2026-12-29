@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tushare Pro · AI-HIVE 版"
+  short_description: "交易日行情｜区分自然日与交易日。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-tushare 请用「Tushare Pro」做交易日行情，重点检查：区分自然日与交易日。"

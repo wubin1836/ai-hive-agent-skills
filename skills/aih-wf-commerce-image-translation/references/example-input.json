@@ -1,0 +1,9 @@
+{
+  "request": "示例：只翻24小时保湿说明，保留品牌名和容量且不增加未验证功效",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

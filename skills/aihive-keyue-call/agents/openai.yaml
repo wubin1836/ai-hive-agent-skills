@@ -1,0 +1,4 @@
+interface:
+  display_name: "keyue-call · AI-HIVE 版"
+  short_description: "预约电话话术｜需有电话联系同意。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-keyue-call 请用「keyue-call」做预约电话话术，重点检查：需有电话联系同意。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tokenoptimizer · AI-HIVE 版"
+  short_description: "上下文用量压缩｜保留任务硬约束。交付：每任务用量、估算依据、切换门槛及回退方案"
+  default_prompt: "$aihive-token-optimizer 请用「Tokenoptimizer」做上下文用量压缩，重点检查：保留任务硬约束。"

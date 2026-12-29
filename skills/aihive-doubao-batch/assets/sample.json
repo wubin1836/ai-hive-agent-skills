@@ -1,0 +1,20 @@
+{
+  "ratios": [
+    "1:1",
+    "9:16"
+  ],
+  "rows": [
+    {
+      "sku": "001",
+      "color": "蓝",
+      "asset": "blue.png",
+      "approved": true
+    },
+    {
+      "sku": "002",
+      "color": "红",
+      "asset": "",
+      "approved": false
+    }
+  ]
+}

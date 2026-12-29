@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨境电商大师.Skill · AI-HIVE"
+  short_description: "Amazon Listing · 本地化不改规格。交付本地标题、五点草稿和中外文对照"
+  default_prompt: "$aihive-cross-border-skill 帮我把卖点写成目标市场能看懂的标题和五点说明。"

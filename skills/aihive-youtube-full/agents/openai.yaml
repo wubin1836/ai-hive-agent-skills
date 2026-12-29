@@ -1,0 +1,4 @@
+interface:
+  display_name: "youtube-full · AI-HIVE 版"
+  short_description: "频道视频段落｜章节保留时间戳。交付：分段观察表、可复用结构和新脚本"
+  default_prompt: "$aihive-youtube-full 请用「youtube-full」做频道视频段落，重点检查：章节保留时间戳。"

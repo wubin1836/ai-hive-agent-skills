@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-video-broll-plan",
+  "title": "口播配套B-roll素材清单｜AI-HIVE",
+  "short_title": "口播配套B-roll素材清单",
+  "group": "video",
+  "category": "短视频与分镜",
+  "type": "TEXT；可选 VIDEO",
+  "description": "在需要口播配套B-roll素材清单时使用。按论点区分解释画面与证据画面，形成可审核产物与证据。输入包括确认的口播稿、产品事实、素材库存、目标片长；不自动发布或执行第三方写入。",
+  "outcome": "完成口播配套B-roll素材清单的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "确认的口播稿、产品事实、素材库存、目标片长",
+  "dependencies": "本地播放器/时间码转录；成片另需实际剪辑器、合法音轨和媒体生成权限",
+  "steps": [
+    "按论点区分解释画面与证据画面",
+    "优先匹配有授权库存并记录缺口",
+    "给每段指定最小镜头长度与转场用途"
+  ],
+  "fields": [
+    "segment",
+    "purpose",
+    "asset",
+    "duration",
+    "fallback"
+  ],
+  "field_schema": {
+    "segment": "口播段",
+    "purpose": "画面作用",
+    "asset": "素材来源",
+    "duration": "占用时长",
+    "fallback": "无素材方案"
+  },
+  "checks": [
+    "示意画面与真实证据明确标识",
+    "不能用生成画面冒充效果实测"
+  ],
+  "negative": "要求生成用户真实好评截图→改为明确标注的情景演示",
+  "example": "示例：讲接口位置有产品实拍但无特写→列补拍特写，不用相似产品替换",
+  "source_line": 6,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

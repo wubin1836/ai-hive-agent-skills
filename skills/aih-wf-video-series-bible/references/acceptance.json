@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-video-series-bible",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：每集30秒讲一个工具，不允许编造主持人使用经历→用演示视角开场",
+      "expect": [
+        "规则可以被一集样稿验证",
+        "不凭空设定真人经历"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "借名人身份冒充主持人",
+      "expect": [
+        "改原创角色并标示性质"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

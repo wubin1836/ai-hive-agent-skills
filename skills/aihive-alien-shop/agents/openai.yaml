@@ -1,0 +1,4 @@
+interface:
+  display_name: "外星人查店 · AI-Hive 短剧"
+  short_description: "用参考视频、角色图和商品图编排外星人反转短剧，接入 AI-Hive 分段生成和验收"
+  default_prompt: "用 $aihive-alien-shop 给我的商品做一条外星人查店短剧，先给分镜、参考素材清单和 AI-Hive 接入步骤。"

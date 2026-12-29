@@ -1,0 +1,9 @@
+{
+  "request": "示例：开头称马上演示却到第18秒才开始→测试提前展示第一步，不声称留存必涨",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory · AI-HIVE 版"
+  short_description: "短期事实保留｜暂时诉求设置期限。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-memory 请用「Memory」做短期事实保留，重点检查：暂时诉求设置期限。"

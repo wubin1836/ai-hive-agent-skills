@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-ops-rolling-release",
+  "title": "滚动发布方案",
+  "decision": "容量、最大不可用和回滚条件明确；未验证新实例就绪前不全量切流。",
+  "group": "ops",
+  "category": "部署与可观测性",
+  "inputs": "部署清单、服务指标、日志样本和可操作范围",
+  "workflow": "建立只读基线；识别失效环节；在隔离环境验证；给变更与回退门槛",
+  "mode": "TEXT",
+  "dependencies": "对应云平台权限与CLI；AI-HIVE不提供云资源",
+  "outputs": "只读基线；影响分析；分步变更与回退方案；需要另行批准的动作",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：容量、最大不可用和回滚条件明确；未验证新实例就绪前不全量切流。",
+    "negative": "若无法证明“容量、最大不可用和回滚条件明确；未验证新实例就绪前不全量切流。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

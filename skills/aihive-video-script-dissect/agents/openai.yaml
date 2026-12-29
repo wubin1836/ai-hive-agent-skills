@@ -1,0 +1,4 @@
+interface:
+  display_name: "短视频爆款8维拆解与反向二创 · AI-HIVE 版"
+  short_description: "八维度视频复盘｜把观察与创作建议分开。交付：分段观察表、可复用结构和新脚本"
+  default_prompt: "$aihive-video-script-dissect 请用「短视频爆款8维拆解与反向二创」做八维度视频复盘，重点检查：把观察与创作建议分开。"

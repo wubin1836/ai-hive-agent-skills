@@ -1,0 +1,4 @@
+interface:
+  display_name: "命理大师 · AI-HIVE 版｜流派口径对照"
+  short_description: "流派口径对照｜同题按流派列差异。交付：记录表、来源说明与开放问题"
+  default_prompt: "$aihive-destiny 请用「命理大师」做流派口径对照，重点检查：同题按流派列差异。"

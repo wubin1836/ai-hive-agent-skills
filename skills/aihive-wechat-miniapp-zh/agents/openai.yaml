@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信小程序开发助手 · AI-HIVE 版"
+  short_description: "小程序交互｜真机权限拒绝分支。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-wechat-miniapp-zh 请用「微信小程序开发助手」做小程序交互，重点检查：真机权限拒绝分支。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-supplier-brief",
+  "title": "供应商打样需求与验收单｜AI-HIVE",
+  "short_title": "供应商打样需求与验收单",
+  "group": "commerce-ops",
+  "category": "电商经营与运营",
+  "type": "TEXT",
+  "description": "在需要供应商打样需求与验收单时使用。区分硬要求与可协商项，形成可审核产物与证据。输入包括产品目标、材料约束、可接受公差、样品数量、交期；不自动发布或执行第三方写入。",
+  "outcome": "完成供应商打样需求与验收单的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "产品目标、材料约束、可接受公差、样品数量、交期",
+  "dependencies": "经授权的订单库存及经营导出；可用表格或SQL执行器；不附平台后台凭据",
+  "steps": [
+    "区分硬要求与可协商项",
+    "把感受词转为可测量样品标准",
+    "约定不合格举证和修订轮次"
+  ],
+  "fields": [
+    "requirement",
+    "measurement",
+    "tolerance",
+    "sample",
+    "acceptance"
+  ],
+  "field_schema": {
+    "requirement": "要求",
+    "measurement": "测量法",
+    "tolerance": "公差",
+    "sample": "样品",
+    "acceptance": "验收"
+  },
+  "checks": [
+    "没有标准的手感好标待确认",
+    "不代签采购合同"
+  ],
+  "negative": "写无限次免费改样但未协商→列为待谈条款",
+  "example": "示例：颜色按批准色卡在指定光源比对，不仅写高级蓝",
+  "source_line": 43,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

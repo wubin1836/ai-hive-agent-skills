@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-content-originality-reframe",
+  "status": "draft",
+  "records": [
+    {
+      "problem": null,
+      "new_angle": null,
+      "own_evidence": null,
+      "outline": null,
+      "attribution": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

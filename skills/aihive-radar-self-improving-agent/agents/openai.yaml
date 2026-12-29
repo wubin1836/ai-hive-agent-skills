@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 智能体纠错记忆卡"
+  short_description: "智能体纠错记忆卡：把纠正归成可复用规则，标适用范围、失效条件和下次测试题，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-self-improving-agent 制作智能体纠错记忆卡。先检查失败回答、纠正内容与期望结果是否齐全。"

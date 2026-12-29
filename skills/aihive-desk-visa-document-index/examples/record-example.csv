@@ -1,0 +1,2 @@
+record_id,source_ref,requirement_id,document_alias,status
+P22-DEMO-001,synthetic://personal/P22/source-001,DEMO-V001,示例材料A,pending_review

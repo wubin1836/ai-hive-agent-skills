@@ -1,0 +1,22 @@
+{
+  "slug": "aih-no-code-prototype-handoff",
+  "title": "原型移交说明",
+  "input": "实现与未实现清单",
+  "critical_rule": "模拟状态不能写成真实集成",
+  "fields": [
+    "功能",
+    "状态",
+    "依赖",
+    "移交"
+  ],
+  "family": "no-code",
+  "dependency": "业务数据和角色；实际构建需选定运行环境",
+  "substitution": "应用设计与可用环境内实现，不提供平台运行时",
+  "products": [
+    "UB-D2105",
+    "UB-D1676",
+    "UB-D1668"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "命理大师 · AI-HIVE 版｜命理术语文化解读"
+  short_description: "命理术语文化解读｜流派差异平行列出。交付：记录表、来源说明与开放问题"
+  default_prompt: "$aihive-university-applications 请用「命理大师」做命理术语文化解读，重点检查：流派差异平行列出。"

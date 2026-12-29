@@ -1,0 +1,22 @@
+{
+  "slug": "aih-commerce-intel-margin-sensitivity",
+  "title": "商品毛利敏感性",
+  "input": "成本运费退款率",
+  "critical_rule": "估计参数要给区间",
+  "fields": [
+    "售价",
+    "成本",
+    "参数",
+    "盈亏"
+  ],
+  "family": "commerce-intel",
+  "dependency": "授权商品/广告/订单数据与公开资料",
+  "substitution": "选品研究与证据分析，不含付费销量数据库",
+  "products": [
+    "UB-D047",
+    "UB-D1287",
+    "UB-D1391"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

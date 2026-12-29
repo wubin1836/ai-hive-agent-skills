@@ -1,0 +1,4 @@
+interface:
+  display_name: "Omnisend Marketing · AI-HIVE 版"
+  short_description: "营销邮件分群｜留存组和新增组分看。交付：状态统计、排除原因、样件和观察指标"
+  default_prompt: "$aihive-omnisend-marketing 请用「Omnisend Marketing」做营销邮件分群，重点检查：留存组和新增组分看。"

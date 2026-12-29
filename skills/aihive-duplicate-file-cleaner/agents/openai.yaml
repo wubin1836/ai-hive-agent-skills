@@ -1,0 +1,4 @@
+interface:
+  display_name: "电脑智能清理助手 · AI-HIVE 版"
+  short_description: "电脑空间回收预览｜不清理未识别目录。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-duplicate-file-cleaner 请用「电脑智能清理助手」做电脑空间回收预览，重点检查：不清理未识别目录。"

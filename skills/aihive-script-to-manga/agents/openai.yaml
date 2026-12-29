@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧本转AI漫剧 · AI-HIVE 版"
+  short_description: "剧本改漫画镜头｜角色服饰跨镜一致。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-script-to-manga 请用「剧本转AI漫剧」做剧本改漫画镜头，重点检查：角色服饰跨镜一致。"

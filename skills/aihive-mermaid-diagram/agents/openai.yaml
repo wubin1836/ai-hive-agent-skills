@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mermaid Diagram · AI-HIVE 版"
+  short_description: "流程图语法检查｜分支有回流出口。交付：可编辑图示描述、节点或尺寸表与校对项"
+  default_prompt: "$aihive-mermaid-diagram 请用「Mermaid Diagram」做流程图语法检查，重点检查：分支有回流出口。"

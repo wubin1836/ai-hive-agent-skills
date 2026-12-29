@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 原生移动体验清单"
+  short_description: "原生移动体验清单：比对返回栈、系统分享、权限和离线恢复，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-mobile-native 制作原生移动体验清单。先检查网页流程和目标系统是否齐全。"

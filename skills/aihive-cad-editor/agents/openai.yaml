@@ -1,0 +1,4 @@
+interface:
+  display_name: "CAD Editor · AI-HIVE 版"
+  short_description: "图纸修改清单｜变更前核坐标基准。交付：可编辑图示描述、节点或尺寸表与校对项"
+  default_prompt: "$aihive-cad-editor 请用「CAD Editor」做图纸修改清单，重点检查：变更前核坐标基准。"

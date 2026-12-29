@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品专家：证据驱动 PRD"
+  short_description: "原创制作从用户问题到范围、需求和验收的产品决策包，适用于参考 Product Manager Skills 的产品工作任"
+  default_prompt: "使用 $aih-pm-evidence-prd，根据我提供的材料完成产品专家：证据驱动 PRD，区分实际结果、假设和未验证项。"

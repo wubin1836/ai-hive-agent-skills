@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skywork Document · AI-HIVE 版"
+  short_description: "报告文档结构｜长表分页不漏单位。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-skywork-document 请用「Skywork Document」做报告文档结构，重点检查：长表分页不漏单位。"

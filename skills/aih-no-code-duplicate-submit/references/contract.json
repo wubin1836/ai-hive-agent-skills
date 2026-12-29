@@ -1,0 +1,21 @@
+{
+  "slug": "aih-no-code-duplicate-submit",
+  "title": "重复提交处理",
+  "input": "创建记录流程",
+  "critical_rule": "相同请求不能创建多笔订单",
+  "fields": [
+    "请求键",
+    "状态",
+    "结果"
+  ],
+  "family": "no-code",
+  "dependency": "业务数据和角色；实际构建需选定运行环境",
+  "substitution": "应用设计与可用环境内实现，不提供平台运行时",
+  "products": [
+    "UB-D2105",
+    "UB-D1676",
+    "UB-D1668"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

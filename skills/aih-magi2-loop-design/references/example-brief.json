@@ -1,0 +1,35 @@
+{
+  "title": "MAGI-2 循环视频与动态封面｜AI-HIVE：合成结构练习",
+  "duration": 12,
+  "aspect_ratio": "9:16",
+  "mode": "reference",
+  "prompt": "绿植在风中轻摆回近似初始位置，静音循环，首尾实际逐帧查看",
+  "audio_on": false,
+  "refs": [
+    {
+      "id": "image-01",
+      "kind": "image",
+      "role": "reference",
+      "rights_confirmed": true,
+      "purpose": "合成练习素材：主体外观与身份参考；实际使用时替换为授权图片"
+    }
+  ],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 12,
+      "visual": "绿植在风中轻摆回近似初始位置，静音循环，首尾实际逐帧查看",
+      "sound": "真实任务需要填写经确认的声音设计；此处仅演练字段结构"
+    }
+  ],
+  "invariants": [
+    "真实项目中按商品、人物、空间和授权范围填写；本例没有真实素材文件"
+  ],
+  "avoid": [
+    "普通MP4改扩展名叫Live Photo→拒绝并列封装依赖"
+  ],
+  "example_only": true,
+  "rights_note": "所有素材均为合成占位说明，不构成真实素材授权证明",
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

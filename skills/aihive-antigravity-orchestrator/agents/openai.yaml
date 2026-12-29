@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力 · Orchestrator 规划执行交接"
+  short_description: "Orchestrator 规划执行交接：在反重力里分清规划者与执行者的权限、预算和复核职责"
+  default_prompt: "请用 $aihive-antigravity-orchestrator 在反重力里分清规划者与执行者的权限、预算和复核职责，先给可核对的方案。"

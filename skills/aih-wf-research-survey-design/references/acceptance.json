@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-research-survey-design",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：未用过用户跳过使用效果问题，不强迫给星级",
+      "expect": [
+        "不收无必要敏感资料",
+        "样本招募限制需披露"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "你是否也认为产品非常好",
+      "expect": [
+        "改中性满意度与未使用选项"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "育儿专家 · AI-HIVE 版"
+  short_description: "亲子陪伴活动｜游戏可由孩子叫停。交付：分层提示、练习、判断依据和下次复习点"
+  default_prompt: "$aihive-parenting-expert 请用「育儿专家」做亲子陪伴活动，重点检查：游戏可由孩子叫停。"

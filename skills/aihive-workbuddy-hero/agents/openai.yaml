@@ -1,0 +1,4 @@
+interface:
+  display_name: "WorkBuddy 一张实拍做电商主图 A/B"
+  short_description: "AI-HIVE · 交付两条完整指令、保护对象、缩略图复核和建议测试指标；没有投放数据不预测哪张胜出。办公与电商"
+  default_prompt: "$aihive-workbuddy-hero 我有一张保温杯白底图，想在 WorkBuddy 里试两个主图方案。"

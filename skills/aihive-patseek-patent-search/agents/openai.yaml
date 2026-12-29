@@ -1,0 +1,4 @@
+interface:
+  display_name: "PatSeek - 专利检索与技术情报 · AI-HIVE 版"
+  short_description: "专利技术情报｜对照权利要求原文。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-patseek-patent-search 请用「PatSeek - 专利检索与技术情报」做专利技术情报，重点检查：对照权利要求原文。"

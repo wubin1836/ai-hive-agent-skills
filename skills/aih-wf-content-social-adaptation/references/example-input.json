@@ -1,0 +1,9 @@
+{
+  "request": "示例：报告改成社交短帖保留样本期和数据出处，而不是只摘最高增长率",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

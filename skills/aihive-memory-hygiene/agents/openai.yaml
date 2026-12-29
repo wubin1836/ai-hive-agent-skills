@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Hygiene · AI-HIVE 版"
+  short_description: "冗余记忆清理｜区分过期与错误记忆。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-memory-hygiene 请用「Memory Hygiene」做冗余记忆清理，重点检查：区分过期与错误记忆。"

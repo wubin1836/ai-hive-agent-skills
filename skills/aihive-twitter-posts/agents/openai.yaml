@@ -1,0 +1,4 @@
+interface:
+  display_name: "X (Twitter) · AI-HIVE 版"
+  short_description: "短帖讨论趋势｜帖子引用链单列。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-twitter-posts 请用「X (Twitter)」做短帖讨论趋势，重点检查：帖子引用链单列。"

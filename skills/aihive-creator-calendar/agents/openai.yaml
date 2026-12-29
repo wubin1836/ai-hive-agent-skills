@@ -1,0 +1,4 @@
+interface:
+  display_name: "自媒体运营 · 一次拍摄排满七天"
+  short_description: "自媒体运营，一次拍摄排满七天：给出两小时时间预算、七天选题与素材编号，单列需要补图的空位"
+  default_prompt: "$aihive-creator-calendar 门店只能拍两小时，帮我做七天不重复的内容计划。"

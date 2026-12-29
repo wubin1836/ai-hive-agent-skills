@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-data-cohort-retention",
+  "status": "draft",
+  "records": [
+    {
+      "cohort": null,
+      "size": null,
+      "period": null,
+      "retained": null,
+      "maturity": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Human-Like Memory · AI-HIVE 版"
+  short_description: "情景事件回忆｜回忆无依据就留空。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-humanlike-memory 请用「Human-Like Memory」做情景事件回忆，重点检查：回忆无依据就留空。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "A股每日复盘 · AI-HIVE 版"
+  short_description: "市场收盘回顾｜收盘时间区分市场。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-csm-20260430 请用「A股每日复盘」做市场收盘回顾，重点检查：收盘时间区分市场。"

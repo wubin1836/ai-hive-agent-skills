@@ -1,0 +1,20 @@
+{
+  "slug": "aih-news-monitor-event-dedup",
+  "title": "RSS重复事件归并",
+  "input": "多源新闻条目",
+  "critical_rule": "同一事件更新不丢新增事实",
+  "fields": [
+    "事件ID",
+    "条目",
+    "新增信息"
+  ],
+  "family": "news-monitor",
+  "dependency": "真实RSS或授权新闻材料；联网仅查公开来源",
+  "substitution": "单次简报与订阅设计，不含常驻抓取或实时告警平台",
+  "products": [
+    "UB-D1940",
+    "UB-D1441"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

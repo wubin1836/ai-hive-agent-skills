@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-sales-discovery",
+  "title": "销售需求访谈与资格记录｜AI-HIVE",
+  "short_title": "销售需求访谈与资格记录",
+  "group": "sales",
+  "category": "销售与CRM",
+  "type": "TEXT",
+  "description": "在需要销售需求访谈与资格记录时使用。先问当前流程与具体影响，形成可审核产物与证据。输入包括客户角色、会谈目标、已知问题、适配标准；不自动发布或执行第三方写入。",
+  "outcome": "完成销售需求访谈与资格记录的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "客户角色、会谈目标、已知问题、适配标准",
+  "dependencies": "经许可的线索和公开企业资料、已批准产品与报价；不自动外联，不推断敏感个人属性",
+  "steps": [
+    "先问当前流程与具体影响",
+    "用事实验证预算时间和决策链，不逼填未知",
+    "区分需求与销售期待"
+  ],
+  "fields": [
+    "pain",
+    "impact",
+    "process",
+    "decision",
+    "unknown"
+  ],
+  "field_schema": {
+    "pain": "问题",
+    "impact": "影响",
+    "process": "现流程",
+    "decision": "决策",
+    "unknown": "未知"
+  },
+  "checks": [
+    "客户未确认不写已承诺",
+    "不套取无关机密"
+  ],
+  "negative": "客户说看看就记高意向确定采购→保留探索状态",
+  "example": "示例：痛点已确认但预算未知，下一步验证预算而不是发送签约催促",
+  "source_line": 158,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

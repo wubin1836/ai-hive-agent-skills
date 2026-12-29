@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-engineering-refactor-seam",
+  "title": "遗留代码小步重构｜AI-HIVE",
+  "short_title": "遗留代码小步重构",
+  "group": "engineering",
+  "category": "编程开发与迁移",
+  "type": "TEXT",
+  "description": "在需要遗留代码小步重构时使用。先用特征测试固定现有行为，形成可审核产物与证据。输入包括模块源码、现有测试、公开接口、允许修改范围；不自动发布或执行第三方写入。",
+  "outcome": "完成遗留代码小步重构的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "模块源码、现有测试、公开接口、允许修改范围",
+  "dependencies": "目标仓库、语言运行时、依赖锁和测试命令；只在用户授权范围内修改，部署另行确认",
+  "steps": [
+    "先用特征测试固定现有行为",
+    "找可隔离的依赖接缝",
+    "每步重构保持接口并运行回归"
+  ],
+  "fields": [
+    "seam",
+    "baseline",
+    "change",
+    "tests",
+    "risk"
+  ],
+  "field_schema": {
+    "seam": "接缝",
+    "baseline": "行为",
+    "change": "重构",
+    "tests": "回归",
+    "risk": "风险"
+  },
+  "checks": [
+    "不顺手改变业务语义",
+    "已知缺陷另立变更"
+  ],
+  "negative": "为了简洁删掉异常处理→用测试证明语义后再改",
+  "example": "示例：抽取价格计算前固定舍入行为，不能重构时悄悄改成另一规则",
+  "source_line": 103,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

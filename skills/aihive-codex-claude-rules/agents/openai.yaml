@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claude Code 转 Codex：项目规则迁移"
+  short_description: "AI-HIVE · 交付规则来源表、分目录补丁和两条回归问题；逐项标出保留、冲突、无法等价迁移。客户端接入"
+  default_prompt: "$aihive-codex-claude-rules 把这个项目的 CLAUDE.md 迁到 Codex，别覆盖团队已有规则。"

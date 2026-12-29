@@ -1,0 +1,4 @@
+interface:
+  display_name: "文件整理大师.Skill · AI-HIVE"
+  short_description: "批量改名 · 先预览冲突再执行。交付改名映射、冲突列表和逆向还原表"
+  default_prompt: "$aihive-files-tidy-skill 把这些项目文件按日期和版本整理，先给我看改名前后。"

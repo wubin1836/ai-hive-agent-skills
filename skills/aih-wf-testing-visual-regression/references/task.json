@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-testing-visual-regression",
+  "title": "页面视觉回归验收计划｜AI-HIVE",
+  "short_title": "页面视觉回归验收计划",
+  "group": "testing",
+  "category": "软件测试与质量",
+  "type": "TEXT",
+  "description": "在需要页面视觉回归验收计划时使用。固定环境消除时间头像等噪音，形成可审核产物与证据。输入包括基准截图、目标视口、动态区域、字体与主题；不自动发布或执行第三方写入。",
+  "outcome": "完成页面视觉回归验收计划的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "基准截图、目标视口、动态区域、字体与主题",
+  "dependencies": "测试环境、真实断言和运行器；外部接口默认mock，生产测试与负载测试另行授权",
+  "steps": [
+    "固定环境消除时间头像等噪音",
+    "区分像素差异与真实布局破坏",
+    "人工核对文本溢出焦点遮挡等语义"
+  ],
+  "fields": [
+    "viewport",
+    "baseline",
+    "mask",
+    "difference",
+    "decision"
+  ],
+  "field_schema": {
+    "viewport": "视口",
+    "baseline": "基准",
+    "mask": "动态区",
+    "difference": "差异",
+    "decision": "判定"
+  },
+  "checks": [
+    "不能把整页遮罩以通过测试",
+    "截图相似不等于功能正确"
+  ],
+  "negative": "把按钮缺失算可忽略像素差→标功能性视觉缺陷",
+  "example": "示例：价格标签被截断虽像素面积小，也应阻断交付",
+  "source_line": 116,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

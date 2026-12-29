@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-research-decision-brief",
+  "title": "决策备忘录与备选方案｜AI-HIVE",
+  "short_title": "决策备忘录与备选方案",
+  "group": "research",
+  "category": "搜索研究与证据",
+  "type": "TEXT",
+  "description": "在需要决策备忘录与备选方案时使用。区分事实假设与偏好，形成可审核产物与证据。输入包括决策问题、约束、可靠材料、可逆程度、截止时间；不自动发布或执行第三方写入。",
+  "outcome": "完成决策备忘录与备选方案的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "决策问题、约束、可靠材料、可逆程度、截止时间",
+  "dependencies": "宿主实际可用的浏览器/搜索；引用可访问原始来源；AI-HIVE文字模型不等于搜索引擎",
+  "steps": [
+    "区分事实假设与偏好",
+    "比较至少可行基准和候选而非强行推荐",
+    "给触发重新评估的信号"
+  ],
+  "fields": [
+    "option",
+    "evidence",
+    "tradeoff",
+    "reversibility",
+    "trigger"
+  ],
+  "field_schema": {
+    "option": "方案",
+    "evidence": "依据",
+    "tradeoff": "取舍",
+    "reversibility": "可逆性",
+    "trigger": "复评条件"
+  },
+  "checks": [
+    "不隐藏未知",
+    "建议对应用户优先级"
+  ],
+  "negative": "预算缺失仍断言最贵方案最优→给条件建议",
+  "example": "示例：当前系统可继续运行作为基准，迁移必须证明新增价值超过成本",
+  "source_line": 74,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

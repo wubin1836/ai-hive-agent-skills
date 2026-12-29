@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self Improving Agent · AI-HIVE 版"
+  short_description: "项目改错日志｜项目规则不外推。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-xiucheng-self-improving-agent 请用「Self Improving Agent」做项目改错日志，重点检查：项目规则不外推。"

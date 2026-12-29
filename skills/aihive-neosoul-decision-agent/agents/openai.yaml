@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self-Improving Proactive Decision Making Agent · AI-HIVE 版"
+  short_description: "复盘过去决定并校准标准｜写下何种结果会推翻本次选择。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-neosoul-decision-agent 请用「Self-Improving Proactive Decision Making Agent」做复盘过去决定并校准标准，重点检查：写下何种结果会推翻本次选择。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Classroom · AI-HIVE 版"
+  short_description: "班级作业反馈｜评分依据对照题目。交付：分层提示、练习、判断依据和下次复习点"
+  default_prompt: "$aihive-google-classroom-education 请用「Google Classroom」做班级作业反馈，重点检查：评分依据对照题目。"

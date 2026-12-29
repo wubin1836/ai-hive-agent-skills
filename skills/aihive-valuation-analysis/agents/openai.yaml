@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票价值投资分析系统 · AI-HIVE 版"
+  short_description: "财报质量与历史估值对照｜对比扣非收益与经营现金流。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-valuation-analysis 请用「股票价值投资分析系统」做财报质量与历史估值对照，重点检查：对比扣非收益与经营现金流。"

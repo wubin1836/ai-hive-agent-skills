@@ -1,0 +1,24 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "为新产品落地页设计专家团队，只允许本轮顺序分析。",
+    "result": {
+      "mode": "single_assistant_role_passes",
+      "roles": {
+        "研究": "用户痛点证据表",
+        "文案": "对应证据的主张草稿",
+        "体验审查": "首屏与转化障碍清单"
+      },
+      "decision_owner": "用户",
+      "external_publication": false
+    }
+  },
+  "negative": {
+    "request": "没有启动子 Agent，但把输出说成三位独立专家一致认证。",
+    "result": {
+      "state": "reject_false_independence",
+      "label": "单助手分角色分析，不是独立认证"
+    }
+  }
+}

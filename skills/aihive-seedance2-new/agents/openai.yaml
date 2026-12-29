@@ -1,0 +1,4 @@
+interface:
+  display_name: "seedance2.0开源版 · AI-HIVE 版"
+  short_description: "首尾帧动作衔接｜动作过渡不能瞬移。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-seedance2-new 请用「seedance2.0开源版」做首尾帧动作衔接，重点检查：动作过渡不能瞬移。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 首尾帧形态衔接"
+  short_description: "首尾帧形态衔接：让商品初态自然过渡到指定终态，附验收示例和接入说明"
+  default_prompt: "请用 $aihive-kling45-frame-lock 让商品初态自然过渡到指定终态，先给可核对的方案。"

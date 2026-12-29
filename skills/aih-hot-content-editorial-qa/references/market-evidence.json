@@ -1,0 +1,39 @@
+{
+  "relationship": "同类热门能力的细分任务；不是原技能全文复制，也不声称新技能已有这些下载量。",
+  "observed_on": "2026-11-20",
+  "sources": [
+    {
+      "platform": "skills.sh",
+      "key": "/coreyhaines31/marketingskills/copywriting",
+      "name": "copywriting",
+      "metric": "trending_display",
+      "value": "1.2K",
+      "url": "https://skills.sh/coreyhaines31/marketingskills/copywriting",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "SkillHub",
+      "key": "@user_5f9c21aa/gzh-copywriter",
+      "name": "公众号文案创作",
+      "metric": "downloads",
+      "value": 160008,
+      "url": "https://skillhub.cn/skills/user_5f9c21aa/gzh-copywriter",
+      "listing_url": "https://api.skillhub.cn/api/skills?page=3&pageSize=100&sortBy=downloads&order=desc",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "SkillHub",
+      "key": "@beatra-ai/zhongcao-note-copywriter",
+      "name": "小红薯·笔记文案制作",
+      "metric": "downloads",
+      "value": 68135,
+      "url": "https://skillhub.cn/skills/beatra-ai/zhongcao-note-copywriter",
+      "listing_url": "https://api.skillhub.cn/api/skills?page=6&pageSize=100&sortBy=downloads&order=desc",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    }
+  ]
+}

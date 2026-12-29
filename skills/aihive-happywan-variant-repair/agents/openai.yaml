@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 失败镜头最小返工｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-variant-repair，片尾两秒标签变化，优先评估编辑并复查商品轮廓和原声是否受影响。"

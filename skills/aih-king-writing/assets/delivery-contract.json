@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-writing",
+  "modes": {
+    "outline": {
+      "title": "选题到论证",
+      "outputs": {
+        "artifact-1": "论证提纲",
+        "artifact-2": "资料与缺口表"
+      },
+      "checks": {
+        "check-1": "每节服务核心问题",
+        "check-2": "反例没有被刻意藏掉"
+      }
+    },
+    "draft": {
+      "title": "原创成稿",
+      "outputs": {
+        "artifact-1": "完整稿件",
+        "artifact-2": "引用与待确认项"
+      },
+      "checks": {
+        "check-1": "核心主张有出处或明确分析属性",
+        "check-2": "稿件覆盖题目承诺"
+      }
+    },
+    "revise": {
+      "title": "保持声音的改稿",
+      "outputs": {
+        "artifact-1": "修订稿",
+        "artifact-2": "实质改动对照"
+      },
+      "checks": {
+        "check-1": "事实与立场保持",
+        "check-2": "缩写没有丢掉必要限制"
+      }
+    },
+    "adapt": {
+      "title": "渠道与编辑交付",
+      "outputs": {
+        "artifact-1": "渠道稿组",
+        "artifact-2": "版本与编辑说明"
+      },
+      "checks": {
+        "check-1": "各稿可独立理解",
+        "check-2": "改编没有新增未经支持承诺"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "豆包工作 批量商品图按 SKU 配对"
+  short_description: "AI-HIVE · 交付可执行候选、阻塞表和预计张数。办公与电商"
+  default_prompt: "$aihive-doubao-batch 豆包工作里 30 个颜色款要做方图和竖图，帮我先查漏图和重名。"

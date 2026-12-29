@@ -1,0 +1,4 @@
+interface:
+  display_name: "Screenshot · AI-HIVE 版"
+  short_description: "截图视觉验收｜脱敏后截屏归档。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-screenshot 请用「Screenshot」做截图视觉验收，重点检查：脱敏后截屏归档。"

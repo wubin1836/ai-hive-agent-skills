@@ -1,0 +1,4 @@
+interface:
+  display_name: "星座趣味互动测试助手"
+  short_description: "当用户要为生日会或朋友聚会制作星座主题问答小游戏时，用原创生活问题和用户认可的趣味规则生成本地互动页面、结果卡与主持说明"
+  default_prompt: "请使用 $ai-hive-build-zodiac-party-quiz。为10人的生日聚会做8题星座主题小游戏，不问生日和隐私，按回答生成趣味旅行偏好卡，同屏轮流玩。"

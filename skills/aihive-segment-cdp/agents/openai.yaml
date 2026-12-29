@@ -1,0 +1,4 @@
+interface:
+  display_name: "Segment · AI-HIVE 版"
+  short_description: "事件属性映射｜匿名到登录事件去重。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-segment-cdp 请用「Segment」做事件属性映射，重点检查：匿名到登录事件去重。"

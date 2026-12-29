@@ -1,0 +1,98 @@
+[
+  {
+    "id": "shoot-positive",
+    "mode": "shoot",
+    "kind": "positive",
+    "request": "为产品、人像或场景准备拍摄",
+    "inputs": "主体、用途、场地、器材和时间",
+    "expected_artifacts": [
+      "拍摄与布光方案",
+      "试拍检查清单"
+    ],
+    "expected_checks": [
+      "镜头用途不重复",
+      "物理条件可执行"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "shoot-negative",
+    "mode": "shoot",
+    "kind": "negative",
+    "situation": "没有真实现场尺寸不假定大型布光可落地。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "select-positive",
+    "mode": "select",
+    "kind": "positive",
+    "request": "从原片挑交付图片",
+    "inputs": "原片、用途、评分标准和保留范围",
+    "expected_artifacts": [
+      "选片与问题记录",
+      "重拍或后期建议"
+    ],
+    "expected_checks": [
+      "关键细节可见",
+      "原片保留且选择可追溯"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "select-negative",
+    "mode": "select",
+    "kind": "negative",
+    "situation": "锐化不能恢复从未拍到的真实商品细节。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "retouch-positive",
+    "mode": "retouch",
+    "kind": "positive",
+    "request": "校色、抠图、清理背景或统一图组",
+    "inputs": "授权原片、事实锁和允许修改范围",
+    "expected_artifacts": [
+      "真实后期图片",
+      "改动及保真核验"
+    ],
+    "expected_checks": [
+      "不会变造商品规格",
+      "透明件与边缘无明显破坏"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "retouch-negative",
+    "mode": "retouch",
+    "kind": "negative",
+    "situation": "让衣服材质、版型与实物不符不能验收。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "archive-positive",
+    "mode": "archive",
+    "kind": "positive",
+    "request": "交图并保留可复用源资产",
+    "inputs": "输出规格、授权用途、元数据与隐私要求",
+    "expected_artifacts": [
+      "照片交付包",
+      "版本权利与规格"
+    ],
+    "expected_checks": [
+      "文件能关联回源片",
+      "敏感元数据处理有记录"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "archive-negative",
+    "mode": "archive",
+    "kind": "negative",
+    "situation": "去除隐私不能伪造拍摄地点或新闻事实。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-sheet-duplicate-rows",
+  "title": "表格重复行分析",
+  "decision": "分别识别完全重复与同ID冲突；冲突不能自动留最后一条。",
+  "group": "sheet",
+  "category": "表格与经营分析",
+  "inputs": "脱敏数据、字段含义、分析口径、目标周期",
+  "workflow": "检查数据粒度；做可复算变换；保留异常行；解释分母和限制",
+  "mode": "TEXT",
+  "dependencies": "本地表格或数据分析运行时；模型负责解释不代替计算",
+  "outputs": "可复算公式或分析脚本；清洗规则；结果表与异常行；分母/单位/缺失说明",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：分别识别完全重复与同ID冲突；冲突不能自动留最后一条。",
+    "negative": "若无法证明“分别识别完全重复与同ID冲突；冲突不能自动留最后一条。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

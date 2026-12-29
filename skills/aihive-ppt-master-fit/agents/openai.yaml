@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT 换模板 · 原稿与新母版逐页配对"
+  short_description: "PPT 换模板，原稿与新母版逐页配对：交付源页到新页映射、拆页原因与溢出复核清单"
+  default_prompt: "$aihive-ppt-master-fit 把一份产品发布稿换到公司新模板，不改数据和图表内容。"

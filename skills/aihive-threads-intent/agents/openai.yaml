@@ -1,0 +1,4 @@
+interface:
+  display_name: "Threads 评论意图 · 从引用找反对理由"
+  short_description: "Threads 评论意图，从引用找反对理由：交付异议、代表性匿名释义、澄清选题和缺口，区分传播次数与独立案例"
+  default_prompt: "$aihive-threads-intent 从这批 Threads 帖子、引用和评论里，找用户不同意什么。"

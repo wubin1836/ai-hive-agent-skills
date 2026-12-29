@@ -1,0 +1,20 @@
+{
+  "slug": "aih-retrieval-engineering-time-aware-ranking",
+  "title": "检索时效衰减",
+  "input": "带时间资料与查询",
+  "critical_rule": "历史问题不能一律偏向新文档",
+  "fields": [
+    "查询时间",
+    "版本",
+    "排序"
+  ],
+  "family": "retrieval-engineering",
+  "dependency": "授权语料、标注查询、实际检索结果",
+  "substitution": "检索配置与评测，不含向量数据库或嵌入服务",
+  "products": [
+    "UB-D2114",
+    "UB-D5303"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

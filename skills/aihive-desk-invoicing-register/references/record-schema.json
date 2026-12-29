@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "开票台账整理与未开票核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "invoice_request_id",
+    "effective_invoice_amount",
+    "remaining_amount",
+    "currency",
+    "source_ref"
+  ]
+}

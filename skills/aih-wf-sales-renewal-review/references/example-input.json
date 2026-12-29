@@ -1,0 +1,9 @@
+{
+  "request": "示例：报告生成耗时从人工记录核实才算节省，否则仅列使用频次",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

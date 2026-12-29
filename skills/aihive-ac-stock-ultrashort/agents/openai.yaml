@@ -1,0 +1,4 @@
+interface:
+  display_name: "A股超短线交易策略 · AI-HIVE 版"
+  short_description: "短周期历史回放｜不假设涨停能成交。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-ac-stock-ultrashort 请用「A股超短线交易策略」做短周期历史回放，重点检查：不假设涨停能成交。"

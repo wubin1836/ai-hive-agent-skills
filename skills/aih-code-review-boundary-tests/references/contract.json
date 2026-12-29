@@ -1,0 +1,20 @@
+{
+  "slug": "aih-code-review-boundary-tests",
+  "title": "边界条件测试建议",
+  "input": "新逻辑分支",
+  "critical_rule": "测试应断言行为而非实现词句",
+  "fields": [
+    "输入",
+    "预期",
+    "关键断言"
+  ],
+  "family": "code-review",
+  "dependency": "完整差异、相关代码、依赖与测试环境",
+  "substitution": "代码审查，不默认连接仓库或提交改动",
+  "products": [
+    "UB-D1706",
+    "UB-D5013"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

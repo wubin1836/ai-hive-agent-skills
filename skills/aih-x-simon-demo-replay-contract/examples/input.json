@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "claim": "转换器生成有效JSON",
+  "first_run": {
+    "exit_code": 0,
+    "artifact": "output.json",
+    "parsed": false
+  },
+  "screenshot": "显示成功"
+}

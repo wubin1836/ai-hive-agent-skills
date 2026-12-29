@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频内容智能分析工具 · AI-HIVE 版"
+  short_description: "视频结构分析｜无声画面不编对白。交付：分段观察表、可复用结构和新脚本"
+  default_prompt: "$aihive-video-content-analyzer-plus 请用「视频内容智能分析工具」做视频结构分析，重点检查：无声画面不编对白。"

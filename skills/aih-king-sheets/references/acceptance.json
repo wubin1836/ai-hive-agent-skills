@@ -1,0 +1,98 @@
+[
+  {
+    "id": "model-positive",
+    "mode": "model",
+    "kind": "positive",
+    "request": "从需求建立表格模板",
+    "inputs": "使用者、字段、输入规则、计算与目标引擎",
+    "expected_artifacts": [
+      "实际工作簿",
+      "字段与使用说明"
+    ],
+    "expected_checks": [
+      "新增行能进入计算范围",
+      "公式结果经真实引擎验证"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "model-negative",
+    "mode": "model",
+    "kind": "negative",
+    "situation": "静态填值看似公式表，但数据变化不更新。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "formula-positive",
+    "mode": "formula",
+    "kind": "positive",
+    "request": "公式错误或版本不兼容",
+    "inputs": "目标单元格、原公式、样本和引擎版本",
+    "expected_artifacts": [
+      "公式差异与工作簿",
+      "重算测试"
+    ],
+    "expected_checks": [
+      "不是仅写公式字符串",
+      "重复键策略明确"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "formula-negative",
+    "mode": "formula",
+    "kind": "negative",
+    "situation": "旧缓存值正确不证明新公式正确。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "reconcile-positive",
+    "mode": "reconcile",
+    "kind": "positive",
+    "request": "两份记录合并或找差异",
+    "inputs": "主键、金额、日期容差和重复策略",
+    "expected_artifacts": [
+      "逐笔差异表",
+      "数量与金额勾稽"
+    ],
+    "expected_checks": [
+      "每条匹配可追原记录",
+      "未匹配没有被删除掩盖"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "reconcile-negative",
+    "mode": "reconcile",
+    "kind": "negative",
+    "situation": "同金额不同客户不能直接匹配。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "handoff-positive",
+    "mode": "handoff",
+    "kind": "positive",
+    "request": "多表、报表或模板收尾",
+    "inputs": "目标应用、打印需求、权限及交付格式",
+    "expected_artifacts": [
+      "可用终稿",
+      "回读和兼容报告"
+    ],
+    "expected_checks": [
+      "文件可重开且计算状态明确",
+      "无无关工作表被覆盖"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "handoff-negative",
+    "mode": "handoff",
+    "kind": "negative",
+    "situation": "把CSV改名为XLSX不能通过文件验收。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

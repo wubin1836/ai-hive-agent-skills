@@ -1,0 +1,4 @@
+interface:
+  display_name: "千问办公 跨境商详图多语言改版"
+  short_description: "AI-HIVE · 交付双语文案表、禁改区域、排版动作和一项逐字验收示例。办公与电商"
+  default_prompt: "$aihive-qianwen-overseas 把中文护肤品详情图改成英文和德文，瓶身、规格和品牌别动。"

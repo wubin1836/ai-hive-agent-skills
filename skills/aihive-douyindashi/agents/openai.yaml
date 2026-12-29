@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音运营大师 · AI-HIVE 版"
+  short_description: "抖音起号与复盘｜新旧作品同龄比较。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-douyindashi 请用「抖音运营大师」做抖音起号与复盘，重点检查：新旧作品同龄比较。"

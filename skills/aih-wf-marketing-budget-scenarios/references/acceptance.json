@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-marketing-budget-scenarios",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：贡献毛利40元则CAC50元不可持续，除非有被验证复购贡献",
+      "expect": [
+        "不是收益保证",
+        "预算改变需另行批准"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "用营业额直接当可投放利润",
+      "expect": [
+        "扣相关成本后重算"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

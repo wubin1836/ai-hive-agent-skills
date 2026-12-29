@@ -1,0 +1,20 @@
+{
+  "slug": "aih-async-video-synthetic-demo-data",
+  "title": "演示样本数据",
+  "input": "产品字段与演示目标",
+  "critical_rule": "合成样本明确标示",
+  "fields": [
+    "字段",
+    "合成值",
+    "用途"
+  ],
+  "family": "async-video",
+  "dependency": "真实产品状态；录制/剪辑需媒体工具",
+  "substitution": "脚本、交接与可用工具制作，不含录屏存储/分享平台",
+  "products": [
+    "UB-D1333",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

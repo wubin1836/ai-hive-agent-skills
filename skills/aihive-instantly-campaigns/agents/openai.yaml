@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instantly · AI-HIVE 版"
+  short_description: "邮件活动复盘｜退信排除再看转化。交付：状态统计、排除原因、样件和观察指标"
+  default_prompt: "$aihive-instantly-campaigns 请用「Instantly」做邮件活动复盘，重点检查：退信排除再看转化。"

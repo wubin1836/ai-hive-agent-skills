@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人内阁系统·人生决策智囊团 · AI-HIVE 版"
+  short_description: "多视角决策｜反对意见单独保留。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-personal-cabinet-system 请用「个人内阁系统·人生决策智囊团」做多视角决策，重点检查：反对意见单独保留。"

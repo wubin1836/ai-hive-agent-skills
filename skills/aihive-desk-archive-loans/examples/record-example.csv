@@ -1,0 +1,2 @@
+record_id,archive_copy_id,borrower_code,due_date,return_state,source_ref
+B32_DEMO_001,ARCHIVE_DEMO_001-ORIGINAL1,BORROWER_DEMO_01,2026-09-20,未见归还签收,demo/档案借阅.xlsx#登记!2

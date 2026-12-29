@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧本杀线索卡与主持手册助手"
+  short_description: "用于把用户原创推理故事制作成剧本杀线索卡与主持材料包。先核对谜底、时间线和证据可得性，再按角色、轮次与公开范围分发信息，"
+  default_prompt: "请使用 $ai-hive-build-mystery-clues-and-host-kit。把我写的六人原创推理故事做成分轮线索卡、六份角色本和主持手册，先检查能不能合理解谜。"

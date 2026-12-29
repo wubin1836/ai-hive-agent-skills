@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 结构化面试题库"
+  short_description: "处理结构化面试题库，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-recruiting-interview-questions，根据我提供的能力量规完成结构化面试题库，保留事实依据和未确定事项。"

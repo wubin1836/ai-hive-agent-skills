@@ -1,0 +1,4 @@
+interface:
+  display_name: "OCR - Local (No API Key) · AI-HIVE 版"
+  short_description: "离线文字识别｜本地识别不上传。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-ocr-local 请用「OCR - Local (No API Key)」做离线文字识别，重点检查：本地识别不上传。"

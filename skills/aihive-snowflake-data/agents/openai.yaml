@@ -1,0 +1,4 @@
+interface:
+  display_name: "Snowflake · AI-HIVE 版"
+  short_description: "仓库查询口径｜时区转换再聚合。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-snowflake-data 请用「Snowflake」做仓库查询口径，重点检查：时区转换再聚合。"

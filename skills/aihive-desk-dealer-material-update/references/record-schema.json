@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "经销资料更新：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "dealer_id",
+    "package_version",
+    "delivery_status"
+  ]
+}

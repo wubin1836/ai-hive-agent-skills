@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 单实体状态机"
+  short_description: "单实体状态机：以业务键划分状态，推演重复、乱序和超时后的结果，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-durable-objects 制作单实体状态机。先检查并发事件和一致性要求是否齐全。"

@@ -1,0 +1,9 @@
+{
+  "unit": "演示点数",
+  "budget": 120,
+  "reserve": 10,
+  "drafts": 3,
+  "finals": 5,
+  "draft_price": 2,
+  "final_price": 16
+}

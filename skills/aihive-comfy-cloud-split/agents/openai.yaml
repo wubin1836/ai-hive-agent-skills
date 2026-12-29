@@ -1,0 +1,4 @@
+interface:
+  display_name: "ComfyUI 显存不足：哪些步骤可以放云端"
+  short_description: "AI-HIVE · 输出节点切分图、交换文件、外发范围与不再等价的效果，标明仍需本机资源的部分。图像工作流"
+  default_prompt: "$aihive-comfy-cloud-split 我的 ComfyUI 显存不够，怎么只把耗资源的部分交给蜂巢？"

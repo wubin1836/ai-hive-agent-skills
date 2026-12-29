@@ -1,0 +1,42 @@
+{
+  "authorship": "independently_written_task_workflow",
+  "created_on": "2026-11-25",
+  "selection": "editorial_extension_of_observed_workflow_domains_not_individual_popularity_verification",
+  "research_entrypoints": [
+    "https://skillhub.cn/enterprise-zone",
+    "https://skillhub.cn/skills?sortBy=score",
+    "https://skills.sh/"
+  ],
+  "research_dates": [
+    "2026-11-20",
+    "2026-11-25"
+  ],
+  "individual_downloads_verified": false,
+  "api_reference": "https://ai-hive.cn/api-guide.md",
+  "api_reference_checked_on": "2026-11-25",
+  "source_runtime_copied": false,
+  "prior_catalog_candidates": {
+    "slug": "aih-wf-sales-renewal-review",
+    "title": "客户续费价值回顾",
+    "candidates": [
+      {
+        "slug": "aih-hot-sales-qbr",
+        "title": "客户季度回顾",
+        "score": 0.2
+      },
+      {
+        "slug": "aih-hot-api-pagination-client",
+        "title": "分页客户端",
+        "score": 0.1
+      },
+      {
+        "slug": "aih-hot-api-idempotent-client",
+        "title": "幂等客户端",
+        "score": 0.1
+      }
+    ],
+    "review_flag": true,
+    "decision": "prioritize_upgrade_review_before_publication"
+  },
+  "note": "热门方向不等于每条细分任务已有流量；未声称官方合作、同等产品能力或第三方认证。旧目录候选需要发布前人工决定升级或合并。"
+}

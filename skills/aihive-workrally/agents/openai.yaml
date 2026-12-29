@@ -1,0 +1,4 @@
+interface:
+  display_name: "WorkRally · AI-HIVE 版"
+  short_description: "漫剧制作流程｜各集素材版本可追溯。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-workrally 请用「WorkRally」做漫剧制作流程，重点检查：各集素材版本可追溯。"

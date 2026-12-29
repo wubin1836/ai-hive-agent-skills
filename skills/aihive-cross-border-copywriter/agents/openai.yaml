@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨境电商爆款商品文案生成器 · AI-HIVE 版"
+  short_description: "跨境商品文案｜单位换算可反向复核。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-cross-border-copywriter 请用「跨境电商爆款商品文案生成器」做跨境商品文案，重点检查：单位换算可反向复核。"

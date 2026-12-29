@@ -1,0 +1,22 @@
+{
+  "slug": "aih-literature-map-citation-snowball",
+  "title": "引用雪球路线",
+  "input": "真实参考文献",
+  "critical_rule": "未知引用关系不补边",
+  "fields": [
+    "起点",
+    "引用",
+    "层级",
+    "来源"
+  ],
+  "family": "literature-map",
+  "dependency": "真实论文标识和可访问元数据/全文",
+  "substitution": "文献整理与检索路线，不含完整论文数据库",
+  "products": [
+    "UB-D2091",
+    "UB-D2219",
+    "UB-D1960"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

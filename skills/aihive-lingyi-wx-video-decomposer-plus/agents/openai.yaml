@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频号爆款短视频拆解 · 全流程 · AI-HIVE 版"
+  short_description: "视频号开场与成交路径拆解｜记录开场承诺首次被证明的时刻。交付：分段观察表、可复用结构和新脚本"
+  default_prompt: "$aihive-lingyi-wx-video-decomposer-plus 请用「视频号爆款短视频拆解 · 全流程」做视频号开场与成交路径拆解，重点检查：记录开场承诺首次被证明的时刻。"

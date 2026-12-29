@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skills of ETF data released by ft.tech. · AI-HIVE 版"
+  short_description: "基金交易数据｜基金净值与市价分列。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-ftshare-etf-data 请用「Skills of ETF data released by ft.tech.」做基金交易数据，重点检查：基金净值与市价分列。"

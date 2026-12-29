@@ -1,0 +1,4 @@
+interface:
+  display_name: "财报排雷 · AI-HIVE 版"
+  short_description: "财报异常项｜对应收款与收入。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-tutu-financial-report-risk-scan 请用「财报排雷」做财报异常项，重点检查：对应收款与收入。"

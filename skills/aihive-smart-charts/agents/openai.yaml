@@ -1,0 +1,4 @@
+interface:
+  display_name: "smart-charts · AI-HIVE 版"
+  short_description: "按指标挑选图表与注解｜占比图先核对分母是否完整。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-smart-charts 请用「smart-charts」做按指标挑选图表与注解，重点检查：占比图先核对分母是否完整。"

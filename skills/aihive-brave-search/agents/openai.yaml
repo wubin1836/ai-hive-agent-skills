@@ -1,0 +1,4 @@
+interface:
+  display_name: "Brave Search · AI-HIVE 版"
+  short_description: "精确搜索与正文摘录｜查摘要与当前正文是否相符。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-brave-search 请用「Brave Search」做精确搜索与正文摘录，重点检查：查摘要与当前正文是否相符。"

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "档案借阅登记与归还核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "archive_copy_id",
+    "borrower_code",
+    "due_date",
+    "return_state",
+    "source_ref"
+  ]
+}

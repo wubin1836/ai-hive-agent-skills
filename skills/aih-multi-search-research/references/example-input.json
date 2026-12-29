@@ -1,0 +1,7 @@
+{
+  "request": "核实某软件是否支持离线导出，区分桌面版与网页版，不要只看测评。",
+  "facts": {},
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

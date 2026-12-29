@@ -1,0 +1,4 @@
+interface:
+  display_name: "塔罗牌阵制作助手"
+  short_description: "当用户想把一个待梳理的问题整理成三牌阵或自定义牌阵时，设计彼此不重复的牌位提问、直观位置图和可填写记录模板。输出可编辑S"
+  default_prompt: "请使用 $ai-hive-layout-reflection-card-spread。把‘换一个学习方法是否合适’做成四位置反思牌阵，不预测结果，要能写已有证据、顾虑和一周内可试的小行动。"

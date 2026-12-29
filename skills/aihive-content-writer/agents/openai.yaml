@@ -1,0 +1,4 @@
+interface:
+  display_name: "Content Writer 自媒体内容生成器 · AI-HIVE 版"
+  short_description: "自媒体素材成稿｜区分采访与作者判断。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-content-writer 请用「Content Writer 自媒体内容生成器」做自媒体素材成稿，重点检查：区分采访与作者判断。"

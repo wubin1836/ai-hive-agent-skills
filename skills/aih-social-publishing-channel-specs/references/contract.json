@@ -1,0 +1,21 @@
+{
+  "slug": "aih-social-publishing-channel-specs",
+  "title": "平台规格检查",
+  "input": "当前规格与稿件",
+  "critical_rule": "规格未知时不猜字符上限",
+  "fields": [
+    "渠道",
+    "要求来源",
+    "问题"
+  ],
+  "family": "social-publishing",
+  "dependency": "品牌素材和真实分析导出；发布需平台授权",
+  "substitution": "内容策划与审核，不含后台排程或平台互动量",
+  "products": [
+    "UB-D1280",
+    "UB-D2009",
+    "UB-D2182"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

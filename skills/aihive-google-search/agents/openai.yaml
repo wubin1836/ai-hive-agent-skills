@@ -1,0 +1,4 @@
+interface:
+  display_name: "google-search · AI-HIVE 版"
+  short_description: "网页信息查证｜原始网页优先于片段。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-google-search 请用「google-search」做网页信息查证，重点检查：原始网页优先于片段。"

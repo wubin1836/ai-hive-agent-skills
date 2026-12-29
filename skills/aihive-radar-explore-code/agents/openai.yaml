@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 功能入口追踪图"
+  short_description: "功能入口追踪图：标注事件、状态写入、持久化及响应路径，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-explore-code 制作功能入口追踪图。先检查用户操作和代码索引是否齐全。"

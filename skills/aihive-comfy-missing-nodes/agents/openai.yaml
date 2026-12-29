@@ -1,0 +1,4 @@
+interface:
+  display_name: "ComfyUI 工作流缺失节点清单"
+  short_description: "AI-HIVE · 给出未匹配类型、影响位置、待查来源和复测方法。图像工作流"
+  default_prompt: "$aihive-comfy-missing-nodes 拖入工作流后出现红色节点，先帮我找出到底缺哪些类型。"

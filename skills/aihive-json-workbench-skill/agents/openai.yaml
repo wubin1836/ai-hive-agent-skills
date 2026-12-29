@@ -1,0 +1,4 @@
+interface:
+  display_name: "JSON数据医生.Skill · AI-HIVE"
+  short_description: "接口数据 · 找出字段漂移。交付字段差异、兼容建议和最小测试输入"
+  default_prompt: "$aihive-json-workbench-skill 比较这两份脱敏返回，找出会影响客户端的字段变化。"

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-stock-alert",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：可售30日销5交期10天→6天覆盖存在缺货风险，建议待确认",
+      "expect": [
+        "零销量不算无限健康",
+        "建议量说明假设"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把已锁定订单库存算可售",
+      "expect": [
+        "从可售中扣除"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

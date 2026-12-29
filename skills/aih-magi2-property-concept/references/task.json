@@ -1,0 +1,23 @@
+{
+  "id": "property-concept",
+  "slug": "aih-magi2-property-concept",
+  "title": "MAGI-2 家装房产概念可视化｜AI-HIVE",
+  "category": "行业与叙事应用",
+  "mode": "reference",
+  "inputs": "授权户型、现状图、允许改造、结构不可变项",
+  "steps": [
+    "将现状与概念设计明确区分",
+    "锁定不可变墙门窗",
+    "分阶段展示软装变化并列非施工依据"
+  ],
+  "outputs": [
+    "现状卡",
+    "设计变化",
+    "保护结构",
+    "标注方案"
+  ],
+  "check": "不是工程测量或交付实拍；不得伪造在售现状",
+  "negative": "把承重墙移除当可施工方案→禁止并交专业设计审核",
+  "example": "同一客厅仅替换软装色彩，门窗位置不变，标概念效果",
+  "uses_brief": true
+}

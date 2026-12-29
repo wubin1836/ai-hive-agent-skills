@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube 数据助手 · AI-HIVE 版"
+  short_description: "视频频道表现｜区分长短视频观看口径。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-youtube-maxhub 请用「YouTube 数据助手」做视频频道表现，重点检查：区分长短视频观看口径。"

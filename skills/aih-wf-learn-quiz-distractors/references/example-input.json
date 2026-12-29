@@ -1,0 +1,9 @@
+{
+  "request": "示例：考平均数与中位数时用偏态数据，干扰项对应混淆而非随机数",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

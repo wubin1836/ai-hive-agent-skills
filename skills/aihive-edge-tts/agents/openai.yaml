@@ -1,0 +1,4 @@
+interface:
+  display_name: "Edge TTS · AI-HIVE 版"
+  short_description: "旁白发音设计｜专名先标读音。交付：带段号的文字稿、读音或时间标记及存疑处"
+  default_prompt: "$aihive-edge-tts 请用「Edge TTS」做旁白发音设计，重点检查：专名先标读音。"

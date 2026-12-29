@@ -1,0 +1,4 @@
+interface:
+  display_name: "WorkBuddy迁移助手 · AI-HIVE 版"
+  short_description: "办公助手迁移｜旧目录备份但不搬密钥。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-workbuddy-migration-assistant 请用「WorkBuddy迁移助手」做办公助手迁移，重点检查：旧目录备份但不搬密钥。"

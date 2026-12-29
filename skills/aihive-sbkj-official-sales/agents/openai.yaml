@@ -1,0 +1,4 @@
+interface:
+  display_name: "销售线索发现与采购客户挖掘 · AI-HIVE 版"
+  short_description: "采购意向证据｜采购公告区别采购意向。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-sbkj-official-sales 请用「销售线索发现与采购客户挖掘」做采购意向证据，重点检查：采购公告区别采购意向。"

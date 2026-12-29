@@ -1,0 +1,4 @@
+interface:
+  display_name: "find skill · AI-HIVE 版｜在技能社区按场景找工具"
+  short_description: "在技能社区按场景找工具｜核实目录实际标识与展示名。交付：候选选择表、淘汰原因与一条可操作的验收题"
+  default_prompt: "$aihive-find-skill-skillhub 请用「find skill」做在技能社区按场景找工具，重点检查：核实目录实际标识与展示名。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-sales-renewal-review",
+  "title": "客户续费价值回顾｜AI-HIVE",
+  "short_title": "客户续费价值回顾",
+  "group": "sales",
+  "category": "销售与CRM",
+  "type": "TEXT",
+  "description": "在需要客户续费价值回顾时使用。区分已实现结果与待验证价值，形成可审核产物与证据。输入包括真实使用数据、已达成目标、服务问题、续费条件；不自动发布或执行第三方写入。",
+  "outcome": "完成客户续费价值回顾的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "真实使用数据、已达成目标、服务问题、续费条件",
+  "dependencies": "经许可的线索和公开企业资料、已批准产品与报价；不自动外联，不推断敏感个人属性",
+  "steps": [
+    "区分已实现结果与待验证价值",
+    "公开呈现不足及改进计划",
+    "让续费建议对应需求不以恐吓流失"
+  ],
+  "fields": [
+    "usage",
+    "outcome",
+    "evidence",
+    "gap",
+    "plan"
+  ],
+  "field_schema": {
+    "usage": "使用",
+    "outcome": "成果",
+    "evidence": "证据",
+    "gap": "不足",
+    "plan": "下一期计划"
+  },
+  "checks": [
+    "不编ROI",
+    "不隐瞒服务故障"
+  ],
+  "negative": "只知道登录次数却算节省100万元→标无法估算价值",
+  "example": "示例：报告生成耗时从人工记录核实才算节省，否则仅列使用频次",
+  "source_line": 165,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

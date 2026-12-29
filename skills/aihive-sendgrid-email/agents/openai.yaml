@@ -1,0 +1,4 @@
+interface:
+  display_name: "SendGrid · AI-HIVE 版"
+  short_description: "邮件退信分析｜硬退信不建议重投。交付：状态统计、排除原因、样件和观察指标"
+  default_prompt: "$aihive-sendgrid-email 请用「SendGrid」做邮件退信分析，重点检查：硬退信不建议重投。"

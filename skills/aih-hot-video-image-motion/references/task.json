@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-video-image-motion",
+  "title": "单图轻动效",
+  "decision": "保持主体几何和品牌；运动范围小样验收，不能把文字扭曲当创意。",
+  "group": "video",
+  "category": "短视频制作与剪辑",
+  "inputs": "脚本、获准素材、时长、比例、音轨需求与预算",
+  "workflow": "拆镜头并验证输入；生成先预检；记录任务ID；剪辑后检查节奏、连续性和导出",
+  "mode": "VIDEO",
+  "dependencies": "AI-HIVE视频模型与真实剪辑工具；不承诺内置字幕配音或渲染器",
+  "outputs": "脚本与镜头表；模型任务记录；真实视频或待执行剪辑清单；时长/连续性/音轨检查",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：保持主体几何和品牌；运动范围小样验收，不能把文字扭曲当创意。",
+    "negative": "若无法证明“保持主体几何和品牌；运动范围小样验收，不能把文字扭曲当创意。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 无台词微表情转折"
+  short_description: "无台词微表情转折：用眼神和手部动作演出情绪变化而不靠字幕解释"
+  default_prompt: "请用 $aihive-kling45-emotion-turn 用眼神和手部动作演出情绪变化而不靠字幕解释，先给可核对的方案。"

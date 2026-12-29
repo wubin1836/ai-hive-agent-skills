@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 间歇性故障复现卡"
+  short_description: "间歇性故障复现卡：对齐输入、环境与时间线，每次只切换一个条件缩小范围，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-diagnosing-bugs 制作间歇性故障复现卡。先检查脱敏日志与成功样本是否齐全。"

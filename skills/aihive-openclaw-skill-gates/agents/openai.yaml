@@ -1,0 +1,4 @@
+interface:
+  display_name: "OpenClaw 已安装技能不出现"
+  short_description: "AI-HIVE · 交付发现、资格、执行三层判定和每层最小修复；不可移除 gating 或关闭隔离来强行通过。智能体与自动化"
+  default_prompt: "$aihive-openclaw-skill-gates OpenClaw 明明装过这个 Skill，为什么列表里没有或点了不能跑？"

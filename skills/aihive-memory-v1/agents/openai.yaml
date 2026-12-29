@@ -1,0 +1,4 @@
+interface:
+  display_name: "记忆管理 · AI-HIVE 版"
+  short_description: "会话记忆整理｜冲突记忆列时间戳。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-memory-v1 请用「记忆管理」做会话记忆整理，重点检查：冲突记忆列时间戳。"

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "差旅行程核对与出差材料归集：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "trip_id",
+    "traveler_code",
+    "segment_start",
+    "check_state",
+    "source_ref"
+  ]
+}

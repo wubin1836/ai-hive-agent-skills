@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-support-voice-of-customer",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：账单看不懂高频，可改账单说明并测同类咨询是否减少",
+      "expect": [
+        "频率不等于严重性",
+        "不能公开用户身份"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "一个严重安全问题因低频被忽略",
+      "expect": [
+        "独立升级"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

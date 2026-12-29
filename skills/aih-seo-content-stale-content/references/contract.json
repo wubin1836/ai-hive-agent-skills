@@ -1,0 +1,21 @@
+{
+  "slug": "aih-seo-content-stale-content",
+  "title": "内容过期审查",
+  "input": "日期敏感页面",
+  "critical_rule": "没有新依据不能刷新日期装新",
+  "fields": [
+    "主张",
+    "日期",
+    "待更新证据"
+  ],
+  "family": "seo-content",
+  "dependency": "真实网页/搜索结果/关键词导出；联网仅查公开页",
+  "substitution": "内容研究与编辑，不含商业SEO数据库和排名承诺",
+  "products": [
+    "UB-D1998",
+    "UB-D2246",
+    "UB-D2133"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

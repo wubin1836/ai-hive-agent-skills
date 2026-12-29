@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · GSAP数值映射卡"
+  short_description: "GSAP数值映射卡：处理越界、反向范围与步进，给出端点样例，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-gsap-utils 制作GSAP数值映射卡。先检查输入范围和目标属性是否齐全。"

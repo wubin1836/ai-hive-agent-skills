@@ -1,0 +1,4 @@
+interface:
+  display_name: "TickTick CLI · AI-HIVE 版"
+  short_description: "待办状态同步｜提醒时区和重复规则。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-ticktick 请用「TickTick CLI」做待办状态同步，重点检查：提醒时区和重复规则。"

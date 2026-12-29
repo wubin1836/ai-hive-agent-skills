@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 免费小工具规格"
+  short_description: "免费小工具规格：确定一次交互可产出的结果，给出示例计算和失败提示，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-free-tools 制作免费小工具规格。先检查潜客常见难题和可公开输入是否齐全。"

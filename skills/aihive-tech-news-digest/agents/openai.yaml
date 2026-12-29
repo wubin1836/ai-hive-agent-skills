@@ -1,0 +1,4 @@
+interface:
+  display_name: "tech-news-digest · AI-HIVE 版"
+  short_description: "技术更新速览｜版本变动明确受影响范围。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-tech-news-digest 请用「tech-news-digest」做技术更新速览，重点检查：版本变动明确受影响范围。"

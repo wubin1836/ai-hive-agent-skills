@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit · AI-HIVE 版｜版块话题对比"
+  short_description: "版块话题对比｜不同社区规则分开。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-reddit-communities 请用「Reddit」做版块话题对比，重点检查：不同社区规则分开。"

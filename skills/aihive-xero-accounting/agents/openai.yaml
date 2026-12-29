@@ -1,0 +1,4 @@
+interface:
+  display_name: "Xero · AI-HIVE 版"
+  short_description: "账单与收款对照｜贷项冲销关联原单。交付：逐笔勾稽、未匹配项和差额说明"
+  default_prompt: "$aihive-xero-accounting 请用「Xero」做账单与收款对照，重点检查：贷项冲销关联原单。"

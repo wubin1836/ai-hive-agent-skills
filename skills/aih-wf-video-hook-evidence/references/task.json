@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-video-hook-evidence",
+  "title": "短视频前三秒钩子诊断｜AI-HIVE",
+  "short_title": "短视频前三秒钩子诊断",
+  "group": "video",
+  "category": "短视频与分镜",
+  "type": "TEXT；可选 VIDEO",
+  "description": "在需要短视频前三秒钩子诊断时使用。对齐首帧和第一句承诺，形成可审核产物与证据。输入包括视频时间码、口播转录、受众问题、留存曲线及样本量；不自动发布或执行第三方写入。",
+  "outcome": "完成短视频前三秒钩子诊断的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "视频时间码、口播转录、受众问题、留存曲线及样本量",
+  "dependencies": "本地播放器/时间码转录；成片另需实际剪辑器、合法音轨和媒体生成权限",
+  "steps": [
+    "对齐首帧和第一句承诺",
+    "把掉点与镜头或文案相邻事件对照，不推断因果",
+    "给出只改变一个变量的钩子候选"
+  ],
+  "fields": [
+    "timecode",
+    "promise",
+    "evidence",
+    "variant",
+    "metric"
+  ],
+  "field_schema": {
+    "timecode": "掉点秒数",
+    "promise": "开头承诺",
+    "evidence": "承诺兑现位置",
+    "variant": "单变量版本",
+    "metric": "观察口径"
+  },
+  "checks": [
+    "钩子必须在后文兑现",
+    "留存数据缺失就只做结构诊断"
+  ],
+  "negative": "只有播放量就声称前三秒流失严重→标记缺少留存证据",
+  "example": "示例：开头称马上演示却到第18秒才开始→测试提前展示第一步，不声称留存必涨",
+  "source_line": 3,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

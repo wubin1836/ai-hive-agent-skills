@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力 · AI-HIVE 外部推理接力"
+  short_description: "AI-HIVE 外部推理接力：在 Antigravity 不支持自定义地址时使用 AI-HIVE 加工已授权文本"
+  default_prompt: "请用 $aihive-antigravity-hive-bridge 在 Antigravity 不支持自定义地址时使用 AI-HIVE 加工已授权文本，先给可核对的方案。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory Setup · AI-HIVE 版"
+  short_description: "初始化记忆分区与读写验证｜给一条应被遗忘的测试记录。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-memory-setup 请用「Memory Setup」做初始化记忆分区与读写验证，重点检查：给一条应被遗忘的测试记录。"

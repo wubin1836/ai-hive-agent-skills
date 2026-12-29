@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 品牌网站视觉分镜"
+  short_description: "品牌网站视觉分镜：从留白、商品镜头和滚动位置定义素材尺寸，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-higgsfield-websites 制作品牌网站视觉分镜。先检查品牌图和栏目表是否齐全。"

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-video-caption-repair",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：品牌词被识别成同音词且词表已确认→更正品牌词但不改原时轴",
+      "expect": [
+        "字幕时段非负且不过界",
+        "专名不能仅凭语言模型猜"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "无音频却要求校准字级时间",
+      "expect": [
+        "仅修文本并标时轴未验"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

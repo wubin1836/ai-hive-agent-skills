@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-feature-proof",
+  "title": "商品卖点与证据矩阵｜AI-HIVE",
+  "short_title": "商品卖点与证据矩阵",
+  "group": "commerce-assets",
+  "category": "电商商品与素材",
+  "type": "TEXT；可选 IMAGE/VIDEO",
+  "description": "在需要商品卖点与证据矩阵时使用。把参数翻译成具体使用价值，形成可审核产物与证据。输入包括规格表、测试报告、客服问题、允许宣传范围；不自动发布或执行第三方写入。",
+  "outcome": "完成商品卖点与证据矩阵的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "规格表、测试报告、客服问题、允许宣传范围",
+  "dependencies": "商品实物资料和授权图片；平台规范查当前官方页；无库存订单或上架内置连接",
+  "steps": [
+    "把参数翻译成具体使用价值",
+    "逐项挂接证据强度和适用条件",
+    "对无证据卖点降级为待验证或删除"
+  ],
+  "fields": [
+    "feature",
+    "benefit",
+    "proof",
+    "condition",
+    "copy"
+  ],
+  "field_schema": {
+    "feature": "参数",
+    "benefit": "场景价值",
+    "proof": "证据",
+    "condition": "条件",
+    "copy": "可用文案"
+  },
+  "checks": [
+    "每条效果主张有证据层级",
+    "认证不可凭包装图猜"
+  ],
+  "negative": "普通防泼水写成可水下使用→按实际等级收窄",
+  "example": "示例：5000mAh只可写标称容量，续航小时需独立测试",
+  "source_line": 25,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

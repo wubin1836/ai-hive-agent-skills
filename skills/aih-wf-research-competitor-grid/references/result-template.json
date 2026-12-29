@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-research-competitor-grid",
+  "status": "draft",
+  "records": [
+    {
+      "task": null,
+      "product": null,
+      "claim": null,
+      "test": null,
+      "limits": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

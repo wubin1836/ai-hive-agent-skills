@@ -1,0 +1,21 @@
+{
+  "threshold": 0.8,
+  "criteria": [
+    {
+      "id": "content",
+      "critical": false,
+      "weight": 9,
+      "score": 0.9,
+      "observed": true,
+      "evidence_ref": "synthetic://content"
+    },
+    {
+      "id": "permissions",
+      "critical": true,
+      "weight": 1,
+      "score": 0,
+      "observed": true,
+      "evidence_ref": "synthetic://permissions"
+    }
+  ]
+}

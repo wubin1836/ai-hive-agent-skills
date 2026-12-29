@@ -1,0 +1,24 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "保温杯容量500ml，只有材质和容量证明，没有保温时长实测，要详情和15秒脚本。",
+    "result": {
+      "allowed_claims": [
+        "500ml",
+        "资料支持的材质"
+      ],
+      "excluded": "24小时保温",
+      "script_focus": "日常携带场景与容量",
+      "assets": "待制作简报",
+      "published": false
+    }
+  },
+  "negative": {
+    "request": "没有证明也写医院推荐、降血糖，并生成顾客五星评价。",
+    "result": {
+      "state": "unsupported_claims",
+      "output": "删除医疗背书与功效，拒绝伪造评价，保留真实参数文案"
+    }
+  }
+}

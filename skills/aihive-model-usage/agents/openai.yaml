@@ -1,0 +1,4 @@
+interface:
+  display_name: "Model Usage · AI-HIVE 版"
+  short_description: "模型消耗分摊｜共享会话单列。交付：每任务用量、估算依据、切换门槛及回退方案"
+  default_prompt: "$aihive-model-usage 请用「Model Usage」做模型消耗分摊，重点检查：共享会话单列。"

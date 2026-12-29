@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slackbot · AI-HIVE 版"
+  short_description: "机器人消息预览｜机器人只看许可频道。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-slackbot 请用「Slackbot」做机器人消息预览，重点检查：机器人只看许可频道。"

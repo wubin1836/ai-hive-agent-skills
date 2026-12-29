@@ -1,0 +1,9 @@
+{
+  "request": "示例：试用已激活用户收到进阶指南，未激活用户收到排错而非同一邮件",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

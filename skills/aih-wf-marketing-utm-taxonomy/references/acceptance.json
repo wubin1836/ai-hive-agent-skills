@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-marketing-utm-taxonomy",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：wechat与WeChat按约定统一，新规则保留旧值映射表",
+      "expect": [
+        "不把个人信息写URL",
+        "原有业务参数保留"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把手机号填utm_content",
+      "expect": [
+        "删除并用匿名活动标识"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

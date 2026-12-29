@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-people-work-sample",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：给匿名小表做异常解释，而不是交真实客户账本",
+      "expect": [
+        "不要求真实客户数据",
+        "无障碍需求可合理安排"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "让候选无偿完成整套商业方案",
+      "expect": [
+        "缩为合成小样"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

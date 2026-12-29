@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stock Analysis · AI-HIVE 版"
+  short_description: "公司财务与行情交叉分析｜财报日期与行情时间对齐。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-stock-analysis 请用「Stock Analysis」做公司财务与行情交叉分析，重点检查：财报日期与行情时间对齐。"

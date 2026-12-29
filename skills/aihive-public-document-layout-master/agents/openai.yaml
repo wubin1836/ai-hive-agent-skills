@@ -1,0 +1,4 @@
+interface:
+  display_name: "政党机关公文排版助手 · AI-HIVE 版"
+  short_description: "正式文件格式｜附件标注对应原件。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-public-document-layout-master 请用「政党机关公文排版助手」做正式文件格式，重点检查：附件标注对应原件。"

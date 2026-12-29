@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商操盘手.Skill · AI-HIVE"
+  short_description: "经营诊断 · 找到成交掉在哪一步。交付三项贡献、核对差额、排查优先级和实验"
+  default_prompt: "$aihive-shop-operator-skill 店铺销售额降了，帮我拆出先排查哪一环。"

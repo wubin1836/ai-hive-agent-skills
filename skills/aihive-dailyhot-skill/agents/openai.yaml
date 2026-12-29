@@ -1,0 +1,4 @@
+interface:
+  display_name: "全网热搜-聚合56+热榜数据 · AI-HIVE 版"
+  short_description: "多榜热点汇总｜不同榜单分值不直接相加。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-dailyhot-skill 请用「全网热搜-聚合56+热榜数据」做多榜热点汇总，重点检查：不同榜单分值不直接相加。"

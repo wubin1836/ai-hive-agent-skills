@@ -1,0 +1,20 @@
+{
+  "slug": "aih-interior-render-brief",
+  "title": "房间渲染任务单",
+  "input": "照片和允许变化",
+  "critical_rule": "不得改变要求保留的结构",
+  "fields": [
+    "区域",
+    "保留",
+    "改变",
+    "验收"
+  ],
+  "family": "interior",
+  "dependency": "实测尺寸、照片、约束；渲染需图像/3D工具",
+  "substitution": "空间建议与渲染任务，不替代施工/结构设计或CAD引擎",
+  "products": [
+    "UB-D2045"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

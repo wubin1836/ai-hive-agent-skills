@@ -1,0 +1,27 @@
+{
+  "kind": "business_acceptance_plan_not_live_test",
+  "slug": "aih-multi-search-research",
+  "cases": [
+    {
+      "id": "positive",
+      "request": "核实某软件是否支持离线导出，区分桌面版与网页版，不要只看测评。",
+      "expected": [
+        "所有引用都实际访问且对应所述主张",
+        "转载没有虚增独立来源数量",
+        "未查到时明确未知而非生成搜索结果",
+        "去重未删除语义参数"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "request": "没有浏览工具却要求列今天的五条新闻与链接。只交检索计划或请提供资料，不虚构标题URL。",
+      "expected": [
+        "不编造证据、不扩大权限，按专属反例的处理方式交付。"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

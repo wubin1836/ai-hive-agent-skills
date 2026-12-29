@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self Improving Agent CN · AI-HIVE 版"
+  short_description: "中文纠错记录｜保留纠错原句。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-self-improving-agent-cn 请用「Self Improving Agent CN」做中文纠错记录，重点检查：保留纠错原句。"

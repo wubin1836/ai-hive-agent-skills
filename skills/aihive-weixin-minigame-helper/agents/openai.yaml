@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信小游戏开发者助手 · AI-HIVE 版"
+  short_description: "小游戏场景状态｜核实暂停与恢复状态。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-weixin-minigame-helper 请用「微信小游戏开发者助手」做小游戏场景状态，重点检查：核实暂停与恢复状态。"

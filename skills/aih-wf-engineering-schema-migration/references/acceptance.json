@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-engineering-schema-migration",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：新增可空列再回填再切读，旧客户端仍可工作后才收紧",
+      "expect": [
+        "不在生产直接运行",
+        "备份存在需证据"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "删列后说随时回滚却无数据备份",
+      "expect": [
+        "标不可逆风险"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

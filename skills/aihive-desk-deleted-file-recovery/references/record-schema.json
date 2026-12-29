@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "误删文件找回与备份恢复检查：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "candidate_version",
+    "restore_target",
+    "status"
+  ]
+}

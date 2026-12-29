@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "资质归集与证书有效期清单：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "certificate_code",
+    "entity_code",
+    "valid_until",
+    "document_state",
+    "source_ref"
+  ]
+}

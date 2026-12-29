@@ -1,0 +1,4 @@
+interface:
+  display_name: "法律服务 · AI-HIVE 版"
+  short_description: "争议材料归档｜证据原件与转述分开。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-law-skills 请用「法律服务」做争议材料归档，重点检查：证据原件与转述分开。"

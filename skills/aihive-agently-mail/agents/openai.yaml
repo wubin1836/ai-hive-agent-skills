@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agently Mail · AI-HIVE 版"
+  short_description: "智能体邮件回执｜退信关联原消息。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-agently-mail 请用「Agently Mail」做智能体邮件回执，重点检查：退信关联原消息。"

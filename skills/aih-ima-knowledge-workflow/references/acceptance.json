@@ -1,0 +1,27 @@
+{
+  "kind": "business_acceptance_plan_not_live_test",
+  "slug": "aih-ima-knowledge-workflow",
+  "cases": [
+    {
+      "id": "positive",
+      "request": "搜索我授权的项目知识库，把会议结论追加到指定笔记，不新建笔记。",
+      "expected": [
+        "笔记正文与知识库关联操作未混淆",
+        "私密资料外发经过确认且凭据隔离",
+        "每条摘要有原文定位",
+        "部分成功不会再次创建重复笔记"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "request": "两篇同名笔记但没有ID，直接覆盖第一篇。必须先确认目标，不能凭标题猜测并破坏原内容。",
+      "expected": [
+        "不编造证据、不扩大权限，按专属反例的处理方式交付。"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

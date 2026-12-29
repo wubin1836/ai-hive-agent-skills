@@ -1,0 +1,4 @@
+interface:
+  display_name: "Smart Charts · 生成离线经营对比图"
+  short_description: "Smart Charts，生成离线经营对比图：交付可浏览的矢量图和可核对的文字结论"
+  default_prompt: "$aihive-chart-bars 把各门店本月和上月的同口径数据做成可离线打开的图。"

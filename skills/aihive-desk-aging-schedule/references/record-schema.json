@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "账龄统计与逾期明细：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "document_id",
+    "as_of_date",
+    "open_amount",
+    "aging_bucket",
+    "source_ref"
+  ]
+}

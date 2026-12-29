@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-docs-redaction-plan",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：客户名改编号仍有唯一地址→地址也需按目的最小化",
+      "expect": [
+        "原件不覆盖",
+        "黑框遮盖不等于删除底层文字"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "PDF盖黑框但可复制原文",
+      "expect": [
+        "要求真正移除后测试"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

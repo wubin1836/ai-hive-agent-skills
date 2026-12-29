@@ -1,0 +1,98 @@
+[
+  {
+    "id": "journey-positive",
+    "mode": "journey",
+    "kind": "positive",
+    "request": "界面不知如何组织",
+    "inputs": "用户任务、内容清单和关键限制",
+    "expected_artifacts": [
+      "任务流与信息架构",
+      "走查记录"
+    ],
+    "expected_checks": [
+      "每项主任务有明确路径",
+      "模拟不能写成真实用户反馈"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "journey-negative",
+    "mode": "journey",
+    "kind": "negative",
+    "situation": "没有访谈却写“90%用户喜欢”：删除虚构结论。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "prototype-positive",
+    "mode": "prototype",
+    "kind": "positive",
+    "request": "需要界面交互稿",
+    "inputs": "流程、视觉约束、设备和数据状态",
+    "expected_artifacts": [
+      "交互原型",
+      "状态矩阵"
+    ],
+    "expected_checks": [
+      "核心路径可操作",
+      "静态图没有伪装成可交互文件"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "prototype-negative",
+    "mode": "prototype",
+    "kind": "negative",
+    "situation": "错误状态只有红字却无恢复动作：补可操作路径。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "system-positive",
+    "mode": "system",
+    "kind": "positive",
+    "request": "需要统一多页面风格",
+    "inputs": "现有组件、语义状态和品牌资产",
+    "expected_artifacts": [
+      "设计规范与组件样例",
+      "变体检查"
+    ],
+    "expected_checks": [
+      "同语义组件使用一致",
+      "超长文本与对比度可接受"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "system-negative",
+    "mode": "system",
+    "kind": "negative",
+    "situation": "只给色板但无按钮状态，不算设计系统完成。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "handoff-positive",
+    "mode": "handoff",
+    "kind": "positive",
+    "request": "已有设计需落地核对",
+    "inputs": "设计稿、实现版、目标设备和差异范围",
+    "expected_artifacts": [
+      "实现差异清单",
+      "资产及交接包"
+    ],
+    "expected_checks": [
+      "每条问题能定位具体状态",
+      "资产格式与可编辑性如实标注"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "handoff-negative",
+    "mode": "handoff",
+    "kind": "negative",
+    "situation": "只截图漂亮首屏而忽略表单失败，不算完整验收。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

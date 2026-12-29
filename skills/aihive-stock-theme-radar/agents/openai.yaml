@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票题材早知道 · AI-HIVE 版"
+  short_description: "题材事件线索｜题材关联要有公开证据。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-stock-theme-radar 请用「股票题材早知道」做题材事件线索，重点检查：题材关联要有公开证据。"

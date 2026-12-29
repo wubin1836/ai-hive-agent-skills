@@ -1,0 +1,4 @@
+interface:
+  display_name: "PARA Second Brain · AI-HIVE 版"
+  short_description: "项目领域资源归档｜已结项目转归档。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-para-second-brain 请用「PARA Second Brain」做项目领域资源归档，重点检查：已结项目转归档。"

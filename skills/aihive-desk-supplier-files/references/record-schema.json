@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "供应商档案归集与资料更新表：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "supplier_id",
+    "document_type",
+    "version_date",
+    "material_state",
+    "source_ref"
+  ]
+}

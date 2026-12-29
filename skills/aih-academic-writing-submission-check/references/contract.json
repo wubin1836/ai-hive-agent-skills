@@ -1,0 +1,20 @@
+{
+  "slug": "aih-academic-writing-submission-check",
+  "title": "投稿材料核对",
+  "input": "当前目标期刊要求",
+  "critical_rule": "规则须有查询日期",
+  "fields": [
+    "材料",
+    "要求来源",
+    "状态"
+  ],
+  "family": "academic-writing",
+  "dependency": "作者真实研究记录和引用材料",
+  "substitution": "研究写作辅助，不代造研究或购买论文",
+  "products": [
+    "UB-D1288",
+    "UB-D2234"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

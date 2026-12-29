@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-docs-template-contract",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：报价币种必须显式填写，不因模板常用人民币自动猜",
+      "expect": [
+        "模板不能预填虚构客户数据",
+        "不生成未批准合同条款"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "默认勾选客户已同意",
+      "expect": [
+        "改为待确认签署状态"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

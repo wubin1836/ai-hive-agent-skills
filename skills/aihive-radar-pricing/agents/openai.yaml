@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 套餐边界对照"
+  short_description: "套餐边界对照：用轻度、典型和高用量样本测试阶梯价与超额规则，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-pricing 制作套餐边界对照。先检查用量分布和成本单位是否齐全。"

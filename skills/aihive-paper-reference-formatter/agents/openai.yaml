@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文参考文献格式化Skill · AI-HIVE 版"
+  short_description: "参考文献格式｜标识与作者逐项核对。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-paper-reference-formatter 请用「论文参考文献格式化Skill」做参考文献格式，重点检查：标识与作者逐项核对。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "去AI味工具 · AI-HIVE 版"
+  short_description: "删掉重复升华｜重复修饰只留一层。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-unclecheng-reduce-ai-perception 请用「去AI味工具」做删掉重复升华，重点检查：重复修饰只留一层。"

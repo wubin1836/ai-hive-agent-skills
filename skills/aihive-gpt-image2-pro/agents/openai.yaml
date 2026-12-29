@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT - image2 · AI-HIVE 版"
+  short_description: "文字生图构图｜参考图授权按用途核对。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-gpt-image2-pro 请用「GPT - image2」做文字生图构图，重点检查：参考图授权按用途核对。"

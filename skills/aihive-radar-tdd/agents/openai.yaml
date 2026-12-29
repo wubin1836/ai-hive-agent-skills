@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 业务行为红绿测试"
+  short_description: "业务行为红绿测试：先写一个失败断言，再设计刚好满足断言的实现和整理步骤，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-tdd 制作业务行为红绿测试。先检查单条用户行为与可观察结果是否齐全。"

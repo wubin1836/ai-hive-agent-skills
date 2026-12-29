@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Drive · AI-HIVE 版｜重复文件定位"
+  short_description: "重复文件定位｜文件快捷方式不算副本。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-google-drive 请用「Google Drive」做重复文件定位，重点检查：文件快捷方式不算副本。"

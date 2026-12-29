@@ -1,0 +1,4 @@
+interface:
+  display_name: "七猫小说写作助手 · AI-HIVE 版"
+  short_description: "七猫章节留扣｜注意章内字数口径。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-qimaoxiaoshuoxiezuo 请用「七猫小说写作助手」做七猫章节留扣，重点检查：注意章内字数口径。"

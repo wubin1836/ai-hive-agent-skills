@@ -1,0 +1,9 @@
+{
+  "request": "示例：承认等待不便，告知当前可核状态与可选择处理方式",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

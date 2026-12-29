@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Kling 3 运镜试拍单"
+  short_description: "Kling 3 运镜试拍单：用起止构图约束推拉和环绕，写镜头越界警示，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-kling-3-0 制作Kling 3 运镜试拍单。先检查机位、主体和运动范围是否齐全。"

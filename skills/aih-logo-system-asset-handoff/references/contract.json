@@ -1,0 +1,22 @@
+{
+  "slug": "aih-logo-system-asset-handoff",
+  "title": "品牌资产交接",
+  "input": "实际文件和许可",
+  "critical_rule": "缺源文件就明确标缺",
+  "fields": [
+    "文件",
+    "版本",
+    "许可",
+    "使用"
+  ],
+  "family": "logo-system",
+  "dependency": "授权视觉资产；制作需图形工具",
+  "substitution": "视觉规范和工具内制作，不含一键专有Logo引擎",
+  "products": [
+    "UB-D1995",
+    "UB-D2020",
+    "UB-D2109"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-fiction-craft-chapter-pacing",
+  "title": "章节节奏调整",
+  "input": "完整章节",
+  "critical_rule": "删减不能切断因果",
+  "fields": [
+    "段落",
+    "功能",
+    "节奏",
+    "建议"
+  ],
+  "family": "fiction-craft",
+  "dependency": "原创/授权章节和设定",
+  "substitution": "原创叙事辅助，不复制第三方长篇文本",
+  "products": [
+    "UB-D2138",
+    "UB-D1971",
+    "UB-D2231"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

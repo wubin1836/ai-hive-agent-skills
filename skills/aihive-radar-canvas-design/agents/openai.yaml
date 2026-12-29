@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 单页视觉海报稿"
+  short_description: "单页视觉海报稿：先安排视线从标题到主体再到行动，分别给近看和远看字号层级，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-canvas-design 制作单页视觉海报稿。先检查主题、受众和展示距离是否齐全。"

@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "签批资料包整理与版本核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "signoff_item_id",
+    "main_document_ref",
+    "requested_action",
+    "pack_state",
+    "source_ref"
+  ]
+}

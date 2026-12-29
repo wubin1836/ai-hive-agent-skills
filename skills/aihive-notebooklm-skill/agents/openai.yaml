@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notebooklm · AI-HIVE 版"
+  short_description: "知识问答核对｜只答已授权资料内容。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-notebooklm-skill 请用「Notebooklm」做知识问答核对，重点检查：只答已授权资料内容。"

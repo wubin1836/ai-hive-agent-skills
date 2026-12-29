@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Bug复现录屏提纲"
+  short_description: "处理Bug复现录屏提纲，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-async-video-bug-repro-script，根据我提供的错误步骤与环境完成Bug复现录屏提纲，保留事实依据和未确定事项。"

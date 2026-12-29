@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI音乐MV短片制作 · AI-HIVE 版"
+  short_description: "原创短片画面节拍｜只按授权音频打点。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-ai-music-video-clip-maker 请用「AI音乐MV短片制作」做原创短片画面节拍，重点检查：只按授权音频打点。"

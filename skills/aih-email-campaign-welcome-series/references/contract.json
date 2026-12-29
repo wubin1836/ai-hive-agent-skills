@@ -1,0 +1,22 @@
+{
+  "slug": "aih-email-campaign-welcome-series",
+  "title": "欢迎邮件序列",
+  "input": "订阅承诺与产品入门",
+  "critical_rule": "首封兑现承诺而非强推销售",
+  "fields": [
+    "触发",
+    "主题",
+    "正文",
+    "间隔"
+  ],
+  "family": "email-campaign",
+  "dependency": "已许可订阅数据、产品材料；发送需另行批准",
+  "substitution": "邮件内容、名单检查与复盘，不含发送基础设施",
+  "products": [
+    "UB-D1944",
+    "UB-D1967",
+    "UB-D1977"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

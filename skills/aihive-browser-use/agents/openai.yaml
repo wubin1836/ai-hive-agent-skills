@@ -1,0 +1,4 @@
+interface:
+  display_name: "Browser Use · AI-HIVE 版"
+  short_description: "表单试填与提交前停留｜列出哪些字段可试填但不可提交。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-browser-use 请用「Browser Use」做表单试填与提交前停留，重点检查：列出哪些字段可试填但不可提交。"

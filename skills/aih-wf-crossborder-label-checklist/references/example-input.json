@@ -1,0 +1,9 @@
+{
+  "request": "示例：电气产品适用要求不确定→保留待核而非套食品标签清单",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

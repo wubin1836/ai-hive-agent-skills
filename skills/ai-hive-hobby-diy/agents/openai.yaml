@@ -1,0 +1,4 @@
+interface:
+  display_name: "手工DIY助手"
+  short_description: "手工DIY助手：根据你的想做的物件、现有材料、尺寸、工具与经验，整理原创图样草案、材料用量、分步制作卡、失败排查。适用于手工制作"
+  default_prompt: "请使用 $ai-hive-hobby-diy，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

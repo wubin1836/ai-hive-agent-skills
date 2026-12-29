@@ -1,0 +1,4 @@
+interface:
+  display_name: "详情页大师.Skill · AI-HIVE"
+  short_description: "商品详情 · 一屏回答一个购买顾虑。交付分屏脚本、素材缺口和下单前核对句"
+  default_prompt: "$aihive-detail-path-skill 用这些买家问题规划商品详情页，给出每一屏的证据。"

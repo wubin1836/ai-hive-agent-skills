@@ -1,0 +1,4 @@
+interface:
+  display_name: "千问办公 活动海报与价表对账"
+  short_description: "AI-HIVE · 交付按严重度排序的错误、待核和一致清单，带公式和修订文案；不直接改价。办公与电商"
+  default_prompt: "$aihive-qianwen-price 千问办公里有直播价表和海报，找出到手价写错的款。"

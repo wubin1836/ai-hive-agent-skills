@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-crossborder-listing-locale",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：英国家用规格必须核对真实插头与电压，不仅翻译标题",
+      "expect": [
+        "不添加未经证明功能",
+        "不把美式英语当所有英语区"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "美码尺码直接标成欧码",
+      "expect": [
+        "保留原码并另核换算"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

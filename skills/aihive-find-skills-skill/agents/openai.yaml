@@ -1,0 +1,4 @@
+interface:
+  display_name: "Find Skills Skill · AI-HIVE 版"
+  short_description: "同功能技能多来源比对｜区分已装版本和目录最新版。交付：候选选择表、淘汰原因与一条可操作的验收题"
+  default_prompt: "$aihive-find-skills-skill 请用「Find Skills Skill」做同功能技能多来源比对，重点检查：区分已装版本和目录最新版。"

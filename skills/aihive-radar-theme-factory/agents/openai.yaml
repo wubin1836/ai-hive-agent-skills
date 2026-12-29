@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 多主题视觉变量表"
+  short_description: "多主题视觉变量表：把颜色、字体和间距转为成对变量，逐主题测试长文，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-theme-factory 制作多主题视觉变量表。先检查同一页面与备选主题是否齐全。"

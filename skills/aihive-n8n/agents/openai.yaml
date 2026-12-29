@@ -1,0 +1,4 @@
+interface:
+  display_name: "n8n · AI-HIVE 版"
+  short_description: "流程节点连线｜失败节点不重复扣费。交付：流程节点表、交接示例、失败恢复和人工确认点"
+  default_prompt: "$aihive-n8n 请用「n8n」做流程节点连线，重点检查：失败节点不重复扣费。"

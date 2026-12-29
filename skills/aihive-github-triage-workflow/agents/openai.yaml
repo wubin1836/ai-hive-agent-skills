@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub Triage · AI-HIVE 版"
+  short_description: "议题优先级｜问题模板缺项优先问。交付：差异摘要、阻断项和建议的验证顺序"
+  default_prompt: "$aihive-github-triage-workflow 请用「GitHub Triage」做议题优先级，重点检查：问题模板缺项优先问。"

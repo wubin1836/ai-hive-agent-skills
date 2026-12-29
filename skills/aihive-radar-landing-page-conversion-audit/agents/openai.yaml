@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 落地页转化走查"
+  short_description: "落地页转化走查：对照广告、首屏、行动按钮和完成页，定位承诺落差，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-landing-page-conversion-audit 制作落地页转化走查。先检查广告承诺和到达页是否齐全。"

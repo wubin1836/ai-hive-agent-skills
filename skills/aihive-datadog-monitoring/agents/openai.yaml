@@ -1,0 +1,4 @@
+interface:
+  display_name: "Datadog · AI-HIVE 版"
+  short_description: "监控异常定位｜合并同根因告警。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-datadog-monitoring 请用「Datadog」做监控异常定位，重点检查：合并同根因告警。"

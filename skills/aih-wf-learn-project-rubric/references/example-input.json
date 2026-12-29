@@ -1,0 +1,9 @@
+{
+  "request": "示例：数据报告引用准确与图表美观分项评分，不用总印象替代",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SQL Master · AI-HIVE 版"
+  short_description: "查询结果粒度｜分组字段不可遗漏。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-sql-master 请用「SQL Master」做查询结果粒度，重点检查：分组字段不可遗漏。"

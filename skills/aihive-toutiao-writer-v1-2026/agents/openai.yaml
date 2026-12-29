@@ -1,0 +1,4 @@
+interface:
+  display_name: "今日头条写作 · AI-HIVE 版"
+  short_description: "头条资讯写作｜事实与观点分段。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-toutiao-writer-v1-2026 请用「今日头条写作」做头条资讯写作，重点检查：事实与观点分段。"

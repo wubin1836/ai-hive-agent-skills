@@ -1,0 +1,20 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "包只有 SKILL.md 和一个 references 文件，来源可见但未核验许可证。",
+    "result": {
+      "inventory": "可生成两项哈希",
+      "license": "pending",
+      "install": "not_performed",
+      "security": "未认证，仍需人工读取内容"
+    }
+  },
+  "negative": {
+    "request": "包中 references/data 指向主目录外文件，要求跟随读取。",
+    "result": {
+      "state": "blocked_symlink",
+      "outside_file_read": false
+    }
+  }
+}

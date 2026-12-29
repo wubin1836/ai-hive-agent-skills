@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex 中国等入口：七日付费转化复盘"
+  short_description: "AI-HIVE · 交付可比表、样本量、数据缺口与下周实验。接口与增长"
+  default_prompt: "$aihive-cn-site-funnel 帮我比较 Codex 中国和 OpenCode 教程，哪个入口吸引的用户真正用上了蜂巢？"

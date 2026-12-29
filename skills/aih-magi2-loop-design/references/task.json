@@ -1,0 +1,23 @@
+{
+  "id": "loop-design",
+  "slug": "aih-magi2-loop-design",
+  "title": "MAGI-2 循环视频与动态封面｜AI-HIVE",
+  "category": "编辑控制与交付",
+  "mode": "reference",
+  "inputs": "首尾状态、循环动作、展示端格式、音频策略",
+  "steps": [
+    "设计可回到起点的周期动作",
+    "检查首尾位置光线和速度衔接",
+    "必要时后期交叉处理，Live Photo另需真实封装工具"
+  ],
+  "outputs": [
+    "循环动作",
+    "首尾约束",
+    "接缝检查",
+    "交付格式"
+  ],
+  "check": "不是一键生成Apple Live Photo；无工具只交视频",
+  "negative": "普通MP4改扩展名叫Live Photo→拒绝并列封装依赖",
+  "example": "绿植在风中轻摆回近似初始位置，静音循环，首尾实际逐帧查看",
+  "uses_brief": true
+}

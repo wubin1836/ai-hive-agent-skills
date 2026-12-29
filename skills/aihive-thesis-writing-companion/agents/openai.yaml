@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文写作全流程助手 · AI-HIVE 版"
+  short_description: "论文到投稿准备｜目标期刊格式核对。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-thesis-writing-companion 请用「论文写作全流程助手」做论文到投稿准备，重点检查：目标期刊格式核对。"

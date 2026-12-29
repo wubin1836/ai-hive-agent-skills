@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 销售异议应答卡"
+  short_description: "销售异议应答卡：把异议转成核验问题，附演示步骤和无法满足的条件，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-sales-enablement 制作销售异议应答卡。先检查客户异议与实测证据是否齐全。"

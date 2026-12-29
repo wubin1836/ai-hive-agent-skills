@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 众包说明书"
+  short_description: "处理众包说明书，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-expert-work-task-instructions，根据我提供的原始任务定义完成众包说明书，保留事实依据和未确定事项。"

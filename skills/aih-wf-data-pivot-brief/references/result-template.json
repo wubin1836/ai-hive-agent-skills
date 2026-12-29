@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-data-pivot-brief",
+  "status": "draft",
+  "records": [
+    {
+      "grain": null,
+      "dimension": null,
+      "measure": null,
+      "aggregation": null,
+      "check": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

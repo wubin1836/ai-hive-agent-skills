@@ -1,0 +1,4 @@
+interface:
+  display_name: "文章去 AI 味 · 数字与原话保护"
+  short_description: "文章去 AI 味，数字与原话保护：交付自然版、事实对照和无法确认的句子，不给检测通过率保证"
+  default_prompt: "$aihive-plain-facts 把这份产品稿改成自然中文，保留数据、条件和原话。"

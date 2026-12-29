@@ -1,0 +1,21 @@
+{
+  "slug": "aih-commerce-intel-product-constraints",
+  "title": "选品硬约束筛选",
+  "input": "商品候选与预算",
+  "critical_rule": "法规或履约不符直接标不适合",
+  "fields": [
+    "商品",
+    "硬限制",
+    "结论"
+  ],
+  "family": "commerce-intel",
+  "dependency": "授权商品/广告/订单数据与公开资料",
+  "substitution": "选品研究与证据分析，不含付费销量数据库",
+  "products": [
+    "UB-D047",
+    "UB-D1287",
+    "UB-D1391"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

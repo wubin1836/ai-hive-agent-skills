@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "镜头沿咖啡桌从杯子移动到窗边绿植，保持桌面物体相对位置",
+      "expected": [
+        "空间简图",
+        "运动路径",
+        "单镜提示词",
+        "断点清单",
+        "不能把隐蔽跳切声称连续实拍"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "穿过实体墙却要求真实一镜到底→绕行或明确超现实",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

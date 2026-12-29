@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI检测助手 · 写作特征复核 · AI-HIVE 版"
+  short_description: "中文写作特征复核｜不给作者身份或检测概率。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-aijiance 请用「AI检测助手 · 写作特征复核」做中文写作特征复核，重点检查：不给作者身份或检测概率。"

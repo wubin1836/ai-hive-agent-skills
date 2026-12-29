@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bilibili All In One · AI-HIVE 版"
+  short_description: "哔哩哔哩内容盘点｜区分合集与单集。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-bilibili-all-in-one 请用「Bilibili All In One」做哔哩哔哩内容盘点，重点检查：区分合集与单集。"

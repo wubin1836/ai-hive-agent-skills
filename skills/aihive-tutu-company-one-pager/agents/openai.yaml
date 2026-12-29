@@ -1,0 +1,4 @@
+interface:
+  display_name: "弄懂公司一页纸 · AI-HIVE 版"
+  short_description: "公司业务速览｜盈利模式和例外分开。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-tutu-company-one-pager 请用「弄懂公司一页纸」做公司业务速览，重点检查：盈利模式和例外分开。"

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-sales-handoff-success",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：客户期望上线一周见效但合同只约定部署，交接需显式校准",
+      "expect": [
+        "不把未批准赠送功能当交付义务",
+        "冲突升级确认"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "口头无限支持写成交付既定范围",
+      "expect": [
+        "标合同冲突"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

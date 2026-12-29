@@ -1,0 +1,4 @@
+interface:
+  display_name: "Outlook · AI-HIVE 版｜收件箱与约会"
+  short_description: "收件箱与约会｜邮件与日历双向核对。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-outlook-api 请用「Outlook」做收件箱与约会，重点检查：邮件与日历双向核对。"

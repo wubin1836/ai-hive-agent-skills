@@ -1,0 +1,4 @@
+interface:
+  display_name: "Word 智能排版助手 · AI-HIVE 版"
+  short_description: "文档分节排版｜跨节页码重新编号。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-word-formatter 请用「Word 智能排版助手」做文档分节排版，重点检查：跨节页码重新编号。"

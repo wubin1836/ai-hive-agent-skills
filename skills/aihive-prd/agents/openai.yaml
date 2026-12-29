@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prd · AI-HIVE 版"
+  short_description: "产品验收文档｜定义不做范围。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-prd 请用「Prd」做产品验收文档，重点检查：定义不做范围。"

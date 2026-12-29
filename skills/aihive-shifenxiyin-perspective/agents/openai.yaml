@@ -1,0 +1,4 @@
+interface:
+  display_name: "吸引子attractor · AI-HIVE 版"
+  short_description: "系统矛盾推演｜矛盾变化时切换路线。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-shifenxiyin-perspective 请用「吸引子attractor」做系统矛盾推演，重点检查：矛盾变化时切换路线。"

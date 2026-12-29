@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-content-fact-led-longform",
+  "status": "draft",
+  "records": [
+    {
+      "claim_id": null,
+      "source": null,
+      "inference": null,
+      "section": null,
+      "open_question": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

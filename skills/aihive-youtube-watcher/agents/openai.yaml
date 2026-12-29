@@ -1,0 +1,4 @@
+interface:
+  display_name: "YouTube Watcher · AI-HIVE 版"
+  short_description: "视频字幕提取与重点回看｜标明字幕来自作者还是自动识别。交付：带段号的文字稿、读音或时间标记及存疑处"
+  default_prompt: "$aihive-youtube-watcher 请用「YouTube Watcher」做视频字幕提取与重点回看，重点检查：标明字幕来自作者还是自动识别。"

@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-mobile-offline-draft",
+  "title": "移动离线草稿",
+  "decision": "离线编辑保存在设备，恢复网络先比版本；冲突不直接覆盖服务器正文。",
+  "group": "mobile",
+  "category": "移动端任务设计",
+  "inputs": "目标OS、页面流程、设备尺寸、权限清单",
+  "workflow": "绘制状态转换；适配触控与系统行为；模拟中断；核对设备或模拟器结果",
+  "mode": "TEXT",
+  "dependencies": "对应移动开发环境与模拟器，不提供应用商店账号",
+  "outputs": "页面状态转换；权限与中断处理；设备验收矩阵；已跑设备与未测设备列表",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：离线编辑保存在设备，恢复网络先比版本；冲突不直接覆盖服务器正文。",
+    "negative": "若无法证明“离线编辑保存在设备，恢复网络先比版本；冲突不直接覆盖服务器正文。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

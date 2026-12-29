@@ -1,0 +1,4 @@
+interface:
+  display_name: "封面设计大师.Skill · AI-HIVE"
+  short_description: "封面测试 · 缩成小图还看得清。交付画面提示词、标题叠字规范和缩略图验收表"
+  default_prompt: "$aihive-cover-designer-skill 根据文章内容设计两版可比较的封面，给 AI-HIVE 作图提示词。"

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-music-stems-key-candidates",
+  "title": "调性候选解释",
+  "input": "实际分析结果",
+  "critical_rule": "转调不能硬套全曲一个调",
+  "fields": [
+    "段落",
+    "候选",
+    "依据"
+  ],
+  "family": "music-stems",
+  "dependency": "有权处理素材；分离需专用模型或服务",
+  "substitution": "练习编排与验收，不含分轨/调性识别模型",
+  "products": [
+    "UB-D1479",
+    "UB-D2085",
+    "UB-D1962"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

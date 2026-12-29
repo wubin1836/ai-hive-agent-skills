@@ -1,0 +1,4 @@
+interface:
+  display_name: "PPT大师.Skill · AI-HIVE"
+  short_description: "材料成稿 · 一页只讲一个判断。交付页序表、标题与图示、演讲备注和时间总计"
+  default_prompt: "$aihive-ppt-master-skill 把文档改成 8 分钟汇报，给逐页标题、图表和讲稿。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Figma · AI-HIVE 版｜组件设计交接"
+  short_description: "组件设计交接｜组件变体对齐开发状态。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-figma-design 请用「Figma」做组件设计交接，重点检查：组件变体对齐开发状态。"

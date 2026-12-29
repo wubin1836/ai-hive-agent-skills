@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票疯子 · AI-HIVE 版"
+  short_description: "价格波动回顾｜热度不能推导涨跌。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-kimi-plus 请用「股票疯子」做价格波动回顾，重点检查：热度不能推导涨跌。"

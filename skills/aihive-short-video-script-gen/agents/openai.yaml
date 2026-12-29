@@ -1,0 +1,4 @@
+interface:
+  display_name: "短视频拆解·爆点结构+复刻脚本 · AI-HIVE 版"
+  short_description: "短片爆点还原｜钩子不能脱离后续证据。交付：分段观察表、可复用结构和新脚本"
+  default_prompt: "$aihive-short-video-script-gen 请用「短视频拆解·爆点结构+复刻脚本」做短片爆点还原，重点检查：钩子不能脱离后续证据。"

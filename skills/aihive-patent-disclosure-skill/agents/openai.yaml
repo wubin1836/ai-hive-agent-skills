@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国专利.skill · AI-HIVE 版"
+  short_description: "专利技术特征比对｜权利要求逐项编号。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-patent-disclosure-skill 请用「中国专利.skill」做专利技术特征比对，重点检查：权利要求逐项编号。"

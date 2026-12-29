@@ -1,0 +1,21 @@
+{
+  "slug": "aih-speaking-audience-questions",
+  "title": "听众问题准备",
+  "input": "演讲主题与受众",
+  "critical_rule": "猜测问题标假设",
+  "fields": [
+    "问题",
+    "短答",
+    "证据",
+    "追问"
+  ],
+  "family": "speaking",
+  "dependency": "本人稿件；声学测量需音频和播放/分析工具",
+  "substitution": "演讲与练习反馈，不含实时发音识别评分服务",
+  "products": [
+    "UB-D2253",
+    "UB-D1502"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

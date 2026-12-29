@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音爆款脚本(信息流/直播/带货) · AI-HIVE 版"
+  short_description: "平台多场景脚本｜信息流和直播节奏分开。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-douyin-script-zh 请用「抖音爆款脚本(信息流/直播/带货)」做平台多场景脚本，重点检查：信息流和直播节奏分开。"

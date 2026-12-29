@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-data-anonymous-export",
+  "status": "draft",
+  "records": [
+    {
+      "field": null,
+      "purpose": null,
+      "transform": null,
+      "risk": null,
+      "retention": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "request": "示例：区域经营分析可用区县汇总，不需要门牌与电话",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

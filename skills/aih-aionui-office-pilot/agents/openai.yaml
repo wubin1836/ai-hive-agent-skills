@@ -1,0 +1,4 @@
+interface:
+  display_name: "AionUi 办公任务与远程入口试点"
+  short_description: "设计和执行 AionUi 的有限办公任务试点，分别验证文档产物、模型接入和远程控制边界。用于 AionUi 工作台，不默"
+  default_prompt: "使用 $aih-aionui-office-pilot，根据我提供的材料完成AionUi 办公任务与远程入口试点，区分实际结果、假设和未验证项。"

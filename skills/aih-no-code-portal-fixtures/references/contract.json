@@ -1,0 +1,22 @@
+{
+  "slug": "aih-no-code-portal-fixtures",
+  "title": "门户测试样本",
+  "input": "三类用户和记录",
+  "critical_rule": "跨用户读写必须有负例",
+  "fields": [
+    "身份",
+    "动作",
+    "预期",
+    "证据"
+  ],
+  "family": "no-code",
+  "dependency": "业务数据和角色；实际构建需选定运行环境",
+  "substitution": "应用设计与可用环境内实现，不提供平台运行时",
+  "products": [
+    "UB-D2105",
+    "UB-D1676",
+    "UB-D1668"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

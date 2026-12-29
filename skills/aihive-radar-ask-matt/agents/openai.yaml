@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 工程观点问答卡"
+  short_description: "工程观点问答卡：将作者明确观点和自己的归纳分栏，给反例，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-ask-matt 制作工程观点问答卡。先检查指定作者公开资料和技术问题是否齐全。"

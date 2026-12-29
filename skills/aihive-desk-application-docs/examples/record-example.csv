@@ -1,0 +1,2 @@
+record_id,source_ref,requirement_id,matched_file,status
+P19-DEMO-001,synthetic://personal/P19/source-001,DEMO-R001,示例材料/报名证明.pdf,pending_review

@@ -1,0 +1,21 @@
+{
+  "slug": "aih-data-learning-leakage-exercise",
+  "title": "机器学习泄漏题",
+  "input": "特征与时间线",
+  "critical_rule": "预测时未知特征不得使用",
+  "fields": [
+    "特征",
+    "可知时间",
+    "判定"
+  ],
+  "family": "data-learning",
+  "dependency": "小样本数据、学习目标；执行代码需本地解释器",
+  "substitution": "练习和讲解，不含课程订阅或认证",
+  "products": [
+    "UB-D1965",
+    "UB-D5451",
+    "UB-D2184"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

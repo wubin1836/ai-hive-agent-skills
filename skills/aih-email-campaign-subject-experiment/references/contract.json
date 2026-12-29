@@ -1,0 +1,22 @@
+{
+  "slug": "aih-email-campaign-subject-experiment",
+  "title": "邮件主题实验",
+  "input": "同一活动的两种主题",
+  "critical_rule": "一次只改主题避免混杂",
+  "fields": [
+    "假设",
+    "主题A",
+    "主题B",
+    "指标"
+  ],
+  "family": "email-campaign",
+  "dependency": "已许可订阅数据、产品材料；发送需另行批准",
+  "substitution": "邮件内容、名单检查与复盘，不含发送基础设施",
+  "products": [
+    "UB-D1944",
+    "UB-D1967",
+    "UB-D1977"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

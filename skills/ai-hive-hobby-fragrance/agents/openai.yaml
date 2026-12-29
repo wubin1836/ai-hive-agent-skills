@@ -1,0 +1,4 @@
+interface:
+  display_name: "香氛探索助手"
+  short_description: "香氛探索助手：根据你的喜欢与避开的气味、已试产品、场景和预算，整理试香顺序、香调解释、个人偏好档案与候选比较。适用于香水怎么选；"
+  default_prompt: "请使用 $ai-hive-hobby-fragrance，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

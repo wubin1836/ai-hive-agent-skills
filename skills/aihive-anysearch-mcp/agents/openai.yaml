@@ -1,0 +1,4 @@
+interface:
+  display_name: "AnySearch MCP · AI-HIVE 版"
+  short_description: "检索工具参数｜连接成功后先列工具。交付：参数映射、最低权限、最小验证和错误分流"
+  default_prompt: "$aihive-anysearch-mcp 请用「AnySearch MCP」做检索工具参数，重点检查：连接成功后先列工具。"

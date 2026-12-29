@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频剪辑神器 · AI-HIVE 版"
+  short_description: "片段拼接与转场｜转场重叠扣时。交付：编辑决策表、输出设置与播放复验"
+  default_prompt: "$aihive-video-auto-editor-skill 请用「视频剪辑神器」做片段拼接与转场，重点检查：转场重叠扣时。"

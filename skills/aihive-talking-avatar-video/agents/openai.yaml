@@ -1,0 +1,4 @@
+interface:
+  display_name: "数字人口播视频·AI数字人与虚拟主播 · AI-HIVE 版"
+  short_description: "虚拟主播口播镜头｜嘴型与停顿同步检查。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-talking-avatar-video 请用「数字人口播视频·AI数字人与虚拟主播」做虚拟主播口播镜头，重点检查：嘴型与停顿同步检查。"

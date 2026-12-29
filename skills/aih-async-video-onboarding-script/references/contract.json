@@ -1,0 +1,21 @@
+{
+  "slug": "aih-async-video-onboarding-script",
+  "title": "新成员交接视频稿",
+  "input": "真实工作流程",
+  "critical_rule": "区分必须步骤与习惯偏好",
+  "fields": [
+    "目标",
+    "步骤",
+    "示例",
+    "陷阱"
+  ],
+  "family": "async-video",
+  "dependency": "真实产品状态；录制/剪辑需媒体工具",
+  "substitution": "脚本、交接与可用工具制作，不含录屏存储/分享平台",
+  "products": [
+    "UB-D1333",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

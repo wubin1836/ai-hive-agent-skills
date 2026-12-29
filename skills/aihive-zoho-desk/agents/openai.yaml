@@ -1,0 +1,4 @@
+interface:
+  display_name: "Zoho Desk · AI-HIVE 版"
+  short_description: "服务请求队列｜暂停计时有条件。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-zoho-desk 请用「Zoho Desk」做服务请求队列，重点检查：暂停计时有条件。"

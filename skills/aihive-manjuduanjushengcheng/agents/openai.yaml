@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 漫剧/短剧全流程一站式生成助手 · AI-HIVE 版"
+  short_description: "短剧分集分镜｜人物跨镜衣着连续。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-manjuduanjushengcheng 请用「AI 漫剧/短剧全流程一站式生成助手」做短剧分集分镜，重点检查：人物跨镜衣着连续。"

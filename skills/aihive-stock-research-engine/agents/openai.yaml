@@ -1,0 +1,4 @@
+interface:
+  display_name: "stock-research-engine · AI-HIVE 版"
+  short_description: "研究资料汇编｜截止时间不能混用。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-stock-research-engine 请用「stock-research-engine」做研究资料汇编，重点检查：截止时间不能混用。"

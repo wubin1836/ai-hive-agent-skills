@@ -1,0 +1,4 @@
+interface:
+  display_name: "精简PDF处理工具包 · AI-HIVE 版"
+  short_description: "文档拼接｜合并后书签仍可定位。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-pdf-fast-handler-skill 请用「精简PDF处理工具包」做文档拼接，重点检查：合并后书签仍可定位。"

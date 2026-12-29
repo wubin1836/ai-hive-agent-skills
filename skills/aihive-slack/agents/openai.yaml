@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slack · AI-HIVE 版｜频道讨论串行动提炼"
+  short_description: "频道讨论串行动提炼｜保留讨论串父消息编号。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-slack 请用「Slack」做频道讨论串行动提炼，重点检查：保留讨论串父消息编号。"

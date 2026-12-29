@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elicitation - how to talk with humans and ask them questions? · AI-HIVE 版"
+  short_description: "访谈追问｜一次追问一个不确定项。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-elicitation 请用「Elicitation - how to talk with humans and ask them questions?」做访谈追问，重点检查：一次追问一个不确定项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Frontend Design · AI-HIVE 版｜响应式界面"
+  short_description: "响应式界面｜保留已有组件交互。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-frontend 请用「Frontend Design」做响应式界面，重点检查：保留已有组件交互。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill 包文件与依赖审查"
+  short_description: "只读盘点指定 Skill 目录的文件哈希和异常文件类型，结合人工检查审查工具权限及许可证。用于安装或分享前包审查；哈希一"
+  default_prompt: "使用 $aih-skill-package-audit，根据我提供的材料完成Skill 包文件与依赖审查，区分实际结果、假设和未验证项。"

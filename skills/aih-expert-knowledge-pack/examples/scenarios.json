@@ -1,0 +1,24 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "有旧政策30天退货和新政策14天，后者明确2026-10-01生效。",
+    "result": {
+      "current_rule": "仅对新政策适用交易按14天",
+      "old_transactions": "按原适用政策判断",
+      "required_fields": [
+        "订单日期",
+        "适用范围",
+        "政策位置"
+      ],
+      "not_allowed": "统一按最新14天处理全部订单"
+    }
+  },
+  "negative": {
+    "request": "没有资质证据，写成某协会认证行业专家。",
+    "result": {
+      "state": "unsupported_endorsement",
+      "label": "基于指定资料的辅助分析"
+    }
+  }
+}

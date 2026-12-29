@@ -1,0 +1,20 @@
+{
+  "cohorts": [
+    {
+      "source": "示范下载页",
+      "mature": true,
+      "visitors": 2000,
+      "registered": 480,
+      "activated": 200,
+      "paid": 20
+    },
+    {
+      "source": "示范教程",
+      "mature": true,
+      "visitors": 200,
+      "registered": 50,
+      "activated": 25,
+      "paid": 4
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商商品图·电商套图与商品主图 · AI-HIVE 版"
+  short_description: "电商套图一致性｜全套包装文字锁定。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-ecommerce-listing-image-set 请用「电商商品图·电商套图与商品主图」做电商套图一致性，重点检查：全套包装文字锁定。"

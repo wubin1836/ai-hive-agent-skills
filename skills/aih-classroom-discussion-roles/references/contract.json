@@ -1,0 +1,20 @@
+{
+  "slug": "aih-classroom-discussion-roles",
+  "title": "课堂讨论角色",
+  "input": "讨论议题与人数",
+  "critical_rule": "角色不按性别或能力标签分配",
+  "fields": [
+    "角色",
+    "任务",
+    "交付"
+  ],
+  "family": "classroom",
+  "dependency": "课程目标、阶段、教师确认观察",
+  "substitution": "教学材料与评价设计，不包含学校账号和成绩系统",
+  "products": [
+    "UB-D5317",
+    "UB-D1407"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

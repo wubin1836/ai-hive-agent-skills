@@ -1,0 +1,22 @@
+{
+  "slug": "aih-math-reasoning-integral-check",
+  "title": "积分结果验证",
+  "input": "被积函数与候选原函数",
+  "critical_rule": "用微分代回检验",
+  "fields": [
+    "候选",
+    "导数",
+    "差异",
+    "常数"
+  ],
+  "family": "math-reasoning",
+  "dependency": "完整题目；复杂符号计算需真实计算工具",
+  "substitution": "推导辅导与可检查计算，不含专有计算知识引擎",
+  "products": [
+    "UB-D1956",
+    "UB-D1320",
+    "UB-D1422"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "游戏开发通用skills · AI-HIVE 版"
+  short_description: "游戏核心循环原型｜游戏失败后可重开。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-game-studio 请用「游戏开发通用skills」做游戏核心循环原型，重点检查：游戏失败后可重开。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Git Essentials · AI-HIVE 版"
+  short_description: "分支合并预检｜合并前明确目标分支。交付：差异摘要、阻断项和建议的验证顺序"
+  default_prompt: "$aihive-git-essentials 请用「Git Essentials」做分支合并预检，重点检查：合并前明确目标分支。"

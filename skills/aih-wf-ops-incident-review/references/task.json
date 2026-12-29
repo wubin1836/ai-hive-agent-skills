@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-ops-incident-review",
+  "title": "业务事故时间线与复盘｜AI-HIVE",
+  "short_title": "业务事故时间线与复盘",
+  "group": "operations",
+  "category": "项目与流程管理",
+  "type": "TEXT",
+  "description": "在需要业务事故时间线与复盘时使用。按时间源校准事件顺序，形成可审核产物与证据。输入包括日志、告警、处理记录、影响范围、已恢复证据；不自动发布或执行第三方写入。",
+  "outcome": "完成业务事故时间线与复盘的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "日志、告警、处理记录、影响范围、已恢复证据",
+  "dependencies": "项目真实计划、负责人确认和协作工具实际权限；本包不自动分派、发信或修改日程",
+  "steps": [
+    "按时间源校准事件顺序",
+    "区分触发因素放大因素与检测缺口",
+    "给可验证修复及残余风险"
+  ],
+  "fields": [
+    "timestamp",
+    "event",
+    "evidence",
+    "factor",
+    "action"
+  ],
+  "field_schema": {
+    "timestamp": "时间",
+    "event": "事件",
+    "evidence": "来源",
+    "factor": "因素",
+    "action": "修复"
+  },
+  "checks": [
+    "避免无证据归责",
+    "恢复不等于根因已解决"
+  ],
+  "negative": "服务恢复就关闭所有问题→保留根因调查与长期修复",
+  "example": "示例：重启恢复只是缓解，内存增长原因仍需复现与监测",
+  "source_line": 176,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

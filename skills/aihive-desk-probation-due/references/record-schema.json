@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "转正到期名单与材料跟踪：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "employee_id",
+    "probation_end",
+    "process_state",
+    "missing_item",
+    "source_ref"
+  ]
+}

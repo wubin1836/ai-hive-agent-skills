@@ -1,0 +1,4 @@
+interface:
+  display_name: "self-improving agent · AI-HIVE 版"
+  short_description: "把纠错写成回归规则｜给出一条会触发旧错的原始输入。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-self-improving-agent 请用「self-improving agent」做把纠错写成回归规则，重点检查：给出一条会触发旧错的原始输入。"

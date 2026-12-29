@@ -1,0 +1,4 @@
+interface:
+  display_name: "八字命理分析Skill · AI-HIVE 版"
+  short_description: "八字文化术语｜出生信息缺失不猜。交付：记录表、来源说明与开放问题"
+  default_prompt: "$aihive-bazi-master 请用「八字命理分析Skill」做八字文化术语，重点检查：出生信息缺失不猜。"

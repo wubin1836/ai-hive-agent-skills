@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-learn-microlearning",
+  "title": "长课程拆微课与练习｜AI-HIVE",
+  "short_title": "长课程拆微课与练习",
+  "group": "education",
+  "category": "教育课程与学习资源",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要长课程拆微课与练习时使用。按可独立解决的小任务拆而非按分钟切，形成可审核产物与证据。输入包括完整课程、岗位任务、单次学习时长、先修关系；不自动发布或执行第三方写入。",
+  "outcome": "完成长课程拆微课与练习的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "完整课程、岗位任务、单次学习时长、先修关系",
+  "dependencies": "可靠教材、学习者水平、授权内容；视频音频需实际媒体工具，不替代教师或资质认证",
+  "steps": [
+    "按可独立解决的小任务拆而非按分钟切",
+    "保留依赖和返回主课程路径",
+    "每节配一个能交付的小练习"
+  ],
+  "fields": [
+    "unit",
+    "task",
+    "dependency",
+    "exercise",
+    "evidence"
+  ],
+  "field_schema": {
+    "unit": "微课",
+    "task": "任务",
+    "dependency": "先修",
+    "exercise": "练习",
+    "evidence": "学习证据"
+  },
+  "checks": [
+    "不能割裂必须连贯的安全步骤",
+    "不同单元不重复凑数"
+  ],
+  "negative": "把同一知识点换标题拆五节→合并",
+  "example": "示例：表格课程分导入检查和异常处理，两节对应不同操作产物",
+  "source_line": 197,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

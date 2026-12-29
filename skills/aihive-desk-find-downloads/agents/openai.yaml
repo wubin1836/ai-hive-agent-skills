@@ -1,0 +1,4 @@
+interface:
+  display_name: "下载找回与文件保存位置定位"
+  short_description: "下载找回与文件保存位置定位：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-find-downloads 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

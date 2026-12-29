@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商价格比较 · AI-HIVE 版"
+  short_description: "同规格到手价｜计入必要运费。交付：商品或订单对照表、异常原因与下一步验证"
+  default_prompt: "$aihive-ecommerce-price-comparison 请用「电商价格比较」做同规格到手价，重点检查：计入必要运费。"

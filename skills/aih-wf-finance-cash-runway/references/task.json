@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-finance-cash-runway",
+  "title": "现金流情景与可用周期｜AI-HIVE",
+  "short_title": "现金流情景与可用周期",
+  "group": "finance-ops",
+  "category": "财务与经营分析",
+  "type": "TEXT",
+  "description": "在需要现金流情景与可用周期时使用。按现金实际发生而非收入确认排期，形成可审核产物与证据。输入包括期初现金、预计收付日期、固定支出、融资假设；不自动发布或执行第三方写入。",
+  "outcome": "完成现金流情景与可用周期的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "期初现金、预计收付日期、固定支出、融资假设",
+  "dependencies": "经授权的脱敏经营数据与精确计算工具；仅管理分析，不作投资、税务、审计或法律专业结论",
+  "steps": [
+    "按现金实际发生而非收入确认排期",
+    "区分已承诺与不确定收付",
+    "给多情景最低余额与预警时间"
+  ],
+  "fields": [
+    "period",
+    "inflow",
+    "outflow",
+    "balance",
+    "assumption"
+  ],
+  "field_schema": {
+    "period": "期间",
+    "inflow": "流入",
+    "outflow": "流出",
+    "balance": "余额",
+    "assumption": "假设"
+  },
+  "checks": [
+    "不把应收当现金",
+    "不可保证融资到账"
+  ],
+  "negative": "未签融资列为确定现金→移到独立情景",
+  "example": "示例：本月确认收入下月收款，本月余额不能提前增加",
+  "source_line": 201,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

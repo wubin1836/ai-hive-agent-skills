@@ -1,0 +1,4 @@
+interface:
+  display_name: "公益项目：需求证据与预算成果对齐"
+  short_description: "针对公益项目：需求证据与预算成果对齐，提供专用流程、产物与边界验收"
+  default_prompt: "请用 $aih-market-grant-evidence 处理我提供的资料，交付结果并明确未验证项。"

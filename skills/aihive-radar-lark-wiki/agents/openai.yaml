@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 飞书知识库导航稿"
+  short_description: "飞书知识库导航稿：按新人提问建立主题入口，标出过期和重复页，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-lark-wiki 制作飞书知识库导航稿。先检查可见目录与常见提问是否齐全。"

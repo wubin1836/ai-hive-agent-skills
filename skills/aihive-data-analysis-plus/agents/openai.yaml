@@ -1,0 +1,4 @@
+interface:
+  display_name: "数据分析大师 · AI-HIVE 版"
+  short_description: "分组数据诊断｜按渠道核对总数。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-data-analysis-plus 请用「数据分析大师」做分组数据诊断，重点检查：按渠道核对总数。"

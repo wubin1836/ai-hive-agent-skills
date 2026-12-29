@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "用印台账整理与盖章记录核对：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "seal_request_id",
+    "document_id",
+    "approved_copies",
+    "recorded_copies",
+    "source_ref"
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信收藏知识库 整理微信收藏 · AI-HIVE 版"
+  short_description: "收藏夹知识归类｜删除跟踪参数后去重。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-wechat-favorite 请用「微信收藏知识库 整理微信收藏」做收藏夹知识归类，重点检查：删除跟踪参数后去重。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Grill Me · AI-HIVE 版"
+  short_description: "连续追问假设｜一次只问最关键问题。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-grill-me-ytang 请用「Grill Me」做连续追问假设，重点检查：一次只问最关键问题。"

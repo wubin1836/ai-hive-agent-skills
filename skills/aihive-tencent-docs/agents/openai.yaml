@@ -1,0 +1,4 @@
+interface:
+  display_name: "腾讯文档 TENCENT DOCS · AI-HIVE 版"
+  short_description: "在线文档协作与版本核对｜核对共享范围与评论保留。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-tencent-docs 请用「腾讯文档 TENCENT DOCS」做在线文档协作与版本核对，重点检查：核对共享范围与评论保留。"

@@ -1,0 +1,2 @@
+record_id,source_ref,event_uid,recurrence_id,status
+P13-DEMO-001,synthetic://personal/P13/source-001,DEMO-E001,2026-10-20T09:00:00+08:00,pending_review

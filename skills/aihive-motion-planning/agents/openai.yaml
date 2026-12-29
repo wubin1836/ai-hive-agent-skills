@@ -1,0 +1,4 @@
+interface:
+  display_name: "Motion · AI-HIVE 版"
+  short_description: "项目日程冲突｜固定会议优先保留。交付：候选时段、冲突原因和待确认日历草稿"
+  default_prompt: "$aihive-motion-planning 请用「Motion」做项目日程冲突，重点检查：固定会议优先保留。"

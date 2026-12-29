@@ -1,0 +1,4 @@
+interface:
+  display_name: "生成抖音爆款口播文案 · AI-HIVE 版"
+  short_description: "抖音口播改稿｜钩子需在片中兑现。交付：带段号的文字稿、读音或时间标记及存疑处"
+  default_prompt: "$aihive-yijian-shengcheng-douyin-baokuan-koubo-wenan 请用「生成抖音爆款口播文案」做抖音口播改稿，重点检查：钩子需在片中兑现。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "公众号数据助手 · AI-HIVE 版"
+  short_description: "公众号阅读表现｜区分阅读人数与次数。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-maxhub-wechat-mp-search 请用「公众号数据助手」做公众号阅读表现，重点检查：区分阅读人数与次数。"

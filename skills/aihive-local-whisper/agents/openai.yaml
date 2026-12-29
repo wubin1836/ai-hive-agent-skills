@@ -1,0 +1,4 @@
+interface:
+  display_name: "Local Whisper · AI-HIVE 版"
+  short_description: "本机录音识别｜语言模型与音轨语种核对。交付：带段号的文字稿、读音或时间标记及存疑处"
+  default_prompt: "$aihive-local-whisper 请用「Local Whisper」做本机录音识别，重点检查：语言模型与音轨语种核对。"

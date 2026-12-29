@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-content-social-adaptation",
+  "title": "长内容多渠道改编｜AI-HIVE",
+  "short_title": "长内容多渠道改编",
+  "group": "content",
+  "category": "图文内容与编辑",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要长内容多渠道改编时使用。抽取不可改动的事实核心，形成可审核产物与证据。输入包括母稿、可公开素材、各渠道当前限制、目标动作；不自动发布或执行第三方写入。",
+  "outcome": "完成长内容多渠道改编的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "母稿、可公开素材、各渠道当前限制、目标动作",
+  "dependencies": "授权原稿与事实来源；配图生成另需可用 IMAGE 模型，发布需平台独立授权",
+  "steps": [
+    "抽取不可改动的事实核心",
+    "按渠道阅读方式重组而非同稿缩短",
+    "保留来源上下文并生成差异对照"
+  ],
+  "fields": [
+    "channel",
+    "core",
+    "draft",
+    "changed",
+    "limit_check"
+  ],
+  "field_schema": {
+    "channel": "渠道",
+    "core": "事实核心",
+    "draft": "渠道稿",
+    "changed": "改动理由",
+    "limit_check": "限制核对"
+  },
+  "checks": [
+    "不声称自动发布",
+    "字数按目标平台实测或标待核"
+  ],
+  "negative": "把教程截成无条件效果承诺→补回适用条件",
+  "example": "示例：报告改成社交短帖保留样本期和数据出处，而不是只摘最高增长率",
+  "source_line": 20,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

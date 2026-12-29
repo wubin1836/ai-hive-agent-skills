@@ -1,0 +1,4 @@
+interface:
+  display_name: "财报拆解 · AI-HIVE 版"
+  short_description: "利润现金桥接｜核经营现金与利润。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-tutu-financial-report-teardown 请用「财报拆解」做利润现金桥接，重点检查：核经营现金与利润。"

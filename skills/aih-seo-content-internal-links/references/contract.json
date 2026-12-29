@@ -1,0 +1,22 @@
+{
+  "slug": "aih-seo-content-internal-links",
+  "title": "内部链接机会",
+  "input": "站内URL与正文",
+  "critical_rule": "链接锚点必须准确描述目标",
+  "fields": [
+    "起点",
+    "锚点",
+    "目标",
+    "理由"
+  ],
+  "family": "seo-content",
+  "dependency": "真实网页/搜索结果/关键词导出；联网仅查公开页",
+  "substitution": "内容研究与编辑，不含商业SEO数据库和排名承诺",
+  "products": [
+    "UB-D1998",
+    "UB-D2246",
+    "UB-D2133"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

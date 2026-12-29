@@ -1,0 +1,4 @@
+interface:
+  display_name: "Morning Email Rollup · AI-HIVE 版"
+  short_description: "早间邮件摘要｜未读与待回复分列。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-morning-email-rollup 请用「Morning Email Rollup」做早间邮件摘要，重点检查：未读与待回复分列。"

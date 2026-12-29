@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 主页链接健康表"
+  short_description: "处理主页链接健康表，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-creator-business-link-health，根据我提供的所有公开链接完成主页链接健康表，保留事实依据和未确定事项。"

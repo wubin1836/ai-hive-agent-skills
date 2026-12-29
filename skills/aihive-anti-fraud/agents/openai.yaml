@@ -1,0 +1,4 @@
+interface:
+  display_name: "防骗大师.Skill · AI-HIVE 版"
+  short_description: "诈骗话术核查｜核实渠道独立取得。交付：证据位置、必要性、风险分级及复核动作"
+  default_prompt: "$aihive-anti-fraud 请用「防骗大师.Skill」做诈骗话术核查，重点检查：核实渠道独立取得。"

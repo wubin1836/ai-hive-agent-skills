@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-marketing-email-sequence",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：试用已激活用户收到进阶指南，未激活用户收到排错而非同一邮件",
+      "expect": [
+        "不自动发送",
+        "避免把退订用户重新拉回序列"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "购买后仍催首次购买",
+      "expect": [
+        "用成交事件结束该分支"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Excel / XLSX · AI-HIVE 版"
+  short_description: "修复表格公式和显示格式｜下拉末行检查绝对引用。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-excel-xlsx 请用「Excel / XLSX」做修复表格公式和显示格式，重点检查：下拉末行检查绝对引用。"

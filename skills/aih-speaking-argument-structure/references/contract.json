@@ -1,0 +1,20 @@
+{
+  "slug": "aih-speaking-argument-structure",
+  "title": "演讲论证结构",
+  "input": "演讲草稿",
+  "critical_rule": "每个主张都需要证据或例子",
+  "fields": [
+    "主张",
+    "证据",
+    "过渡"
+  ],
+  "family": "speaking",
+  "dependency": "本人稿件；声学测量需音频和播放/分析工具",
+  "substitution": "演讲与练习反馈，不含实时发音识别评分服务",
+  "products": [
+    "UB-D2253",
+    "UB-D1502"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

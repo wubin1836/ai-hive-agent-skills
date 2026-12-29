@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-research-trend-watchlist",
+  "title": "行业趋势观察指标设计｜AI-HIVE",
+  "short_title": "行业趋势观察指标设计",
+  "group": "research",
+  "category": "搜索研究与证据",
+  "type": "TEXT",
+  "description": "在需要行业趋势观察指标设计时使用。区分领先指标和事后结果，形成可审核产物与证据。输入包括行业范围、业务决策、可访问数据源、观察频率；不自动发布或执行第三方写入。",
+  "outcome": "完成行业趋势观察指标设计的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "行业范围、业务决策、可访问数据源、观察频率",
+  "dependencies": "宿主实际可用的浏览器/搜索；引用可访问原始来源；AI-HIVE文字模型不等于搜索引擎",
+  "steps": [
+    "区分领先指标和事后结果",
+    "固定来源口径与阈值",
+    "设计误报复核步骤，不凭单次峰值自动行动"
+  ],
+  "fields": [
+    "signal",
+    "source",
+    "baseline",
+    "threshold",
+    "review"
+  ],
+  "field_schema": {
+    "signal": "信号",
+    "source": "来源",
+    "baseline": "基线",
+    "threshold": "阈值",
+    "review": "复核"
+  },
+  "checks": [
+    "趋势非预测保证",
+    "不自行创建定时任务"
+  ],
+  "negative": "单天搜索量上涨即宣告长期风口→先核事件与持续性",
+  "example": "示例：连续三期需求增长且退货不升才触发人工评估，阈值标为业务选择",
+  "source_line": 78,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

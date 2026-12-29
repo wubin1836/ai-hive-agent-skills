@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-data-pivot-brief",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：两店10/100与1/10总体11/110，而非无条件平均店铺值",
+      "expect": [
+        "比例不能简单平均",
+        "去重规则显式"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "平均各店转化率当总体转化",
+      "expect": [
+        "按总分子总分母计算"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

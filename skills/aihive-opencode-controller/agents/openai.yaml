@@ -1,0 +1,4 @@
+interface:
+  display_name: "Opencode-controller · AI-HIVE 版"
+  short_description: "编码任务执行边界｜交接保留改动范围。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-opencode-controller 请用「Opencode-controller」做编码任务执行边界，重点检查：交接保留改动范围。"

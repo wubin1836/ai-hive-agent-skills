@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-testing-payment-sandbox",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：金额不匹配回调应拒绝入账，重复同回调不能重复发货",
+      "expect": [
+        "不扣真钱",
+        "禁止在未知环境试支付"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "没看到沙箱标识仍点击付款",
+      "expect": [
+        "停止并确认环境"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

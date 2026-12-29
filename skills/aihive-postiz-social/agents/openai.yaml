@@ -1,0 +1,4 @@
+interface:
+  display_name: "Postiz Social Publishing · AI-HIVE 版"
+  short_description: "多渠道预约发布｜发布前按时区预览。交付：待审发布包、差异和人工确认项"
+  default_prompt: "$aihive-postiz-social 请用「Postiz Social Publishing」做多渠道预约发布，重点检查：发布前按时区预览。"

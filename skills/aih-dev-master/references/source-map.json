@@ -1,0 +1,16 @@
+{
+  "adaptation": "Original AI-HIVE workflow; general task naming and product structure were studied. No competitor runtime, brand identity, API or billing claims reused.",
+  "sources": [
+    {
+      "canonical": "@ake/dev-god",
+      "title": "编程大神.Skill",
+      "version": "1.2.4",
+      "url": "https://skillhub.cn/skills/ake/dev-god",
+      "source_sha256": "47af3f4d9266401ad50c0e5dee7975e4566023be81459dd98aaf079ad4041b99",
+      "review_scope": "public entrypoint task structure and dependency review; not full source/runtime audit",
+      "license_observation": "Redistribution license not confirmed",
+      "source_body_or_code_copied": false
+    }
+  ],
+  "boundary": "宿主文件、终端、测试及必要浏览器工具；项目原有构建依赖。AI-HIVE是可选择的推理供应商，不是编译器或部署权限。"
+}

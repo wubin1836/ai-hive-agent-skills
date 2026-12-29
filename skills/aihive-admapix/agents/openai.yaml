@@ -1,0 +1,4 @@
+interface:
+  display_name: "AdMapix · AI-HIVE 版"
+  short_description: "竞品广告素材元素拆解｜广告素材复用按画面去重。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-admapix 请用「AdMapix」做竞品广告素材元素拆解，重点检查：广告素材复用按画面去重。"

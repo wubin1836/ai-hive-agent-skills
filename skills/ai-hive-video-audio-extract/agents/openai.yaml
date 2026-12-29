@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI视频转音频助手"
+  short_description: "提供有权本地视频、选定音轨与片段、目标音频格式，帮助你得到实际音频文件、来源时间段、声道与时长核对。按已有材料逐步完成，说"
+  default_prompt: "请使用 $ai-hive-video-audio-extract，根据我提供的材料完成任务，先说明缺少的必要条件。"

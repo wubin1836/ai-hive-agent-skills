@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 字幕阅读速度"
+  short_description: "处理字幕阅读速度，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-caption-delivery-reading-speed，根据我提供的时间码与文本完成字幕阅读速度，保留事实依据和未确定事项。"

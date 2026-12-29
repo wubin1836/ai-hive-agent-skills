@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频号编导.Skill · AI-HIVE"
+  short_description: "信任型短片 · 用实拍证据讲清楚。交付出镜词、实拍证据清单、镜位与发布前复查"
+  default_prompt: "$aihive-smart-video-skill 把服务过程拍成一条客户看得懂的视频号短片。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 原型验证计划"
+  short_description: "原型验证计划：只保留检验该假设所需的操作，旁支用标注替代，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-prototype 制作原型验证计划。先检查用户任务和关键假设是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skills.sh Search · AI-HIVE 版"
+  short_description: "技能目录检索｜区分仓库路径和技能名。交付：候选选择表、淘汰原因与一条可操作的验收题"
+  default_prompt: "$aihive-skills-search 请用「Skills.sh Search」做技能目录检索，重点检查：区分仓库路径和技能名。"

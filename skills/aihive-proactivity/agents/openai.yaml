@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proactivity (Proactive Agent) · AI-HIVE 版"
+  short_description: "主动任务候选｜前置依赖不足不触发。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-proactivity 请用「Proactivity (Proactive Agent)」做主动任务候选，重点检查：前置依赖不足不触发。"

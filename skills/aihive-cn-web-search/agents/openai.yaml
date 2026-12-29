@@ -1,0 +1,4 @@
+interface:
+  display_name: "CN Web Search · AI-HIVE 版"
+  short_description: "中文信源交叉查证｜同名实体先消歧。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-cn-web-search 请用「CN Web Search」做中文信源交叉查证，重点检查：同名实体先消歧。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prompt Engineering Expert · AI-HIVE 版"
+  short_description: "提示词样例评测｜同输入比较两版。交付：可复用指令、触发边界、三个样例的预期行为"
+  default_prompt: "$aihive-prompt-engineering-expert 请用「Prompt Engineering Expert」做提示词样例评测，重点检查：同输入比较两版。"

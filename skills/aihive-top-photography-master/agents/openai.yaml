@@ -1,0 +1,4 @@
+interface:
+  display_name: "顶级摄影大师 · AI-HIVE 版"
+  short_description: "摄影布光方案｜不凭画面编造相机参数。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-top-photography-master 请用「顶级摄影大师」做摄影布光方案，重点检查：不凭画面编造相机参数。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "国内审计助手 · AI-HIVE 版"
+  short_description: "审计抽样记录｜抽样依据与范围公开。交付：逐笔勾稽、未匹配项和差额说明"
+  default_prompt: "$aihive-china-audit 请用「国内审计助手」做审计抽样记录，重点检查：抽样依据与范围公开。"

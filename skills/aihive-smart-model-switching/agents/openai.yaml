@@ -1,0 +1,4 @@
+interface:
+  display_name: "Smart Model Switching · AI-HIVE 版"
+  short_description: "模型路由成本｜质量跌破阈值先回退。交付：每任务用量、估算依据、切换门槛及回退方案"
+  default_prompt: "$aihive-smart-model-switching 请用「Smart Model Switching」做模型路由成本，重点检查：质量跌破阈值先回退。"

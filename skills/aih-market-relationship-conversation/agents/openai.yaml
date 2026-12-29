@@ -1,0 +1,5 @@
+interface:
+  display_name: "人际沟通：事实梳理与对话准备"
+  short_description: "围绕人际沟通：事实梳理与对话准备，交付有依据的比较、处理边界与真实未完成项"
+  default_prompt: "请用 $aih-market-relationship-conversation 处理我的资料，明确事实、推测与待核验项。"
+

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-learn-project-rubric",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：数据报告引用准确与图表美观分项评分，不用总印象替代",
+      "expect": [
+        "不按审美偏好代替目标",
+        "评分需说明依据"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "漂亮封面抵消错误计算",
+      "expect": [
+        "把正确性设独立标准"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

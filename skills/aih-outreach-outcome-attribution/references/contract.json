@@ -1,0 +1,22 @@
+{
+  "slug": "aih-outreach-outcome-attribution",
+  "title": "触达结果归因",
+  "input": "回复与成交时间线",
+  "critical_rule": "回复不能等同销售收入",
+  "fields": [
+    "触点",
+    "结果",
+    "时间",
+    "局限"
+  ],
+  "family": "outreach",
+  "dependency": "有权联系的对象、抑制记录及产品事实",
+  "substitution": "业务沟通草稿，不含冷邮件群发或轮换账号服务",
+  "products": [
+    "UB-D1289",
+    "UB-D1329",
+    "UB-D2317"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

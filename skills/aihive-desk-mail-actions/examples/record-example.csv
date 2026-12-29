@@ -1,0 +1,2 @@
+record_id,source_ref,task_text,due_at,status
+P06-DEMO-001,synthetic://personal/P06/source-001,示例：提交课程选择表,2026-10-20T18:00:00+08:00,pending_review

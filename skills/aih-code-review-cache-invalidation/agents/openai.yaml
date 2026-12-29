@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 缓存失效审阅"
+  short_description: "处理缓存失效审阅，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-code-review-cache-invalidation，根据我提供的缓存键与更新路径完成缓存失效审阅，保留事实依据和未确定事项。"

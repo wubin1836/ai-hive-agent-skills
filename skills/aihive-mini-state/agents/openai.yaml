@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信小程序 · 从场景生成页面状态表"
+  short_description: "微信小程序，从场景生成页面状态表：交付页面状态表、接口字段假设、测试数据和两条异常演练"
+  default_prompt: "$aihive-mini-state 帮我设计小程序预约页，把未登录、无库存、重复提交都想清楚。"

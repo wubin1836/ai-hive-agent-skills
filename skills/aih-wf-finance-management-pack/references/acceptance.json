@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-finance-management-pack",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：利润增长而现金下降，月报需解释应收增加或支出时点",
+      "expect": [
+        "三类数字不可混用",
+        "不提供投资买卖建议"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "利润高就说现金充裕",
+      "expect": [
+        "检查回款和资本支出"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

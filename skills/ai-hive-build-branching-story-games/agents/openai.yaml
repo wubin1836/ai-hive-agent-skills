@@ -1,0 +1,4 @@
+interface:
+  display_name: "分支剧情互动游戏助手"
+  short_description: "当用户想把原创故事做成互动小说、文字冒险或分支剧情网页时使用。先定义剧情节点、选择条件、角色状态和结局，再控制分支规模并"
+  default_prompt: "请使用 $ai-hive-build-branching-story-games。把我的原创太空邮差故事做成15个节点、3种结局的离线文字冒险，能在手机存档继续。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "finance · AI-HIVE 版"
+  short_description: "财务数据口径｜现金与应计分开。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-finance 请用「finance」做财务数据口径，重点检查：现金与应计分开。"

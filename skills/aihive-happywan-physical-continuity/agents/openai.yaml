@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 物理连续性与动作排障｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-physical-continuity，倒水镜头出现杯外液体，明确杯口、倾斜方向和停止倒水时间。"

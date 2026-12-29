@@ -1,0 +1,4 @@
+interface:
+  display_name: "金山文档 · 多人填表封版前复核"
+  short_description: "金山文档，多人填表封版前复核：交付候选封版号、需确认的字段、可恢复来源和通知草案"
+  default_prompt: "$aihive-kdocs-freeze 大家同时填报价表，帮我找最后一分钟被覆盖的行。"

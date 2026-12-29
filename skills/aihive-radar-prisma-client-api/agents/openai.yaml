@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Prisma 查询结果契约"
+  short_description: "Prisma 查询结果契约：在筛选、投影、分页和关联加载间分配职责，给空集合样例，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-prisma-client-api 制作Prisma 查询结果契约。先检查对象关系与业务页面所需字段是否齐全。"

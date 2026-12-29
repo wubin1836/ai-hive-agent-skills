@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "网购退款到账核对与未回款清单：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "order_id",
+    "refund_id",
+    "amount",
+    "status"
+  ]
+}

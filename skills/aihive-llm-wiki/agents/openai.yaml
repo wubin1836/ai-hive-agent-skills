@@ -1,0 +1,4 @@
+interface:
+  display_name: "基于wiki的知识库系统 · AI-HIVE 版"
+  short_description: "协作百科索引｜避免同义页互相循环。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-llm-wiki 请用「基于wiki的知识库系统」做协作百科索引，重点检查：避免同义页互相循环。"

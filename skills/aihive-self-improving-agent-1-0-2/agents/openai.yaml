@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self Improving Agent 1.0.2 · AI-HIVE 版"
+  short_description: "会话经验校验｜区分快捷改法和长期规则。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-self-improving-agent-1-0-2 请用「Self Improving Agent 1.0.2」做会话经验校验，重点检查：区分快捷改法和长期规则。"

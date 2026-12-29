@@ -1,0 +1,4 @@
+interface:
+  display_name: "DeepSeek Harness 蜂巢插件验收"
+  short_description: "AI-HIVE · 提供能力与权限表、输入输出契约、模拟验收案例和真机待测清单。智能体与自动化"
+  default_prompt: "$aihive-deepseek-harness-plugin 先帮我验收 DeepSeek Harness 的蜂巢插件设计，不要安装。"

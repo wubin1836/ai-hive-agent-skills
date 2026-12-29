@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 双语字幕配对"
+  short_description: "处理双语字幕配对，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-caption-delivery-bilingual-align，根据我提供的两种语言字幕完成双语字幕配对，保留事实依据和未确定事项。"

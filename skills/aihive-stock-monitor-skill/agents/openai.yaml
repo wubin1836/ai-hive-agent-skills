@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stock Monitor · AI-HIVE 版"
+  short_description: "监控阈值回放｜触发需有实际时间。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-stock-monitor-skill 请用「Stock Monitor」做监控阈值回放，重点检查：触发需有实际时间。"

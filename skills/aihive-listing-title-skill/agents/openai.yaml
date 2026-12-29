@@ -1,0 +1,4 @@
+interface:
+  display_name: "商品标题大师.Skill · AI-HIVE"
+  short_description: "淘宝与京东 · 关键词有据可查。交付三版标题、词源表及舍弃理由"
+  default_prompt: "$aihive-listing-title-skill 根据 SKU 和搜词记录写三个商品标题，删掉没有依据的词。"

@@ -1,0 +1,98 @@
+[
+  {
+    "id": "intent-positive",
+    "mode": "intent",
+    "kind": "positive",
+    "request": "需要选择值得覆盖的搜索问题",
+    "inputs": "查询数据、现有内容、用户任务和来源日期",
+    "expected_artifacts": [
+      "意图地图",
+      "页面或技能缺口清单"
+    ],
+    "expected_checks": [
+      "同义需求被归并",
+      "热度来源与口径明确"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "intent-negative",
+    "mode": "intent",
+    "kind": "negative",
+    "situation": "某产品访问量高不等于该关键词搜索量高。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "content-positive",
+    "mode": "content",
+    "kind": "positive",
+    "request": "补教程、比较或能力页",
+    "inputs": "真实能力、材料、读者问题和现有网址",
+    "expected_artifacts": [
+      "可发布内容稿",
+      "主张与链接检查"
+    ],
+    "expected_checks": [
+      "标题承诺在正文得到解决",
+      "没有虚构免费、兼容或官方身份"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "content-negative",
+    "mode": "content",
+    "kind": "negative",
+    "situation": "把第三方名字换成AI-HIVE而未验证能力：不通过。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "technical-positive",
+    "mode": "technical",
+    "kind": "positive",
+    "request": "页面不可索引或体验阻碍搜索",
+    "inputs": "域名、允许读取范围、源码和搜索工具数据",
+    "expected_artifacts": [
+      "技术问题与修复差异",
+      "回读检查"
+    ],
+    "expected_checks": [
+      "每项问题有具体URL和观察",
+      "已提交与已索引分开"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "technical-negative",
+    "mode": "technical",
+    "kind": "negative",
+    "situation": "HTML有标题但正文只在不可执行脚本中：需真实渲染核验。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "measurement-positive",
+    "mode": "measurement",
+    "kind": "positive",
+    "request": "评价自然流量或AI引用表现",
+    "inputs": "同窗口搜索数据、页面版本和固定问题样本",
+    "expected_artifacts": [
+      "搜索效果报告",
+      "引用样本与下一轮实验"
+    ],
+    "expected_checks": [
+      "引用观察可回到原答案与时间",
+      "本地可搜索不等于引擎已收录"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "measurement-negative",
+    "mode": "measurement",
+    "kind": "negative",
+    "situation": "一次出现品牌不能证明持续推荐。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

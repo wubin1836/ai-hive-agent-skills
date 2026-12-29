@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Development · AI-HIVE 版"
+  short_description: "网站交互实现｜表单失败可重试。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-web 请用「Web Development」做网站交互实现，重点检查：表单失败可重试。"

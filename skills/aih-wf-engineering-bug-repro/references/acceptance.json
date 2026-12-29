@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-engineering-bug-repro",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：仅空数组失败而非全部请求，增加空输入对照锁定分支",
+      "expect": [
+        "不能只看堆栈就宣布修复",
+        "用户仅诊断时不改代码"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "无法复现却称已解决",
+      "expect": [
+        "报告环境差异和下一检查"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

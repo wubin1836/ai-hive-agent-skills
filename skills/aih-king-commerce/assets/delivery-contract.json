@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-commerce",
+  "modes": {
+    "selection": {
+      "title": "选品与商业约束",
+      "outputs": {
+        "artifact-1": "选品比较与证据",
+        "artifact-2": "小批验证方案"
+      },
+      "checks": {
+        "check-1": "利润口径包含可确认的履约和退货成本",
+        "check-2": "供应商声明没有被写成独立认证"
+      }
+    },
+    "content": {
+      "title": "商品详情与卖点",
+      "outputs": {
+        "artifact-1": "商品事实与主张表",
+        "artifact-2": "详情文案及素材包或简报"
+      },
+      "checks": {
+        "check-1": "价格、包装数量、功效和图片一致",
+        "check-2": "每项对外承诺有可回查资料"
+      }
+    },
+    "listing": {
+      "title": "上架前检查与版本",
+      "outputs": {
+        "artifact-1": "上架数据与差异预览",
+        "artifact-2": "检查报告或真实提交回执"
+      },
+      "checks": {
+        "check-1": "草稿、提交、审核、公开状态分别记录",
+        "check-2": "回读能对应到指定商品和版本"
+      }
+    },
+    "review": {
+      "title": "商品经营复盘",
+      "outputs": {
+        "artifact-1": "商品漏斗与成本复盘",
+        "artifact-2": "改进实验卡"
+      },
+      "checks": {
+        "check-1": "同口径对比并显示数据缺口",
+        "check-2": "未观测结果没有被填为增长率"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

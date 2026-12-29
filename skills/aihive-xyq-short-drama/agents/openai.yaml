@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧剧本创作助手 · AI-HIVE 版"
+  short_description: "短剧人物弧线｜冲突逐集推进。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-xyq-short-drama 请用「短剧剧本创作助手」做短剧人物弧线，重点检查：冲突逐集推进。"

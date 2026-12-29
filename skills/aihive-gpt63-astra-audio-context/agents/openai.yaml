@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 访谈原声与文字分歧"
+  short_description: "访谈原声与文字分歧：校对商业访谈里语气、条件和承诺是否被转述错"
+  default_prompt: "请用 $aihive-gpt63-astra-audio-context 校对商业访谈里语气、条件和承诺是否被转述错，先给可核对的方案。"

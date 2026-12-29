@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 音乐练习交接"
+  short_description: "处理音乐练习交接，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-music-stems-practice-handoff，根据我提供的实际产物与授权范围完成音乐练习交接，保留事实依据和未确定事项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI爆款视频工厂 Pro · AI-HIVE 版"
+  short_description: "授权出镜制作计划｜人像和录音分开授权。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-kun-video-promax-hjk 请用「AI爆款视频工厂 Pro」做授权出镜制作计划，重点检查：人像和录音分开授权。"

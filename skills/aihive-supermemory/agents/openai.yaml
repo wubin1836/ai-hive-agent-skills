@@ -1,0 +1,4 @@
+interface:
+  display_name: "Supermemory · AI-HIVE 版"
+  short_description: "持久记忆｜支持用户纠正记录。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-supermemory 请用「Supermemory」做持久记忆，重点检查：支持用户纠正记录。"

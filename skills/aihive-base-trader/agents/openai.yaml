@@ -1,0 +1,4 @@
+interface:
+  display_name: "Base Trader · AI-HIVE 版"
+  short_description: "资产操作记录｜区分待确认和已结算。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-base-trader 请用「Base Trader」做资产操作记录，重点检查：区分待确认和已结算。"

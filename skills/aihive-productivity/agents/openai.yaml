@@ -1,0 +1,4 @@
+interface:
+  display_name: "Productivity · AI-HIVE 版"
+  short_description: "任务优先级排序｜今日容量扣除会议。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-productivity 请用「Productivity」做任务优先级排序，重点检查：今日容量扣除会议。"

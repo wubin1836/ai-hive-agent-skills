@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-sales-followup",
+  "title": "销售跟进邮件",
+  "decision": "引用真实会谈事项与约定；未承诺的优惠和期限不擅自添加。",
+  "group": "sales",
+  "category": "销售客户成功",
+  "inputs": "获准客户资料、产品边界、交易阶段和沟通目标",
+  "workflow": "先核客户任务与事实；准备沟通草稿；明确承诺范围；记录下一步不自动外发",
+  "mode": "TEXT",
+  "dependencies": "CRM或通信连接需用户授权；不抓取私人联系方式",
+  "outputs": "客户沟通或方案草稿；需求与证据；承诺范围；需确认的下一步（不自动发送）",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：引用真实会谈事项与约定；未承诺的优惠和期限不擅自添加。",
+    "negative": "若无法证明“引用真实会谈事项与约定；未承诺的优惠和期限不擅自添加。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

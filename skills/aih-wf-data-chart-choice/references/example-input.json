@@ -1,0 +1,9 @@
+{
+  "request": "示例：月度收入趋势用折线，缺失月份断开并标缺数据",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

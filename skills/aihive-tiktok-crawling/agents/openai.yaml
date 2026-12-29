@@ -1,0 +1,4 @@
+interface:
+  display_name: "TikTok Crawling (yt-dlp) · AI-HIVE 版"
+  short_description: "短视频公开样本｜仅限授权内容。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-tiktok-crawling 请用「TikTok Crawling (yt-dlp)」做短视频公开样本，重点检查：仅限授权内容。"

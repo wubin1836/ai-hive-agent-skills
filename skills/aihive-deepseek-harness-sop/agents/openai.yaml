@@ -1,0 +1,4 @@
+interface:
+  display_name: "DeepSeek Harness 每周经营例会技能设计"
+  short_description: "AI-HIVE · 输出模拟周报、议题、待追问题及两周复盘测试；缺少上周数据时展示绝对值。智能体与自动化"
+  default_prompt: "$aihive-deepseek-harness-sop 把每周店铺例会整理成可交给 DeepSeek Harness 的技能，先用模拟数跑一遍。"

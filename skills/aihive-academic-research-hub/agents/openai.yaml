@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Research Hub · AI-HIVE 版"
+  short_description: "研究证据检索｜对照样本与研究范围。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-academic-research-hub 请用「Academic Research Hub」做研究证据检索，重点检查：对照样本与研究范围。"

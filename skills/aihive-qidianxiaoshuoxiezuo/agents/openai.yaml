@@ -1,0 +1,4 @@
+interface:
+  display_name: "起点长篇爽文写作助手 · AI-HIVE 版"
+  short_description: "起点长篇卷纲｜升级线与代价并写。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-qidianxiaoshuoxiezuo 请用「起点长篇爽文写作助手」做起点长篇卷纲，重点检查：升级线与代价并写。"

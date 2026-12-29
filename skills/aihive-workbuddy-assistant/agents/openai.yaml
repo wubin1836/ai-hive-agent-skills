@@ -1,0 +1,4 @@
+interface:
+  display_name: "WorkBuddySkill使用管理指南 · AI-HIVE 版"
+  short_description: "办公技能盘点｜核查本地与团队作用域。交付：候选选择表、淘汰原因与一条可操作的验收题"
+  default_prompt: "$aihive-workbuddy-assistant 请用「WorkBuddySkill使用管理指南」做办公技能盘点，重点检查：核查本地与团队作用域。"

@@ -1,0 +1,23 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "源包含SKILL.md、Python脚本和自动hook，目标只支持文本技能与手动shell。",
+    "result": {
+      "migrate": [
+        "SKILL.md",
+        "相对资源链接"
+      ],
+      "conditional": "Python脚本列为显式手动动作",
+      "unsupported": "自动hook",
+      "compatibility": "partial"
+    }
+  },
+  "negative": {
+    "request": "去掉所有不支持的配置但标成原功能完全保留。",
+    "result": {
+      "state": "inaccurate_port_claim",
+      "required": "公开差异与功能损失"
+    }
+  }
+}

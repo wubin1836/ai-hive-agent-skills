@@ -1,0 +1,21 @@
+{
+  "slug": "aih-messaging-service-trigger-conflicts",
+  "title": "消息触发冲突",
+  "input": "多个自动回复规则",
+  "critical_rule": "避免同一事件多次回复",
+  "fields": [
+    "事件",
+    "规则",
+    "优先级",
+    "抑制"
+  ],
+  "family": "messaging-service",
+  "dependency": "授权会话、真实政策；发送另需明确许可",
+  "substitution": "会话设计与草稿，不含跨平台消息收发运行时",
+  "products": [
+    "UB-D1274",
+    "UB-D1978"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

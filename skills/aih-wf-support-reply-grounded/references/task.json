@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-support-reply-grounded",
+  "title": "知识库驱动客服回复｜AI-HIVE",
+  "short_title": "知识库驱动客服回复",
+  "group": "support",
+  "category": "客户服务与售后",
+  "type": "TEXT",
+  "description": "在需要知识库驱动客服回复时使用。先确认问题和事实范围，形成可审核产物与证据。输入包括客户问题、批准政策、订单可见事实、语气要求；不自动发布或执行第三方写入。",
+  "outcome": "完成知识库驱动客服回复的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "客户问题、批准政策、订单可见事实、语气要求",
+  "dependencies": "批准知识库、去标识工单和真实服务权限；无自动退款、发信或订单修改能力",
+  "steps": [
+    "先确认问题和事实范围",
+    "引用适用条款给可执行下一步",
+    "无权限或缺证据时说明并转人工"
+  ],
+  "fields": [
+    "issue",
+    "facts",
+    "reply",
+    "basis",
+    "escalation"
+  ],
+  "field_schema": {
+    "issue": "问题",
+    "facts": "事实",
+    "reply": "回复",
+    "basis": "条款",
+    "escalation": "升级"
+  },
+  "checks": [
+    "不编订单状态或处理时限",
+    "客户资料不外泄"
+  ],
+  "negative": "未查物流就说正在派送→改已知状态和查询路径",
+  "example": "示例：只知已发货则不能保证今天到，回复保留承运方查询入口",
+  "source_line": 147,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

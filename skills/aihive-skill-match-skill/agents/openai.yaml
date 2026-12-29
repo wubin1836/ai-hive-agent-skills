@@ -1,0 +1,4 @@
+interface:
+  display_name: "技能发现专家.Skill · AI-HIVE"
+  short_description: "Find Skills · 缺口检索与替代。交付能力缺口表、候选理由和离线替代路径"
+  default_prompt: "$aihive-skill-match-skill 帮我找能离线完成这项事的技能，列出安装前还要确认什么。"

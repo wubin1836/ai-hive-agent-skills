@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Vercel 预览上线核对"
+  short_description: "Vercel 预览上线核对：分离预览验证、正式切流与回退三阶段，列责任人，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-deploy-to-vercel 制作Vercel 预览上线核对。先检查构建摘要、预览地址和验收路径是否齐全。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-testing-test-data",
+  "title": "可复现测试数据构造｜AI-HIVE",
+  "short_title": "可复现测试数据构造",
+  "group": "testing",
+  "category": "软件测试与质量",
+  "type": "TEXT",
+  "description": "在需要可复现测试数据构造时使用。生成合成而非复制真实个人资料，形成可审核产物与证据。输入包括schema、约束、测试目标、保留规则、种子策略；不自动发布或执行第三方写入。",
+  "outcome": "完成可复现测试数据构造的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "schema、约束、测试目标、保留规则、种子策略",
+  "dependencies": "测试环境、真实断言和运行器；外部接口默认mock，生产测试与负载测试另行授权",
+  "steps": [
+    "生成合成而非复制真实个人资料",
+    "显式覆盖空值唯一性关联约束",
+    "保存种子和预期统计便于回放"
+  ],
+  "fields": [
+    "dataset",
+    "seed",
+    "constraints",
+    "cases",
+    "expected"
+  ],
+  "field_schema": {
+    "dataset": "数据集",
+    "seed": "种子",
+    "constraints": "约束",
+    "cases": "覆盖",
+    "expected": "统计"
+  },
+  "checks": [
+    "合成标签明确",
+    "不用可联系真实人的资料"
+  ],
+  "negative": "从生产导出客户手机号做测试→改合成值或获准脱敏",
+  "example": "示例：10个客户20单含一位无订单，外键仍有效且统计可预测",
+  "source_line": 121,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,50 @@
+{
+  "relationship": "同类热门能力的细分任务；不是原技能全文复制，也不声称新技能已有这些下载量。",
+  "observed_on": "2026-11-20",
+  "sources": [
+    {
+      "platform": "skills.sh",
+      "key": "/supabase/agent-skills/supabase-postgres-best-practices",
+      "name": "supabase-postgres-best-practices",
+      "metric": "installs_all_time_display",
+      "value": "492.0K",
+      "url": "https://skills.sh/supabase/agent-skills/supabase-postgres-best-practices",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/supabase/agent-skills/supabase-postgres-best-practices",
+      "name": "supabase-postgres-best-practices",
+      "metric": "trending_display",
+      "value": "1.1K",
+      "url": "https://skills.sh/supabase/agent-skills/supabase-postgres-best-practices",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/prisma/skills/prisma-postgres",
+      "name": "prisma-postgres",
+      "metric": "installs_all_time_display",
+      "value": "428.9K",
+      "url": "https://skills.sh/prisma/skills/prisma-postgres",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/prisma/skills/prisma-postgres",
+      "name": "prisma-postgres",
+      "metric": "trending_display",
+      "value": "2.0K",
+      "url": "https://skills.sh/prisma/skills/prisma-postgres",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    }
+  ]
+}

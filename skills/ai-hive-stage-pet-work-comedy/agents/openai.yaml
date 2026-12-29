@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI宠物打工短剧助手"
+  short_description: "用于把原创宠物打工设定制作成能执行的职业动作分镜包。针对咖啡店、维修铺等用户指定岗位，拆解宠物可表现的动作、道具接触和喜"
+  default_prompt: "请使用 $ai-hive-stage-pet-work-comedy。把我的原创柯基设定成咖啡店店员，先验证端杯动作，再做一段二十秒的打工喜剧。"

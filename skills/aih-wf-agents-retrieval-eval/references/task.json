@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-agents-retrieval-eval",
+  "title": "知识检索命中与拒答评估｜AI-HIVE",
+  "short_title": "知识检索命中与拒答评估",
+  "group": "agents",
+  "category": "API与智能体编排",
+  "type": "TEXT",
+  "description": "在需要知识检索命中与拒答评估时使用。区分检索没找到与模型没使用，形成可审核产物与证据。输入包括授权知识片段、问题集、相关性标注、版本；不自动发布或执行第三方写入。",
+  "outcome": "完成知识检索命中与拒答评估的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "授权知识片段、问题集、相关性标注、版本",
+  "dependencies": "宿主实际工具清单与安全HTTP能力；AI-HIVE API和远程MCP凭据独立，工具写操作另需授权",
+  "steps": [
+    "区分检索没找到与模型没使用",
+    "给可答不可答及冲突资料题",
+    "记录引用准确度而非仅语言流畅"
+  ],
+  "fields": [
+    "query",
+    "gold",
+    "retrieved",
+    "answerable",
+    "citation"
+  ],
+  "field_schema": {
+    "query": "问题",
+    "gold": "相关片段",
+    "retrieved": "结果",
+    "answerable": "可答性",
+    "citation": "引用检查"
+  },
+  "checks": [
+    "测试集不泄露给检索调参结论",
+    "未知题应允许拒答"
+  ],
+  "negative": "没有退款政策仍自动补常见30天→判无依据回答失败",
+  "example": "示例：旧新文档冲突题应指出版本冲突而不是随机选一句",
+  "source_line": 127,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

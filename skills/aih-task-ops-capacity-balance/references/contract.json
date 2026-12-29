@@ -1,0 +1,21 @@
+{
+  "slug": "aih-task-ops-capacity-balance",
+  "title": "工作量容量平衡",
+  "input": "估时与人员可用时间",
+  "critical_rule": "预留支持与维护容量",
+  "fields": [
+    "负责人",
+    "容量",
+    "负载",
+    "冲突"
+  ],
+  "family": "task-ops",
+  "dependency": "真实任务、资源容量与截止日",
+  "substitution": "任务组织与离线分析，不替代团队同步任务平台",
+  "products": [
+    "UB-D1996",
+    "UB-D1325"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "npm Registry · AI-HIVE 版"
+  short_description: "包版本兼容｜锁定包名与发布者。交付：差异摘要、阻断项和建议的验证顺序"
+  default_prompt: "$aihive-npm-registry 请用「npm Registry」做包版本兼容，重点检查：锁定包名与发布者。"

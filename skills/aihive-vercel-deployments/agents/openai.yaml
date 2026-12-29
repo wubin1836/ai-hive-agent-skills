@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vercel · AI-HIVE 版"
+  short_description: "预览部署与生产差异｜预览域与正式域核对。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-vercel-deployments 请用「Vercel」做预览部署与生产差异，重点检查：预览域与正式域核对。"

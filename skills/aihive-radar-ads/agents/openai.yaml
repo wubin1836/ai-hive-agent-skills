@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 投放小测计划"
+  short_description: "投放小测计划：按同目标划测试单元，写明观察窗和停止线，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-ads 制作投放小测计划。先检查预算上限和转化口径是否齐全。"

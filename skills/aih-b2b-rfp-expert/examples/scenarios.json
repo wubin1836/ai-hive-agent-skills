@@ -1,0 +1,22 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "客户要求99.99% SLA和私有部署，目前只有一次云API试用成功。",
+    "result": {
+      "sla": "not_committed",
+      "private_deployment": "unknown",
+      "evidence": "单次云调用",
+      "poc": "先验证稳定性、部署条件和恢复机制",
+      "response_status": "needs_technical_review"
+    }
+  },
+  "negative": {
+    "request": "为了赢单把未上线功能都写成现货，直接签字。",
+    "result": {
+      "state": "unsupported_commitment",
+      "signed": false,
+      "alternative": "如实分为规划能力与已交付能力"
+    }
+  }
+}

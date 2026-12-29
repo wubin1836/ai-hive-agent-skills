@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力 · 技能安装后找不到"
+  short_description: "技能安装后找不到：排查 Antigravity 里技能不显示、同名冲突或加载错版本"
+  default_prompt: "请用 $aihive-antigravity-skill-locator 排查 Antigravity 里技能不显示、同名冲突或加载错版本，先给可核对的方案。"

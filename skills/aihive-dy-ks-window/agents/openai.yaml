@@ -1,0 +1,4 @@
+interface:
+  display_name: "抖音与快手 · 同龄视频对照"
+  short_description: "抖音与快手，同龄视频对照：交付同龄样本表、站内倍数和建议复拍变量，不直接混加平台人数"
+  default_prompt: "$aihive-dy-ks-window 同一商品在抖音和快手的播放差很多，怎么公平比较？"

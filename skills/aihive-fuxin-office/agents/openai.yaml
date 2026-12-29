@@ -1,0 +1,4 @@
+interface:
+  display_name: "福昕Office 助手 · AI-HIVE 版"
+  short_description: "办公文件批注互转｜公式转静态值提示。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-fuxin-office 请用「福昕Office 助手」做办公文件批注互转，重点检查：公式转静态值提示。"

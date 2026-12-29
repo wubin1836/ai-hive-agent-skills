@@ -1,0 +1,4 @@
+interface:
+  display_name: "Insta Cog · AI-HIVE 版"
+  short_description: "图文内容创意｜画面与帖文诉求一致。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-insta-cog 请用「Insta Cog」做图文内容创意，重点检查：画面与帖文诉求一致。"

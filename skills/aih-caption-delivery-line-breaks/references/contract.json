@@ -1,0 +1,21 @@
+{
+  "slug": "aih-caption-delivery-line-breaks",
+  "title": "字幕断行优化",
+  "input": "字幕与屏幕范围",
+  "critical_rule": "专名数字单位尽量不拆行",
+  "fields": [
+    "段号",
+    "原文",
+    "断行"
+  ],
+  "family": "caption-delivery",
+  "dependency": "SRT/VTT、视频时长；逐字回听需播放工具",
+  "substitution": "字幕编辑与质检，不含自动转写、翻译API或视频托管",
+  "products": [
+    "UB-D1264",
+    "UB-D1335",
+    "UB-D1297"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

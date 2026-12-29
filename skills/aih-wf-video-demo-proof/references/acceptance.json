@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-video-demo-proof",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：演示磁吸支架需注明手机重量与平面材质→脚本包含条件展示镜头",
+      "expect": [
+        "结果不得超出实际试验条件",
+        "失败也保留记录"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "没有测试就写比竞品快十倍",
+      "expect": [
+        "改为待测试假设"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

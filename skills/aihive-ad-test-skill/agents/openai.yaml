@@ -1,0 +1,4 @@
+interface:
+  display_name: "投放优化师.Skill · AI-HIVE"
+  short_description: "创意测试 · 点击和成交分开看。交付漏斗对照、判断限制和下轮测试卡"
+  default_prompt: "$aihive-ad-test-skill 比较两版广告，帮我判断该保留哪个开头。"

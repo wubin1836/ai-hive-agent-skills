@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说去AI味 · AI-HIVE 版"
+  short_description: "小说对白润色｜不承诺审核通过。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-novel-deai-tomato-pass 请用「小说去AI味」做小说对白润色，重点检查：不承诺审核通过。"

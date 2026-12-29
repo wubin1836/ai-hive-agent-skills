@@ -1,0 +1,4 @@
+interface:
+  display_name: "Moltbot Best Practices · AI-HIVE 版"
+  short_description: "代理运行规范｜约定与当前版本对照。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-moltbot-best-practices 请用「Moltbot Best Practices」做代理运行规范，重点检查：约定与当前版本对照。"

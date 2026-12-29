@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skills of A-share market data released by ft.tech. · AI-HIVE 版｜行情范围查询"
+  short_description: "行情范围查询｜行情和融资数据分开。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-ftai-market-data 请用「Skills of A-share market data released by ft.tech.」做行情范围查询，重点检查：行情和融资数据分开。"

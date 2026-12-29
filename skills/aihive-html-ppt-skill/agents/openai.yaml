@@ -1,0 +1,4 @@
+interface:
+  display_name: "html-ppt-skill · AI-HIVE 版"
+  short_description: "网页幻灯片｜键盘翻页与打印测试。交付：逐页可制作文案、视觉安排、演讲提示及页序"
+  default_prompt: "$aihive-html-ppt-skill 请用「html-ppt-skill」做网页幻灯片，重点检查：键盘翻页与打印测试。"

@@ -1,0 +1,2 @@
+record_id,order_line_id,confirmed_due_date,open_qty,tracking_state,source_ref
+B30_DEMO_001,PO_DEMO_001-01,2026-09-20,12,部分到货,demo/采购订单.xlsx#订单!2

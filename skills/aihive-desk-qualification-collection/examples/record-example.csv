@@ -1,0 +1,2 @@
+record_id,certificate_code,entity_code,valid_until,document_state,source_ref
+B37_DEMO_001,CERT_DEMO_001,ENTITY_DEMO_001,2026-12-31,正式证书,demo/示例证书.pdf#page=1

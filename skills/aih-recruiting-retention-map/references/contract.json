@@ -1,0 +1,20 @@
+{
+  "slug": "aih-recruiting-retention-map",
+  "title": "招聘记录保留表",
+  "input": "现行内部制度",
+  "critical_rule": "缺少依据不自行设置永久保留",
+  "fields": [
+    "数据类",
+    "目的",
+    "期限依据"
+  ],
+  "family": "recruiting",
+  "dependency": "去标识履历、岗位量规；排期执行另需授权日历",
+  "substitution": "招聘流程材料，不含自动聘用决定、人脸或人格推断",
+  "products": [
+    "UB-D5322",
+    "UB-D2459"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI单词用法助手"
+  short_description: "提供单词或易混词、出现的原句、目标语境和学习水平，帮助你得到语境中的词义、常见搭配、易混词差异、原创例句及替换后语气变化。"
+  default_prompt: "请使用 $ai-hive-word-usage，根据我提供的材料完成任务，先说明缺少的必要条件。"

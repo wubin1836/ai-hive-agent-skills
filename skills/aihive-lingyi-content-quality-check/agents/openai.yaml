@@ -1,0 +1,4 @@
+interface:
+  display_name: "爆款内容预检 · AI-HIVE 版"
+  short_description: "内容发布预检｜对照公开渠道规范。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-lingyi-content-quality-check 请用「爆款内容预检」做内容发布预检，重点检查：对照公开渠道规范。"

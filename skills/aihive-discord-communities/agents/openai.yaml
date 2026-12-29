@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discord · AI-HIVE 版｜群组消息归档"
+  short_description: "群组消息归档｜核对频道可读成员。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-discord-communities 请用「Discord」做群组消息归档，重点检查：核对频道可读成员。"

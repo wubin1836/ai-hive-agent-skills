@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 45 秒一条讲完"
+  short_description: "45 秒一条讲完：把产品故事拆成一次生成可理解的 45 秒连续叙事"
+  default_prompt: "请用 $aihive-kling45-story-45 把产品故事拆成一次生成可理解的 45 秒连续叙事，先给可核对的方案。"

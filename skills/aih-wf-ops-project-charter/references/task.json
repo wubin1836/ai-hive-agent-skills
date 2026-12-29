@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-ops-project-charter",
+  "title": "项目目标与范围章程｜AI-HIVE",
+  "short_title": "项目目标与范围章程",
+  "group": "operations",
+  "category": "项目与流程管理",
+  "type": "TEXT",
+  "description": "在需要项目目标与范围章程时使用。把愿景转成可观察结果，形成可审核产物与证据。输入包括业务问题、负责人、预算边界、期限、非目标；不自动发布或执行第三方写入。",
+  "outcome": "完成项目目标与范围章程的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "业务问题、负责人、预算边界、期限、非目标",
+  "dependencies": "项目真实计划、负责人确认和协作工具实际权限；本包不自动分派、发信或修改日程",
+  "steps": [
+    "把愿景转成可观察结果",
+    "列必须交付与明确不做",
+    "将关键假设变成需确认项不偷补决定"
+  ],
+  "fields": [
+    "goal",
+    "scope",
+    "non_goal",
+    "assumption",
+    "sponsor"
+  ],
+  "field_schema": {
+    "goal": "目标",
+    "scope": "范围",
+    "non_goal": "非目标",
+    "assumption": "假设",
+    "sponsor": "负责人"
+  },
+  "checks": [
+    "目标可验收",
+    "资源未知标待确认"
+  ],
+  "negative": "只有提升体验就写全公司系统重建→收敛具体任务",
+  "example": "示例：目标是减少报表人工步骤，不代表获准重构所有业务系统",
+  "source_line": 168,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

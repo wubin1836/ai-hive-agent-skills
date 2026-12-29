@@ -1,0 +1,20 @@
+{
+  "slug": "aih-hot-mobile-image-picker",
+  "title": "相册选择流程",
+  "decision": "只读取用户选中素材；取消不报故障，多张选择顺序可核对。",
+  "group": "mobile",
+  "category": "移动端任务设计",
+  "inputs": "目标OS、页面流程、设备尺寸、权限清单",
+  "workflow": "绘制状态转换；适配触控与系统行为；模拟中断；核对设备或模拟器结果",
+  "mode": "TEXT",
+  "dependencies": "对应移动开发环境与模拟器，不提供应用商店账号",
+  "outputs": "页面状态转换；权限与中断处理；设备验收矩阵；已跑设备与未测设备列表",
+  "version": "1.0.0",
+  "acceptance": {
+    "positive": "使用真实获准输入，产物逐项满足：只读取用户选中素材；取消不报故障，多张选择顺序可核对。",
+    "negative": "若无法证明“只读取用户选中素材；取消不报故障，多张选择顺序可核对。”，记录不通过或未知，不补造证据。",
+    "missing_input": "原始资料缺失时列出影响该判断的具体输入；不将下面示例空事实当真实资料。"
+  },
+  "execution_verified": false,
+  "market_relation": "original_task_extension_of_observed_popular_capability_not_one_to_one_copy"
+}

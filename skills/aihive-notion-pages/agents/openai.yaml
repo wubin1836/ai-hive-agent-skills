@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion · AI-HIVE 版｜数据库关系复查"
+  short_description: "数据库关系复查｜关系字段目标库确认。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-notion-pages 请用「Notion」做数据库关系复查，重点检查：关系字段目标库确认。"

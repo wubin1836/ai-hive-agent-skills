@@ -1,0 +1,4 @@
+interface:
+  display_name: "get-to-know-you · AI-HIVE 版"
+  short_description: "偏好访谈建档｜偏好允许撤回。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-get-to-know-you 请用「get-to-know-you」做偏好访谈建档，重点检查：偏好允许撤回。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 文章结构备选稿"
+  short_description: "文章结构备选稿：对照先结论与先故事两种顺序，解释各自适用读者，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-writing-shape 制作文章结构备选稿。先检查论点与例证是否齐全。"

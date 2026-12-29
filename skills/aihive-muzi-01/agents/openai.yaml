@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI漫剧分镜解析 · AI-HIVE 版"
+  short_description: "漫剧拆镜｜核对场景轴线。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-muzi-01 请用「AI漫剧分镜解析」做漫剧拆镜，重点检查：核对场景轴线。"

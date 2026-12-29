@@ -1,0 +1,4 @@
+interface:
+  display_name: "武汉大学周边美食（有图版）skill · AI-HIVE 版"
+  short_description: "校园周边餐馆｜当前营业时间需核查。交付：带时间戳的地点信息、路线或时段建议及出发前核查项"
+  default_prompt: "$aihive-wuhandaxuemeishi 请用「武汉大学周边美食（有图版）skill」做校园周边餐馆，重点检查：当前营业时间需核查。"

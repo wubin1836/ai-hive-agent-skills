@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Neon 弹性连接复盘"
+  short_description: "Neon 弹性连接复盘：分开冷启动、建立连接和查询耗时，比较后续请求，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-neon 制作Neon 弹性连接复盘。先检查空闲时段和首请求耗时是否齐全。"

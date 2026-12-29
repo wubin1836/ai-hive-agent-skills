@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "社保增减员资料表整理：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "employee_id",
+    "change_type",
+    "effective_month",
+    "material_state",
+    "source_ref"
+  ]
+}

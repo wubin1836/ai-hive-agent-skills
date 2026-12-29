@@ -1,0 +1,4 @@
+interface:
+  display_name: "小红书笔记 · 评论区反推下一篇选题"
+  short_description: "小红书笔记，评论区反推下一篇选题：交付问题优先级、答疑封面和逐页实拍单"
+  default_prompt: "$aihive-xhs-question-map 把评论整理成用户买前最想知道的问题，帮我出下一篇图文。"

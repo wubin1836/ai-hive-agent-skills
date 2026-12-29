@@ -1,0 +1,20 @@
+{
+  "slug": "aih-classroom-lesson-opening",
+  "title": "课堂导入设计",
+  "input": "教学主题与先修知识",
+  "critical_rule": "活动必须服务本课目标",
+  "fields": [
+    "情境",
+    "问题",
+    "目标"
+  ],
+  "family": "classroom",
+  "dependency": "课程目标、阶段、教师确认观察",
+  "substitution": "教学材料与评价设计，不包含学校账号和成绩系统",
+  "products": [
+    "UB-D5317",
+    "UB-D1407"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

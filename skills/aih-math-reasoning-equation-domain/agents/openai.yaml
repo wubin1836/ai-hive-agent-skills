@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 方程定义域检查"
+  short_description: "处理方程定义域检查，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-math-reasoning-equation-domain，根据我提供的方程与参数完成方程定义域检查，保留事实依据和未确定事项。"

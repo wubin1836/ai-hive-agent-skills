@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信小程序AI开发模式校验Skills · AI-HIVE 版"
+  short_description: "小程序开发约定核查｜区分主包与分包。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-wxa-skills-validate 请用「微信小程序AI开发模式校验Skills」做小程序开发约定核查，重点检查：区分主包与分包。"

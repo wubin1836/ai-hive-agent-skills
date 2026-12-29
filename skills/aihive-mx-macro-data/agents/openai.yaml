@@ -1,0 +1,4 @@
+interface:
+  display_name: "Global Macro Database Assistant · AI-HIVE 版"
+  short_description: "宏观数据发布日期｜初值修订值分列。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-mx-macro-data 请用「Global Macro Database Assistant」做宏观数据发布日期，重点检查：初值修订值分列。"

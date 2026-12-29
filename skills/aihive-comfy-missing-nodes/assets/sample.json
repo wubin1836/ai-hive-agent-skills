@@ -1,0 +1,21 @@
+{
+  "registered": [
+    "LoadImage"
+  ],
+  "graph": {
+    "nodes": [
+      {
+        "id": 1,
+        "type": "LoadImage"
+      },
+      {
+        "id": 3,
+        "type": "DemoMask"
+      },
+      {
+        "id": 5,
+        "type": "DemoMask"
+      }
+    ]
+  }
+}

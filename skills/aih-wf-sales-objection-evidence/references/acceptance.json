@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-sales-objection-evidence",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：担心迁移成本可做小样迁移，不能口头承诺零成本",
+      "expect": [
+        "不诋毁竞品或伪造客户名单",
+        "无证据可承认未知"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "客户要合规证书却用口头保证替代",
+      "expect": [
+        "提供真实证书或说明没有"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "LinkedIn · AI-HIVE 版｜职业主页内容改写"
+  short_description: "职业主页内容改写｜个人经历不凭空添加。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-linkedin-api 请用「LinkedIn」做职业主页内容改写，重点检查：个人经历不凭空添加。"

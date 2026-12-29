@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 新用户激活路线"
+  short_description: "新用户激活路线：删除不影响首次成功的必填步骤，给权限拒绝后的替代路线，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-onboarding 制作新用户激活路线。先检查首次任务和当前引导是否齐全。"

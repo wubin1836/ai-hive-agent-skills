@@ -1,0 +1,22 @@
+{
+  "slug": "aih-no-code-form-record-map",
+  "title": "表单到记录映射",
+  "input": "表单与数据表",
+  "critical_rule": "隐藏字段不能作为可信权限依据",
+  "fields": [
+    "字段",
+    "来源",
+    "验证",
+    "存储"
+  ],
+  "family": "no-code",
+  "dependency": "业务数据和角色；实际构建需选定运行环境",
+  "substitution": "应用设计与可用环境内实现，不提供平台运行时",
+  "products": [
+    "UB-D2105",
+    "UB-D1676",
+    "UB-D1668"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

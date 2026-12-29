@@ -1,0 +1,4 @@
+interface:
+  display_name: "Larry · AI-HIVE 版"
+  short_description: "轮播内容选题与逐页钩子｜每张轮播只兑现一个承诺。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-larry 请用「Larry」做轮播内容选题与逐页钩子，重点检查：每张轮播只兑现一个承诺。"

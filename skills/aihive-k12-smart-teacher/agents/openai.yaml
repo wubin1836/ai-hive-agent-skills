@@ -1,0 +1,4 @@
+interface:
+  display_name: "K12智能老师 · AI-HIVE 版"
+  short_description: "分学段作业错因反馈｜按第一处错步出同型题。交付：分层提示、练习、判断依据和下次复习点"
+  default_prompt: "$aihive-k12-smart-teacher 请用「K12智能老师」做分学段作业错因反馈，重点检查：按第一处错步出同型题。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "思维导图生成skill · AI-HIVE 版"
+  short_description: "知识层级导图｜一条分支只用一个维度。交付：可编辑图示描述、节点或尺寸表与校对项"
+  default_prompt: "$aihive-mindmap-generator-plus 请用「思维导图生成skill」做知识层级导图，重点检查：一条分支只用一个维度。"

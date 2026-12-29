@@ -1,0 +1,21 @@
+{
+  "slug": "aih-support-knowledge-question-merge",
+  "title": "FAQ问法归并",
+  "input": "多种用户问句",
+  "critical_rule": "同词不同意图不能合并",
+  "fields": [
+    "问法",
+    "标准问",
+    "意图"
+  ],
+  "family": "support-knowledge",
+  "dependency": "真实版本化文档、问题及权限",
+  "substitution": "知识整理与评测，不内置托管客服机器人",
+  "products": [
+    "UB-D1313",
+    "UB-D3326",
+    "UB-D3945"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

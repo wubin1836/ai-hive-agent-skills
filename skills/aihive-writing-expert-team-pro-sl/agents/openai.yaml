@@ -1,0 +1,4 @@
+interface:
+  display_name: "写作全流程助手（AI 编辑部） · AI-HIVE 版"
+  short_description: "编辑部协作稿｜分清编辑建议与事实。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-writing-expert-team-pro-sl 请用「写作全流程助手（AI 编辑部）」做编辑部协作稿，重点检查：分清编辑建议与事实。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO (Site Audit + Content Writer + Competitor Analysis) · AI-HIVE 版"
+  short_description: "站内搜索内容优化｜搜索意图对应落地页。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-seo 请用「SEO (Site Audit + Content Writer + Competitor Analysis)」做站内搜索内容优化，重点检查：搜索意图对应落地页。"

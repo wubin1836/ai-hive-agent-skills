@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-docs-handoff-package",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：有代码无数据库迁移证据→标部署未验并列迁移依赖",
+      "expect": [
+        "交接包不包含Token",
+        "未测试不标可生产用"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "发一堆文件无版本说明",
+      "expect": [
+        "补唯一版本与启动验证"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

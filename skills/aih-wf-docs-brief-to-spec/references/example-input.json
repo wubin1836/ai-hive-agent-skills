@@ -1,0 +1,9 @@
+{
+  "request": "示例：导出报表要求保留筛选条件，验收用筛选后的具体行数",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

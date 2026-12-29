@@ -1,0 +1,4 @@
+interface:
+  display_name: "Imsg · AI-HIVE 版"
+  short_description: "本机信息草稿｜接收人和群组分开。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-imsg 请用「Imsg」做本机信息草稿，重点检查：接收人和群组分开。"

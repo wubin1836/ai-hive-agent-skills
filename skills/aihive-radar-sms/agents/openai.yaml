@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 订阅短信通知稿"
+  short_description: "订阅短信通知稿：保留发送方、关键变化、有效期与退出方式，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-sms 制作订阅短信通知稿。先检查用户订阅范围、事件和字数是否齐全。"

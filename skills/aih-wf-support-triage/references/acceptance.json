@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-support-triage",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：重复扣款即使文字平静也需账务核验而非通用FAQ",
+      "expect": [
+        "不基于个人身份区别服务",
+        "分类置信不足可人工"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "客户不生气就把资金扣错标低优先",
+      "expect": [
+        "按影响升级"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

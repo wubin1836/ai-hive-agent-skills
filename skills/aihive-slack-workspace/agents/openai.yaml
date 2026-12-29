@@ -1,0 +1,4 @@
+interface:
+  display_name: "Slack · AI-HIVE 版｜频道文件与回复"
+  short_description: "频道文件与回复｜区分私聊与公共频道。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-slack-workspace 请用「Slack」做频道文件与回复，重点检查：区分私聊与公共频道。"

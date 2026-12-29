@@ -1,0 +1,4 @@
+interface:
+  display_name: "提示词生成大师 · AI-HIVE 版"
+  short_description: "图像与视频提示词拆分｜图像描述与运动指令分开。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-image-prompt-skill 请用「提示词生成大师」做图像与视频提示词拆分，重点检查：图像描述与运动指令分开。"

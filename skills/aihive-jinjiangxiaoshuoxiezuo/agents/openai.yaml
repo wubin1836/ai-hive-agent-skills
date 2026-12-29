@@ -1,0 +1,4 @@
+interface:
+  display_name: "晋江小说写作助手 · AI-HIVE 版"
+  short_description: "晋江人物关系｜关系变化需有前因。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-jinjiangxiaoshuoxiezuo 请用「晋江小说写作助手」做晋江人物关系，重点检查：关系变化需有前因。"

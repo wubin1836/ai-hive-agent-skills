@@ -1,0 +1,4 @@
+interface:
+  display_name: "智能公文写作助手 · AI-HIVE 版"
+  short_description: "正式行文检查｜责任主体和期限成对。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-govwriter-skill 请用「智能公文写作助手」做正式行文检查，重点检查：责任主体和期限成对。"

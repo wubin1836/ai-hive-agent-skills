@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信开发者工具 Skills · AI-HIVE 版"
+  short_description: "开发者工具预览｜模拟器与真机分开。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-wechatide-skill 请用「微信开发者工具 Skills」做开发者工具预览，重点检查：模拟器与真机分开。"

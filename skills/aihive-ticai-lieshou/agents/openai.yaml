@@ -1,0 +1,4 @@
+interface:
+  display_name: "股票题材猎手 Stock Catalyst Hunter · AI-HIVE 版"
+  short_description: "板块事件时间线｜催化事件标首发日。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-ticai-lieshou 请用「股票题材猎手 Stock Catalyst Hunter」做板块事件时间线，重点检查：催化事件标首发日。"

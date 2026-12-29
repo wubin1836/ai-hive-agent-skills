@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 品牌实体一致性"
+  short_description: "处理品牌实体一致性，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-geo-evidence-entity-consistency，根据我提供的官网与公开档案完成品牌实体一致性，保留事实依据和未确定事项。"

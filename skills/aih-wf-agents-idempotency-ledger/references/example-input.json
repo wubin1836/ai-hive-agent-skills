@@ -1,0 +1,9 @@
+{
+  "request": "示例：生成任务断线保留taskId，轮询旧任务而非重复扣费生成",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

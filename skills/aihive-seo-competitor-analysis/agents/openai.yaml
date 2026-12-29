@@ -1,0 +1,4 @@
+interface:
+  display_name: "SEO Intelligence & Competitor Analysis Pro · AI-HIVE 版"
+  short_description: "竞品搜索可见性｜品牌词和泛词分开。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-seo-competitor-analysis 请用「SEO Intelligence & Competitor Analysis Pro」做竞品搜索可见性，重点检查：品牌词和泛词分开。"

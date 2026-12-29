@@ -1,0 +1,4 @@
+interface:
+  display_name: "提示词炼金术 · AI-HIVE 版"
+  short_description: "提示词调优｜一次只改一个变量。交付：可复用指令、触发边界、三个样例的预期行为"
+  default_prompt: "$aihive-prompt-alchemist 请用「提示词炼金术」做提示词调优，重点检查：一次只改一个变量。"

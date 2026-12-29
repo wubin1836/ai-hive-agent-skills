@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文配图生成 · AI-HIVE 版"
+  short_description: "论文方法流程图｜变量沿用论文符号。交付：可编辑图示描述、节点或尺寸表与校对项"
+  default_prompt: "$aihive-academic-figures 请用「论文配图生成」做论文方法流程图，重点检查：变量沿用论文符号。"

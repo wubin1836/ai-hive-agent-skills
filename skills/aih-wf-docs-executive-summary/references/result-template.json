@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-docs-executive-summary",
+  "status": "draft",
+  "records": [
+    {
+      "decision": null,
+      "finding": null,
+      "number": null,
+      "risk": null,
+      "question": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

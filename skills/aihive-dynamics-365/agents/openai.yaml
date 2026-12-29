@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dynamics 365 · AI-HIVE 版"
+  short_description: "客户机会跟进｜商机按企业去重。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-dynamics-365 请用「Dynamics 365」做客户机会跟进，重点检查：商机按企业去重。"

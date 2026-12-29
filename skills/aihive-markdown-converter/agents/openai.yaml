@@ -1,0 +1,4 @@
+interface:
+  display_name: "Markdown Converter · AI-HIVE 版"
+  short_description: "文档转Markdown保留层级｜表格中的竖线需转义。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-markdown-converter 请用「Markdown Converter」做文档转Markdown保留层级，重点检查：表格中的竖线需转义。"

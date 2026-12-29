@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Workers 运行预算表"
+  short_description: "Workers 运行预算表：拆分计算、外部等待与缓存收益，给出降级分支，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-workers-best-practices 制作Workers 运行预算表。先检查请求路径和已有耗时记录是否齐全。"

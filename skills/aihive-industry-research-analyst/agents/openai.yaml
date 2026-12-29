@@ -1,0 +1,4 @@
+interface:
+  display_name: "Industry Research Analyst 行业研究分析师 · AI-HIVE 版"
+  short_description: "行业研究｜上下游口径一致。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-industry-research-analyst 请用「Industry Research Analyst 行业研究分析师」做行业研究，重点检查：上下游口径一致。"

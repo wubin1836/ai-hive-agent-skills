@@ -1,0 +1,22 @@
+{
+  "slug": "aih-outreach-contact-frequency",
+  "title": "触达频率审计",
+  "input": "实际接触记录",
+  "critical_rule": "累计频率按联系人归并",
+  "fields": [
+    "联系人",
+    "渠道",
+    "频次",
+    "建议"
+  ],
+  "family": "outreach",
+  "dependency": "有权联系的对象、抑制记录及产品事实",
+  "substitution": "业务沟通草稿，不含冷邮件群发或轮换账号服务",
+  "products": [
+    "UB-D1289",
+    "UB-D1329",
+    "UB-D2317"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "超级智能体管家.Skill · AI-HIVE"
+  short_description: "任务拆分 · 把权限留在正确一步。交付流程图文本、交接样例和权限表"
+  default_prompt: "$aihive-agent-router-skill 帮我设计一个能查资料、写草稿、等我批准再发送的智能体流程。"

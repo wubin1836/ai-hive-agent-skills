@@ -1,0 +1,4 @@
+interface:
+  display_name: "ComfyUI 工作流对外分享前脱敏"
+  short_description: "AI-HIVE · 交付可分享文件白名单、依赖表、阻塞项和接收者验收步骤；不代发。图像工作流"
+  default_prompt: "$aihive-comfy-share-clean 想把 ComfyUI 工作流给客户复用，先查隐私和离线依赖。"

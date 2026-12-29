@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · ADK智能体模块蓝图"
+  short_description: "ADK智能体模块蓝图：拆模型决策、工具执行与会话持久化，标失败返回，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-google-agents-cli-adk-code 制作ADK智能体模块蓝图。先检查工具契约和状态字段是否齐全。"

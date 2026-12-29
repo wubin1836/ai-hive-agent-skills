@@ -1,0 +1,22 @@
+{
+  "slug": "aih-music-stems-practice-speed",
+  "title": "练习速度版本",
+  "input": "授权录音与速度目标",
+  "critical_rule": "变速是否保调需明确",
+  "fields": [
+    "原速",
+    "目标速",
+    "保调",
+    "文件"
+  ],
+  "family": "music-stems",
+  "dependency": "有权处理素材；分离需专用模型或服务",
+  "substitution": "练习编排与验收，不含分轨/调性识别模型",
+  "products": [
+    "UB-D1479",
+    "UB-D2085",
+    "UB-D1962"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

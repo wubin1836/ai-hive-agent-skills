@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧本 · AI-HIVE 版"
+  short_description: "剧本场次提炼｜冲突推动角色选择。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-scriptwrite 请用「剧本」做剧本场次提炼，重点检查：冲突推动角色选择。"

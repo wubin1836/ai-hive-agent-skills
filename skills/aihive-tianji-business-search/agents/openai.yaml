@@ -1,0 +1,4 @@
+interface:
+  display_name: "天机商查 · AI-HIVE 版"
+  short_description: "企业公开信息核实｜企业同名查登记标识。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-tianji-business-search 请用「天机商查」做企业公开信息核实，重点检查：企业同名查登记标识。"

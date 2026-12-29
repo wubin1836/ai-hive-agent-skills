@@ -1,0 +1,4 @@
+interface:
+  display_name: "voyager-travel-agent · AI-HIVE 版"
+  short_description: "航旅计划｜联程衔接留时间。交付：可比报价表、关键时间和待确认的附加费"
+  default_prompt: "$aihive-voyager-travel-agent 请用「voyager-travel-agent」做航旅计划，重点检查：联程衔接留时间。"

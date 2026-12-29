@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE 视频生成超时防重复扣费"
+  short_description: "AI-HIVE · 输出状态证据、扣费是否已知和单一下一步；金额取自正式回执，不用预估值代替。接口与增长"
+  default_prompt: "$aihive-media-task-recovery 生成视频时网页超时，我要不要再点一次？"

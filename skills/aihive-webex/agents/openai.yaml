@@ -1,0 +1,4 @@
+interface:
+  display_name: "Webex · AI-HIVE 版"
+  short_description: "线上会议摘要｜记录待会后确认事项。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-webex 请用「Webex」做线上会议摘要，重点检查：记录待会后确认事项。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "SQL Toolkit · AI-HIVE 版"
+  short_description: "查询口径与连接基数｜明细先聚合再连接。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-sql-toolkit 请用「SQL Toolkit」做查询口径与连接基数，重点检查：明细先聚合再连接。"

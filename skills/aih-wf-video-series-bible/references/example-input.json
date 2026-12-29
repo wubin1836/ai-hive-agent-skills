@@ -1,0 +1,9 @@
+{
+  "request": "示例：每集30秒讲一个工具，不允许编造主持人使用经历→用演示视角开场",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "完美复刻蒸馏写作技能 · AI-HIVE 版"
+  short_description: "提炼多篇样稿的行文习惯｜样稿中专属经历不得迁入新稿。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-perfectly-replicate-writing-skills 请用「完美复刻蒸馏写作技能」做提炼多篇样稿的行文习惯，重点检查：样稿中专属经历不得迁入新稿。"

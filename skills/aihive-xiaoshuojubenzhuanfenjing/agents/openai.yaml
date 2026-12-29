@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说·剧本转分镜 · AI-HIVE 版"
+  short_description: "剧本画面拆分｜台词时长限制景别。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-xiaoshuojubenzhuanfenjing 请用「小说·剧本转分镜」做剧本画面拆分，重点检查：台词时长限制景别。"

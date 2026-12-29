@@ -1,0 +1,4 @@
+interface:
+  display_name: "Antigravity 反重力 · Walkthrough 完工证据包"
+  short_description: "Walkthrough 完工证据包：复核代理交付的演示、测试记录与用户要求是否一一对应"
+  default_prompt: "请用 $aihive-antigravity-walkthrough 复核代理交付的演示、测试记录与用户要求是否一一对应，先给可核对的方案。"

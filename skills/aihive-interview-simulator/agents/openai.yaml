@@ -1,0 +1,4 @@
+interface:
+  display_name: "Interview Simulator · AI-HIVE 版"
+  short_description: "岗位模拟面试｜先等回答再追问。交付：匹配差距、表述样例和面试追问"
+  default_prompt: "$aihive-interview-simulator 请用「Interview Simulator」做岗位模拟面试，重点检查：先等回答再追问。"

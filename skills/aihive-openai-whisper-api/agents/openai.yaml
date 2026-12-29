@@ -1,0 +1,4 @@
+interface:
+  display_name: "Openai Whisper Api · AI-HIVE 版"
+  short_description: "云转写回执核对｜时间戳与音频抽查。交付：带段号的文字稿、读音或时间标记及存疑处"
+  default_prompt: "$aihive-openai-whisper-api 请用「Openai Whisper Api」做云转写回执核对，重点检查：时间戳与音频抽查。"

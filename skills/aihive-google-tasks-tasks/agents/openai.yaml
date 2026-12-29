@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Tasks · AI-HIVE 版"
+  short_description: "任务清单同步｜完成与归档分开。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-google-tasks-tasks 请用「Google Tasks」做任务清单同步，重点检查：完成与归档分开。"

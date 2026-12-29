@@ -1,0 +1,9 @@
+{
+  "request": "示例：跨时区支持可写真实排班，不推断家庭状态决定适合度",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

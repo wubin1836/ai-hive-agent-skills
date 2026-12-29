@@ -1,0 +1,61 @@
+{
+  "relationship": "同类热门能力的细分任务；不是原技能全文复制，也不声称新技能已有这些下载量。",
+  "observed_on": "2026-11-20",
+  "sources": [
+    {
+      "platform": "SkillHub",
+      "key": "@ake/dev-god",
+      "name": "编程大神.Skill",
+      "metric": "downloads",
+      "value": 12137221,
+      "url": "https://skillhub.cn/skills/ake/dev-god",
+      "listing_url": "https://api.skillhub.cn/api/skills?page=1&pageSize=100&sortBy=downloads&order=desc",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/mattpocock/skills/diagnosing-bugs",
+      "name": "diagnosing-bugs",
+      "metric": "installs_all_time_display",
+      "value": "952.3K",
+      "url": "https://skills.sh/mattpocock/skills/diagnosing-bugs",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/mattpocock/skills/diagnosing-bugs",
+      "name": "diagnosing-bugs",
+      "metric": "trending_display",
+      "value": "4.2K",
+      "url": "https://skills.sh/mattpocock/skills/diagnosing-bugs",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/obra/superpowers/systematic-debugging",
+      "name": "systematic-debugging",
+      "metric": "installs_all_time_display",
+      "value": "340.4K",
+      "url": "https://skills.sh/obra/superpowers/systematic-debugging",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/obra/superpowers/systematic-debugging",
+      "name": "systematic-debugging",
+      "metric": "trending_display",
+      "value": "1.3K",
+      "url": "https://skills.sh/obra/superpowers/systematic-debugging",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    }
+  ]
+}

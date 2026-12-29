@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-image-translation",
+  "title": "商品图译文与保护区替换｜AI-HIVE",
+  "short_title": "商品图译文与保护区替换",
+  "group": "commerce-assets",
+  "category": "电商商品与素材",
+  "type": "TEXT；可选 IMAGE/VIDEO",
+  "description": "在需要商品图译文与保护区替换时使用。先OCR转录并人工校对，形成可审核产物与证据。输入包括原图、目标语言、术语表、品牌保留词、替换区域；不自动发布或执行第三方写入。",
+  "outcome": "完成商品图译文与保护区替换的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "原图、目标语言、术语表、品牌保留词、替换区域",
+  "dependencies": "商品实物资料和授权图片；平台规范查当前官方页；无库存订单或上架内置连接",
+  "steps": [
+    "先OCR转录并人工校对",
+    "将可译营销字和不可动包装品牌分层",
+    "确认译文再替换并检查排版遮挡"
+  ],
+  "fields": [
+    "region",
+    "source_text",
+    "translation",
+    "protected",
+    "fit"
+  ],
+  "field_schema": {
+    "region": "区域",
+    "source_text": "原文",
+    "translation": "译文",
+    "protected": "保护项",
+    "fit": "版面检查"
+  },
+  "checks": [
+    "译文确认后才生成替换图",
+    "不可声称自动精准保留"
+  ],
+  "negative": "包装上的型号被翻译改写→恢复原型号并加入保护表",
+  "example": "示例：只翻24小时保湿说明，保留品牌名和容量且不增加未验证功效",
+  "source_line": 34,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

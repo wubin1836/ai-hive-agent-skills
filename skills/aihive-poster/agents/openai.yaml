@@ -1,0 +1,4 @@
+interface:
+  display_name: "海报设计skill · AI-HIVE 版"
+  short_description: "活动海报层级与留白｜标题和日期预留二次排字。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-poster 请用「海报设计skill」做活动海报层级与留白，重点检查：标题和日期预留二次排字。"

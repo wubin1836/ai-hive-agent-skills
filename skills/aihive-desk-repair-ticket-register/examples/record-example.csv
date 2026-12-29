@@ -1,0 +1,2 @@
+record_id,source_ref,repair_ticket_id,device_serial,inspection_status
+DEMO-S34-001,DEMO:用户授权材料示例/S34#第1条,DEMO-REPAIR-01,DEMO-NOT-A-REAL-SERIAL,仅客户陈述待检查

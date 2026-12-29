@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 音画同步与拟音｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-sound-design，杯盖在第 4 秒扣紧时出现轻响，背景店内声轻微，不要配旁白。"

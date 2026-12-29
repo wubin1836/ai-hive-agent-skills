@@ -1,0 +1,4 @@
+interface:
+  display_name: "Code Review · AI-HIVE 版"
+  short_description: "代码评审意见｜按复现影响排优先级。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-code-review 请用「Code Review」做代码评审意见，重点检查：按复现影响排优先级。"

@@ -1,0 +1,2 @@
+record_id,order_line_id,ordered_qty,delivered_qty,counted_qty,source_ref
+B31_DEMO_001,PO_DEMO_001-01,100,100,96,demo/点收记录.xlsx#点收!2

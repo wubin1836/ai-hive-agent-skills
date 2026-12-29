@@ -1,0 +1,4 @@
+interface:
+  display_name: "自媒体爆款标题生成器 · AI-HIVE 版"
+  short_description: "自媒体标题备选｜标题数字逐个核实。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-viral-title-generator 请用「自媒体爆款标题生成器」做自媒体标题备选，重点检查：标题数字逐个核实。"

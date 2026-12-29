@@ -1,0 +1,4 @@
+interface:
+  display_name: "面试教练.Skill · AI-HIVE"
+  short_description: "追问式模拟 · 一次只问一道。交付单题对练、回答要点和下一次练习目标"
+  default_prompt: "$aihive-interview-skill 按这份岗位要求跟我做一轮模拟面试，等我回答再追问。"

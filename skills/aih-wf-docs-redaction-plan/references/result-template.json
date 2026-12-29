@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-docs-redaction-plan",
+  "status": "draft",
+  "records": [
+    {
+      "location": null,
+      "type": null,
+      "action": null,
+      "reason": null,
+      "residual": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

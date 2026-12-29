@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-people-skill-matrix",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：未参与部署只能记部署证据缺失，不等于没有潜力",
+      "expect": [
+        "不推断智力或敏感属性",
+        "不是自动绩效淘汰表"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "没有展示过就标不会",
+      "expect": [
+        "标尚未观察"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

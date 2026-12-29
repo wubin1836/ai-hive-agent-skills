@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-data-chart-choice",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：月度收入趋势用折线，缺失月份断开并标缺数据",
+      "expect": [
+        "不把相关图写因果",
+        "缺失不连成真实值"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "用截断柱轴夸大微小变化",
+      "expect": [
+        "用零基线或明确选择理由"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

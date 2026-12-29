@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-agents-context-budget",
+  "title": "长上下文分段与信息保真｜AI-HIVE",
+  "short_title": "长上下文分段与信息保真",
+  "group": "agents",
+  "category": "API与智能体编排",
+  "type": "TEXT",
+  "description": "在需要长上下文分段与信息保真时使用。先按语义边界切分并保留段落ID，形成可审核产物与证据。输入包括长资料、目标问题、上下文预算、引用定位方式；不自动发布或执行第三方写入。",
+  "outcome": "完成长上下文分段与信息保真的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "长资料、目标问题、上下文预算、引用定位方式",
+  "dependencies": "宿主实际工具清单与安全HTTP能力；AI-HIVE API和远程MCP凭据独立，工具写操作另需授权",
+  "steps": [
+    "先按语义边界切分并保留段落ID",
+    "分层摘要保留数字限定与反证",
+    "回到原段核对最终关键结论"
+  ],
+  "fields": [
+    "chunk",
+    "source_id",
+    "summary",
+    "critical",
+    "verification"
+  ],
+  "field_schema": {
+    "chunk": "分段",
+    "source_id": "来源",
+    "summary": "摘要",
+    "critical": "不可丢事实",
+    "verification": "回查"
+  },
+  "checks": [
+    "摘要不能取代原文证据",
+    "不丢例外条款"
+  ],
+  "negative": "只保留正面要点删风险段→将风险列为关键保真项",
+  "example": "示例：合同例外条件跨两段，切分时相邻上下文必须关联",
+  "source_line": 126,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

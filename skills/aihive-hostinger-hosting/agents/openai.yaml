@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hostinger · AI-HIVE 版"
+  short_description: "托管部署核验｜域名与托管空间分开。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-hostinger-hosting 请用「Hostinger」做托管部署核验，重点检查：域名与托管空间分开。"

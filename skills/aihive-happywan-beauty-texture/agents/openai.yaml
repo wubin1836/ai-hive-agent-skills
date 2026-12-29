@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 美妆质地与包装表现｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-beauty-texture，展示护手霜在玻璃片上的延展质地与真实包装，不暗示治疗效果。"

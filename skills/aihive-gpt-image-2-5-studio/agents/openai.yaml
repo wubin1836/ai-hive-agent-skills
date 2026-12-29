@@ -1,0 +1,4 @@
+interface:
+  display_name: "生图·GPT Image 2.5 AI生图与图生图 · AI-HIVE 版"
+  short_description: "图生图细节保护｜锁定原图非编辑区。交付：画面提示词、禁止变化项和缩略图验收清单"
+  default_prompt: "$aihive-gpt-image-2-5-studio 请用「生图·GPT Image 2.5 AI生图与图生图」做图生图细节保护，重点检查：锁定原图非编辑区。"

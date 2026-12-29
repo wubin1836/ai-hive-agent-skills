@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI课程表助手"
+  short_description: "把学校课表转换成具体日期的课程安排，避免单双周或调课记错。 适用于AI制作课程表、课程表导入日历、单双周课表。 使用实际可"
+  default_prompt: "请使用 $ai-hive-course-timetable，根据我提供的材料完成任务，先说明缺少的必要条件。"

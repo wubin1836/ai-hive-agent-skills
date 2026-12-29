@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 动效插件依赖清单"
+  short_description: "动效插件依赖清单：比较原生实现和插件能力，标明注册和加载位置，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-gsap-plugins 制作动效插件依赖清单。先检查目标效果及包版本是否齐全。"

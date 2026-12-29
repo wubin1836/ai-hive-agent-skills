@@ -1,0 +1,4 @@
+interface:
+  display_name: "漫剧生成 · AI-HIVE 版"
+  short_description: "漫画短剧制作｜人物声画出场同步。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-cinematic-comic 请用「漫剧生成」做漫画短剧制作，重点检查：人物声画出场同步。"

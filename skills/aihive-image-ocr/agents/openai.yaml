@@ -1,0 +1,4 @@
+interface:
+  display_name: "Image Ocr · AI-HIVE 版"
+  short_description: "图片识别复核｜原图坐标回查。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-image-ocr 请用「Image Ocr」做图片识别复核，重点检查：原图坐标回查。"

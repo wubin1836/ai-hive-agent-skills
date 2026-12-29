@@ -1,0 +1,4 @@
+interface:
+  display_name: "公众号主编.Skill · AI-HIVE"
+  short_description: "深度文章 · 从一个问题写到读者行动。交付标题备选、开头、逐节正文与文末核验项"
+  default_prompt: "$aihive-wechat-editor-skill 把这些资料策划成一篇公众号长文，先给开头和文章骨架。"

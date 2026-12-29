@@ -1,0 +1,98 @@
+[
+  {
+    "id": "position-positive",
+    "mode": "position",
+    "kind": "positive",
+    "request": "想明确卖给谁以及为什么选择",
+    "inputs": "产品能力、用户问题、竞争证据与业务限制",
+    "expected_artifacts": [
+      "品牌定位与证据",
+      "场景检验"
+    ],
+    "expected_checks": [
+      "差异建立在真实能力上",
+      "不把愿景当已实现承诺"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "position-negative",
+    "mode": "position",
+    "kind": "negative",
+    "situation": "不能仅因自称之王就宣称行业第一。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "naming-positive",
+    "mode": "naming",
+    "kind": "positive",
+    "request": "需要品牌名、口号和语气",
+    "inputs": "语言、语义、禁用项和业务方向",
+    "expected_artifacts": [
+      "命名与口号候选",
+      "风险及筛选依据"
+    ],
+    "expected_checks": [
+      "候选不是他人品牌微改",
+      "未把检索建议当注册保证"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "naming-negative",
+    "mode": "naming",
+    "kind": "negative",
+    "situation": "搜索不到同名不证明可注册。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "identity-positive",
+    "mode": "identity",
+    "kind": "positive",
+    "request": "制作品牌视觉规范",
+    "inputs": "确认定位、标识、颜色、媒介和授权",
+    "expected_artifacts": [
+      "视觉识别源资产",
+      "应用与规范"
+    ],
+    "expected_checks": [
+      "标识在最小尺寸可辨",
+      "可编辑性和权利范围明确"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "identity-negative",
+    "mode": "identity",
+    "kind": "negative",
+    "situation": "效果图漂亮但标识源文件缺失，不算完整交付。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "govern-positive",
+    "mode": "govern",
+    "kind": "positive",
+    "request": "已有多个渠道需要统一",
+    "inputs": "现有页面/素材、当前规范和允许变更",
+    "expected_artifacts": [
+      "一致性审查",
+      "修订与版本表"
+    ],
+    "expected_checks": [
+      "渠道事实一致",
+      "没有强行抹去合理媒介差异"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "govern-negative",
+    "mode": "govern",
+    "kind": "negative",
+    "situation": "社媒短文不必和官网逐字一致，但价格不能矛盾。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Ads · AI-HIVE 版｜搜索广告预算"
+  short_description: "搜索广告预算｜转化成本分母注明。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-google-ads-api 请用「Google Ads」做搜索广告预算，重点检查：转化成本分母注明。"

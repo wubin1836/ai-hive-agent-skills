@@ -1,0 +1,4 @@
+interface:
+  display_name: "记忆管家 V4.4.1 · AI-HIVE 版"
+  short_description: "记忆冲突归并｜同名偏好按项目归属。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-memory-manager-v2 请用「记忆管家 V4.4.1」做记忆冲突归并，重点检查：同名偏好按项目归属。"

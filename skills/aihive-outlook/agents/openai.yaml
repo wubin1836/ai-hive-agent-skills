@@ -1,0 +1,4 @@
+interface:
+  display_name: "Outlook · AI-HIVE 版｜邮件分组"
+  short_description: "邮件分组｜未读不等于未处理。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-outlook 请用「Outlook」做邮件分组，重点检查：未读不等于未处理。"

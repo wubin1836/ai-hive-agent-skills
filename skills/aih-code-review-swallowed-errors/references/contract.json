@@ -1,0 +1,20 @@
+{
+  "slug": "aih-code-review-swallowed-errors",
+  "title": "异常吞没检查",
+  "input": "错误处理改动",
+  "critical_rule": "必须说明错误被谁忽略",
+  "fields": [
+    "异常",
+    "捕获点",
+    "后果"
+  ],
+  "family": "code-review",
+  "dependency": "完整差异、相关代码、依赖与测试环境",
+  "substitution": "代码审查，不默认连接仓库或提交改动",
+  "products": [
+    "UB-D1706",
+    "UB-D5013"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

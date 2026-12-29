@@ -1,0 +1,4 @@
+interface:
+  display_name: "视频克隆镜头拆解助手"
+  short_description: "当用户说视频克隆、拆镜头或想学习一条授权视频的结构时使用。把参考片分成有时间码的镜头，记录景别、构图、动作、运镜、声画关"
+  default_prompt: "请使用 $ai-hive-break-down-reference-shots。把我自有的30秒产品广告拆成镜头表，用同样的节奏为另一款自家产品设计原创重拍。"

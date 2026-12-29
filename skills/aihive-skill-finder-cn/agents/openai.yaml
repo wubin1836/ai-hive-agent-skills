@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Finder Cn · AI-HIVE 版"
+  short_description: "按中文需求匹配技能｜优先核实中文别名与原包关系。交付：候选选择表、淘汰原因与一条可操作的验收题"
+  default_prompt: "$aihive-skill-finder-cn 请用「Skill Finder Cn」做按中文需求匹配技能，重点检查：优先核实中文别名与原包关系。"

@@ -1,0 +1,20 @@
+{
+  "slug": "aih-qa-automation-minimize-failure",
+  "title": "失败用例缩减",
+  "input": "失败日志与步骤",
+  "critical_rule": "逐步缩减保持同一失败",
+  "fields": [
+    "原场景",
+    "最小复现",
+    "证据"
+  ],
+  "family": "qa-automation",
+  "dependency": "被授权测试环境、角色与数据",
+  "substitution": "测试方案和可用环境内执行，不含跨浏览器云测试基础设施",
+  "products": [
+    "UB-D4053",
+    "UB-D2281"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

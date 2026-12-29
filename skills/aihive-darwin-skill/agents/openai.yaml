@@ -1,0 +1,4 @@
+interface:
+  display_name: "达尔文 · AI-HIVE 版"
+  short_description: "迭代评测｜规则改动做盲评。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-darwin-skill 请用「达尔文」做迭代评测，重点检查：规则改动做盲评。"

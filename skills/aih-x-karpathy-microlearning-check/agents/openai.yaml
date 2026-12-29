@@ -1,0 +1,4 @@
+interface:
+  display_name: "Karpathy 教学延伸｜微型计算学习验收"
+  short_description: "用小到能手算的例子检验是否理解计算图与梯度，把看过视频与掌握技能分开。不是训练大模型；保留来源与待核项。"
+  default_prompt: "请使用 $aih-x-karpathy-microlearning-check，读取我有权使用的材料，按专属流程生成实际产物，注明来源、未核实信息与未执行动作，不仿冒本人或自动发布。"

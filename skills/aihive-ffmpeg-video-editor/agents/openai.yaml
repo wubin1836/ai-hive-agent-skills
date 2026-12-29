@@ -1,0 +1,4 @@
+interface:
+  display_name: "ffmpeg-video-editor · AI-HIVE 版"
+  short_description: "音视频剪辑清单｜拼接前核采样率。交付：编辑决策表、输出设置与播放复验"
+  default_prompt: "$aihive-ffmpeg-video-editor 请用「ffmpeg-video-editor」做音视频剪辑清单，重点检查：拼接前核采样率。"

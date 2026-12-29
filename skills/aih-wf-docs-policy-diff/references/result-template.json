@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-docs-policy-diff",
+  "status": "draft",
+  "records": [
+    {
+      "clause": null,
+      "before_after": null,
+      "impact": null,
+      "effective": null,
+      "question": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

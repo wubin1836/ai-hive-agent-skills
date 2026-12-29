@@ -1,0 +1,4 @@
+interface:
+  display_name: "Vercel Platform · AI-HIVE 版"
+  short_description: "托管版本差异｜预览版不可当线上版。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-vercel 请用「Vercel Platform」做托管版本差异，重点检查：预览版不可当线上版。"

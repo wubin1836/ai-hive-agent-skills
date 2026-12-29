@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-design-onboarding-friction",
+  "title": "新用户引导阻力诊断｜AI-HIVE",
+  "short_title": "新用户引导阻力诊断",
+  "group": "product-design",
+  "category": "产品与界面设计",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要新用户引导阻力诊断时使用。把必要资料与可延后资料分开，形成可审核产物与证据。输入包括注册激活流程、事件数据、目标首个价值、屏幕记录；不自动发布或执行第三方写入。",
+  "outcome": "完成新用户引导阻力诊断的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "注册激活流程、事件数据、目标首个价值、屏幕记录",
+  "dependencies": "真实页面与设计约束；UI实现/浏览器/可编辑设计文件需宿主实际工具，生成图不等于可运行界面",
+  "steps": [
+    "把必要资料与可延后资料分开",
+    "标出用户不知道下一步的状态",
+    "设计最短可验证激活路径与保留安全门槛"
+  ],
+  "fields": [
+    "step",
+    "friction",
+    "necessity",
+    "revision",
+    "metric"
+  ],
+  "field_schema": {
+    "step": "步骤",
+    "friction": "阻力",
+    "necessity": "必要性",
+    "revision": "方案",
+    "metric": "激活指标"
+  },
+  "checks": [
+    "不为降低摩擦绕过认证",
+    "因果需实验"
+  ],
+  "negative": "跳过账户验证当增长优化→保留必要验证并改善说明",
+  "example": "示例：个人昵称可延后，权限确认不能默认替用户勾选",
+  "source_line": 135,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,9 @@
+{
+  "request": "示例：金额不匹配回调应拒绝入账，重复同回调不能重复发货",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

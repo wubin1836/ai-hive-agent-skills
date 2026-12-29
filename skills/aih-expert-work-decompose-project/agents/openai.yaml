@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 专家任务拆解"
+  short_description: "处理专家任务拆解，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-expert-work-decompose-project，根据我提供的研究或标注项目需求完成专家任务拆解，保留事实依据和未确定事项。"

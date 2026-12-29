@@ -1,0 +1,19 @@
+{
+  "slug": "aih-geo-evidence-false-answer-correction",
+  "title": "品牌错误回答纠正",
+  "input": "错误回答和权威材料",
+  "critical_rule": "纠错稿不声称平台已更正",
+  "fields": [
+    "错误",
+    "证据",
+    "澄清稿"
+  ],
+  "family": "geo-evidence",
+  "dependency": "真实模型回答快照、查询与采集条件",
+  "substitution": "可见度证据采样与内容审校，不是跨模型全量监测引擎",
+  "products": [
+    "UB-D5407"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

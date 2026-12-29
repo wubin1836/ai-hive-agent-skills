@@ -1,0 +1,4 @@
+interface:
+  display_name: "Web Search · AI-HIVE 版"
+  short_description: "网页检索摘要｜来源标更新时间。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-web-search 请用「Web Search」做网页检索摘要，重点检查：来源标更新时间。"

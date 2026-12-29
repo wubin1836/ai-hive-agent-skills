@@ -1,0 +1,4 @@
+interface:
+  display_name: "中国移动云盘Skill · AI-HIVE 版"
+  short_description: "个人云盘整理｜外链到期时间复查。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-cm-cloud-manage 请用「中国移动云盘Skill」做个人云盘整理，重点检查：外链到期时间复查。"

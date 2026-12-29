@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · Postgres 慢查询复盘"
+  short_description: "Postgres 慢查询复盘：找估算与实际行数的偏差，对比过滤、排序、回表成本，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-supabase-postgres-best-practices 制作Postgres 慢查询复盘。先检查脱敏查询和已有执行计划是否齐全。"

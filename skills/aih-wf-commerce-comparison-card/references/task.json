@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-comparison-card",
+  "title": "商品对比卡与选择指南｜AI-HIVE",
+  "short_title": "商品对比卡与选择指南",
+  "group": "commerce-assets",
+  "category": "电商商品与素材",
+  "type": "TEXT；可选 IMAGE/VIDEO",
+  "description": "在需要商品对比卡与选择指南时使用。只比较同口径参数，形成可审核产物与证据。输入包括自家多个型号规格、适用场景、价格时间、可比维度；不自动发布或执行第三方写入。",
+  "outcome": "完成商品对比卡与选择指南的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "自家多个型号规格、适用场景、价格时间、可比维度",
+  "dependencies": "商品实物资料和授权图片；平台规范查当前官方页；无库存订单或上架内置连接",
+  "steps": [
+    "只比较同口径参数",
+    "标出缺失而不当零值",
+    "按用户需求给条件推荐并解释取舍"
+  ],
+  "fields": [
+    "dimension",
+    "models",
+    "basis",
+    "tradeoff",
+    "choice"
+  ],
+  "field_schema": {
+    "dimension": "维度",
+    "models": "型号值",
+    "basis": "口径",
+    "tradeoff": "取舍",
+    "choice": "条件推荐"
+  },
+  "checks": [
+    "不比较未经核实竞品数据",
+    "避免唯一最优宣称"
+  ],
+  "negative": "功率大就推断一定更省电→拆功率与能耗实测",
+  "example": "示例：轻量款更便携但容量小→分别对应通勤和家庭场景",
+  "source_line": 30,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

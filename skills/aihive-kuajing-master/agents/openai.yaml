@@ -1,0 +1,4 @@
+interface:
+  display_name: "跨境电商专家 · AI-HIVE 版"
+  short_description: "跨境上架评估｜跨站点退货规则单列。交付：商品或订单对照表、异常原因与下一步验证"
+  default_prompt: "$aihive-kuajing-master 请用「跨境电商专家」做跨境上架评估，重点检查：跨站点退货规则单列。"

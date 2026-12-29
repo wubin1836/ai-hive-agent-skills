@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-marketing-experiment-card",
+  "status": "draft",
+  "records": [
+    {
+      "hypothesis": null,
+      "unit": null,
+      "variant": null,
+      "primary": null,
+      "guardrail": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

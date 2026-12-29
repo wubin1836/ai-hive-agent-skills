@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-design-usability-session",
+  "title": "任务型可用性测试设计｜AI-HIVE",
+  "short_title": "任务型可用性测试设计",
+  "group": "product-design",
+  "category": "产品与界面设计",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要任务型可用性测试设计时使用。写不泄露路径的任务情景，形成可审核产物与证据。输入包括原型、目标用户、关键任务、招募许可、录制范围；不自动发布或执行第三方写入。",
+  "outcome": "完成任务型可用性测试设计的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "原型、目标用户、关键任务、招募许可、录制范围",
+  "dependencies": "真实页面与设计约束；UI实现/浏览器/可编辑设计文件需宿主实际工具，生成图不等于可运行界面",
+  "steps": [
+    "写不泄露路径的任务情景",
+    "定义成功与求助口径",
+    "记录观察事实和研究者解释分列"
+  ],
+  "fields": [
+    "task",
+    "success",
+    "observation",
+    "interpretation",
+    "followup"
+  ],
+  "field_schema": {
+    "task": "任务",
+    "success": "成功",
+    "observation": "观察",
+    "interpretation": "解释",
+    "followup": "追问"
+  },
+  "checks": [
+    "不诱导参与者",
+    "未招募测试不能写已通过"
+  ],
+  "negative": "任务直接告诉点击右上角设置→改目标式问题",
+  "example": "示例：让用户更改通知频率而不提示菜单位置，观察误入与返回行为",
+  "source_line": 144,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

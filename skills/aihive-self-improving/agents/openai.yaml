@@ -1,0 +1,4 @@
+interface:
+  display_name: "Self-Improving + Proactive Agent · AI-HIVE 版"
+  short_description: "反思后提出下一步｜把主动建议和获准写入分栏。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-self-improving 请用「Self-Improving + Proactive Agent」做反思后提出下一步，重点检查：把主动建议和获准写入分栏。"

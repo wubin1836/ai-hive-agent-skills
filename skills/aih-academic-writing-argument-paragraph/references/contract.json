@@ -1,0 +1,21 @@
+{
+  "slug": "aih-academic-writing-argument-paragraph",
+  "title": "论文段落论证",
+  "input": "作者论点与证据",
+  "critical_rule": "段落结论不能强于证据",
+  "fields": [
+    "论点",
+    "证据",
+    "推论",
+    "改稿"
+  ],
+  "family": "academic-writing",
+  "dependency": "作者真实研究记录和引用材料",
+  "substitution": "研究写作辅助，不代造研究或购买论文",
+  "products": [
+    "UB-D1288",
+    "UB-D2234"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

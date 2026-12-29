@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 数据之王"
+  short_description: "围绕数据任务串联具体步骤、实际产物、证据验收与可接续交付"
+  default_prompt: "用 $aih-king-data 处理我的数据任务，先确认目标和实际条件，在授权范围内完成产物并给出验证与未完成项。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-content-fact-led-longform",
+  "title": "长文观点与证据编排｜AI-HIVE",
+  "short_title": "长文观点与证据编排",
+  "group": "content",
+  "category": "图文内容与编辑",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要长文观点与证据编排时使用。建立事实与推断两列证据表，形成可审核产物与证据。输入包括文章目标、引用资料、作者观点、读者背景；不自动发布或执行第三方写入。",
+  "outcome": "完成长文观点与证据编排的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "文章目标、引用资料、作者观点、读者背景",
+  "dependencies": "授权原稿与事实来源；配图生成另需可用 IMAGE 模型，发布需平台独立授权",
+  "steps": [
+    "建立事实与推断两列证据表",
+    "按读者问题组织段落而非复制资料顺序",
+    "逐段检查结论强度是否超出证据"
+  ],
+  "fields": [
+    "claim_id",
+    "source",
+    "inference",
+    "section",
+    "open_question"
+  ],
+  "field_schema": {
+    "claim_id": "论点",
+    "source": "来源",
+    "inference": "推断",
+    "section": "章节",
+    "open_question": "待核实"
+  },
+  "checks": [
+    "关键结论可回溯",
+    "引文与原创判断区分"
+  ],
+  "negative": "把单个案例写成行业普遍规律→收窄为案例观察",
+  "example": "示例：三次访谈只能支持受访者共同困扰，不写成90%用户需求",
+  "source_line": 15,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

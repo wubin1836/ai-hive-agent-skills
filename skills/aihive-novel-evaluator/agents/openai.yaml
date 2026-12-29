@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说评分系统 · AI-HIVE 版"
+  short_description: "小说节奏诊断｜分开节奏与人物评分。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-novel-evaluator 请用「小说评分系统」做小说节奏诊断，重点检查：分开节奏与人物评分。"

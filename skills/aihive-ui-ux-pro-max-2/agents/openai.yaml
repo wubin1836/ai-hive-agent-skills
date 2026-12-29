@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ui Ux Pro Max · AI-HIVE 版｜用户体验复评"
+  short_description: "用户体验复评｜复测完整用户路径。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-ui-ux-pro-max-2 请用「Ui Ux Pro Max」做用户体验复评，重点检查：复测完整用户路径。"

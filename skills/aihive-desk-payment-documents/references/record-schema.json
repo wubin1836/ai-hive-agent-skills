@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "付款材料检查与缺件清单：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "payment_request_id",
+    "required_item",
+    "material_state",
+    "attachment_ref",
+    "source_ref"
+  ]
+}

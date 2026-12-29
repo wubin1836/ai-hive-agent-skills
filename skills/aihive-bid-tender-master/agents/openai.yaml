@@ -1,0 +1,4 @@
+interface:
+  display_name: "标书大师｜全行业AI标书生成助手 · AI-HIVE 版"
+  short_description: "投标材料一致性｜资质有效期核对。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-bid-tender-master 请用「标书大师｜全行业AI标书生成助手」做投标材料一致性，重点检查：资质有效期核对。"

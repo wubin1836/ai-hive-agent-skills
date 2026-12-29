@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 知识发布审核包"
+  short_description: "处理知识发布审核包，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-support-knowledge-publish-review，根据我提供的改动条目和审批完成知识发布审核包，保留事实依据和未确定事项。"

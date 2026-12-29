@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-agents-run-handoff",
+  "title": "长任务中断恢复与接力｜AI-HIVE",
+  "short_title": "长任务中断恢复与接力",
+  "group": "agents",
+  "category": "API与智能体编排",
+  "type": "TEXT",
+  "description": "在需要长任务中断恢复与接力时使用。以事实证据区分完成进行中未知，形成可审核产物与证据。输入包括任务目标、当前状态、已生成文件、远端回执、未决事项；不自动发布或执行第三方写入。",
+  "outcome": "完成长任务中断恢复与接力的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "任务目标、当前状态、已生成文件、远端回执、未决事项",
+  "dependencies": "宿主实际工具清单与安全HTTP能力；AI-HIVE API和远程MCP凭据独立，工具写操作另需授权",
+  "steps": [
+    "以事实证据区分完成进行中未知",
+    "标明不可重复副作用与下一安全动作",
+    "移交最小上下文不复制秘密"
+  ],
+  "fields": [
+    "state",
+    "artifact",
+    "receipt",
+    "do_not_repeat",
+    "next"
+  ],
+  "field_schema": {
+    "state": "状态",
+    "artifact": "产物",
+    "receipt": "回执",
+    "do_not_repeat": "勿重做",
+    "next": "安全下一步"
+  },
+  "checks": [
+    "恢复先核状态",
+    "不把计划当执行记录"
+  ],
+  "negative": "仅有草稿却记录已发布→修正为未提交",
+  "example": "示例：媒体已提交但未取结果，接力者只查taskId并检查文件",
+  "source_line": 133,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

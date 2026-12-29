@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "年假余额核对与结转明细：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "employee_id",
+    "balance_date",
+    "leave_bucket",
+    "balance_days",
+    "source_ref"
+  ]
+}

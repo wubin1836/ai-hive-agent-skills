@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 一句话需求变制作简报｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-brief-intake，把“做一个高级耳机广告”变成有时长、目标人群与真实卖点的拍摄简报。"

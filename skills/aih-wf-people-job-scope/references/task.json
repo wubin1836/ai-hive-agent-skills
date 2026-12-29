@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-people-job-scope",
+  "title": "岗位职责与招聘描述｜AI-HIVE",
+  "short_title": "岗位职责与招聘描述",
+  "group": "people",
+  "category": "招聘与人才发展",
+  "type": "TEXT",
+  "description": "在需要岗位职责与招聘描述时使用。按实际产物写职责，形成可审核产物与证据。输入包括真实业务任务、级别、工作条件、薪酬披露政策；不自动发布或执行第三方写入。",
+  "outcome": "完成岗位职责与招聘描述的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "真实业务任务、级别、工作条件、薪酬披露政策",
+  "dependencies": "岗位相关标准、经同意的最小候选资料、组织批准政策；不自动做录用淘汰或敏感画像",
+  "steps": [
+    "按实际产物写职责",
+    "区分必须能力与可培训项",
+    "移除与工作无关的身份要求"
+  ],
+  "fields": [
+    "outcome",
+    "must",
+    "learnable",
+    "conditions",
+    "draft"
+  ],
+  "field_schema": {
+    "outcome": "岗位产物",
+    "must": "必需",
+    "learnable": "可培养",
+    "conditions": "条件",
+    "draft": "招聘稿"
+  },
+  "checks": [
+    "不虚构薪酬福利",
+    "不写歧视性筛选条件"
+  ],
+  "negative": "把婚育年龄作为能力要求→删除并改岗位相关条件",
+  "example": "示例：跨时区支持可写真实排班，不推断家庭状态决定适合度",
+  "source_line": 179,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "skill": "aih-king-marketing",
+  "modes": {
+    "diagnose": {
+      "title": "增长瓶颈诊断",
+      "outputs": {
+        "artifact-1": "漏斗诊断",
+        "artifact-2": "证据与优先级"
+      },
+      "checks": {
+        "check-1": "流量和有效客户分别报告",
+        "check-2": "因果推断与相关性分开"
+      }
+    },
+    "campaign": {
+      "title": "活动与素材编排",
+      "outputs": {
+        "artifact-1": "活动方案与稿件",
+        "artifact-2": "渠道交接及预算"
+      },
+      "checks": {
+        "check-1": "宣传与落地承诺一致",
+        "check-2": "没有虚构评论、稀缺或背书"
+      }
+    },
+    "experiment": {
+      "title": "小规模增长实验",
+      "outputs": {
+        "artifact-1": "实验合同",
+        "artifact-2": "素材或实际实验记录"
+      },
+      "checks": {
+        "check-1": "分组和统计口径可复核",
+        "check-2": "不伪造显著性"
+      }
+    },
+    "review": {
+      "title": "复盘与下一轮",
+      "outputs": {
+        "artifact-1": "活动复盘",
+        "artifact-2": "续停决策与行动"
+      },
+      "checks": {
+        "check-1": "收入、毛利和ROI分开",
+        "check-2": "没有把同期自然增长都算活动贡献"
+      }
+    }
+  },
+  "states": [
+    "draft",
+    "blocked",
+    "ready_for_review"
+  ],
+  "note": "ready_for_review 只表示该选定模式的声明材料齐全，仍待内容审阅；不代表已发布。"
+}

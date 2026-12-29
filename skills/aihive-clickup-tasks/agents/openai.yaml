@@ -1,0 +1,4 @@
+interface:
+  display_name: "ClickUp · AI-HIVE 版"
+  short_description: "项目依赖梳理｜子任务依赖必须无环。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-clickup-tasks 请用「ClickUp」做项目依赖梳理，重点检查：子任务依赖必须无环。"

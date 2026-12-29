@@ -1,0 +1,50 @@
+{
+  "relationship": "同类热门能力的细分任务；不是原技能全文复制，也不声称新技能已有这些下载量。",
+  "observed_on": "2026-11-20",
+  "sources": [
+    {
+      "platform": "SkillHub",
+      "key": "@zcwl/multi-search-engine",
+      "name": "多引擎搜索",
+      "metric": "downloads",
+      "value": 11172744,
+      "url": "https://skillhub.cn/skills/zcwl/multi-search-engine",
+      "listing_url": "https://api.skillhub.cn/api/skills?page=1&pageSize=100&sortBy=downloads&order=desc",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "SkillHub",
+      "key": "@clawhub_parags/deep-research-pro",
+      "name": "Deep Research Pro",
+      "metric": "downloads",
+      "value": 175511,
+      "url": "https://skillhub.cn/skills/clawhub_parags/deep-research-pro",
+      "listing_url": "https://api.skillhub.cn/api/skills?page=2&pageSize=100&sortBy=downloads&order=desc",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/lllllllama/rigorpilot-skills/ai-research-explore",
+      "name": "ai-research-explore",
+      "metric": "installs_all_time_display",
+      "value": "362.7K",
+      "url": "https://skills.sh/lllllllama/rigorpilot-skills/ai-research-explore",
+      "listing_url": "https://www.skills.sh/",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    },
+    {
+      "platform": "skills.sh",
+      "key": "/lllllllama/rigorpilot-skills/ai-research-explore",
+      "name": "ai-research-explore",
+      "metric": "trending_display",
+      "value": "939",
+      "url": "https://skills.sh/lllllllama/rigorpilot-skills/ai-research-explore",
+      "listing_url": "https://www.skills.sh/trending",
+      "observed_at": "2026-11-20T04:23:40.879125+00:00",
+      "selection": "human_selected_relevant_capability_direction_not_functional_equivalence"
+    }
+  ]
+}

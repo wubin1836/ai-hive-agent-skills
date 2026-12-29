@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 邮件活动复盘"
+  short_description: "处理邮件活动复盘，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-email-campaign-campaign-review，根据我提供的发送与点击导出完成邮件活动复盘，保留事实依据和未确定事项。"

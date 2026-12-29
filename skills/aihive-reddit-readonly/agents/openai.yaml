@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit (read only - no auth) · AI-HIVE 版"
+  short_description: "只读社区讨论｜匿名展示观点。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-reddit-readonly 请用「Reddit (read only - no auth)」做只读社区讨论，重点检查：匿名展示观点。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 支付模拟场景"
+  short_description: "处理支付模拟场景，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-qa-automation-sandbox-payment，根据我提供的测试支付环境完成支付模拟场景，保留事实依据和未确定事项。"

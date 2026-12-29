@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI小游戏制作助手"
+  short_description: "提供玩法、胜负规则、设备、关卡素材和原创要求，帮助你得到可运行的浏览器小游戏、源码、重开与计分测试。按已有材料逐步完成，说"
+  default_prompt: "请使用 $ai-hive-browser-minigame，根据我提供的材料完成任务，先说明缺少的必要条件。"

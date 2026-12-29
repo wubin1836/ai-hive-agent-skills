@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-engineering-api-client",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：创建订单断线需查业务ID，不立即新建第二单",
+      "expect": [
+        "未知写入不自动重发",
+        "认证头不跨域转发"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "POST超时无幂等保障却指数重试",
+      "expect": [
+        "先回核服务状态"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

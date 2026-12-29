@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 网页可用性核对单"
+  short_description: "网页可用性核对单：检查键盘顺序、焦点可见性和错误恢复，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-web-design-guidelines 制作网页可用性核对单。先检查页面与主要操作路径是否齐全。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "商务邮件大师.Skill · AI-HIVE"
+  short_description: "跨时区邮件 · 让对方一次回全。交付双语主题、正文及可直接回复的一行"
+  default_prompt: "$aihive-mail-brief-skill 帮我写一封催确认的中英文邮件，不要让日期和责任模糊。"

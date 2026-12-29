@@ -1,0 +1,2 @@
+record_id,source_ref,note_id,target_path,status
+P17-DEMO-001,synthetic://personal/P17/source-001,DEMO-N001,示例知识库/示例笔记.md,pending_review

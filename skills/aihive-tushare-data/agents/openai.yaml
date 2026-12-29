@@ -1,0 +1,4 @@
+interface:
+  display_name: "tushare · AI-HIVE 版"
+  short_description: "市场数据表对齐｜频率单位一致。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-tushare-data 请用「tushare」做市场数据表对齐，重点检查：频率单位一致。"

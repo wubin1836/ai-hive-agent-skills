@@ -1,0 +1,4 @@
+interface:
+  display_name: "Silver 打斗视频提示词导演｜仙侠、特效、玄幻、高燃、大招 · AI-HIVE 版"
+  short_description: "动作戏空间连续｜连贯动作标起落位置。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-silver-fight-video-skill 请用「Silver 打斗视频提示词导演｜仙侠、特效、玄幻、高燃、大招」做动作戏空间连续，重点检查：连贯动作标起落位置。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "设计大师 · AI-HIVE 版"
+  short_description: "设计提案与变体｜统一颜色和间距令牌。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-design-master 请用「设计大师」做设计提案与变体，重点检查：统一颜色和间距令牌。"

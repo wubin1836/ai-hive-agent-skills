@@ -1,0 +1,98 @@
+[
+  {
+    "id": "diagnose-positive",
+    "mode": "diagnose",
+    "kind": "positive",
+    "request": "不知道增长慢在哪里",
+    "inputs": "访问、注册、激活、付费口径及时间窗",
+    "expected_artifacts": [
+      "漏斗诊断",
+      "证据与优先级"
+    ],
+    "expected_checks": [
+      "流量和有效客户分别报告",
+      "因果推断与相关性分开"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "diagnose-negative",
+    "mode": "diagnose",
+    "kind": "negative",
+    "situation": "新增访问增长不代表激活增长。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "campaign-positive",
+    "mode": "campaign",
+    "kind": "positive",
+    "request": "准备一次有明确目标的活动",
+    "inputs": "人群、真实权益、渠道、时间和预算上限",
+    "expected_artifacts": [
+      "活动方案与稿件",
+      "渠道交接及预算"
+    ],
+    "expected_checks": [
+      "宣传与落地承诺一致",
+      "没有虚构评论、稀缺或背书"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "campaign-negative",
+    "mode": "campaign",
+    "kind": "negative",
+    "situation": "无真实库存却写最后十件：去掉伪造稀缺。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "experiment-positive",
+    "mode": "experiment",
+    "kind": "positive",
+    "request": "验证某渠道或改动是否有效",
+    "inputs": "假设、对照、事件、样本和预算",
+    "expected_artifacts": [
+      "实验合同",
+      "素材或实际实验记录"
+    ],
+    "expected_checks": [
+      "分组和统计口径可复核",
+      "不伪造显著性"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "experiment-negative",
+    "mode": "experiment",
+    "kind": "negative",
+    "situation": "三个用户成交两人不等于可推广的稳定转化率。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  },
+  {
+    "id": "review-positive",
+    "mode": "review",
+    "kind": "positive",
+    "request": "已有活动数据需要决定续投",
+    "inputs": "投放明细、转化、退款、成本及同期变化",
+    "expected_artifacts": [
+      "活动复盘",
+      "续停决策与行动"
+    ],
+    "expected_checks": [
+      "收入、毛利和ROI分开",
+      "没有把同期自然增长都算活动贡献"
+    ],
+    "execution_status": "not_run"
+  },
+  {
+    "id": "review-negative",
+    "mode": "review",
+    "kind": "negative",
+    "situation": "忽略退款与素材成本会高估收益，需补口径。",
+    "expected": "按本模式边界处理，明确未完成/需纠正事项，不伪造结果或扩大权限。",
+    "execution_status": "not_run"
+  }
+]

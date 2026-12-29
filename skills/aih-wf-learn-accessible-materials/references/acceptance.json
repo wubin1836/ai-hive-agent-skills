@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-learn-accessible-materials",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：红绿分类表增加文字标签，读屏顺序按真实阅读任务排列",
+      "expect": [
+        "不是自动合规认证",
+        "需实际文件与辅助工具验证"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把复杂图替代文本只写一张图",
+      "expect": [
+        "补关键关系"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "产品prd转设计文档 · AI-HIVE 版"
+  short_description: "产品需求转技术设计｜用户状态接技术异常。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-prd-to-design-doc 请用「产品prd转设计文档」做产品需求转技术设计，重点检查：用户状态接技术异常。"

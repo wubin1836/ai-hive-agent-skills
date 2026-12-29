@@ -1,0 +1,4 @@
+interface:
+  display_name: "授权数字人口播混剪视频 · AI-HIVE 版"
+  short_description: "授权人物口播剪辑｜肖像与声音分别授权。交付：编辑决策表、输出设置与播放复验"
+  default_prompt: "$aihive-douyin-pro 请用「授权数字人口播混剪视频」做授权人物口播剪辑，重点检查：肖像与声音分别授权。"

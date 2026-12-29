@@ -1,0 +1,4 @@
+interface:
+  display_name: "你画我猜题库助手"
+  short_description: "当用户准备你画我猜词库、团建画画题目或儿童猜词题卡时使用。根据受众、主题和难度选择能用画面表达的词，区分具体物品、动作组"
+  default_prompt: "请使用 $ai-hive-build-draw-and-guess-wordbank。给10岁孩子做40道动物和生活用品你画我猜题，分三级难度，不用品牌或名人。"

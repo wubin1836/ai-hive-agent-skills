@@ -1,0 +1,4 @@
+interface:
+  display_name: "文案与笔记文案·种草文案制作 · AI-HIVE 版"
+  short_description: "体验笔记｜区分实测与参数。交付：标题、可编辑正文、备选开头与需核实的句子"
+  default_prompt: "$aihive-zhongcao-note-copywriter 请用「文案与笔记文案·种草文案制作」做体验笔记，重点检查：区分实测与参数。"

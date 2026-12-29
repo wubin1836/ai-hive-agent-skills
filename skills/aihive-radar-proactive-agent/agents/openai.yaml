@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 主动提醒边界卡"
+  short_description: "主动提醒边界卡：将事件分成立即提醒、合并摘要和保持静默，设计取消方式，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-proactive-agent 制作主动提醒边界卡。先检查允许关注的事件与免打扰时间是否齐全。"

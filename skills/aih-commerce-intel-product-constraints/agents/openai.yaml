@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 选品硬约束筛选"
+  short_description: "处理选品硬约束筛选，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-commerce-intel-product-constraints，根据我提供的商品候选与预算完成选品硬约束筛选，保留事实依据和未确定事项。"

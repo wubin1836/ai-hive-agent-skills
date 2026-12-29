@@ -1,0 +1,4 @@
+interface:
+  display_name: "seedance2-skill · AI-HIVE 版"
+  short_description: "参考图动作续接｜确认参考图是否可用。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-seedance2-skill 请用「seedance2-skill」做参考图动作续接，重点检查：确认参考图是否可用。"

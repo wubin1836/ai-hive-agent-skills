@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 操作指南版本差异"
+  short_description: "处理操作指南版本差异，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-process-guides-version-diff，根据我提供的旧新界面完成操作指南版本差异，保留事实依据和未确定事项。"

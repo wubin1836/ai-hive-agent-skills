@@ -1,0 +1,4 @@
+interface:
+  display_name: "Playwright (Automation + MCP + Scraper) · AI-HIVE 版"
+  short_description: "跨页测试与结构化导出｜列表到底与加载失败分开。交付：操作轨迹、可见结果、失败位置和手工复验步骤"
+  default_prompt: "$aihive-playwright 请用「Playwright (Automation + MCP + Scraper)」做跨页测试与结构化导出，重点检查：列表到底与加载失败分开。"

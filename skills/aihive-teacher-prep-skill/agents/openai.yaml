@@ -1,0 +1,4 @@
+interface:
+  display_name: "教师个性化备课助手 · AI-HIVE 版"
+  short_description: "备课与随堂练习｜围绕常见错因分层。交付：分层提示、练习、判断依据和下次复习点"
+  default_prompt: "$aihive-teacher-prep-skill 请用「教师个性化备课助手」做备课与随堂练习，重点检查：围绕常见错因分层。"

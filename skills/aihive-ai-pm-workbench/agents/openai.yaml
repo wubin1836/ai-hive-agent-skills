@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI产品经理超级工作台 （AI PM Super Workbench） · AI-HIVE 版"
+  short_description: "智能产品指标｜标注不可用时的降级。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-ai-pm-workbench 请用「AI产品经理超级工作台 （AI PM Super Workbench）」做智能产品指标，重点检查：标注不可用时的降级。"

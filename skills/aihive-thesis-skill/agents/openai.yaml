@@ -1,0 +1,4 @@
+interface:
+  display_name: "毕业论文助手.Skill · AI-HIVE"
+  short_description: "论文章节 · 逐条核对证据。交付论证缺口表、章内顺序和修改示例"
+  default_prompt: "$aihive-thesis-skill 帮我查这一章哪些结论证据不够，给可修改的段落提纲。"

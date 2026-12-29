@@ -1,0 +1,4 @@
+interface:
+  display_name: "价值投资法分析股票是否值得投资 · AI-HIVE 版"
+  short_description: "企业历史估值｜估值口径标明时点。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-stock-value-analyzer 请用「价值投资法分析股票是否值得投资」做企业历史估值，重点检查：估值口径标明时点。"

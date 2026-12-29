@@ -1,0 +1,4 @@
+interface:
+  display_name: "Office · AI-HIVE 版"
+  short_description: "跨格式办公交付｜图片转表保留疑字。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-office 请用「Office」做跨格式办公交付，重点检查：图片转表保留疑字。"

@@ -1,0 +1,9 @@
+{
+  "request": "示例：图片先预检报价；文字按实际用量说明不确定性，不能保证绝不超估算",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

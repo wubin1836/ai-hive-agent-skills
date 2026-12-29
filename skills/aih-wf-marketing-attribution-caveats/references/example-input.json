@@ -1,0 +1,9 @@
+{
+  "request": "示例：两个7日点击窗口可能认领同一订单，需要标重叠而非认定欺诈",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

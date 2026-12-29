@@ -1,0 +1,9 @@
+{
+  "request": "示例：付款额与净收入分别列，退款处理方式写进字典",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

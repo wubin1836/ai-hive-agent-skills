@@ -1,0 +1,7 @@
+{
+  "request": "用我授权的讲师照片和现成录音制作一条课程介绍；如果不能对口型就先给制作包。",
+  "facts": {},
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

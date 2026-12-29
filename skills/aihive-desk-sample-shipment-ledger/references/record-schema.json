@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "寄样台账整理：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "sample_request_id",
+    "sku",
+    "shipment_status"
+  ]
+}

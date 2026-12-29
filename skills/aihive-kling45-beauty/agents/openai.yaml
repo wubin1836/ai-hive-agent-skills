@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 美妆质地试色分镜"
+  short_description: "美妆质地试色分镜：把色号和抹开质地拍清楚，避免效果夸张"
+  default_prompt: "请用 $aihive-kling45-beauty 把色号和抹开质地拍清楚，避免效果夸张，先给可核对的方案。"

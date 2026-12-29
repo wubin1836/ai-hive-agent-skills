@@ -1,0 +1,4 @@
+interface:
+  display_name: "启睿策略回测助手 · AI-HIVE 版"
+  short_description: "回测偏差核查｜不用全样本调优后自评。交付：计算口径、样本对照、敏感性与失效条件"
+  default_prompt: "$aihive-deepquant-backtest 请用「启睿策略回测助手」做回测偏差核查，重点检查：不用全样本调优后自评。"

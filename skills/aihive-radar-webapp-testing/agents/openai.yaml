@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 网页验收矩阵"
+  short_description: "网页验收矩阵：设计正常、空数据、窄屏及失败恢复场景，列出证据截图点，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-webapp-testing 制作网页验收矩阵。先检查关键页面和设备范围是否齐全。"

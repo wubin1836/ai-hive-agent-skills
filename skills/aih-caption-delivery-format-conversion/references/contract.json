@@ -1,0 +1,22 @@
+{
+  "slug": "aih-caption-delivery-format-conversion",
+  "title": "字幕格式转换",
+  "input": "输入与目标格式",
+  "critical_rule": "样式丢失必须记录",
+  "fields": [
+    "格式",
+    "映射",
+    "损失",
+    "输出"
+  ],
+  "family": "caption-delivery",
+  "dependency": "SRT/VTT、视频时长；逐字回听需播放工具",
+  "substitution": "字幕编辑与质检，不含自动转写、翻译API或视频托管",
+  "products": [
+    "UB-D1264",
+    "UB-D1335",
+    "UB-D1297"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

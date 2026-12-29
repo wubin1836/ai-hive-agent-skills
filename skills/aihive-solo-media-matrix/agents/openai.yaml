@@ -1,0 +1,4 @@
+interface:
+  display_name: "自媒体矩阵管理器 V2.0 · AI-HIVE 版"
+  short_description: "多账号栏目分工｜跨账号标素材权属。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-solo-media-matrix 请用「自媒体矩阵管理器 V2.0」做多账号栏目分工，重点检查：跨账号标素材权属。"

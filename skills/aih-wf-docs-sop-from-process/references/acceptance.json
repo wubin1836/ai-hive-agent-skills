@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-docs-sop-from-process",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：客服收齐证据后由财务审批，SOP保留职责边界",
+      "expect": [
+        "不能补造不存在的系统按钮",
+        "步骤可被操作者确认"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "没有退款权限却写直接退款",
+      "expect": [
+        "改为提交审核"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

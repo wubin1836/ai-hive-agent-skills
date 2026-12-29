@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI每日新闻 · AI-HIVE 版"
+  short_description: "每日技术新闻｜当天更新区别首发。交付：三句摘要、变化清单和逐条出处"
+  default_prompt: "$aihive-grounddata-ai-daily-news-cn 请用「AI每日新闻」做每日技术新闻，重点检查：当天更新区别首发。"

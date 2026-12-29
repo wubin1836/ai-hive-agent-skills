@@ -1,0 +1,21 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "本周收入10000元、退款1000元、已知模型费4000元，人工和云资源未知。",
+    "result": {
+      "net_revenue": 9000,
+      "known_cost_contribution": 5000,
+      "currency": "CNY",
+      "profit": "unknown",
+      "reason": "人工与云资源成本未齐，不称净利润"
+    }
+  },
+  "negative": {
+    "request": "上周7天本周3天，把总收入下降直接写成用户流失。",
+    "result": {
+      "state": "period_not_comparable",
+      "action": "对齐周期或标明日均及偏差，再核对流失事件"
+    }
+  }
+}

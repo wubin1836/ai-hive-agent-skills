@@ -1,0 +1,4 @@
+interface:
+  display_name: "Table Image · AI-HIVE 版"
+  short_description: "数据表成图｜导图缩小后数字可读。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-table-image-generator 请用「Table Image」做数据表成图，重点检查：导图缩小后数字可读。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "达人选品专家.Skill · AI-HIVE"
+  short_description: "合作筛选 · 看实际内容匹配度。交付候选对照、证据链接和不群发的邀约草稿"
+  default_prompt: "$aihive-creator-match-skill 用公开作品样本找适合这个商品的达人，给出邀约角度。"

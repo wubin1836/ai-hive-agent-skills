@@ -1,0 +1,4 @@
+interface:
+  display_name: "文章去AI味工具 · AI-HIVE 版"
+  short_description: "中文套话逐段修整｜没有主语证据时别硬补第一人称。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-unclecheng-reduce-ai-perception-v2 请用「文章去AI味工具」做中文套话逐段修整，重点检查：没有主语证据时别硬补第一人称。"

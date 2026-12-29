@@ -1,0 +1,9 @@
+{
+  "request": "示例：涨价10%后销量降多少仍可保毛利可算，实际降幅不能编",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

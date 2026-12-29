@@ -1,0 +1,4 @@
+interface:
+  display_name: "Salesforce · AI-HIVE 版"
+  short_description: "销售阶段异常｜商机变更保留旧阶段。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-salesforce-ops 请用「Salesforce」做销售阶段异常，重点检查：商机变更保留旧阶段。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "diagram-generator · AI-HIVE 版"
+  short_description: "文本生成关系图｜环路标出退出条件。交付：可编辑图示描述、节点或尺寸表与校对项"
+  default_prompt: "$aihive-diagram-generator 请用「diagram-generator」做文本生成关系图，重点检查：环路标出退出条件。"

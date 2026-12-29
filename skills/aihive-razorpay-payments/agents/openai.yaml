@@ -1,0 +1,4 @@
+interface:
+  display_name: "Razorpay · AI-HIVE 版"
+  short_description: "支付失败核对｜拒付单独记账。交付：逐笔勾稽、未匹配项和差额说明"
+  default_prompt: "$aihive-razorpay-payments 请用「Razorpay」做支付失败核对，重点检查：拒付单独记账。"

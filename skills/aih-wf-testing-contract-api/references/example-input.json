@@ -1,0 +1,9 @@
+{
+  "request": "示例：data为null时客户端需明确失败或空态，不能访问字段崩溃",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

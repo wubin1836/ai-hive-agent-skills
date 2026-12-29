@@ -1,0 +1,4 @@
+interface:
+  display_name: "ProcessOn思维导图 · AI-HIVE 版"
+  short_description: "主题分支导图｜同层节点同颗粒度。交付：可编辑图示描述、节点或尺寸表与校对项"
+  default_prompt: "$aihive-processon-mindmap-generator 请用「ProcessOn思维导图」做主题分支导图，重点检查：同层节点同颗粒度。"

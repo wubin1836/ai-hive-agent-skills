@@ -1,0 +1,22 @@
+{
+  "slug": "aih-resume-target-role",
+  "title": "岗位定向简历",
+  "input": "一份履历和一个JD",
+  "critical_rule": "必须条件无证据时标缺口而非补经历",
+  "fields": [
+    "要求",
+    "事实编号",
+    "简历段落",
+    "缺口"
+  ],
+  "family": "resume",
+  "dependency": "文字材料即可；PDF排版另需文档工具",
+  "substitution": "简历内容与证据整理，不含招聘数据库或ATS商业评分引擎",
+  "products": [
+    "UB-D2099",
+    "UB-D2042",
+    "UB-D2050"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

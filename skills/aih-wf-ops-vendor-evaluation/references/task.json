@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-ops-vendor-evaluation",
+  "title": "供应商方案评估与追问｜AI-HIVE",
+  "short_title": "供应商方案评估与追问",
+  "group": "operations",
+  "category": "项目与流程管理",
+  "type": "TEXT",
+  "description": "在需要供应商方案评估与追问时使用。先验证硬性门槛再评分，形成可审核产物与证据。输入包括采购需求、候选方案、报价、交付条件、评审权重；不自动发布或执行第三方写入。",
+  "outcome": "完成供应商方案评估与追问的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "采购需求、候选方案、报价、交付条件、评审权重",
+  "dependencies": "项目真实计划、负责人确认和协作工具实际权限；本包不自动分派、发信或修改日程",
+  "steps": [
+    "先验证硬性门槛再评分",
+    "相同维度比较总成本与服务范围",
+    "证据不足项列追问不直接给零分"
+  ],
+  "fields": [
+    "criterion",
+    "evidence",
+    "score",
+    "cost",
+    "question"
+  ],
+  "field_schema": {
+    "criterion": "标准",
+    "evidence": "证据",
+    "score": "评分",
+    "cost": "成本",
+    "question": "追问"
+  },
+  "checks": [
+    "权重由需求决定",
+    "不替用户签约或付款"
+  ],
+  "negative": "资料少就判供应商不具备能力→标未证明需询证",
+  "example": "示例：报价含不含实施费必须拉齐，否则低价排序失真",
+  "source_line": 175,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

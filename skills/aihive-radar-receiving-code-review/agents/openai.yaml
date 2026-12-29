@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 评审反馈裁决表"
+  short_description: "评审反馈裁决表：对每项建立复现或反例，给采纳、澄清或保留的理由，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-receiving-code-review 制作评审反馈裁决表。先检查反馈原文和项目约束是否齐全。"

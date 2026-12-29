@@ -1,0 +1,4 @@
+interface:
+  display_name: "UI Audit · AI-HIVE 版"
+  short_description: "交互走查｜首屏主要操作唯一。交付：页面结构、关键状态、修改规格和验收路径"
+  default_prompt: "$aihive-ui-audit 请用「UI Audit」做交互走查，重点检查：首屏主要操作唯一。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "微信公众号文章发布 · AI-HIVE 版"
+  short_description: "微信文章送审｜账号与可见范围确认。交付：待审发布包、差异和人工确认项"
+  default_prompt: "$aihive-wechat-article-pro 请用「微信公众号文章发布」做微信文章送审，重点检查：账号与可见范围确认。"

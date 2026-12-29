@@ -1,0 +1,22 @@
+{
+  "slug": "aih-logo-system-export-kit",
+  "title": "Logo导出套件",
+  "input": "可编辑源文件",
+  "critical_rule": "栅格放大不当成矢量",
+  "fields": [
+    "文件",
+    "格式",
+    "尺寸",
+    "可编辑"
+  ],
+  "family": "logo-system",
+  "dependency": "授权视觉资产；制作需图形工具",
+  "substitution": "视觉规范和工具内制作，不含一键专有Logo引擎",
+  "products": [
+    "UB-D1995",
+    "UB-D2020",
+    "UB-D2109"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

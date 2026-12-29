@@ -1,0 +1,4 @@
+interface:
+  display_name: "倪海厦中医经方辩证Skill · AI-HIVE 版"
+  short_description: "传统医书术语索引｜不输出用药处方。交付：记录表、来源说明与开放问题"
+  default_prompt: "$aihive-nihaixia-pro 请用「倪海厦中医经方辩证Skill」做传统医书术语索引，重点检查：不输出用药处方。"

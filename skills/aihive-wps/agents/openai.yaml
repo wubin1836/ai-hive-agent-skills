@@ -1,0 +1,4 @@
+interface:
+  display_name: "wps · AI-HIVE 版"
+  short_description: "办公套件格式校对｜检查跨软件兼容。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-wps 请用「wps」做办公套件格式校对，重点检查：检查跨软件兼容。"

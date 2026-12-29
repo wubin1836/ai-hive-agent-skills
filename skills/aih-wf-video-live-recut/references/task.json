@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-video-live-recut",
+  "title": "直播回放高信息片段选段｜AI-HIVE",
+  "short_title": "直播回放高信息片段选段",
+  "group": "video",
+  "category": "短视频与分镜",
+  "type": "TEXT；可选 VIDEO",
+  "description": "在需要直播回放高信息片段选段时使用。按问题回答闭环而非情绪词选段，形成可审核产物与证据。输入包括回放、时间码转录、商品事实、可剪辑授权；不自动发布或执行第三方写入。",
+  "outcome": "完成直播回放高信息片段选段的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "回放、时间码转录、商品事实、可剪辑授权",
+  "dependencies": "本地播放器/时间码转录；成片另需实际剪辑器、合法音轨和媒体生成权限",
+  "steps": [
+    "按问题回答闭环而非情绪词选段",
+    "保留价格条件和限制的上下文",
+    "将可独立传播片段与必须补注片段分组"
+  ],
+  "fields": [
+    "clip",
+    "question",
+    "context",
+    "cut",
+    "notice"
+  ],
+  "field_schema": {
+    "clip": "起止时间",
+    "question": "解决问题",
+    "context": "必须保留背景",
+    "cut": "剪辑建议",
+    "notice": "补充标注"
+  },
+  "checks": [
+    "每段观点完整",
+    "时效促销必须显示适用时间"
+  ],
+  "negative": "截掉不适用人群只留推荐句→拒绝该裁切并延长上下文",
+  "example": "示例：第12分钟讲优惠但第13分钟说明仅会员→两个信息一起保留",
+  "source_line": 7,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

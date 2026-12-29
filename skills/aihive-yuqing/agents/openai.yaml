@@ -1,0 +1,4 @@
+interface:
+  display_name: "多平台舆情监控分析 · AI-HIVE 版"
+  short_description: "跨平台舆情样本｜负面样本不代表整体。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-yuqing 请用「多平台舆情监控分析」做跨平台舆情样本，重点检查：负面样本不代表整体。"

@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-vertical-home-service",
+  "status": "draft",
+  "records": [
+    {
+      "scope": null,
+      "excluded": null,
+      "pricing": null,
+      "acceptance": null,
+      "visit": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

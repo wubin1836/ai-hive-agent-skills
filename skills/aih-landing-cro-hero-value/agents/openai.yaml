@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 首屏价值主张"
+  short_description: "处理首屏价值主张，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-landing-cro-hero-value，根据我提供的用户痛点与产品证据完成首屏价值主张，保留事实依据和未确定事项。"

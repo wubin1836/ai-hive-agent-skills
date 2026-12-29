@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cherry Studio 多模型回答分支对账"
+  short_description: "AI-HIVE · 交付分支差异表、推荐续聊位置和下一条提示，不合并不可逆的历史操作。智能体与自动化"
+  default_prompt: "$aihive-cherry-branch-proof Cherry Studio 同一个问题有三份回答，怎么继续而不混入错误参数？"

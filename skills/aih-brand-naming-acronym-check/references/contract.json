@@ -1,0 +1,21 @@
+{
+  "slug": "aih-brand-naming-acronym-check",
+  "title": "品牌缩写核对",
+  "input": "全称和缩写",
+  "critical_rule": "缩写与知名主体重合需提示",
+  "fields": [
+    "全称",
+    "缩写",
+    "冲突线索"
+  ],
+  "family": "brand-naming",
+  "dependency": "定位和候选；实时域名/商标需相应查询",
+  "substitution": "原创命名与检索准备，不是注册可用性或法律保证",
+  "products": [
+    "UB-D2046",
+    "UB-D2570",
+    "UB-D2135"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

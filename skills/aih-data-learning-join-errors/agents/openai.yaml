@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 数据连接错因"
+  short_description: "处理数据连接错因，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-data-learning-join-errors，根据我提供的两表与错误结果完成数据连接错因，保留事实依据和未确定事项。"

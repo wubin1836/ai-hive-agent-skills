@@ -1,0 +1,4 @@
+interface:
+  display_name: "会议纪要 · AI-HIVE 版"
+  short_description: "会议决定与负责人｜待定责任人不猜。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-meeting-and-brief 请用「会议纪要」做会议决定与负责人，重点检查：待定责任人不猜。"

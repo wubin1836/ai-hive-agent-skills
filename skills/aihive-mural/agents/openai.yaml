@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mural · AI-HIVE 版"
+  short_description: "白板共识图｜同义便签先归组。交付：可编辑图示描述、节点或尺寸表与校对项"
+  default_prompt: "$aihive-mural 请用「Mural」做白板共识图，重点检查：同义便签先归组。"

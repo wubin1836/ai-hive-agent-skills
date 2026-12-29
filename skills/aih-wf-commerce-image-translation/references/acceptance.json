@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-image-translation",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：只翻24小时保湿说明，保留品牌名和容量且不增加未验证功效",
+      "expect": [
+        "译文确认后才生成替换图",
+        "不可声称自动精准保留"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "包装上的型号被翻译改写",
+      "expect": [
+        "恢复原型号并加入保护表"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

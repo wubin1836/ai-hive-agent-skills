@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-testing-contract-api",
+  "title": "API请求响应契约测试｜AI-HIVE",
+  "short_title": "API请求响应契约测试",
+  "group": "testing",
+  "category": "软件测试与质量",
+  "type": "TEXT",
+  "description": "在需要API请求响应契约测试时使用。验证必填类型与未知字段处理，形成可审核产物与证据。输入包括官方schema、样例、错误码、版本兼容策略；不自动发布或执行第三方写入。",
+  "outcome": "完成API请求响应契约测试的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "官方schema、样例、错误码、版本兼容策略",
+  "dependencies": "测试环境、真实断言和运行器；外部接口默认mock，生产测试与负载测试另行授权",
+  "steps": [
+    "验证必填类型与未知字段处理",
+    "对成功和业务错误分开断言",
+    "加入旧客户端请求兼容用例"
+  ],
+  "fields": [
+    "endpoint",
+    "request",
+    "response_rule",
+    "error",
+    "compatibility"
+  ],
+  "field_schema": {
+    "endpoint": "端点",
+    "request": "请求",
+    "response_rule": "响应",
+    "error": "错误",
+    "compatibility": "兼容"
+  },
+  "checks": [
+    "HTTP200不自动等于业务成功",
+    "样例不能替代全部schema"
+  ],
+  "negative": "响应success=false仍判通过→修正业务断言",
+  "example": "示例：data为null时客户端需明确失败或空态，不能访问字段崩溃",
+  "source_line": 115,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

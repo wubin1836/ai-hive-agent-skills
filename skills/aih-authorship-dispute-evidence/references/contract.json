@@ -1,0 +1,22 @@
+{
+  "slug": "aih-authorship-dispute-evidence",
+  "title": "争议回应证据表",
+  "input": "质疑与真实材料",
+  "critical_rule": "未确认事实不得攻击对方",
+  "fields": [
+    "质疑",
+    "证据",
+    "解释",
+    "待查"
+  ],
+  "family": "authorship",
+  "dependency": "真实草稿版本、引用与用户提供检测报告",
+  "substitution": "过程与引用审查；明确不提供GPTZero等专有AI检测器或绕过服务",
+  "products": [
+    "UB-D1291",
+    "UB-D1990",
+    "UB-D2119"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

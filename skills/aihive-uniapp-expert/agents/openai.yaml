@@ -1,0 +1,4 @@
+interface:
+  display_name: "Uni-app 开发专家 · AI-HIVE 版"
+  short_description: "多端页面兼容｜分别验收各端能力。交付：定位依据、实现或差异、复核命令与实测状态"
+  default_prompt: "$aihive-uniapp-expert 请用「Uni-app 开发专家」做多端页面兼容，重点检查：分别验收各端能力。"

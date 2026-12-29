@@ -1,0 +1,4 @@
+interface:
+  display_name: "Facebook 活动页 · 到场阻力清单"
+  short_description: "Facebook 活动页，到场阻力清单：返回首屏改稿、出发前 FAQ 与需补的到场统计"
+  default_prompt: "$aihive-fb-event 活动帖咨询很多却没人到店，帮我重写活动页。"

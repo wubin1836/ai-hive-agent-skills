@@ -1,0 +1,4 @@
+interface:
+  display_name: "论文配图 · 将方法段落画成可编辑流程图"
+  short_description: "论文配图，将方法段落画成可编辑流程图：交付图源、图注、缺数警告与灰度可读性检查，不把示意图当实测结果"
+  default_prompt: "$aihive-paper-figure 把这段研究方法画成一张黑白打印也清楚的流程图。"

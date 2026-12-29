@@ -1,0 +1,20 @@
+{
+  "orders": [
+    {
+      "order": "demo-01",
+      "cents": 10000
+    }
+  ],
+  "refunds": [
+    {
+      "order": "demo-01",
+      "refund": "r1",
+      "cents": 2000
+    },
+    {
+      "order": "demo-01",
+      "refund": "r2",
+      "cents": 1000
+    }
+  ]
+}

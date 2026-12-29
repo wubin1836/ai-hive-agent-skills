@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE 热门技能安装前审读"
+  short_description: "AI-HIVE 热门技能安装前审读：明确输入、操作、证据与交付范围"
+  default_prompt: "使用 $aihive-gap-skill-permission-review，根据我的资料完成本次任务，并区分证据、建议和未验证部分。"

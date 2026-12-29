@@ -1,0 +1,9 @@
+{
+  "request": "示例：只含数据导入不含历史脏数据清洗，必须在范围处说明",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

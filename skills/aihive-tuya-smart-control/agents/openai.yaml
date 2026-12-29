@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tuya Smart Control · AI-HIVE 版"
+  short_description: "设备控制指令预检｜设备同名看房间。交付：参数映射、最低权限、最小验证和错误分流"
+  default_prompt: "$aihive-tuya-smart-control 请用「Tuya Smart Control」做设备控制指令预检，重点检查：设备同名看房间。"

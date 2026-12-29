@@ -1,0 +1,21 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "已有PRD，只补一个导出功能，团队安装的是稳定版，网上找到预览版命令。",
+    "result": {
+      "flow": "单功能轻量流程",
+      "reuse": "现有PRD",
+      "commands": "先核对已安装稳定版文档",
+      "upgrade": false
+    }
+  },
+  "negative": {
+    "request": "所有文档写好了，就把发布状态标成生产已上线。",
+    "result": {
+      "state": "documentation_complete_only",
+      "production": "not_deployed",
+      "required": "实际实现、测试和授权部署证据"
+    }
+  }
+}

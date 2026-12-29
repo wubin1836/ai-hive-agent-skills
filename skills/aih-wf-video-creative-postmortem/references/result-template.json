@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-video-creative-postmortem",
+  "status": "draft",
+  "records": [
+    {
+      "asset_id": null,
+      "cohort": null,
+      "metrics": null,
+      "confounders": null,
+      "next_test": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

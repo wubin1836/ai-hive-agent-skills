@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-docs-policy-diff",
+  "title": "制度文件版本差异解读｜AI-HIVE",
+  "short_title": "制度文件版本差异解读",
+  "group": "docs",
+  "category": "文档与知识管理",
+  "type": "TEXT",
+  "description": "在需要制度文件版本差异解读时使用。按条款语义对齐而非只比行，形成可审核产物与证据。输入包括两个版本全文、生效日期、适用团队、变更说明；不自动发布或执行第三方写入。",
+  "outcome": "完成制度文件版本差异解读的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "两个版本全文、生效日期、适用团队、变更说明",
+  "dependencies": "用户授权文档读取/导出；DOCX、PDF或知识库操作依赖实际可用工具，凭据独立",
+  "steps": [
+    "按条款语义对齐而非只比行",
+    "区分新增删除措辞与义务变化",
+    "为受影响角色列行动不代替法律解释"
+  ],
+  "fields": [
+    "clause",
+    "before_after",
+    "impact",
+    "effective",
+    "question"
+  ],
+  "field_schema": {
+    "clause": "条款",
+    "before_after": "差异",
+    "impact": "影响",
+    "effective": "生效",
+    "question": "待澄清"
+  },
+  "checks": [
+    "无原版不声称完整比较",
+    "引用可定位"
+  ],
+  "negative": "仅改标点就宣称责任改变→归为格式变化",
+  "example": "示例：审批从经理变总监是流程变化，需调整负责人而非只是文案",
+  "source_line": 81,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Browser · 多规格商品页错价巡检"
+  short_description: "Agent Browser，多规格商品页错价巡检：交付路径、预期与实际差异、证据位置"
+  default_prompt: "$aihive-browser-variant 用浏览器看一下商品详情页，换颜色和套餐后价格有没有串。"

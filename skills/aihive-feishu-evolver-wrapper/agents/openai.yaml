@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feishu Evolver Wrapper · AI-HIVE 版"
+  short_description: "协作反馈演进｜团队经验隔离权限。交付：触发条件、修正动作、反例、撤回条件的经验卡"
+  default_prompt: "$aihive-feishu-evolver-wrapper 请用「Feishu Evolver Wrapper」做协作反馈演进，重点检查：团队经验隔离权限。"

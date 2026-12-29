@@ -1,0 +1,4 @@
+interface:
+  display_name: "短剧带货视频｜AI杜老师 · AI-HIVE 版"
+  short_description: "剧情带货｜商品出现需有剧情动机。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-short-drama-video 请用「短剧带货视频｜AI杜老师」做剧情带货，重点检查：商品出现需有剧情动机。"

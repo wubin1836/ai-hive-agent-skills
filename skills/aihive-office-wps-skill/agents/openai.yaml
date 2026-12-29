@@ -1,0 +1,4 @@
+interface:
+  display_name: "WPS办公全家桶.Skill · AI-HIVE"
+  short_description: "文表演示联动 · 一处改数三处同步。交付指标字典、通知稿、汇报单页与同步核查表"
+  default_prompt: "$aihive-office-wps-skill 用这张经营表做一份通知和一页汇报，保证数字口径一致。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "热点雷达.Skill · AI-HIVE"
+  short_description: "热点追踪 · 找准值得跟的角度。交付事实时间线、选题判断和待核标题"
+  default_prompt: "$aihive-hot-monitor-skill 帮我判断这个热点该不该追，给与账号受众有关的切口。"

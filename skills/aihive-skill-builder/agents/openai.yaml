@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Builder / Creator · AI-HIVE 版"
+  short_description: "技能包构建｜正反例独立成对。交付：可复用指令、触发边界、三个样例的预期行为"
+  default_prompt: "$aihive-skill-builder 请用「Skill Builder / Creator」做技能包构建，重点检查：正反例独立成对。"

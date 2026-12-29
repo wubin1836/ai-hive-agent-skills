@@ -1,0 +1,4 @@
+interface:
+  display_name: "去AI味改写 · 论文润色 · AI-HIVE 版"
+  short_description: "论文语句清晰度｜引文出处与原句不动。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-humanize-ai-text 请用「去AI味改写 · 论文润色」做论文语句清晰度，重点检查：引文出处与原句不动。"

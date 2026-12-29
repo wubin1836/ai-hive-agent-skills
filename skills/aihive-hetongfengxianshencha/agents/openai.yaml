@@ -1,0 +1,4 @@
+interface:
+  display_name: "合同审查助手 · AI-HIVE 版"
+  short_description: "合同风险疑点｜付款前置条件核对。交付：逐条比对表、待补证据及供专业复核的草稿"
+  default_prompt: "$aihive-hetongfengxianshencha 请用「合同审查助手」做合同风险疑点，重点检查：付款前置条件核对。"

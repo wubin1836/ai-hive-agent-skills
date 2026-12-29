@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Search Console · AI-HIVE 版｜搜索收录变化"
+  short_description: "搜索收录变化｜搜索词与落地页匹配。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-gsc 请用「Google Search Console」做搜索收录变化，重点检查：搜索词与落地页匹配。"

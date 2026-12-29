@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reddit Ads · AI-HIVE 版"
+  short_description: "社区广告对比｜版块受众别重复计数。交付：定位假设、对照创意、实验记录与复盘规则"
+  default_prompt: "$aihive-reddit-ads-campaigns 请用「Reddit Ads」做社区广告对比，重点检查：版块受众别重复计数。"

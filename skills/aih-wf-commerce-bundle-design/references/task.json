@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-commerce-bundle-design",
+  "title": "商品组合与套装经济性评估｜AI-HIVE",
+  "short_title": "商品组合与套装经济性评估",
+  "group": "commerce-ops",
+  "category": "电商经营与运营",
+  "type": "TEXT",
+  "description": "在需要商品组合与套装经济性评估时使用。计算共购时区分热门基数影响，形成可审核产物与证据。输入包括购物篮匿名汇总、SKU毛利、配件兼容关系、库存；不自动发布或执行第三方写入。",
+  "outcome": "完成商品组合与套装经济性评估的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "购物篮匿名汇总、SKU毛利、配件兼容关系、库存",
+  "dependencies": "经授权的订单库存及经营导出；可用表格或SQL执行器；不附平台后台凭据",
+  "steps": [
+    "计算共购时区分热门基数影响",
+    "筛选真实互补且兼容组合",
+    "比较套装价格与单品毛利和履约成本"
+  ],
+  "fields": [
+    "bundle",
+    "compatibility",
+    "affinity",
+    "economics",
+    "risk"
+  ],
+  "field_schema": {
+    "bundle": "组合",
+    "compatibility": "兼容性",
+    "affinity": "共购依据",
+    "economics": "经济性",
+    "risk": "库存风险"
+  },
+  "checks": [
+    "共购不是因果",
+    "不虚构配件适配"
+  ],
+  "negative": "高频一起买但接口不兼容→剔除作为功能套装建议",
+  "example": "示例：相机与错误卡口镜头共现也不能推荐为可直接使用套装",
+  "source_line": 42,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

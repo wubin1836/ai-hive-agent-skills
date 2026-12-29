@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 客服知识缺口队列"
+  short_description: "处理客服知识缺口队列，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-support-knowledge-gap-queue，根据我提供的未解决问题记录完成客服知识缺口队列，保留事实依据和未确定事项。"

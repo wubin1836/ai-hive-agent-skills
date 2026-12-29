@@ -1,0 +1,4 @@
+interface:
+  display_name: "Yahoo Finance · AI-HIVE 版"
+  short_description: "证券历史行情｜交易币种必须明确。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-yahoo-finance 请用「Yahoo Finance」做证券历史行情，重点检查：交易币种必须明确。"

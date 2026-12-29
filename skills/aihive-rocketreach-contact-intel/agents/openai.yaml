@@ -1,0 +1,4 @@
+interface:
+  display_name: "RocketReach · AI-HIVE 版"
+  short_description: "企业线索来源复核｜不拼接私人联系信息。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-rocketreach-contact-intel 请用「RocketReach」做企业线索来源复核，重点检查：不拼接私人联系信息。"

@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-engineering-code-review",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：新增缓存缺租户键且数据跨租户可达才提出隔离问题",
+      "expect": [
+        "不把风格偏好当高危",
+        "没运行就写静态观察"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "仅凭函数名猜存在漏洞",
+      "expect": [
+        "追踪真实数据路径"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

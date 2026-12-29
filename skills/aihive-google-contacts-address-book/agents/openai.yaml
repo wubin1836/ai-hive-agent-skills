@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Contacts · AI-HIVE 版"
+  short_description: "联系人重复合并｜同名联系人不自动合并。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-google-contacts-address-book 请用「Google Contacts」做联系人重复合并，重点检查：同名联系人不自动合并。"

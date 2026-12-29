@@ -1,0 +1,4 @@
+interface:
+  display_name: "Postmark Email · AI-HIVE 版"
+  short_description: "投递状态诊断｜分开延迟与拒收。交付：状态统计、排除原因、样件和观察指标"
+  default_prompt: "$aihive-postmark-email 请用「Postmark Email」做投递状态诊断，重点检查：分开延迟与拒收。"

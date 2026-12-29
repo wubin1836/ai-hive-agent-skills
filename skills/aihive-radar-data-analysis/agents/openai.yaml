@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 经营数据异常拆解"
+  short_description: "经营数据异常拆解：把总额变化拆成数量和单价贡献，复算后列需补查的分组，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-data-analysis 制作经营数据异常拆解。先检查带单位和周期的匿名指标表是否齐全。"

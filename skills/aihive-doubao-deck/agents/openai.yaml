@@ -1,0 +1,4 @@
+interface:
+  display_name: "豆包工作 提案换图不改数字"
+  short_description: "AI-HIVE · 返回页码映射、作图指令与验收差异。办公与电商"
+  default_prompt: "$aihive-doubao-deck 我有一份招商 PPT，只想给三页换图，不能改销售数字。"

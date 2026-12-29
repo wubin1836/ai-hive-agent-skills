@@ -1,0 +1,4 @@
+interface:
+  display_name: "维修工单登记"
+  short_description: "维修工单登记：处理用户授权的真实材料，交付可核对结果与例外记录"
+  default_prompt: "请使用 $aihive-desk-repair-ticket-register 处理我授权的材料，按步骤交付结果、验收记录与尚未完成事项。"

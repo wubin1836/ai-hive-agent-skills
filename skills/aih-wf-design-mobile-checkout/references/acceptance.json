@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-design-mobile-checkout",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：收起键盘后提交按钮可达，支付返回不清空已确认订单",
+      "expect": [
+        "不自动完成真实订单",
+        "不使用隐藏费用或强制附加项"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "默认勾选收费保险",
+      "expect": [
+        "改显式选择并显示价格"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

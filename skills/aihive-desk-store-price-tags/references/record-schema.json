@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "门店价签制作：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "sku",
+    "approved_price",
+    "tag_position"
+  ]
+}

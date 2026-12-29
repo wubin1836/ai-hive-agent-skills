@@ -1,0 +1,4 @@
+interface:
+  display_name: "热点选题 · AI-HIVE 版"
+  short_description: "热点适配度筛选｜说明选题过期条件。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-hot-topic-content-maker 请用「热点选题」做热点适配度筛选，重点检查：说明选题过期条件。"

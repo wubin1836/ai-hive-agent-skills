@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文去AI味 · AI-HIVE 版"
+  short_description: "中文表达精简｜删除过渡不丢因果。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-humanize-zh 请用「中文去AI味」做中文表达精简，重点检查：删除过渡不丢因果。"

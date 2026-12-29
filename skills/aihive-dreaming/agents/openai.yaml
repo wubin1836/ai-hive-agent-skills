@@ -1,0 +1,4 @@
+interface:
+  display_name: "Dreaming · AI-HIVE 版"
+  short_description: "离线记忆归纳｜不把推测写入事实。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-dreaming 请用「Dreaming」做离线记忆归纳，重点检查：不把推测写入事实。"

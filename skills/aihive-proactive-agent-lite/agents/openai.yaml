@@ -1,0 +1,4 @@
+interface:
+  display_name: "Proactive Agent Lite · AI-HIVE 版"
+  short_description: "轻量主动提醒｜设不打扰条件。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-proactive-agent-lite 请用「Proactive Agent Lite」做轻量主动提醒，重点检查：设不打扰条件。"

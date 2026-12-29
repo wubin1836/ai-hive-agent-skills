@@ -1,0 +1,4 @@
+interface:
+  display_name: "Notion · AI-HIVE 版｜页面和数据库字段组织"
+  short_description: "页面和数据库字段组织｜分开页面正文和数据库属性。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-notion 请用「Notion」做页面和数据库字段组织，重点检查：分开页面正文和数据库属性。"

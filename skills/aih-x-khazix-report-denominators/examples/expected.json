@@ -1,0 +1,6 @@
+{
+  "synthetic": true,
+  "comparable": false,
+  "reason": "样本、人群及事件不同；没有共同基期",
+  "corrected": "两个指标描述不同群体和行为，不计算涨跌。"
+}

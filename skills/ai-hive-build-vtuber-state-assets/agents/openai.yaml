@@ -1,0 +1,4 @@
+interface:
+  display_name: "虚拟主播直播表情状态包助手"
+  short_description: "用于将自有虚拟主播立绘制作成可对齐的直播表情状态素材包。先读取目标软件的实际尺寸、命名和状态映射要求，再处理闭口、张口、"
+  default_prompt: "请使用 $ai-hive-build-vtuber-state-assets。把我的立绘做成闭口、张口、眨眼三张直播状态图，按这份软件规范交付透明素材和切换预览。"

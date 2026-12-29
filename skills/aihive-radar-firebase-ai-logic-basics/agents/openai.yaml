@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · AI 功能首发验收"
+  short_description: "AI 功能首发验收：区分生成结果、空回复、网络失败与预算耗尽的前端反馈，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-firebase-ai-logic-basics 制作AI 功能首发验收。先检查功能说明和模型样例是否齐全。"

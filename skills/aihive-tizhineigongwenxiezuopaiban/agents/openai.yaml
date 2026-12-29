@@ -1,0 +1,4 @@
+interface:
+  display_name: "体制内公文写作与排版助手 · AI-HIVE 版"
+  short_description: "公文起草和版式｜编号和引用一致。交付：送审稿、逐项响应表与缺件清单"
+  default_prompt: "$aihive-tizhineigongwenxiezuopaiban 请用「体制内公文写作与排版助手」做公文起草和版式，重点检查：编号和引用一致。"

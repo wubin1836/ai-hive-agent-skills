@@ -1,0 +1,4 @@
+interface:
+  display_name: "电影感拍摄与镜头运动 · AI-HIVE 版"
+  short_description: "电影运镜路线｜运动方向和轴线一致。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-video-cinematography 请用「电影感拍摄与镜头运动」做电影运镜路线，重点检查：运动方向和轴线一致。"

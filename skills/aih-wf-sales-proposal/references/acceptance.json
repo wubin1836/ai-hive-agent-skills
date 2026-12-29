@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-sales-proposal",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：只含数据导入不含历史脏数据清洗，必须在范围处说明",
+      "expect": [
+        "不擅自承诺开发排期",
+        "报价未经批准备选标识"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "一句全包涵盖无限修改",
+      "expect": [
+        "明确轮次与变更流程"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

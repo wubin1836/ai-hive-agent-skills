@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram 数据助手 · AI-HIVE 版"
+  short_description: "社交图片互动｜图集与单图分别比较。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-ins 请用「Instagram 数据助手」做社交图片互动，重点检查：图集与单图分别比较。"

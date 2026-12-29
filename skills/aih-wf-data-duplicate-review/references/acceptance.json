@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-data-duplicate-review",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：同订单ID相同金额可查重复导入，同姓名不同邮箱不能直接认同人",
+      "expect": [
+        "不同实体同名不得自动合并",
+        "原始行可回溯"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "仅同名就合并客户",
+      "expect": [
+        "补独立标识并待人工核对"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

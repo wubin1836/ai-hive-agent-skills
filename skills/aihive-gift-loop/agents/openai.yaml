@@ -1,0 +1,4 @@
+interface:
+  display_name: "节日祝福 GIF · 品牌红包动效设计"
+  short_description: "节日祝福 GIF，品牌红包动效设计：交付分层清单、帧时长和导出检查"
+  default_prompt: "$aihive-gift-loop 把店铺的新年祝福做成循环 GIF，头像和祝福语要稳定。"

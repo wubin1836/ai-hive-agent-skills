@@ -1,0 +1,21 @@
+{
+  "slug": "aih-process-guides-localization",
+  "title": "指南本地化检查",
+  "input": "多语操作文档",
+  "critical_rule": "界面标签与实际语言保持一致",
+  "fields": [
+    "标签",
+    "语言",
+    "步骤",
+    "问题"
+  ],
+  "family": "process-guides",
+  "dependency": "真实界面、权限和可试走环境",
+  "substitution": "SOP与操作文档，不含自动截图/云录制平台",
+  "products": [
+    "UB-D2370",
+    "UB-D2701"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

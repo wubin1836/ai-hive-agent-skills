@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-people-career-conversation",
+  "title": "职业发展对话准备｜AI-HIVE",
+  "short_title": "职业发展对话准备",
+  "group": "people",
+  "category": "招聘与人才发展",
+  "type": "TEXT",
+  "description": "在需要职业发展对话准备时使用。围绕本人目标而非替其选择人生，形成可审核产物与证据。输入包括员工自述目标、岗位机会、成果证据、学习约束；不自动发布或执行第三方写入。",
+  "outcome": "完成职业发展对话准备的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "员工自述目标、岗位机会、成果证据、学习约束",
+  "dependencies": "岗位相关标准、经同意的最小候选资料、组织批准政策；不自动做录用淘汰或敏感画像",
+  "steps": [
+    "围绕本人目标而非替其选择人生",
+    "比较现岗位深化与横向尝试",
+    "制定可撤回的小实验和复盘点"
+  ],
+  "fields": [
+    "goal",
+    "options",
+    "evidence",
+    "experiment",
+    "review"
+  ],
+  "field_schema": {
+    "goal": "本人目标",
+    "options": "路径",
+    "evidence": "优势证据",
+    "experiment": "尝试",
+    "review": "复盘"
+  },
+  "checks": [
+    "不承诺晋升",
+    "不根据年龄性别设上限"
+  ],
+  "negative": "要求推断谁不值得培养→改岗位相关需求分析",
+  "example": "示例：想带团队可先主持小项目，结果用于本人和经理共同讨论",
+  "source_line": 188,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

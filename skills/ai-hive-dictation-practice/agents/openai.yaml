@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI听写练习助手"
+  short_description: "提供单词或短句列表、语言、学习级别、每项间隔及练习轮次，帮助你得到可播放的听写音频或明确标记的音频制作稿、答案分离页、拼写"
+  default_prompt: "请使用 $ai-hive-dictation-practice，根据我提供的材料完成任务，先说明缺少的必要条件。"

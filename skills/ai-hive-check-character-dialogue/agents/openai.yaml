@@ -1,0 +1,4 @@
+interface:
+  display_name: "MBTI角色台词一致性检查助手"
+  short_description: "当编剧用人格偏好作为原创角色设计参考，并担心多集台词前后不一致时，对照角色目标、经历、情绪及当前关系逐句核查。区分情境变"
+  default_prompt: "请使用 $ai-hive-check-character-dialogue。检查我原创的三集剧本，角色自设为INTJ但第三集突然情绪爆发；请判断是否有情境铺垫，只给有证据的修订对照。"

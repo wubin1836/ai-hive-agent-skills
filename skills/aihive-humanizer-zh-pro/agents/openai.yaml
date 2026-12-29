@@ -1,0 +1,4 @@
+interface:
+  display_name: "中文 AI 去痕工具 · AI-HIVE 版"
+  short_description: "保留中文口头语｜保留作者常用短句。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-humanizer-zh-pro 请用「中文 AI 去痕工具」做保留中文口头语，重点检查：保留作者常用短句。"

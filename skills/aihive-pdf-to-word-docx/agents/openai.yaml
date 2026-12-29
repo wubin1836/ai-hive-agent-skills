@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF to Word Converter · AI-HIVE 版"
+  short_description: "扫描件转可编辑文档｜断行还原后查段落。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-pdf-to-word-docx 请用「PDF to Word Converter」做扫描件转可编辑文档，重点检查：断行还原后查段落。"

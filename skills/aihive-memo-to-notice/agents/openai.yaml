@@ -1,0 +1,4 @@
+interface:
+  display_name: "内部通知 · 纪要变执行口径"
+  short_description: "内部通知，纪要变执行口径：交付通知草案、执行清单、待批清单"
+  default_prompt: "$aihive-memo-to-notice 把评审会上敲定的变更写成一份内部通知。"

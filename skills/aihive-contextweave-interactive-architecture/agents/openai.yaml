@@ -1,0 +1,4 @@
+interface:
+  display_name: "架构图生成 · AI-HIVE 版"
+  short_description: "系统边界和依赖架构图｜标出跨系统调用方向和超时路径。交付：可编辑图示描述、节点或尺寸表与校对项"
+  default_prompt: "$aihive-contextweave-interactive-architecture 请用「架构图生成」做系统边界和依赖架构图，重点检查：标出跨系统调用方向和超时路径。"

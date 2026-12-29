@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Meet · AI-HIVE 版"
+  short_description: "会议议题提炼｜会议链接不进公共摘要。交付：按先后排列的行动清单、阻碍项和下次检查点"
+  default_prompt: "$aihive-google-meet-meetings 请用「Google Meet」做会议议题提炼，重点检查：会议链接不进公共摘要。"

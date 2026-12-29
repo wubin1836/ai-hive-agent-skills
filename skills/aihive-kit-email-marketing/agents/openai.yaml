@@ -1,0 +1,4 @@
+interface:
+  display_name: "Kit · AI-HIVE 版"
+  short_description: "订阅标签分层｜广播订阅状态先核对。交付：状态统计、排除原因、样件和观察指标"
+  default_prompt: "$aihive-kit-email-marketing 请用「Kit」做订阅标签分层，重点检查：广播订阅状态先核对。"

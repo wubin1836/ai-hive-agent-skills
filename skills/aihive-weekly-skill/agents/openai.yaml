@@ -1,0 +1,4 @@
+interface:
+  display_name: "周报大师.Skill · AI-HIVE"
+  short_description: "流水账变周报 · 只写能核实的进展。交付本周变化、卡点、下周计划和请求"
+  default_prompt: "$aihive-weekly-skill 用工作日志写一份主管扫一眼就懂的周报，别夸大成果。"

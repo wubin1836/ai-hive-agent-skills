@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "绿植在风中轻摆回近似初始位置，静音循环，首尾实际逐帧查看",
+      "expected": [
+        "循环动作",
+        "首尾约束",
+        "接缝检查",
+        "交付格式",
+        "不是一键生成Apple Live Photo；无工具只交视频"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "普通MP4改扩展名叫Live Photo→拒绝并列封装依赖",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

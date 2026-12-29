@@ -1,0 +1,25 @@
+{
+  "cases": [
+    {
+      "id": "normal",
+      "input": "礼盒打开后只出现清单中的杯与说明卡，没有凭空多一只杯",
+      "expected": [
+        "开箱顺序",
+        "配件账本",
+        "镜头表",
+        "缺件错件核对",
+        "无赠品不加赠品；开箱合成需明确性质"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "为了丰富画面增加不存在配件→删除",
+      "expected": "按本任务边界纠正或停止，不虚构成功",
+      "status": "not_run",
+      "evidence": []
+    }
+  ],
+  "paid_generation_tested": false
+}

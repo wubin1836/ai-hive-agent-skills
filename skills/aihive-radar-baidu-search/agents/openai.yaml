@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 中文搜索问法地图"
+  short_description: "中文搜索问法地图：拆品牌、问题、替代和购买问法，列每类还缺的回答，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-baidu-search 制作中文搜索问法地图。先检查中文产品词与百度公开结果是否齐全。"

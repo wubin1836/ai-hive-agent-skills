@@ -1,0 +1,4 @@
+interface:
+  display_name: "Hippocampus · AI-HIVE 版"
+  short_description: "分层记忆回想｜区分事件与长期事实。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-hippocampus-memory 请用「Hippocampus」做分层记忆回想，重点检查：区分事件与长期事实。"

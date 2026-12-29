@@ -1,0 +1,4 @@
+interface:
+  display_name: "你用得到你的skill吗 · AI-HIVE 版"
+  short_description: "已装技能利用率｜统计窗口不含缺日志日。交付：候选选择表、淘汰原因与一条可操作的验收题"
+  default_prompt: "$aihive-skill-usefulness-audit 请用「你用得到你的skill吗」做已装技能利用率，重点检查：统计窗口不含缺日志日。"

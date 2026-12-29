@@ -1,0 +1,27 @@
+{
+  "title": "MAGI-2 一镜到底运镜｜AI-HIVE：合成结构练习",
+  "duration": 12,
+  "aspect_ratio": "9:16",
+  "mode": "text",
+  "prompt": "镜头沿咖啡桌从杯子移动到窗边绿植，保持桌面物体相对位置",
+  "audio_on": true,
+  "refs": [],
+  "timeline": [
+    {
+      "start": 0,
+      "end": 12,
+      "visual": "镜头沿咖啡桌从杯子移动到窗边绿植，保持桌面物体相对位置",
+      "sound": "真实任务需要填写经确认的声音设计；此处仅演练字段结构"
+    }
+  ],
+  "invariants": [
+    "真实项目中按商品、人物、空间和授权范围填写；本例没有真实素材文件"
+  ],
+  "avoid": [
+    "穿过实体墙却要求真实一镜到底→绕行或明确超现实"
+  ],
+  "example_only": true,
+  "rights_note": "所有素材均为合成占位说明，不构成真实素材授权证明",
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

@@ -1,0 +1,10 @@
+{
+  "synthetic": true,
+  "period": "单月",
+  "currency": "USD",
+  "recurring": 1000,
+  "one_off": 300,
+  "investment_gain": 500,
+  "direct_costs": 200,
+  "labor_cost": null
+}

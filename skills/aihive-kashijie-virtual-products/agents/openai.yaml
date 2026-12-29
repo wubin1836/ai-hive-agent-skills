@@ -1,0 +1,4 @@
+interface:
+  display_name: "卡世界虚拟产品.skill · AI-HIVE 版"
+  short_description: "权益商品分销核对｜权益到账与核销分开。交付：商品或订单对照表、异常原因与下一步验证"
+  default_prompt: "$aihive-kashijie-virtual-products 请用「卡世界虚拟产品.skill」做权益商品分销核对，重点检查：权益到账与核销分开。"

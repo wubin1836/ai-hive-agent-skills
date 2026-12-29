@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 45 秒完整广告叙事｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-long-story，45 秒展示桌面整理前后的真实变化，中间演示收纳盒而不夸张扩容。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商选品 · AI-HIVE 版"
+  short_description: "商品需求与供给筛选｜平台费和履约成本分列。交付：商品或订单对照表、异常原因与下一步验证"
+  default_prompt: "$aihive-ecommerce-product-selector 请用「电商选品」做商品需求与供给筛选，重点检查：平台费和履约成本分列。"

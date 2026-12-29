@@ -1,0 +1,4 @@
+interface:
+  display_name: "Instagram · AI-HIVE 版"
+  short_description: "图文主页对照｜图片与短片分组。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-instagram-posts 请用「Instagram」做图文主页对照，重点检查：图片与短片分组。"

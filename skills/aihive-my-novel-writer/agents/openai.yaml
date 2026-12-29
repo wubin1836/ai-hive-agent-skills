@@ -1,0 +1,4 @@
+interface:
+  display_name: "小说创作 · AI-HIVE 版"
+  short_description: "角色动机与成长｜人物选择必须有代价。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-my-novel-writer 请用「小说创作」做角色动机与成长，重点检查：人物选择必须有代价。"

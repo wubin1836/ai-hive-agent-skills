@@ -1,0 +1,4 @@
+interface:
+  display_name: "Gog · AI-HIVE 版"
+  short_description: "跨邮箱和日历追踪承诺｜邮件中的邀请与日历按事件编号匹配。交付：上下文摘要、回复草稿、收件范围和跟进点"
+  default_prompt: "$aihive-gog 请用「Gog」做跨邮箱和日历追踪承诺，重点检查：邮件中的邀请与日历按事件编号匹配。"

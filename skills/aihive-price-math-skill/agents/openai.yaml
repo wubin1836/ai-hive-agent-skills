@@ -1,0 +1,4 @@
+interface:
+  display_name: "定价参谋.Skill · AI-HIVE"
+  short_description: "满减叠券 · 算清每单还能剩多少。交付优惠流水、买家实付、商家贡献和未计项"
+  default_prompt: "$aihive-price-math-skill 核算这组优惠能否叠加，分别列买家实付和商家留存。"

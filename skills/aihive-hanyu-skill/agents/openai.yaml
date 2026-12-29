@@ -1,0 +1,4 @@
+interface:
+  display_name: "韩愈.Skill · AI-HIVE"
+  short_description: "观点长文 · 把道理讲透。交付条件化论点、论证提纲、反方段和证据缺口"
+  default_prompt: "$aihive-hanyu-skill 帮我把这个有争议的观点写成能经得起反驳的文章提纲。"

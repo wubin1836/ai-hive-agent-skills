@@ -1,0 +1,22 @@
+{
+  "slug": "aih-compute-jobs-checkpoint-resume",
+  "title": "作业检查点恢复",
+  "input": "检查点与日志",
+  "critical_rule": "恢复前校验模型配置一致",
+  "fields": [
+    "检查点",
+    "配置",
+    "步数",
+    "验证"
+  ],
+  "family": "compute-jobs",
+  "dependency": "实际脚本、镜像、日志；执行需用户已有算力",
+  "substitution": "作业设计和日志分析，不含GPU租赁/模型权重",
+  "products": [
+    "UB-D2156",
+    "UB-D1382",
+    "UB-D2125"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

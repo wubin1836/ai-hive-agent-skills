@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · GPT Image 2 多语言素材稿"
+  short_description: "GPT Image 2 多语言素材稿：先定文字安全区，按译文长度重排，再核对小字，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-gpt-image-2 制作GPT Image 2 多语言素材稿。先检查原文、目标语言及画幅是否齐全。"

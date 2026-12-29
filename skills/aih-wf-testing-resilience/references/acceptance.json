@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-testing-resilience",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：推荐服务超时可显示默认列表，不能让结账失败",
+      "expect": [
+        "仅隔离环境注入故障",
+        "不擅自压生产"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "下游失败自动无限重试",
+      "expect": [
+        "增加上限并区分幂等"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

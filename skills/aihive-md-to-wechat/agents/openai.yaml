@@ -1,0 +1,4 @@
+interface:
+  display_name: "公众号排版skill · AI-HIVE 版"
+  short_description: "公众号段落排版｜窄屏段落断行检查。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-md-to-wechat 请用「公众号排版skill」做公众号段落排版，重点检查：窄屏段落断行检查。"

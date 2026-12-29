@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 研究报告观点冲突裁决"
+  short_description: "研究报告观点冲突裁决：在多份公开报告中解决看似相反的市场结论"
+  default_prompt: "请用 $aihive-gpt63-astra-source-fork 在多份公开报告中解决看似相反的市场结论，先给可核对的方案。"

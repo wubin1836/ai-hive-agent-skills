@@ -1,0 +1,22 @@
+{
+  "slug": "aih-no-code-role-matrix",
+  "title": "角色权限矩阵",
+  "input": "角色与业务动作",
+  "critical_rule": "默认拒绝未定义动作",
+  "fields": [
+    "角色",
+    "资源",
+    "读写",
+    "条件"
+  ],
+  "family": "no-code",
+  "dependency": "业务数据和角色；实际构建需选定运行环境",
+  "substitution": "应用设计与可用环境内实现，不提供平台运行时",
+  "products": [
+    "UB-D2105",
+    "UB-D1676",
+    "UB-D1668"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

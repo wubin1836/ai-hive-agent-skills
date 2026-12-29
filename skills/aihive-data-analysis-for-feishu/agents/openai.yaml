@@ -1,0 +1,4 @@
+interface:
+  display_name: "data-analysis-for-feishu · AI-HIVE 版"
+  short_description: "飞书数据透视｜多选字段展开防重复。交付：数据字典、计算过程、图表方案和核对数"
+  default_prompt: "$aihive-data-analysis-for-feishu 请用「data-analysis-for-feishu」做飞书数据透视，重点检查：多选字段展开防重复。"

@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-testing-visual-regression",
+  "status": "draft",
+  "records": [
+    {
+      "viewport": null,
+      "baseline": null,
+      "mask": null,
+      "difference": null,
+      "decision": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

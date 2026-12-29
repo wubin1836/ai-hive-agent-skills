@@ -1,0 +1,4 @@
+interface:
+  display_name: "BMAD 产品到研发阶段门"
+  short_description: "为 BMAD 项目定义适当深度的需求、架构、故事与验收阶段门。用于项目交付流程选择，不混用不同版本的命令或自动安装预览版"
+  default_prompt: "使用 $aih-bmad-phase-gates，根据我提供的材料完成BMAD 产品到研发阶段门，区分实际结果、假设和未验证项。"

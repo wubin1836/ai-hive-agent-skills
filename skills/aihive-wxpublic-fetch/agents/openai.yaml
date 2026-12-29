@@ -1,0 +1,4 @@
+interface:
+  display_name: "公众号内容提取 · AI-HIVE 版"
+  short_description: "公众号正文抽取｜正文和作者简介分开。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-wxpublic-fetch 请用「公众号内容提取」做公众号正文抽取，重点检查：正文和作者简介分开。"

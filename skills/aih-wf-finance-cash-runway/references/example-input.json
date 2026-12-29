@@ -1,0 +1,9 @@
+{
+  "request": "示例：本月确认收入下月收款，本月余额不能提前增加",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

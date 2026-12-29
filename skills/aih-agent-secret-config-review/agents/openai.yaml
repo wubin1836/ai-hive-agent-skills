@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent 配置秘密与暴露面审查"
+  short_description: "审查选定 Agent 配置或导入包的秘密引用、日志泄露和监听暴露，生成最小修复差异。用于配置分享前审查，不全盘搜密钥或自"
+  default_prompt: "使用 $aih-agent-secret-config-review，根据我提供的材料完成Agent 配置秘密与暴露面审查，区分实际结果、假设和未验证项。"

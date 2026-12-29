@@ -1,0 +1,19 @@
+{
+  "slug": "aih-interior-circulation",
+  "title": "通行动线检查",
+  "input": "平面布置",
+  "critical_rule": "门扇开启和通道同时核对",
+  "fields": [
+    "通道",
+    "宽度依据",
+    "冲突"
+  ],
+  "family": "interior",
+  "dependency": "实测尺寸、照片、约束；渲染需图像/3D工具",
+  "substitution": "空间建议与渲染任务，不替代施工/结构设计或CAD引擎",
+  "products": [
+    "UB-D2045"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

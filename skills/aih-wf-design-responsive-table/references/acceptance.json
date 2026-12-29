@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-design-responsive-table",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：订单号与状态固定可见，次要备注可展开但金额仍可读",
+      "expect": [
+        "不能隐藏决定性数据",
+        "卡片化不丢单位"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "把金额单位藏到不可见表头",
+      "expect": [
+        "在小屏重复显示必要单位"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

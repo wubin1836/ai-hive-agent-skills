@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skills of convertible bond data released by ft.tech. · AI-HIVE 版"
+  short_description: "可转债条款数据｜赎回与转股日期分开。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-ftshare-cb-data 请用「Skills of convertible bond data released by ft.tech.」做可转债条款数据，重点检查：赎回与转股日期分开。"

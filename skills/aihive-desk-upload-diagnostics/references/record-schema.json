@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "purpose": "材料上传失败与格式限制排查：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "filename",
+    "detected_type",
+    "status"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-finance-receivables-aging",
+  "status": "draft",
+  "records": [
+    {
+      "invoice": null,
+      "due": null,
+      "open": null,
+      "age": null,
+      "dispute": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

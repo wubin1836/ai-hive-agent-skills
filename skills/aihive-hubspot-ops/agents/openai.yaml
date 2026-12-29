@@ -1,0 +1,4 @@
+interface:
+  display_name: "HubSpot · AI-HIVE 版"
+  short_description: "客户漏斗复核｜区分联系人与公司。交付：可比对象矩阵、来源、机会假设和验证计划"
+  default_prompt: "$aihive-hubspot-ops 请用「HubSpot」做客户漏斗复核，重点检查：区分联系人与公司。"

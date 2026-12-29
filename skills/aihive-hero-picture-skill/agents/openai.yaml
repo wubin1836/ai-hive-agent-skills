@@ -1,0 +1,4 @@
+interface:
+  display_name: "主图大师.Skill · AI-HIVE"
+  short_description: "电商首图 · 一眼认出卖什么。交付两种构图、主图提示词、保护清单与验图标准"
+  default_prompt: "$aihive-hero-picture-skill 帮我设计一张电商主图，给我可以交给 AI-HIVE 的画面指令。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "浏览器自动化 · 多平台发布准备 · AI-HIVE 版"
+  short_description: "多平台上传前人工确认｜已登录不代表获准发布。交付：待审发布包、差异和人工确认项"
+  default_prompt: "$aihive-tencent-novnc-chromium-cdp 请用「浏览器自动化 · 多平台发布准备」做多平台上传前人工确认，重点检查：已登录不代表获准发布。"

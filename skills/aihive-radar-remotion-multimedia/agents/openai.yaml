@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 多轨同步表"
+  short_description: "多轨同步表：统一时间基准后标偏移、裁切、淡出和音量自动化，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-remotion-multimedia 制作多轨同步表。先检查音频起点与视频时基是否齐全。"

@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-crossborder-size-localize",
+  "title": "跨境服装尺码地区适配｜AI-HIVE",
+  "short_title": "跨境服装尺码地区适配",
+  "group": "crossborder",
+  "category": "跨境本地化与商品运营",
+  "type": "TEXT；可选 IMAGE",
+  "description": "在需要跨境服装尺码地区适配时使用。优先用实测尺寸而非通用SML映射，形成可审核产物与证据。输入包括品牌实测表、各地区尺码来源、面料弹性、测量定义；不自动发布或执行第三方写入。",
+  "outcome": "完成跨境服装尺码地区适配的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "品牌实测表、各地区尺码来源、面料弹性、测量定义",
+  "dependencies": "授权商品资料、目标国家语言和平台当前官方规则；无报关税务法律结论能力",
+  "steps": [
+    "优先用实测尺寸而非通用SML映射",
+    "注明身体与成衣差异",
+    "列出地区尺码对应的不确定范围"
+  ],
+  "fields": [
+    "region",
+    "label",
+    "measure",
+    "fit",
+    "uncertainty"
+  ],
+  "field_schema": {
+    "region": "地区",
+    "label": "标签码",
+    "measure": "实测",
+    "fit": "版型",
+    "uncertainty": "映射不确定性"
+  },
+  "checks": [
+    "不承诺所有品牌通用",
+    "没有官方对照不强填"
+  ],
+  "negative": "把中国M固定等于欧美M→拒绝直接映射",
+  "example": "示例：同为M胸围差4cm时以实测选择而非字母码",
+  "source_line": 50,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

@@ -1,0 +1,22 @@
+{
+  "slug": "aih-literature-map-reading-priority",
+  "title": "论文阅读优先级",
+  "input": "问题与阅读预算",
+  "critical_rule": "高引用不自动优先",
+  "fields": [
+    "论文",
+    "任务价值",
+    "成本",
+    "顺序"
+  ],
+  "family": "literature-map",
+  "dependency": "真实论文标识和可访问元数据/全文",
+  "substitution": "文献整理与检索路线，不含完整论文数据库",
+  "products": [
+    "UB-D2091",
+    "UB-D2219",
+    "UB-D1960"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

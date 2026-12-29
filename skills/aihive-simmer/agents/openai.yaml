@@ -1,0 +1,4 @@
+interface:
+  display_name: "Simmer · AI-HIVE 版"
+  short_description: "预测市场记录｜预测概率不当确定结果。交付：带日期和来源的数据表、可复算差异及缺项"
+  default_prompt: "$aihive-simmer 请用「Simmer」做预测市场记录，重点检查：预测概率不当确定结果。"

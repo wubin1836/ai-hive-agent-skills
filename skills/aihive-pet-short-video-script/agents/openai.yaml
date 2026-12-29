@@ -1,0 +1,4 @@
+interface:
+  display_name: "萌宠短视频脚本生成器 · AI-HIVE 版"
+  short_description: "宠物日常分镜｜不让动物危险摆拍。交付：逐镜头脚本、生成提示词、素材清单与验片标准"
+  default_prompt: "$aihive-pet-short-video-script 请用「萌宠短视频脚本生成器」做宠物日常分镜，重点检查：不让动物危险摆拍。"

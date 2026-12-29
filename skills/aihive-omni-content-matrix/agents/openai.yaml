@@ -1,0 +1,4 @@
+interface:
+  display_name: "自媒体全平台内容矩阵 · AI-HIVE 版"
+  short_description: "自媒体跨平台编排｜同题不同平台换角度。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-omni-content-matrix 请用「自媒体全平台内容矩阵」做自媒体跨平台编排，重点检查：同题不同平台换角度。"

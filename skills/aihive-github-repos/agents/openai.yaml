@@ -1,0 +1,4 @@
+interface:
+  display_name: "GitHub · AI-HIVE 版｜合并请求状态"
+  short_description: "合并请求状态｜合并前核对检查状态。交付：差异摘要、阻断项和建议的验证顺序"
+  default_prompt: "$aihive-github-repos 请用「GitHub」做合并请求状态，重点检查：合并前核对检查状态。"

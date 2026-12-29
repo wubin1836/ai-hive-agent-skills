@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-video-pacing-edit",
+  "title": "短视频节奏与信息密度剪辑建议｜AI-HIVE",
+  "short_title": "短视频节奏与信息密度剪辑建议",
+  "group": "video",
+  "category": "短视频与分镜",
+  "type": "TEXT；可选 VIDEO",
+  "description": "在需要短视频节奏与信息密度剪辑建议时使用。标出重复信息与必要停顿，形成可审核产物与证据。输入包括带时码粗剪、口播转录、目标片长、不可删除事实；不自动发布或执行第三方写入。",
+  "outcome": "完成短视频节奏与信息密度剪辑建议的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "带时码粗剪、口播转录、目标片长、不可删除事实",
+  "dependencies": "本地播放器/时间码转录；成片另需实际剪辑器、合法音轨和媒体生成权限",
+  "steps": [
+    "标出重复信息与必要停顿",
+    "优先删冗余而非统一倍速",
+    "核对删减后指代、因果和字幕是否仍成立"
+  ],
+  "fields": [
+    "range",
+    "operation",
+    "reason",
+    "new_length",
+    "risk"
+  ],
+  "field_schema": {
+    "range": "原片段",
+    "operation": "剪辑动作",
+    "reason": "信息依据",
+    "new_length": "估算时长",
+    "risk": "语义风险"
+  },
+  "checks": [
+    "建议对应准确时间段",
+    "保留法定或业务必要说明"
+  ],
+  "negative": "为了压时长删掉退款条件→保留条件并缩其他段落",
+  "example": "示例：两次重复开箱感受可删一次，关键安装步骤不能删",
+  "source_line": 11,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

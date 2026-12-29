@@ -1,0 +1,4 @@
+interface:
+  display_name: "全网搜索专家.Skill · AI-HIVE"
+  short_description: "多源核验 · 原始出处与更新时间。交付结论、主张到来源的对应表和剩余分歧"
+  default_prompt: "$aihive-search-compare-skill 帮我查这个说法的最早出处和当前版本，给我能打开核对的链接。"

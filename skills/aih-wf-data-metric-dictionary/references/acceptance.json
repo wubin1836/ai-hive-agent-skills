@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-data-metric-dictionary",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：付款额与净收入分别列，退款处理方式写进字典",
+      "expect": [
+        "名称一致不代表口径一致",
+        "不擅自覆盖历史报表"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "GMV含取消单与不含取消单被合成一列",
+      "expect": [
+        "保留版本"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "湖北美术学院—湖美宝藏指南Skill · AI-HIVE 版"
+  short_description: "校园生活路线｜新生通知要查当年版。交付：带时间戳的地点信息、路线或时段建议及出发前核查项"
+  default_prompt: "$aihive-hifa-treasure-guide 请用「湖北美术学院—湖美宝藏指南Skill」做校园生活路线，重点检查：新生通知要查当年版。"

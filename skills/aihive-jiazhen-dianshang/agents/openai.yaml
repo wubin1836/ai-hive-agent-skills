@@ -1,0 +1,4 @@
+interface:
+  display_name: "电商运营专家贾真 · AI-HIVE 版"
+  short_description: "店铺经营分析｜不作本人背书。交付：商品或订单对照表、异常原因与下一步验证"
+  default_prompt: "$aihive-jiazhen-dianshang 请用「电商运营专家贾真」做店铺经营分析，重点检查：不作本人背书。"

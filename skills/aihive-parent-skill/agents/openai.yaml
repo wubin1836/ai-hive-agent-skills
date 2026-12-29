@@ -1,0 +1,4 @@
+interface:
+  display_name: "育儿大师.Skill · AI-HIVE"
+  short_description: "亲子游戏 · 家里现有材料就能玩。交付分分钟玩法、提示语、简化版和收尾信号"
+  default_prompt: "$aihive-parent-skill 给我设计一个符合孩子兴趣和可用时间的亲子小游戏，不用买道具。"

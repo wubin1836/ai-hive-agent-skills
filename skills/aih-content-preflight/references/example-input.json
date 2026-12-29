@@ -1,0 +1,7 @@
+{
+  "request": "检查这句商品文案：任何人一用就见效。只有一般使用说明，没有临床或效果测试。",
+  "facts": {},
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

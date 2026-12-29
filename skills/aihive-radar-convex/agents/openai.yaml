@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 实时数据订阅图"
+  short_description: "实时数据订阅图：建立订阅范围与更新映射，模拟断连后重取，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-convex 制作实时数据订阅图。先检查客户端视图和数据变化事件是否齐全。"

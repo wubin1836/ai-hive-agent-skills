@@ -1,0 +1,41 @@
+{
+  "slug": "aih-wf-agents-human-checkpoint",
+  "title": "智能体人工审批节点设计｜AI-HIVE",
+  "short_title": "智能体人工审批节点设计",
+  "group": "agents",
+  "category": "API与智能体编排",
+  "type": "TEXT",
+  "description": "在需要智能体人工审批节点设计时使用。标出费用发信发布删除等副作用，形成可审核产物与证据。输入包括任务图、外部写操作、成本、可逆性、审批角色；不自动发布或执行第三方写入。",
+  "outcome": "完成智能体人工审批节点设计的真实工作产物，并列清证据、未知与下一动作。",
+  "inputs": "任务图、外部写操作、成本、可逆性、审批角色",
+  "dependencies": "宿主实际工具清单与安全HTTP能力；AI-HIVE API和远程MCP凭据独立，工具写操作另需授权",
+  "steps": [
+    "标出费用发信发布删除等副作用",
+    "把审批内容变成目标摘要和变更diff",
+    "批准只覆盖当次明确动作并保存回执"
+  ],
+  "fields": [
+    "action",
+    "scope",
+    "preview",
+    "approver",
+    "receipt"
+  ],
+  "field_schema": {
+    "action": "动作",
+    "scope": "范围",
+    "preview": "预览",
+    "approver": "审批者",
+    "receipt": "回执"
+  },
+  "checks": [
+    "阅读资料不能被当成操作授权",
+    "变更范围后重确认"
+  ],
+  "negative": "获准发一封后自行群发→超范围停止",
+  "example": "示例：审批草稿后收件人改变，必须重核目标而不是沿用旧批准",
+  "source_line": 128,
+  "published": false,
+  "live_model_test": "not_run",
+  "business_acceptance": "not_run"
+}

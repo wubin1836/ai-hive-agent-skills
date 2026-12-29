@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-sales-followup-draft",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：客户问API限流，跟进应回答限流而不是泛泛问考虑得怎样",
+      "expect": [
+        "只交草稿不自动发送",
+        "不虚构熟悉关系"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "已拒绝仍持续催促",
+      "expect": [
+        "停止并尊重选择"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

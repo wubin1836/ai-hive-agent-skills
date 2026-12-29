@@ -1,0 +1,4 @@
+interface:
+  display_name: "Stripe · AI-HIVE 版"
+  short_description: "订阅支付账单｜订阅续费关联原单。交付：逐笔勾稽、未匹配项和差额说明"
+  default_prompt: "$aihive-stripe-api 请用「Stripe」做订阅支付账单，重点检查：订阅续费关联原单。"

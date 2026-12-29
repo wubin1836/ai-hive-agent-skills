@@ -1,0 +1,4 @@
+interface:
+  display_name: "一人电商运营助手 · AI-HIVE 版"
+  short_description: "单人店铺周运营｜先排断货再看投放。交付：商品或订单对照表、异常原因与下一步验证"
+  default_prompt: "$aihive-solo-ecom-pilot 请用「一人电商运营助手」做单人店铺周运营，重点检查：先排断货再看投放。"

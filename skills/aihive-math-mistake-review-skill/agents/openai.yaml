@@ -1,0 +1,4 @@
+interface:
+  display_name: "初中数学错题复盘助手 · AI-HIVE 版"
+  short_description: "数学错题分析｜先区分读题和计算错误。交付：分层提示、练习、判断依据和下次复习点"
+  default_prompt: "$aihive-math-mistake-review-skill 请用「初中数学错题复盘助手」做数学错题分析，重点检查：先区分读题和计算错误。"

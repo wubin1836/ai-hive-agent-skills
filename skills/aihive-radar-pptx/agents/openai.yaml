@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 路演PPT故事线"
+  short_description: "路演PPT故事线：用问题、变化、证明、请求串页，给每页选一种图示，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-pptx 制作路演PPT故事线。先检查听众、核心主张与证据是否齐全。"

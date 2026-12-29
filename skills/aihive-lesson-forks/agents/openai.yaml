@@ -1,0 +1,4 @@
+interface:
+  display_name: "互动课件 · 错误答案触发分支"
+  short_description: "互动课件，错误答案触发分支：交付节点表、正确答案、分支跳转与走查用例，不使用真实学生资料"
+  default_prompt: "$aihive-lesson-forks 把小学分数比较做成答错也会继续教的互动课件。"

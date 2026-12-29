@@ -1,0 +1,4 @@
+interface:
+  display_name: "全球文献知识库 · AI-HIVE 版"
+  short_description: "中英文论文检索与筛选｜预印本与期刊版本合并。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-global-biblio-base 请用「全球文献知识库」做中英文论文检索与筛选，重点检查：预印本与期刊版本合并。"

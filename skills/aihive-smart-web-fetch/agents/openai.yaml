@@ -1,0 +1,4 @@
+interface:
+  display_name: "Smart Web Fetch · AI-HIVE 版"
+  short_description: "单页正文抽取｜先确认可公开阅读。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-smart-web-fetch 请用「Smart Web Fetch」做单页正文抽取，重点检查：先确认可公开阅读。"

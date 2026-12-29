@@ -1,0 +1,4 @@
+interface:
+  display_name: "Microsoft Excel · AI-HIVE 版｜单元格数据校验"
+  short_description: "单元格数据校验｜日期与文本日期分开。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-microsoft-excel 请用「Microsoft Excel」做单元格数据校验，重点检查：日期与文本日期分开。"

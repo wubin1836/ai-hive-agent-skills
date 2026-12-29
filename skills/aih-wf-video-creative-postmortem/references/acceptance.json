@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-video-creative-postmortem",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：A用于老客B用于新客→先拆受众再评估开头差异",
+      "expect": [
+        "不把不同流量池直接排名",
+        "零分母显示不可算"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "100次曝光的高转化被断言稳赢万次曝光素材",
+      "expect": [
+        "标低样本不确定性"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

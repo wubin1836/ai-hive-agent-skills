@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "purpose": "生日提醒日历与农历纪念日整理：任务中间台账结构预检，非平台导入格式",
+  "fields": [
+    "record_id",
+    "source_ref",
+    "person_alias",
+    "calendar_type",
+    "original_date",
+    "status"
+  ]
+}

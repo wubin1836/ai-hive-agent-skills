@@ -1,0 +1,4 @@
+interface:
+  display_name: "解谜闯关助手"
+  short_description: "解谜闯关助手：根据你的完整题面或拼图参考、已尝试步骤、提示强度，整理逐级提示、矛盾检查、可复核推理链或分区拼接方案。适用于数独提"
+  default_prompt: "请使用 $ai-hive-hobby-puzzles，根据我提供的材料完成本次任务，并说明实际成果与待核验事项。"

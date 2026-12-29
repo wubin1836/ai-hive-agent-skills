@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 竞品证据档案"
+  short_description: "竞品证据档案：分功能、定位、定价单位及证据日期归档，找错位空间，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-competitor-profiling 制作竞品证据档案。先检查竞品公开页和目标客户是否齐全。"

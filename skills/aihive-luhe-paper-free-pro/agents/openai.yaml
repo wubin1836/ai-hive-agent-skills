@@ -1,0 +1,4 @@
+interface:
+  display_name: "露禾论文写作助手 · AI-HIVE 版"
+  short_description: "论文材料核查｜研究出处不能臆造。交付：文献矩阵、引用位置、修订建议和补查路径"
+  default_prompt: "$aihive-luhe-paper-free-pro 请用「露禾论文写作助手」做论文材料核查，重点检查：研究出处不能臆造。"

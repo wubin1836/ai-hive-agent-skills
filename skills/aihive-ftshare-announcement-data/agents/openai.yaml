@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skills of A-share announcement data released by ft.tech. · AI-HIVE 版"
+  short_description: "上市公告追踪｜更正覆盖旧数字。交付：答案、逐条出处、分歧和检索盲区"
+  default_prompt: "$aihive-ftshare-announcement-data 请用「Skills of A-share announcement data released by ft.tech.」做上市公告追踪，重点检查：更正覆盖旧数字。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Openclaw Command Center · AI-HIVE 版"
+  short_description: "服务运行状态总览｜运行与健康分列。交付：当前状态、改动顺序、停止条件与恢复验证"
+  default_prompt: "$aihive-command-center 请用「Openclaw Command Center」做服务运行状态总览，重点检查：运行与健康分列。"

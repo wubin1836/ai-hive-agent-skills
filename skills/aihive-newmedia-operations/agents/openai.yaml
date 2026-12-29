@@ -1,0 +1,4 @@
+interface:
+  display_name: "运营工具skill · AI-HIVE 版"
+  short_description: "运营目标拆分｜目标拆到单一指标。交付：渠道样本卡、栏目判断、下一轮内容与观察指标"
+  default_prompt: "$aihive-newmedia-operations 请用「运营工具skill」做运营目标拆分，重点检查：目标拆到单一指标。"

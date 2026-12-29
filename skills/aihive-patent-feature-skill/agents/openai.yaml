@@ -1,0 +1,4 @@
+interface:
+  display_name: "专利检索助手.Skill · AI-HIVE"
+  short_description: "技术特征拆解 · 中英文检索式。交付特征矩阵、宽窄检索式、命中记录模板"
+  default_prompt: "$aihive-patent-feature-skill 把产品说明变成一组可在公开专利库验证的检索式。"

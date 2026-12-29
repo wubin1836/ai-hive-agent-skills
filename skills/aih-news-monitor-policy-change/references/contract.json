@@ -1,0 +1,21 @@
+{
+  "slug": "aih-news-monitor-policy-change",
+  "title": "政策变更提醒稿",
+  "input": "现行官方文本",
+  "critical_rule": "草案与生效文本不能混用",
+  "fields": [
+    "条款",
+    "状态",
+    "日期",
+    "影响"
+  ],
+  "family": "news-monitor",
+  "dependency": "真实RSS或授权新闻材料；联网仅查公开来源",
+  "substitution": "单次简报与订阅设计，不含常驻抓取或实时告警平台",
+  "products": [
+    "UB-D1940",
+    "UB-D1441"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

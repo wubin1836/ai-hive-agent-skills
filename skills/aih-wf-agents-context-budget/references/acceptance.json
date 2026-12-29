@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-agents-context-budget",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：合同例外条件跨两段，切分时相邻上下文必须关联",
+      "expect": [
+        "摘要不能取代原文证据",
+        "不丢例外条款"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只保留正面要点删风险段",
+      "expect": [
+        "将风险列为关键保真项"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

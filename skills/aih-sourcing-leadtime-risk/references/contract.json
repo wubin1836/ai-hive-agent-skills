@@ -1,0 +1,20 @@
+{
+  "slug": "aih-sourcing-leadtime-risk",
+  "title": "交期风险预案",
+  "input": "生产和运输节点",
+  "critical_rule": "承诺日期与估计日期分开",
+  "fields": [
+    "节点",
+    "承诺",
+    "缓冲",
+    "替代"
+  ],
+  "family": "sourcing",
+  "dependency": "真实规格、报价与供应商材料",
+  "substitution": "采购文件与报价比较，不提供供应商库存或采购代执行",
+  "products": [
+    "UB-D1133"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

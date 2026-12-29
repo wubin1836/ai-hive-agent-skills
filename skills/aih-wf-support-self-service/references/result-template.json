@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-support-self-service",
+  "status": "draft",
+  "records": [
+    {
+      "symptom": null,
+      "check": null,
+      "branch": null,
+      "stop": null,
+      "handoff": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

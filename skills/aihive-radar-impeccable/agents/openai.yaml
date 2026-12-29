@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 界面精修优先级表"
+  short_description: "界面精修优先级表：从信息层级、排版、空白找出妨碍目标的主要问题，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-impeccable 制作界面精修优先级表。先检查界面截图与业务目标是否齐全。"

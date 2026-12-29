@@ -1,0 +1,4 @@
+interface:
+  display_name: "HappyWan 珠宝饰品微距光影｜AI-HIVE"
+  short_description: "在 AI-HIVE 准备 HappyWan 专用工作流、连接说明与真实验收清单"
+  default_prompt: "使用 $aihive-happywan-jewelry-light，拍摄银色项链的自然摆动与反光，链扣和吊坠结构不变。"

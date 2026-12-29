@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Api · AI-HIVE 版"
+  short_description: "公开帖子查询参数｜区分回复和引用。交付：参数映射、最低权限、最小验证和错误分流"
+  default_prompt: "$aihive-x-api 请用「X Api」做公开帖子查询参数，重点检查：区分回复和引用。"

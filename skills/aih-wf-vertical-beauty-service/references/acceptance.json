@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-vertical-beauty-service",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：指甲美化展示风格与用时，不能保证所有人无过敏",
+      "expect": [
+        "不宣称治病或保证效果",
+        "医美项目需专业资质复核"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "普通护理写永久祛病效果",
+      "expect": [
+        "删医疗宣称"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

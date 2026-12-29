@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI图片取色助手"
+  short_description: "从已有图片中取出指定位置的颜色，给出能复制使用的色值和取样位置。 适用于图片取色、从照片提取色号、图片颜色转HEX。 使用"
+  default_prompt: "请使用 $ai-hive-image-color-sample，根据我提供的材料完成任务，先说明缺少的必要条件。"

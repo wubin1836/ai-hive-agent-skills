@@ -1,0 +1,4 @@
+interface:
+  display_name: "高质量skill设计指南 · AI-HIVE 版"
+  short_description: "技能质量检查｜安装前看权限与反例。交付：可复用指令、触发边界、三个样例的预期行为"
+  default_prompt: "$aihive-high-quality-skill-guidance 请用「高质量skill设计指南」做技能质量检查，重点检查：安装前看权限与反例。"

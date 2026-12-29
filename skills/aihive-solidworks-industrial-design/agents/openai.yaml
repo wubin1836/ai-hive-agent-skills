@@ -1,0 +1,4 @@
+interface:
+  display_name: "SOLIDWORKS 工业设计 · AI-HIVE 版"
+  short_description: "工业设计尺寸｜关键尺寸与材料分开。交付：可编辑图示描述、节点或尺寸表与校对项"
+  default_prompt: "$aihive-solidworks-industrial-design 请用「SOLIDWORKS 工业设计」做工业设计尺寸，重点检查：关键尺寸与材料分开。"

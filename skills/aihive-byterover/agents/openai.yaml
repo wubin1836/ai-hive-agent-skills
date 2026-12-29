@@ -1,0 +1,4 @@
+interface:
+  display_name: "ByteRover · AI-HIVE 版"
+  short_description: "项目经验召回｜项目记忆隔离。交付：知识条目、出处、冲突和回查问题"
+  default_prompt: "$aihive-byterover 请用「ByteRover」做项目经验召回，重点检查：项目记忆隔离。"

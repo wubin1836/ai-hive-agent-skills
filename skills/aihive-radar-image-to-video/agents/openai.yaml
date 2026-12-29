@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 静物图生视频动作卡"
+  short_description: "静物图生视频动作卡：固定锚点和前后景，只给一条主体运动和一条镜头运动，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-image-to-video 制作静物图生视频动作卡。先检查首帧与结束状态是否齐全。"

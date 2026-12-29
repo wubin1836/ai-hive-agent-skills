@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-commerce-promo-stack",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：100元先9折后满100减10，门槛按折后则不满足，不能直接算80",
+      "expect": [
+        "计算可复算",
+        "不默认所有券可叠加"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "只有新客可用却写人人到手价",
+      "expect": [
+        "注明资格并给普通价"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

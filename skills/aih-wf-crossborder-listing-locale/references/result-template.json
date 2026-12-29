@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-crossborder-listing-locale",
+  "status": "draft",
+  "records": [
+    {
+      "field": null,
+      "localized": null,
+      "term": null,
+      "fact_check": null,
+      "pending": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

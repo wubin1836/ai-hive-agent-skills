@@ -1,0 +1,4 @@
+interface:
+  display_name: "追问我 · AI-HIVE 版"
+  short_description: "澄清决策｜区分要求和个人偏好。交付：需求或决策卡、替代方案、边界场景和验收条件"
+  default_prompt: "$aihive-grill-me 请用「追问我」做澄清决策，重点检查：区分要求和个人偏好。"

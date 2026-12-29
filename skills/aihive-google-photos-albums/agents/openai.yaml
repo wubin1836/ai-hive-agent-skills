@@ -1,0 +1,4 @@
+interface:
+  display_name: "Google Photos · AI-HIVE 版"
+  short_description: "照片相册归类｜私密相册默认排除。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-google-photos-albums 请用「Google Photos」做照片相册归类，重点检查：私密相册默认排除。"

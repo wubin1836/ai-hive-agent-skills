@@ -1,0 +1,4 @@
+interface:
+  display_name: "番茄小说写作（爆文版） · AI-HIVE 版"
+  short_description: "章节爆点兑现｜章末钩子下一章兑现。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-fanqiexiaoshuoxiezuo 请用「番茄小说写作（爆文版）」做章节爆点兑现，重点检查：章末钩子下一章兑现。"

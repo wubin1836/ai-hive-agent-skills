@@ -1,0 +1,21 @@
+{
+  "slug": "aih-social-publishing-approval-handoff",
+  "title": "内容审批交接",
+  "input": "稿件版本与审批人",
+  "critical_rule": "未批准不能标可发布",
+  "fields": [
+    "版本",
+    "审阅项",
+    "状态"
+  ],
+  "family": "social-publishing",
+  "dependency": "品牌素材和真实分析导出；发布需平台授权",
+  "substitution": "内容策划与审核，不含后台排程或平台互动量",
+  "products": [
+    "UB-D1280",
+    "UB-D2009",
+    "UB-D2182"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

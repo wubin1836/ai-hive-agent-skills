@@ -1,0 +1,22 @@
+{
+  "slug": "aih-caption-delivery-safe-area",
+  "title": "字幕安全区检查",
+  "input": "字幕渲染截图",
+  "critical_rule": "检查实际画面而非只看坐标",
+  "fields": [
+    "时间",
+    "遮挡",
+    "区域",
+    "修复"
+  ],
+  "family": "caption-delivery",
+  "dependency": "SRT/VTT、视频时长；逐字回听需播放工具",
+  "substitution": "字幕编辑与质检，不含自动转写、翻译API或视频托管",
+  "products": [
+    "UB-D1264",
+    "UB-D1335",
+    "UB-D1297"
+  ],
+  "third_party_integration_tested": false,
+  "model_behavior_evaluation": "not_run"
+}

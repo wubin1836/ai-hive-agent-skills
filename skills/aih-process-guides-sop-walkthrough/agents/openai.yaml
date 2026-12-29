@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · SOP试走验收"
+  short_description: "处理SOP试走验收，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-process-guides-sop-walkthrough，根据我提供的操作手册与测试环境完成SOP试走验收，保留事实依据和未确定事项。"

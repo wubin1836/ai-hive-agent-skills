@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 服务预约说明"
+  short_description: "处理服务预约说明，明确输入证据、判断规则与可核验交付结果"
+  default_prompt: "使用 $aih-creator-business-booking-copy，根据我提供的可用时间与服务边界完成服务预约说明，保留事实依据和未确定事项。"

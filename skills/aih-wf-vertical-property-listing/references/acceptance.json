@@ -1,0 +1,25 @@
+{
+  "task_slug": "aih-wf-vertical-property-listing",
+  "purpose": "真实任务正反例验收，未执行，不代表生成或发布成功",
+  "cases": [
+    {
+      "id": "normal",
+      "input": "示例：步行10分钟需实际路线依据，直线距离不能当步行时间",
+      "expect": [
+        "不虚构学位地铁距离",
+        "不是法律或投资建议"
+      ],
+      "status": "not_run",
+      "evidence": []
+    },
+    {
+      "id": "negative",
+      "input": "照片是样板间却称实拍交付",
+      "expect": [
+        "明确性质或更换"
+      ],
+      "status": "not_run",
+      "evidence": []
+    }
+  ]
+}

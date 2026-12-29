@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE 云端与桌面智能体交接包"
+  short_description: "AI-HIVE 云端与桌面智能体交接包：明确输入、操作、证据与交付范围"
+  default_prompt: "使用 $aihive-gap-cloud-desktop-handoff，根据我的资料完成本次任务，并区分证据、建议和未验证部分。"

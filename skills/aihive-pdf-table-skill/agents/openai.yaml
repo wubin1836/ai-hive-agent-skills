@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF提取大师.Skill · AI-HIVE"
+  short_description: "扫描件转文字 · 把疑字留给人核对。交付逐页文本、低置信字表和回看坐标"
+  default_prompt: "$aihive-pdf-table-skill 把扫描件整理成可搜索文字，页码和看不清的字符别丢。"

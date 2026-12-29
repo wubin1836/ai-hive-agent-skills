@@ -1,0 +1,4 @@
+interface:
+  display_name: "文档一致性校对助手 · AI-HIVE 版"
+  short_description: "前后文一致性｜名词首次定义后统一。交付：修订副本或逐段改动清单、版式验收记录"
+  default_prompt: "$aihive-doc-consistency-checker 请用「文档一致性校对助手」做前后文一致性，重点检查：名词首次定义后统一。"

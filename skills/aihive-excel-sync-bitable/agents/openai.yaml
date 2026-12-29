@@ -1,0 +1,4 @@
+interface:
+  display_name: "飞书多维表格-Excel同步 · AI-HIVE 版"
+  short_description: "多维表双向核对｜双向同步冲突不覆盖。交付：示例行、公式或映射表、异常行与复算办法"
+  default_prompt: "$aihive-excel-sync-bitable 请用「飞书多维表格-Excel同步」做多维表双向核对，重点检查：双向同步冲突不覆盖。"

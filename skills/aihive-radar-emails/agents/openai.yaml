@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI-HIVE · 生命周期邮件组"
+  short_description: "生命周期邮件组：用行为触发欢迎、激活和召回，写清退出条件，并附可核对的验收要点"
+  default_prompt: "请使用 $aihive-radar-emails 制作生命周期邮件组。先检查用户阶段与许可范围是否齐全。"

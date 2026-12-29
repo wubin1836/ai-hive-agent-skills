@@ -1,0 +1,17 @@
+{
+  "task_slug": "aih-wf-people-feedback-draft",
+  "status": "draft",
+  "records": [
+    {
+      "situation": null,
+      "behavior": null,
+      "impact": null,
+      "question": null,
+      "support": null
+    }
+  ],
+  "evidence": [],
+  "limitations": [
+    "未填写：须用真实任务结果替换，不是通过验收的样例。"
+  ]
+}

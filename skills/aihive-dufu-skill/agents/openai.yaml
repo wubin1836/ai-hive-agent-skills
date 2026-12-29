@@ -1,0 +1,4 @@
+interface:
+  display_name: "杜甫.Skill · AI-HIVE"
+  short_description: "现场纪实 · 让细节有出处。交付现场稿、段落证据索引、补访问题"
+  default_prompt: "$aihive-dufu-skill 把这份跑店笔记写成一篇现场短稿，分清我看见的和店员说的。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Vetter - Pre-Install Security Review · AI-HIVE 版"
+  short_description: "安装包授权审查｜核查额外联网范围。交付：证据位置、必要性、风险分级及复核动作"
+  default_prompt: "$aihive-openclaw-skill-vetter 请用「Skill Vetter - Pre-Install Security Review」做安装包授权审查，重点检查：核查额外联网范围。"

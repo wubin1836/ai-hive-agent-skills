@@ -1,0 +1,4 @@
+interface:
+  display_name: "SharePoint · AI-HIVE 版"
+  short_description: "站点资料盘点｜版本历史不得破坏。交付：整理预览、冲突清单、恢复办法"
+  default_prompt: "$aihive-sharepoint-sites 请用「SharePoint」做站点资料盘点，重点检查：版本历史不得破坏。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "提示词大师.Skill · AI-HIVE"
+  short_description: "提示词 A/B · 让好坏有标准。交付两版指令、测试样本、盲评规则和采纳条件"
+  default_prompt: "$aihive-prompt-bench-skill 把我的提示词改成两个可对照版本，用同一组样本看区别。"

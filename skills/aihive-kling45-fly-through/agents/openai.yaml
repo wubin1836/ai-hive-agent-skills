@@ -1,0 +1,4 @@
+interface:
+  display_name: "可灵 4.5 Preview · 穿越镜头空间预演"
+  short_description: "穿越镜头空间预演：从室内入口连续穿行到陈列焦点，附验收示例和接入说明"
+  default_prompt: "请用 $aihive-kling45-fly-through 从室内入口连续穿行到陈列焦点，先给可核对的方案。"

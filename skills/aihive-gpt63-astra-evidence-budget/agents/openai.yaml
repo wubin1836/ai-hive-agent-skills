@@ -1,0 +1,4 @@
+interface:
+  display_name: "GPT-6.3 Astra · 超长资料取舍"
+  short_description: "超长资料取舍：把跨文档长上下文压到指定证据预算，附验收示例和接入说明"
+  default_prompt: "请用 $aihive-gpt63-astra-evidence-budget 把跨文档长上下文压到指定证据预算，先给可核对的方案。"

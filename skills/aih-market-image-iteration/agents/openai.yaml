@@ -1,0 +1,4 @@
+interface:
+  display_name: "图像创作：参考约束与迭代验收"
+  short_description: "围绕图像创作：参考约束与迭代验收，交付明确流程、真实依据和可检查产物"
+  default_prompt: "请用 $aih-market-image-iteration 完成我给出的任务，说明事实依据、实际验证和未完成项。"

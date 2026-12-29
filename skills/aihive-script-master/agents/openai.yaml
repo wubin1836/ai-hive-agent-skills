@@ -1,0 +1,4 @@
+interface:
+  display_name: "剧本创作全流程 · AI-HIVE 版"
+  short_description: "剧本结构修订｜核对人物出场顺序。交付：场次提纲、可直接使用的正文及连续性记录"
+  default_prompt: "$aihive-script-master 请用「剧本创作全流程」做剧本结构修订，重点检查：核对人物出场顺序。"

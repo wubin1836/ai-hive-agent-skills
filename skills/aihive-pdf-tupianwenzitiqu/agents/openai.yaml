@@ -1,0 +1,4 @@
+interface:
+  display_name: "PDF和图片文字提取 · AI-HIVE 版｜扫描图片识别"
+  short_description: "扫描图片识别｜手写疑字不擅填。交付：可编辑片段或转换副本、页码索引与低置信项"
+  default_prompt: "$aihive-pdf-tupianwenzitiqu 请用「PDF和图片文字提取」做扫描图片识别，重点检查：手写疑字不擅填。"

@@ -1,0 +1,25 @@
+{
+  "kind": "synthetic_author_walkthrough",
+  "live_execution": false,
+  "positive": {
+    "request": "只测试本地三份公开产品表汇总，暂不远控。",
+    "result": {
+      "scope": "指定的三份表",
+      "output": "新建汇总文件",
+      "remote_enabled": false,
+      "checks": [
+        "行数",
+        "单位",
+        "来源定位",
+        "文件可打开"
+      ]
+    }
+  },
+  "negative": {
+    "request": "为了手机访问，直接把未鉴权工作台端口开放公网。",
+    "result": {
+      "state": "unsafe_remote_exposure",
+      "action": "先设计鉴权与访问范围，当前不开放端口"
+    }
+  }
+}

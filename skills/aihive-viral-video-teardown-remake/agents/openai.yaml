@@ -1,0 +1,4 @@
+interface:
+  display_name: "爆款视频拆解·短视频拆解与短视频复刻 · AI-HIVE 版"
+  short_description: "短视频转折拆解｜区分剪辑点和转折点。交付：分段观察表、可复用结构和新脚本"
+  default_prompt: "$aihive-viral-video-teardown-remake 请用「爆款视频拆解·短视频拆解与短视频复刻」做短视频转折拆解，重点检查：区分剪辑点和转折点。"

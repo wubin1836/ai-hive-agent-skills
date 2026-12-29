@@ -1,0 +1,9 @@
+{
+  "request": "示例：新成员可选择先看教程或提问，不要求公开手机号和公司收入",
+  "facts": {
+    "scenario_type": "synthetic_teaching_example_not_user_fact"
+  },
+  "example_only": true,
+  "external_actions_authorized": false,
+  "billing_authorized": false
+}

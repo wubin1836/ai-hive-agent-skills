@@ -1,0 +1,4 @@
+interface:
+  display_name: "卡兹克话题延伸｜行业报告口径核对"
+  short_description: "从热点解读追到原始报告，逐个核对分母、地域、平台、时间窗与观测方法，识别把访问量排名；保留来源与待核项。"
+  default_prompt: "请使用 $aih-x-khazix-report-denominators，读取我有权使用的材料，按专属流程生成实际产物，注明来源、未核实信息与未执行动作，不仿冒本人或自动发布。"

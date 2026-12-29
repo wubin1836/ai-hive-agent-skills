@@ -1,0 +1,4 @@
+interface:
+  display_name: "派对电子邀请与签到包助手"
+  short_description: "用于将已确认的聚会信息制作成电子邀请、离线活动页和签到模板。核对日期、时区、场地与公开范围，生成适配手机的邀请物料，按最"
+  default_prompt: "请使用 $ai-hive-build-party-invitation-checkin-kit。把这场私人生日会做成手机邀请页、日历文件和手工签到模板，还没报名系统就不要做假的提交按钮。"

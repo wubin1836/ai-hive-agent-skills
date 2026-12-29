@@ -1,0 +1,4 @@
+interface:
+  display_name: "Humanizer · AI-HIVE 版"
+  short_description: "保留个性删掉空话｜划出作者原有的犹豫词。交付：可直接用的改稿、关键变化及待核信息"
+  default_prompt: "$aihive-humanizer 请用「Humanizer」做保留个性删掉空话，重点检查：划出作者原有的犹豫词。"
