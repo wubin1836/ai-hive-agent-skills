@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序合伙资金与责任提问"
+  short_description: "星序合伙资金与责任提问，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-business-partner-money，想和朋友做生意，关二爷主题应该重点问哪些现实问题？"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序自愿重谈邀请"
+  short_description: "星序自愿重谈邀请，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-reunion-invitation，对方说可以谈谈，帮我准备一个简短的复合讨论邀请。"

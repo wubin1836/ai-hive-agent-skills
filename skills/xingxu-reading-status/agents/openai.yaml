@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序生成中报告与重复提交处理"
+  short_description: "星序生成中报告与重复提交处理，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-reading-status，星序报告一直生成中，我该怎么查，别帮我重复付款。"

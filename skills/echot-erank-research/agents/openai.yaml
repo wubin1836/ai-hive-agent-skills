@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜eRank：免费拓展手工商品礼赠场景词"
+  short_description: "用ECHOT免费数据完成免费拓展手工商品礼赠场景词，保留专有指标边界"
+  default_prompt: "使用 $echot-erank-research 帮我免费拓展手工商品礼赠场景词，先确认范围和可用数据。"

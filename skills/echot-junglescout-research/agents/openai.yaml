@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜Jungle Scout：免费研究新品差异化需求而不估算销售"
+  short_description: "用ECHOT免费数据完成免费研究新品差异化需求而不估算销售，保留专有指标边界"
+  default_prompt: "使用 $echot-junglescout-research 帮我免费研究新品差异化需求而不估算销售，先确认范围和可用数据。"

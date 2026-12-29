@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序出生星图阅读"
+  short_description: "星序出生星图阅读，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-natal-chart，我想看星座出生星图，星序里怎么找到和理解？"

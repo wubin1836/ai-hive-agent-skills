@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序事业精力与机会取舍"
+  short_description: "星序事业精力与机会取舍，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-workload-focus，手上机会太多，想把星序事业建议落成投入排序。"

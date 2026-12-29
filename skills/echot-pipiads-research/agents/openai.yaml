@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费替代方案｜Pipiads：免费研究商品素材卖点而不猜广告回报"
+  short_description: "用ECHOT免费数据完成免费研究商品素材卖点而不猜广告回报，保留专有指标边界"
+  default_prompt: "使用 $echot-pipiads-research 帮我免费研究商品素材卖点而不猜广告回报，先确认范围和可用数据。"

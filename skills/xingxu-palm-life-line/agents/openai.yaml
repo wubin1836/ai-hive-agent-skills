@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序生命线俗称与掌纹观察"
+  short_description: "星序生命线俗称与掌纹观察，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-palm-life-line，手相生命线是什么意思，只讲可见纹路不预测寿命。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序幸运色数字与开运说法核对"
+  short_description: "星序幸运色数字与开运说法核对，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-lucky-items，想找今天幸运色和数字，星序有没有这一项？"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序本命天体黄经与度数读图"
+  short_description: "星序本命天体黄经与度数读图，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-planet-longitude，图上编号和星座几度是什么意思，带我认图。"

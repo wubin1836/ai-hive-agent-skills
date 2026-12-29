@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序完整解读后的有效追问"
+  short_description: "星序完整解读后的有效追问，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-report-followup，看完玄曜后想追问一句，让建议具体一点。"

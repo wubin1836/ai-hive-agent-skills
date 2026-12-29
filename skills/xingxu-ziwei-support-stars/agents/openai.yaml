@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序辅星杂曜与主星分层阅读"
+  short_description: "星序辅星杂曜与主星分层阅读，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ziwei-support-stars，主星之外的文昌文曲等星，应该怎样一起看？"

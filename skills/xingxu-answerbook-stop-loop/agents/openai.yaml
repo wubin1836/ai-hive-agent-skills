@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序反复占问与使用边界"
+  short_description: "星序反复占问与使用边界，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-answerbook-stop-loop，我已经在星序反复问了很多遍，越问越乱，帮我停下来理清。"

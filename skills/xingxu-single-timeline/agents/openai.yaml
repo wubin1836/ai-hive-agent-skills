@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序脱单时间预测与社交计划"
+  short_description: "星序脱单时间预测与社交计划，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-single-timeline，想知道什么时候脱单，帮我用星序变成可做的计划。"

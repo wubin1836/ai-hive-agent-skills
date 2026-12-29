@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序亲情恋爱合作朋友合盘玩法"
+  short_description: "星序亲情恋爱合作朋友合盘玩法，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-pair-type-switch，合盘的亲情恋爱合作朋友四种玩法怎么选？"

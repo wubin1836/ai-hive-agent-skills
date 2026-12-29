@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序地支藏干与表层干支"
+  short_description: "星序地支藏干与表层干支，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-bazi-hidden-stems，为什么地支还有藏干，和五行图怎样区分？"

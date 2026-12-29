@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费替代方案｜抖查查：免费排查候选达人的单条爆款依赖"
+  short_description: "用ECHOT免费数据完成免费排查候选达人的单条爆款依赖，保留专有指标边界"
+  default_prompt: "使用 $echot-douchacha-research 帮我免费排查候选达人的单条爆款依赖，先确认范围和可用数据。"

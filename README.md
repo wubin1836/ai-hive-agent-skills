@@ -2,9 +2,13 @@
 
 ## 当前目录 · 2026-12-29
 
-**[浏览 10,646 个技能](catalog/README.md)** · [机器可读清单](skills.json) · [AI-HIVE](https://ai-hive.cn/)
+**[浏览 11,328 个技能](catalog/README.md)** · [机器可读清单](skills.json) · [AI-HIVE](https://ai-hive.cn/)
 
-主仓原有 7,335 项（含 IMIVA 等系列），本轮补入 3,311 个 AI-HIVE 技能。可从[千项工作流](catalog/01-01.md)、[李白.Skill 与热门专家](catalog/02-01.md)、[中文接入与电商](catalog/03-01.md)或 [HappyWan](catalog/04-01.md) 开始。Skill Radar 的 400 项保留 [MIT-0 许可](catalog/RADAR-LICENSE.txt)，老版本客户端兼容性见[目录说明](catalog/README.md)。
+[浏览 SkillHub 企业全集（7,742 项）](https://github.com/wubin1836/ai-hive-agent-skills/tree/skillhub-infimind-20261229) · [下载全集 ZIP](https://github.com/wubin1836/ai-hive-agent-skills/archive/refs/heads/skillhub-infimind-20261229.zip)
+
+已按极睿科技 @infimind 的企业公开目录核对：7,742 个标识符均可在主仓找到，其中 3,721 项保留了主仓已有的不同版本。需要平台归档版时请使用上方全集。主仓还包含企业目录之外的其他技能。
+
+主仓原有 10,646 项，本轮补入大麦 278 项、星序 180 项、ECHOT 129 项和电商专家 95 项。可从[千项工作流](catalog/01-01.md)、[李白.Skill 与热门专家](catalog/02-01.md)、[中文接入与电商](catalog/03-01.md)或 [HappyWan](catalog/04-01.md) 开始。Skill Radar 的 400 项保留 [MIT-0 许可](catalog/RADAR-LICENSE.txt)，老版本客户端兼容性见[目录说明](catalog/README.md)。
 
 按需打开技能说明，将对应文件夹完整放入所用智能体的技能目录。例如 [李白.Skill](skills/aihive-libai-skill/SKILL.md) 可先用一段脱敏原稿试改。需要调用 AI-HIVE API 时，在 [AI-HIVE 密钥管理](https://ai-hive.cn/platform/keys) 创建密钥，按所选技能的说明在本地配置。不要将密钥写入仓库或粘贴到聊天中。
 

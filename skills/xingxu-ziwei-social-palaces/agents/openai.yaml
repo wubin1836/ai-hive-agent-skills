@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序紫微六亲与交友宫位阅读"
+  short_description: "星序紫微六亲与交友宫位阅读，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ziwei-social-palaces，父母宫、兄弟宫、子女宫、交友宫别混着说，帮我理清。"

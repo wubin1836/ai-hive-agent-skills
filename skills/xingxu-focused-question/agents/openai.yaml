@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序问题聚焦与隐私精简"
+  short_description: "星序问题聚焦与隐私精简，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-focused-question，我的问题太长，帮我整理一段适合星序的感情提问。"

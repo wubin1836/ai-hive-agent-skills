@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序八字四柱依据阅读"
+  short_description: "星序八字四柱依据阅读，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-bazi-pillars，星序八字页面四柱都是什么，我该看哪些依据？"

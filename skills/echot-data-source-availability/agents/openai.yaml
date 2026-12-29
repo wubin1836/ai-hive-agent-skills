@@ -1,0 +1,4 @@
+interface:
+  display_name: 电商数据来源与原帖可用性核验
+  short_description: 永久免费用ECHOT完成电商数据来源与原帖可用性核验，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-source-availability，帮我检查这批 ECHOT 素材原帖是否还能打开。

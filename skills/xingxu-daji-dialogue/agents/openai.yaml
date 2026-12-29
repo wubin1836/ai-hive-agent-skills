@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序苏妲己九尾狐情感对话"
+  short_description: "星序苏妲己九尾狐情感对话，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-daji-dialogue，想和苏妲己聊感情，但希望她不要替对方猜心。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: ECHOT 免费电商数据平台使用与数据导航
+  short_description: 永久免费用ECHOT完成ECHOT 免费电商数据平台使用与数据导航，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-platform-overview，介绍 ECHOT 能查什么电商数据、是否免费，并带我找到适合我的类目数据。

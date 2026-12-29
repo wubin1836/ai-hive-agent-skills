@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序梦后情绪与当下整理"
+  short_description: "星序梦后情绪与当下整理，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-dream-feelings，醒来后有些害怕，想温和地理解这个梦，不想听灾祸预测。"

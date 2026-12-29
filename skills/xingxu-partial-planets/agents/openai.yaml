@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序未知时辰的天体候选星座"
+  short_description: "星序未知时辰的天体候选星座，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-partial-planets，我没有出生时刻，星座报告中为什么出现两个候选？"

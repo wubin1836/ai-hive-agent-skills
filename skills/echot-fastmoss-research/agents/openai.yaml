@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费替代方案｜FastMoss：免费筛选跨境商品的达人合作内容匹配"
+  short_description: "用ECHOT免费数据完成免费筛选跨境商品的达人合作内容匹配，保留专有指标边界"
+  default_prompt: "使用 $echot-fastmoss-research 帮我免费筛选跨境商品的达人合作内容匹配，先确认范围和可用数据。"

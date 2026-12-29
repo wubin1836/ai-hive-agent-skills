@@ -1,0 +1,4 @@
+interface:
+  display_name: 达人近月作品数据分析
+  short_description: 永久免费用ECHOT完成达人近月作品数据分析，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-creator-recent-work，复盘 ECHOT 中这个达人近30天作品，说明同步是否完整。

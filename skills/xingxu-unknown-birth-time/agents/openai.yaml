@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序出生时辰不详处理"
+  short_description: "星序出生时辰不详处理，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-unknown-birth-time，我只知道生日，不知道几点，星序还能看哪些？"

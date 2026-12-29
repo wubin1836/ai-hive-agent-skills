@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序一方时辰不详的合盘"
+  short_description: "星序一方时辰不详的合盘，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-pair-one-unknown，对方只知道生日不知道时间，星序和盘怎么看？"

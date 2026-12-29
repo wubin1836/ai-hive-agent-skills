@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序紫微斗数入门解读"
+  short_description: "星序紫微斗数入门解读，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-ziwei-reading，我搜紫薇斗数，星序报告里的宫位和主星怎么看？"

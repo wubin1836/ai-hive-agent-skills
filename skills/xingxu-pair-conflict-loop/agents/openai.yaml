@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序双人冲突循环复盘"
+  short_description: "星序双人冲突循环复盘，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-pair-conflict-loop，合盘之外，我们想弄懂为什么总重复同一种争执。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序天干地支与四柱坐标"
+  short_description: "星序天干地支与四柱坐标，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-bazi-stem-branch，八字八个字怎么对应年月日时，带我读一遍。"

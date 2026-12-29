@@ -1,0 +1,4 @@
+interface:
+  display_name: 每日电商数据与资讯简报
+  short_description: 永久免费用ECHOT完成每日电商数据与资讯简报，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-daily-brief，用 ECHOT 做一份今天食品电商经营晨报，政策与机会分开写。

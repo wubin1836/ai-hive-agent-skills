@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序年度财运预测与资源安排"
+  short_description: "星序年度财运预测与资源安排，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-wealth-year-outlook，我想问今年财富走势，怎么在星序问得有边界又具体？"

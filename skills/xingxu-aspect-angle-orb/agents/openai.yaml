@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序相位角度与容许度核对"
+  short_description: "星序相位角度与容许度核对，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-aspect-angle-orb，星序相位里的角度和误差是怎么读的？"

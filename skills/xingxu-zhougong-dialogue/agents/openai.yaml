@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序周公解梦人物问答"
+  short_description: "星序周公解梦人物问答，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-zhougong-dialogue，想和周公一问一答地聊一个梦，而不是查固定梦兆。"

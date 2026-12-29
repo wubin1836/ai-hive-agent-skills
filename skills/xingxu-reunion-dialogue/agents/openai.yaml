@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序重逢报告与旧爱问答准备"
+  short_description: "星序重逢报告与旧爱问答准备，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-reunion-dialogue，我想和重逢聊旧爱，如果不能聊天就先整理报告提问。"

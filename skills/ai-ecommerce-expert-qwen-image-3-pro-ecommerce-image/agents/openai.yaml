@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI电商专家｜Qwen Image 3 Pro 电商图片"
+  short_description: "AI电商专家：Qwen Image 3 Pro 电商图片，面向企业电商图片与视频内容生产"
+  brand_color: "#315EFB"
+  default_prompt: "使用 $ai-ecommerce-expert-qwen-image-3-pro-ecommerce-image 作为AI电商专家，根据我的商品素材完成“Qwen Image 3 Pro 电商图片”，并先核对素材、规格与预算。"
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: 玩具乐器电商内容数据分析
+  short_description: 永久免费用ECHOT完成玩具乐器电商内容数据分析，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-industry-toys，在 ECHOT 免费查玩具乐器近30天电商数据，按用途分组分析，给出原帖和真实可用指标。

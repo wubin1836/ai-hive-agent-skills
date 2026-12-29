@@ -1,0 +1,4 @@
+interface:
+  display_name: 品牌公开内容提及数据分析
+  short_description: 永久免费用ECHOT完成品牌公开内容提及数据分析，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-brand-mention-watch，用 ECHOT 检索我的品牌和两个别名，区分同名误匹配。

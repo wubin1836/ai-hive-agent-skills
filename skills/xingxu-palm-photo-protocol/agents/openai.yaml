@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序左右手与掌纹拍摄核对"
+  short_description: "星序左右手与掌纹拍摄核对，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-palm-photo-protocol，看手相该拍哪只手，怎样避免照片镜像弄错？"

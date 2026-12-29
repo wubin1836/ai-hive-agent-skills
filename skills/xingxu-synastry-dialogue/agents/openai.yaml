@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序合盘报告的双人观点问答"
+  short_description: "星序合盘报告的双人观点问答，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-synastry-dialogue，我们都愿意讨论合盘，怎样把双方声音分开写进报告问题？"

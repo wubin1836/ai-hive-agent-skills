@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序紫微夫妻宫与关系提问"
+  short_description: "星序紫微夫妻宫与关系提问，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ziwei-partner-palace，夫妻宫里这些星，怎样理解而不是给对象贴标签？"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序报告 PDF 保存准备"
+  short_description: "星序报告 PDF 保存准备，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-report-pdf，帮我把已购买的星序报告保存成 PDF，注意隐藏个人信息。"

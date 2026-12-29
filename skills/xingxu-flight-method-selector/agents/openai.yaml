@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序飞星玩法与玄空飞星辨析"
+  short_description: "星序飞星玩法与玄空飞星辨析，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-flight-method-selector，我说飞星，星序是紫微飞星还是九宫玄空飞星？"

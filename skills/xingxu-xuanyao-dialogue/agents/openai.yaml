@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序玄曜全知人生对话"
+  short_description: "星序玄曜全知人生对话，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-xuanyao-dialogue，想和玄曜深聊一次，重点是我人生选择中的矛盾。"

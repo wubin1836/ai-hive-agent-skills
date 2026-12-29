@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序紫微斗数十二宫排盘读图"
+  short_description: "星序紫微斗数十二宫排盘读图，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ziwei-grid，紫薇命盘十二宫怎么读，帮我按图整理。"

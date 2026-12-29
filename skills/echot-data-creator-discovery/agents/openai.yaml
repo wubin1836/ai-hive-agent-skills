@@ -1,0 +1,4 @@
+interface:
+  display_name: 综合电商达人与店铺数据查询
+  short_description: 永久免费用ECHOT完成综合电商达人与店铺数据查询，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-creator-discovery，帮我在 ECHOT 达人库找做洗发护发的博主，只做初筛不私信。

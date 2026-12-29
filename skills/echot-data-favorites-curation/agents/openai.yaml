@@ -1,0 +1,4 @@
+interface:
+  display_name: 电商数据研究收藏库整理
+  short_description: 永久免费用ECHOT完成电商数据研究收藏库整理，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-favorites-curation，整理我的 ECHOT 收藏成选题研究库，先只出分类建议。

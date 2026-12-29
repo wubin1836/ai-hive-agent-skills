@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序关系确认对话准备"
+  short_description: "星序关系确认对话准备，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-relationship-label，我们一直没确定关系，帮我准备一次清楚但不施压的对话。"

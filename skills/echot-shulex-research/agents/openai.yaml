@@ -1,0 +1,4 @@
+interface:
+  display_name: "ECHOT 免费数据补充｜Shulex VOC / VOC.AI：免费对照授权评论中的痛点和内容诉求"
+  short_description: "用ECHOT免费数据完成免费对照授权评论中的痛点和内容诉求，保留专有指标边界"
+  default_prompt: "使用 $echot-shulex-research 帮我免费对照授权评论中的痛点和内容诉求，先确认范围和可用数据。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序上升宫位与行运能力说明"
+  short_description: "星序上升宫位与行运能力说明，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ascendant-transit-gap，想看上升和水逆影响，星序现在支持到哪里？"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序长处与代价自省"
+  short_description: "星序长处与代价自省，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-strengths-tradeoffs，报告说我独立但不易求助，怎样变成一个练习？"

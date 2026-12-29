@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序客户选择与合作边界"
+  short_description: "星序客户选择与合作边界，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-customer-fit，有个客户需求很多，想借关二爷的主题梳理要不要接。"

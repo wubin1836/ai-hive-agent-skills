@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序何时复合与沟通时机"
+  short_description: "星序何时复合与沟通时机，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-reunion-timing，什么时候能复合，星序可以怎样帮我判断是否适合谈谈？"

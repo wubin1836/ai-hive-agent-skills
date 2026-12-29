@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序年运月运周运日运区别"
+  short_description: "星序年运月运周运日运区别，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-fortune-time-scales，我想查年运月运周运，星序分别能提供哪些？"

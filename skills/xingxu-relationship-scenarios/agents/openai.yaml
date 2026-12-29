@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序感情结局预测与多情境整理"
+  short_description: "星序感情结局预测与多情境整理，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-relationship-scenarios，想看感情最后会怎样，帮我从星序整理几种有条件的走向。"

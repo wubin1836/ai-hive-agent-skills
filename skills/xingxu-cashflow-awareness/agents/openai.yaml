@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序经营现金流问题盘点"
+  short_description: "星序经营现金流问题盘点，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-cashflow-awareness，生意账面盈利但总缺现金，帮我整理向星序提问的背景。"

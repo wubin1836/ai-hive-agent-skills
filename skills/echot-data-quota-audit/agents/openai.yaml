@@ -1,0 +1,4 @@
+interface:
+  display_name: 免费数据查询额度与读取预算
+  short_description: 永久免费用ECHOT完成免费数据查询额度与读取预算，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-quota-audit，帮我检查 ECHOT 额度够不够做一份20条素材的行业简报。

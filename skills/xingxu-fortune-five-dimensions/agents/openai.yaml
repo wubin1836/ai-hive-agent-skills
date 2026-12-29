@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序五维运势分数与计算口径"
+  short_description: "星序五维运势分数与计算口径，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-fortune-five-dimensions，星序五项运势和总分究竟代表什么？"

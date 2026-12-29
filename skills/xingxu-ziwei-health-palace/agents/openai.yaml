@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序疾厄宫术语与健康边界"
+  short_description: "星序疾厄宫术语与健康边界，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ziwei-health-palace，看到疾厄宫有点害怕，帮我理解名称但别诊断健康。"

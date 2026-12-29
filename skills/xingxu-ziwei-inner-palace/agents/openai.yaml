@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序紫微福德宫与休息偏好"
+  short_description: "星序紫微福德宫与休息偏好，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-ziwei-inner-palace，福德宫说的内在体验，怎么用日常例子理解？"

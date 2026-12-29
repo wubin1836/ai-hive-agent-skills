@@ -1,0 +1,4 @@
+interface:
+  display_name: 电商达人数据选人评估
+  short_description: 永久免费用ECHOT完成电商达人数据选人评估，真实数据分析与来源核验
+  default_prompt: 请使用 $echot-data-creator-shortlist，用 ECHOT 给我的户外品牌做达人合作候选名单，不要自动联系。

@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序紫微年度主题整理"
+  short_description: "星序紫微年度主题整理，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-ziwei-year-theme，帮我读星序今年的事业流年，但不要笼统说好运。"

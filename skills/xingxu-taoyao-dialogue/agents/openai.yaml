@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序桃夭桃花与吸引力对话"
+  short_description: "星序桃夭桃花与吸引力对话，明确真实入口、所需资料、专用步骤与使用边界"
+  default_prompt: "使用 $xingxu-taoyao-dialogue，想和桃夭聊怎么更自然地认识人，不用套路。"

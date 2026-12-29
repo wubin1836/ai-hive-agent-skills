@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序角色切换与多视角提问"
+  short_description: "星序角色切换与多视角提问，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-role-perspectives，想从玄曜与关二爷两个视角聊同一件事，帮我整理提问。"

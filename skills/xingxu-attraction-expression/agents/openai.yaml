@@ -1,0 +1,4 @@
+interface:
+  display_name: "星序桃花吸引力与真实自我介绍"
+  short_description: "星序桃花吸引力与真实自我介绍，结合真实入口整理资料、提问与可行动的解读结果"
+  default_prompt: "使用 $xingxu-attraction-expression，星序桃夭报告有些启发，帮我写自然的约会自我介绍。"
